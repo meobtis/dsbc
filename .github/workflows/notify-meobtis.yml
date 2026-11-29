@@ -1,0 +1,27 @@
+name: Rebuild MEOBTIS
+
+# Asks meobtis.github.io to rebuild whenever this repository's main branch changes.
+# It needs the MEOBTIS_DISPATCH_TOKEN secret (see the website's README, "Deployment").
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tell meobtis.github.io that the sources changed
+        env:
+          GH_TOKEN: ${{ secrets.MEOBTIS_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning title=Website not notified::MEOBTIS_DISPATCH_TOKEN is not set. The site picks this change up at its daily rebuild."
+            exit 0
+          fi
+          gh api repos/meobtis/meobtis.github.io/dispatches \
+            -f event_type=source-updated \
+            -f "client_payload[repository]=$GITHUB_REPOSITORY" \
+            -f "client_payload[sha]=$GITHUB_SHA"
