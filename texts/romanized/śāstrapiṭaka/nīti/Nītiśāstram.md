@@ -1,6 +1,8 @@
 ---
 title: Nītiśāstram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/nīti
 category_path: Romanized»śāstrapiṭaka»nīti
 book_id: 274
@@ -27,7 +29,7 @@ technical_details:
 
 |Nītiśāstram||
 
-||sarvajñāya namaḥ||
+|| sarvajñāya namaḥ||
 
 arthaśāstraviśeṣādyaḥ śāstreṣu hitakārakaḥ|  
 unmeṣāya nṛṇāṃ buddhe rmasūrākṣeṇa bhāṣitaḥ ||1||
@@ -55,8 +57,7 @@ naiva skandejjvaladvahnimāhavaṃ na vilokayet||
 na skandet vivare kūpe nākṛtyaṃ ca samācaret ||5||
 
 vidyāṃ labdhvā samāsena na krīḍedahinā saha|  
-dānaṃ yacchet yathāśakti hīnānnaiva ca kāṅkṣayet
-
+dānaṃ yacchet yathāśakti hīnānnaiva ca kāṅkṣayet  
 paranindā na kartavyā na tathātmastutiḥ svayam|  
 niśā'ṭanaṃ na kartavyam jñātavyaṃ tat sadaiva hi ||6||
 
@@ -88,7 +89,8 @@ bhajennityaṃ parisnātaṃ śubhravāsaḥsamanvitam ||11||
 tyajetsaṃgaṃ bahustrīṇāṃ yathā''caranti paṇḍitāḥ|  
 dīrghamāyustathā prājño nairujyamadhigacchati ||12||
 
-iti prathamo'dhyāyaḥ|  
+iti prathamo'dhyāyaḥ|
+
 pararandhraṃ svarandhraṃ vā gopāyedvā sutaṃ priyām|  
 pṛthivīva samadraṣṭā mānavaḥ sukhamaśnute ||1||
 
@@ -170,11 +172,9 @@ na vastavyamareḥ sthāne rabheta kalahaṃ na vā|
 na yeṣāṃ vidyate bhedaḥ kutastān bhedayiṣyasi|  
 nonmūlayettarīrmūlaṃ yanmūlaṃ ca dṛḍhaṃ bhavet ||11||
 
-na sā sabhā yatra na santi vṛddhā
-
+na sā sabhā yatra na santi vṛddhā  
 vṛddhā na te ye na vadanti dharmam|  
-dharmaḥ sa no yatra na ramyamasti
-
+dharmaḥ sa no yatra na ramyamasti  
 satyaṃ na tad yacchaladoṣayuktam ||12||
 
 kliśnāti kaṇṭakaṃ biddhaṃ naṣṭo dharmastathaiva ca |  
@@ -186,11 +186,9 @@ chidyante saralāstatra kubjāstiṣṭhanti pādapāḥ ||14||
 yadyadā cintitaṃ kiñcittadaiva hitacintitam|  
 paṇḍitaśca tathākārī tūrṇamātmavaśaṃ nayet ||15||
 
-yadapasarati meṣaḥ kāraṇaṃ tat prahartuṃ
-
+yadapasarati meṣaḥ kāraṇaṃ tat prahartuṃ  
 mṛgapatiratikopāt saṃkucatyutpatiṣṇuḥ|  
-hṛdayanihitavairā gūḍhamantropacārāḥ
-
+hṛdayanihitavairā gūḍhamantropacārāḥ  
 kimiva hi gaṇayanto buddhimantaḥ kṣamante||16||
 
 kutaḥ kokilaḥ sauvarṇyaṃ balmīkaṃ raupyamāskhikam|  
@@ -199,18 +197,15 @@ ko naṣṭo nāgate kāle bhujaṃgasya padaṃ nu kim ||17||
 padasthaṃ nāvamanyeta matimantaṃ ya āśrayet|  
 namitaṃ na phaṭāsthānaṃ yasya na kṣayito viṣaḥ ||18||
 
-na viśvaset pūrvaparājitasya
-
+na viśvaset pūrvaparājitasya  
 śatrośca mitratvamupāgatasya|  
-mṛgo yathā nīravapādaśabdai
-
+mṛgo yathā nīravapādaśabdai  
 rnihanyate vyādhaviṣāktavāṇaiḥ ||19||
 
 || atha tṛtīyo'dhyāyaḥ samāptaḥ ||
 
 ayaṃ svārthaḥ parārtho'yamityevaṃ vā na kalpayet|  
-vibudhā naiva manyante svaṃ paraṃ vā pṛthak pṛthak
-
+vibudhā naiva manyante svaṃ paraṃ vā pṛthak pṛthak  
 niyuñjīta parasyārthe protsaheta svakarmaṇi ||1||
 
 añjanasya kṣayaṃ dṛṣṭā valmīkasya ca sañcayam|  
@@ -267,11 +262,9 @@ bhiṣajo vā kuṭumbānāṃ bhṛtyānāṃ naiva naiva ca ||18||
 yasyaiva kāraṇājjātaṃ śoko duḥkhaṃ tathā kṣatiḥ|  
 śarīre nāśamūlaṃ vai kiñcinmātraṃ budhastyajet ||19||
 
-yathā caturbhiḥ kanakaṃ parīkṣyate
-
+yathā caturbhiḥ kanakaṃ parīkṣyate  
 nirgharṣaṇacchedanatāpatāḍanaiḥ|  
-tathā caturbhiḥ puruṣaḥ parīkṣyate
-
+tathā caturbhiḥ puruṣaḥ parīkṣyate  
 tyāgena śīlena kulena vidyayā ||20||
 
 jānīyāt yogyakālaṃ vai rakṣed guptiṃ svakaṃ param|  
@@ -363,7 +356,8 @@ mantraṃ gūheta yatnena samyagbalena sādhayet|
 ripornaiva ca bhetavyaṃ ripurbheṣyatyasaṃśayam||10||
 
 mūlanāśaṃ vipakśāṇāmādau karoti paṇḍitaḥ|  
-tataḥ svapakṣayogena hanyatāṃ pūrvapīḍakaḥ ||11|  
+tataḥ svapakṣayogena hanyatāṃ pūrvapīḍakaḥ ||11|
+
 sakṛdduṣṭantu yo mitraṃ punaḥ sandhātumicchati|  
 sa mṛtyumupagṛhṇāti garbhamaśvatarī yathā ||12||
 
@@ -379,11 +373,9 @@ nāvaśyaṃ mṛdunā kiñcittasmāttīkṣṇataro mṛduḥ ||15||
 tulyārthaṃ tulyasāmarthyaṃ mantrajñaṃ vyavasāyinam|  
 argharājyaharaṃ bhṛtyaṃ yo na hanyāt sa hanyate||16||
 
-gāmbhīryayuktā mṛdumandavākyā
-
+gāmbhīryayuktā mṛdumandavākyā  
 jitendriyāḥ satyaparāḥ suyojyāḥ|  
-bhāvyarthatajjñā viditārthatattvāḥ
-
+bhāvyarthatajjñā viditārthatattvāḥ  
 prāyeṇa bhṛtyāḥ kṛtino bhavanti||17||
 
 nirālasyāḥ susaṃhṛṣṭāḥ susvapnāḥ pratibodhakāḥ|  
@@ -392,8 +384,7 @@ sukhaduḥkhasamā dhīrā bhṛtyā lokeṣu durlabhāḥ ||18||
 sarale saralo bhūtvā kuṭile kuṭilastathā|  
 sukhini ca sukhī bhūtvā vyathite vyathitastathā ||19||
 
-yo yasminnandate bhāve nareṇa haśyate'valā
-
+yo yasminnandate bhāve nareṇa haśyate'valā  
 satāṃ veśmapraveśadvāḥ notsṛjyate kadāpi vā ||20||
 
 durjanaiḥ saha vāsena sujano durjanāyate|  
@@ -414,7 +405,7 @@ nāntarapratyayāneti nyagrodhakaṇikāṃkuraḥ ||24||
 putrāḥ pautrā vinaśyanti vinaṣṭe narapālake|  
 āśritāḥ sacivā bhṛtyā nyagrodhasyāṃ'kure yathā ||25||
 
-||iti ṣaṣṭho'dhyāyaḥ ||
+|| iti ṣaṣṭho'dhyāyaḥ ||
 
 pārthivasyeva vakṣyāmi bhṛtyānāṃ caiva lakṣaṇam|  
 sabāndhavo mahīpālaḥ samyag bhṛtyān parīkṣayet||1||
@@ -478,6 +469,5 @@ tathaiva tṛṣṇārtajanaḥ sukhe rataḥ ||19||
 iti saptamo'dhyāyaḥ|  
 atha masūrākṣapraṇītanītiśāstraṃ samāptam||
 
-bhāratīyapaṇḍitadharmaśrīvajrena bhauṭṭabhikṣuśākyamatyā ca
-
+bhāratīyapaṇḍitadharmaśrīvajrena bhauṭṭabhikṣuśākyamatyā ca  
 saṃskṛtabhāṣāyā bhoṭabhāṣāyāmanūditamidamiti|

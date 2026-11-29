@@ -1,10 +1,13 @@
 ---
 title: Ādibuddhadvādaśakastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/ādibuddha
 category_path: Romanized»śāstrapiṭaka»stotra»ādibuddha
 book_id: 109
 source_url: https://www.dsbcproject.org/canon-text/book/109
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,10 +28,8 @@ technical_details:
 
 # Ādibuddhadvādaśakastotram
 
-ādibuddhadvādaśakastotram
-
-om nama ādibuddhāya
-
+ādibuddhadvādaśakastotram  
+om nama ādibuddhāya  
 namaste buddharūpāya dharmarūpāya te namaḥ|  
 namaste saṃgharūpāya pañcabuddhātmane namaḥ|| 1||
 

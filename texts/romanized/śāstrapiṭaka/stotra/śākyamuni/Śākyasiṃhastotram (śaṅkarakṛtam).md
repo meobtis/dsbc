@@ -1,10 +1,13 @@
 ---
 title: Śākyasiṃhastotram (śaṅkarakṛtam)
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 183
 source_url: https://www.dsbcproject.org/canon-text/book/183
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -29,53 +32,39 @@ technical_details:
 
 śaṅkarakṛtam
 
-namāmi saugataṃ jinaṃ lasadvitānabhāsuraṃ
-
+namāmi saugataṃ jinaṃ lasadvitānabhāsuraṃ  
 sahasrasūryarociṣaṃ śaśāṅkakoṭinirmalam |  
-saromakūpamaṇḍalād galatsusūkṣmatejasaṃ
-
+saromakūpamaṇḍalād galatsusūkṣmatejasaṃ  
 sahasranemicakritāṅaghripadmapāṇiśobhitam || 1 ||
 
-bhajāmi lokanāyakaṃ saśokaroganāśakaṃ
-
+bhajāmi lokanāyakaṃ saśokaroganāśakaṃ  
 jarāvipadbhayāntakaṃ bhavārṇavapratārakam |  
-prabuddhapaṅkajāsanaṃ vibuddhabodhikānanaṃ
+prabuddhapaṅkajāsanaṃ vibuddhabodhikānanaṃ  
+trilokalokabhāvanaṃ jagattrayaikapāvanam || 2 ||
 
-trilokalokabhāvanaṃ  jagattrayaikapāvanam || 2 ||
-
-namo'stu pālabhuṃ jagaccakāra janma mānavaṃ
-
+namo'stu pālabhuṃ jagaccakāra janma mānavaṃ  
 viśuddhaśākyasāgare payonidhau śaśī yathā |  
-kathāsudhāmayo'dhunā vinodayiṣyate bhavān
-
+kathāsudhāmayo'dhunā vinodayiṣyate bhavān  
 trijālamohatāmasaṃ vināśayiṣyase jvalan || 3 ||
 
-sthitāya bodhimaṇḍape hitāya lokasaṃcayaṃ
-
+sthitāya bodhimaṇḍape hitāya lokasaṃcayaṃ  
 jitāya mārasainyakaṃ śritāya sattṛṇāsanam |  
-sujātaśākyabhūpateryutāya pāramārthakai-
-
+sujātaśākyabhūpateryutāya pāramārthakai-  
 rvṛtāya bodhisaṃvarairnamo'stu dharmarāja te || 4 ||
 
-bhajāmi bhavyabhāvukaṃ bhavasya bhāvabhedakaṃ
-
+bhajāmi bhavyabhāvukaṃ bhavasya bhāvabhedakaṃ  
 subodhivaibhavodbhavaṃ subhādrikaṃ śubhāṃśikam |  
-bhavaughabhārabhedituṃ babhāra bodhibhārakaṃ
-
+bhavaughabhārabhedituṃ babhāra bodhibhārakaṃ  
 subhadrabhānubhāsvaraṃ subhāvitaṃ śubhāvaham || 5 ||
 
-jinendramūlamaṇḍape lasadvitānavistṛte
-
+jinendramūlamaṇḍape lasadvitānavistṛte  
 sahasrakalpapādape prapūrṇavatpraśobhite |  
-hiraṇyaratnavedikākuśāsanasthitaṃ vibhuṃ
-
+hiraṇyaratnavedikākuśāsanasthitaṃ vibhuṃ  
 namāmi śākyasaugataṃ tathāgataṃ varaṃ sadā || 6 ||
 
-paṭhanti ye jināgrato vinirmitaṃ hareṇa tat
-
+paṭhanti ye jināgrato vinirmitaṃ hareṇa tat  
 supañcapañcacāmaraṃ trikālameva maṅgalam |  
-sukīrtidharmasaṃyutaṃ lasanti sapta vṛddhayo
-
+sukīrtidharmasaṃyutaṃ lasanti sapta vṛddhayo  
 vrajanti te sukhāvatīṃ sukhena satsukhāvatīm || 7 ||
 
 śaṅkarakṛtaṃ śrīśākyasiṃhastotraṃ samāptam |

@@ -1,10 +1,13 @@
 ---
 title: Trisvabhāvanirdeśaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yogācāra
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 338
 source_url: https://www.dsbcproject.org/canon-text/book/338
+source_edition: 'Trisvabhāvanirdeśaḥ. ed. Anacker, Stephen. Delhi: Motilal Banarsidass, 1986.'
 chapters_count: 1
 bibliography:
   Title: Trisvabhāvanirdeśaḥ

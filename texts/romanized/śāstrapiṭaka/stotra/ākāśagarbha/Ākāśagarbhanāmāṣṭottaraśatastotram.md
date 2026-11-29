@@ -1,10 +1,13 @@
 ---
 title: Ākāśagarbhanāmāṣṭottaraśatastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/ākāśagarbha
 category_path: Romanized»śāstrapiṭaka»stotra»ākāśagarbha
 book_id: 112
 source_url: https://www.dsbcproject.org/canon-text/book/112
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,8 +30,7 @@ technical_details:
 
 ākāśagarbhanāmāṣṭottaraśatastotram
 
-om namo buddhāya
-
+om namo buddhāya  
 ākāśagarbha sattvārtha mahāsattva mahādyute|  
 mahāratna suratnāgrya vajraratna namo'stu te|| 1||
 

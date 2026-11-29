@@ -1,10 +1,13 @@
 ---
 title: Dvādaśakāranayastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/ādibuddha
 category_path: Romanized»śāstrapiṭaka»stotra»ādibuddha
 book_id: 760
 source_url: https://www.dsbcproject.org/canon-text/book/760
+source_edition: 'Dhih Journal Vol 57. ed. Losang Dorjee Rabling. Sarnath, Varanasi: Central University of Tibetan Studies, 2017.'
 chapters_count: 1
 bibliography:
   Title: Dhih Journal  Vol 57
@@ -31,120 +34,96 @@ namaḥ śākyamunaye buddhāya
 
 (1)
 
-upāyakauśalyakṛpāluśākya-
-
+upāyakauśalyakṛpāluśākya-  
 vaṃśyaṃ hatānyāhatamārasenam|  
-suvarṇamerūpamacārukāya-
-
+suvarṇamerūpamacārukāya-  
 menaṃ hi śākyādhipatiṃ namāmi||
 
-ādau samutpāditabodhicitto
-
+ādau samutpāditabodhicitto  
 yo jñānapuṇyobhayasaṃbhṛtaḥ san|  
-udāralīlābhirihādya kāle
-
+udāralīlābhirihādya kāle  
 jātaṃ jagannāthamahaṃ stavīmi||1||
 
 (2)
 
-devān vināyyātha vinītakālaṃ
-
+devān vināyyātha vinītakālaṃ  
 jñātvā'vatīryāpi ca devalokāt|  
-kukṣiṃ viśantaṃ gajavad hi māyā-
-
+kukṣiṃ viśantaṃ gajavad hi māyā-  
 devyā vilokyaiva kulaṃ namāmi||2||
 
 (3)
 
-janiṃ bhajantaṃ khalu lumbinīvane
-
+janiṃ bhajantaṃ khalu lumbinīvane  
 śākyātmajaṃ vai daśamāsapūrtau|  
-brahmendravandyaṃ varalakṣaṇaṃ ca
-
+brahmendravandyaṃ varalakṣaṇaṃ ca  
 bodheḥ kule taṃ niyataṃ namāmi||3||
 
-nṛsiṃhamaṅge magadhe ca śilpaṃ
-
+nṛsiṃhamaṅge magadhe ca śilpaṃ  
 pradarśayantaṃ balinaṃ kumāram|  
-nigṛhya cāhaṃkṛtinaḥ samastān
-
+nigṛhya cāhaṃkṛtinaḥ samastān  
 atulyakarmāntakaraṃ namāmi||4||
 
 (4)
 
-dharmānuvṛttyai jagato hyavadya-
-
+dharmānuvṛttyai jagato hyavadya-  
 hānyāyupāye kuśalatvapūrvam|  
-antaḥpure yaḥ kṛtasaṃnivāsaḥ
-
+antaḥpure yaḥ kṛtasaṃnivāsaḥ  
 taṃ rājyarakṣāpravaṇaṃ namāmi||5||
 
-niḥsāratāṃ sāṃsṛtikīṃ vilokya
-
+niḥsāratāṃ sāṃsṛtikīṃ vilokya  
 tyaktvā gṛhaṃ vyomapathena gatvā|  
-pravrājayantaṃ nijamātmanā taṃ
-
+pravrājayantaṃ nijamātmanā taṃ  
 viśuddhacaityābhimukhaṃ namāmi||6||
 
 (5)
 
-matvodyamenaiva hi bodhisiddhiṃ
-
+matvodyamenaiva hi bodhisiddhiṃ  
 varṣāṇi ṣaḍ duṣkaracāriṇaṃ tam|  
-nairañjanānte khalu vīryapāraṃ
-
+nairañjanānte khalu vīryapāraṃ  
 dhyānottamaprāptamahaṃ namāmi||7||
 
 anādikaṃ sārthayituṃ prayāsam,  
 bodhidrumānmāgadhikād adhastāt|  
-paryaṅkabaddhaṃ hyacalābhibodhim
-
+paryaṅkabaddhaṃ hyacalābhibodhim  
 sambodhisamprāptikaraṃ namāmi||8||
 
 (6)
 
-śīghraṃ jagat kāruṇiko'valokya
-
+śīghraṃ jagat kāruṇiko'valokya  
 vārāṇasītyādivarasthaleṣu|  
-vineyakān vartitadharmacakraṃ
-
+vineyakān vartitadharmacakraṃ  
 praveśayantaṃ trinaye namāmi||9||
 
-ṣaṭ tīrthyaśāstṝnatha nigrihītuṃ
-
+ṣaṭ tīrthyaśāstṝnatha nigrihītuṃ  
 yo devadattādyaparān kudṛṣṭīn|  
 vārāṇasīye'damayad hi māraṃ,  
 muniṃ jayantaṃ samare namāmi||10||
 
 (7)
 
-guṇaiḥ pradarśya tribhave'tulārhaṃ
-
+guṇaiḥ pradarśya tribhave'tulārhaṃ  
 śrāvastike prātihāryam mahad yaḥ|  
 supūjito devamanuṣyayonibhiḥ|  
 taṃ śāsanasyarddhikaraṃ namāmi||11||
 
 kusīdinaḥ prerayituṃ suśīghraṃ,  
 pravitrakauśīnagarīyabhūmau|  
-tyaktvāmaraṃ vajrasamānakāyaṃ
-
+tyaktvāmaraṃ vajrasamānakāyaṃ  
 namāmi yātaṃ parinirvṛtiṃ tam||12||
 
 (8)
 
 samyaktayā santamapi hyamartyaṃ,  
 puṇyaṃ labheranniti bhāvisattvāḥ|  
-vikṛtya tatkālamanekadhātūn
-
+vikṛtya tatkālamanekadhātūn  
 aṣṭāṃśadhātūn dadataṃ namāmi||13||
 
-evaṃ prakārairbhagavat praśāstṛ-
+evaṃ prakārairbhagavat praśāstṛ-  
+līlāsamāsastutijātapuṇyaiḥ|
 
-līlāsamāsastutijātapuṇyaiḥ|  
 (9)
 
-samastasattvācaraṇaṃ hyapīdaṃ
-
+samastasattvācaraṇaṃ hyapīdaṃ  
 yathaiva bhūyāt sugatasya caryā||14||
 
 (10)

@@ -1,10 +1,13 @@
 ---
 title: Pratītyasamutpādahṛdayakārikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 248
 source_url: https://www.dsbcproject.org/canon-text/book/248
+source_edition: 'Pratityasamutpadahrdaya and aryadharmadhatugarbhavivarana. ed. Namdrol, Gyaltsen. Sarnath: Central Institute of Higher Tibetan Studies, 1997.'
 chapters_count: 1
 bibliography:
   Title: Pratityasamutpadahrdaya and aryadharmadhatugarbhavivarana
@@ -27,8 +30,7 @@ technical_details:
 
 pratītyasamutpādahṛdayakārikā
 
-nāgārjunakṛtā
-
+nāgārjunakṛtā  
 dvādaśa ye'ṅgaviśeṣā muninoddiṣṭāḥ pratītyasambhūtāḥ|  
 te kleśakarmaduḥkheṣu saṅgṛhītāstriṣu yathāvat||1||
 
@@ -52,6 +54,5 @@ draṣṭavyaṃ bhūtato bhūtaṃ bhūtadarśī vimucyate||7||
 
 pratītyasamutpādahṛdayakārikā
 
-ācārya nāgārjunakṛtā
-
+ācārya nāgārjunakṛtā  
 samāptā|

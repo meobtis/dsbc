@@ -1,10 +1,13 @@
 ---
 title: Vajradevīstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vajrayoginī
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 212
 source_url: https://www.dsbcproject.org/canon-text/book/212
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,27 +28,22 @@ technical_details:
 
 # Vajradevīstotram
 
-vajradevīstotram
-
+vajradevīstotram  
 ācāryanāgārjunaviracitam
 
 om namaḥ śrīyoginīdevyai
 
-ḍākī yā sarvabuddhā sakalabhayaharā vyāpinī viśvamātā
-
+ḍākī yā sarvabuddhā sakalabhayaharā vyāpinī viśvamātā  
 ekāsyā raktavarṇā trinayanamuditā khecarī śreṣṭhaśobhā |  
-prajvālī divyadehā gagaṇakṛtapadā dvibhujā muktakeśā
-
+prajvālī divyadehā gagaṇakṛtapadā dvibhujā muktakeśā  
 khaṭvāṅgaṃ vāmapāṇau dahinakaratikādhāriṇī svargarupā || 1 ||
 
-nagnāṅgā grīvamālyā naraśirasahitā bhūṣaṇaṃ pañcamudrā
-
+nagnāṅgā grīvamālyā naraśirasahitā bhūṣaṇaṃ pañcamudrā  
 sattvānāṃ mārgamokṣā'nuttaravaradā jñānasiddhipradātā (trī) |  
-śrīdevī prāṇirakṣākṛtajagatahitā yoginī vajradīpti-
-
+śrīdevī prāṇirakṣākṛtajagatahitā yoginī vajradīpti-  
 stvatpādau padmarūpau praṇamitaśirasā naumi vidyādharīśe || 2 ||
 
-bhagavatī mahādevī  bhavatyāḥ śaraṇaṃ vajre |  
+bhagavatī mahādevī bhavatyāḥ śaraṇaṃ vajre |  
 vande pādāmbuje nityaṃ bhajāmi tvāṃ prasīda me || 3 ||
 
 jananī sarvabuddhānāṃ tvameva bodhidāyinī |  
@@ -99,6 +97,5 @@ bandhūkapuṣpasaṅkāśāṃ śāntarūpāṃ jineśvarīm |
 dvādaśavarṣasampannāṃ navanṛtyasvarūpiṇīm |  
 trailokyavyāpinīṃ devīṃ namāmi vajrayoginīm || 20 ||
 
-śrīnāgārjunapādācāryaviracitaṃ
-
+śrīnāgārjunapādācāryaviracitaṃ  
 vajradevīstotraṃ samāptam |

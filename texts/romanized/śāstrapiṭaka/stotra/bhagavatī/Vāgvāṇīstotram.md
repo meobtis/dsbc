@@ -1,10 +1,13 @@
 ---
 title: Vāgvāṇīstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/bhagavatī
 category_path: Romanized»śāstrapiṭaka»stotra»bhagavatī
 book_id: 138
 source_url: https://www.dsbcproject.org/canon-text/book/138
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -43,15 +46,12 @@ jñānākārāṃ jagaddīpāṃ bhaktapāśavināśinīm |
 iti samyak stutā devī vāgīśena mahātmanā || 5 ||
 
 ātmānaṃ darśayāmāsa śaradindusamaprabhā |  
-sarasvatyuvāca
-
+sarasvatyuvāca  
 varaṃ vṛṇīṣva bhadanta yatte manasi vartate || 6 ||
 
-bṛhaspatiruvāca
-
+bṛhaspatiruvāca  
 prasannā yadi me devī divyaṃ jñānaṃ pradīyatām |  
-sarasvatyuvāca
-
+sarasvatyuvāca  
 stotreṇānena ye bhaktyā māṃ stuvanti sadā narāḥ || 7 ||
 
 labhante paramaṃ jñānaṃ mama tulyaparākramam |  
@@ -60,5 +60,6 @@ kavitvaṃ matprasādena tathā ca vipulaṃ yaśaḥ || 8 ||
 trisandhyaṃ prayato bhūtvā yaḥ stotraṃ paṭhate naraḥ |  
 tasya kaṇṭhe sadā vāsaṃ kariṣyāmi na saṃśayaḥ || 9 ||
 
-om aiṃ vāgvādini mama jihvāyāṃ eeṃ hrīṃ mantrasarasvati svāhā |  
+om aiṃ vāgvādini mama jihvāyāṃ eeṃ hrīṃ mantrasarasvati svāhā |
+
 bṛhaspatikṛtaṃ śrīvāgvāṇīstotraṃ samāptam |

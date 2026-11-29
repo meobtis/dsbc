@@ -1,10 +1,13 @@
 ---
 title: Avalokiteśvarastavaḥ (candrakāntābhikṣuṇīkṛtaḥ)
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 122
 source_url: https://www.dsbcproject.org/canon-text/book/122
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,8 +28,7 @@ technical_details:
 
 # Avalokiteśvarastavaḥ (candrakāntābhikṣuṇīkṛtaḥ)
 
-avalokiteśvarastavaḥ
-
+avalokiteśvarastavaḥ  
 candrakāntābhikṣuṇīkṛtaḥ
 
 om namo'valokiteśvarāya
@@ -58,6 +60,5 @@ maṇinūpuragarjitapādayugaṃ gajamandavilambitahaṃsagatim || 8||
 paripūrṇamahāmṛtalabdhadhṛtiṃ kṣīrodajalārṇavanityagatim |  
 śrīpotalakābhinivāsaratiṃ karuṇāmayanirmalacārudṛśam || 9||
 
-śrīmadāryāvalokiteśvarabhaṭṭārakasya candrakāntābhikṣuṇīviracitaḥ stavaḥ
-
+śrīmadāryāvalokiteśvarabhaṭṭārakasya candrakāntābhikṣuṇīviracitaḥ stavaḥ  
 samāptaḥ |

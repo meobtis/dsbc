@@ -1,10 +1,13 @@
 ---
 title: Mahābodhibhaṭṭārakastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vajrāsana
 category_path: Romanized»śāstrapiṭaka»stotra»vajrāsana
 book_id: 206
 source_url: https://www.dsbcproject.org/canon-text/book/206
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,8 +30,7 @@ technical_details:
 
 mahābodhibhaṭṭārakastotram
 
-om namaḥ śākyasiṃhāya
-
+om namaḥ śākyasiṃhāya  
 siddhaṃ prasiddhaṃ vijitāmaraṃ ca śāntaṃ virāgaṃ suviśuddhaśīlam |  
 viśveśvaraṃ sarvaguṇākaraṃ vai śrīśākyasiṃhaṃ praṇamāmi nityam || 1 ||
 

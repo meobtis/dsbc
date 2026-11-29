@@ -1,10 +1,13 @@
 ---
 title: Paścāttāpaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/kāvya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 874
 source_url: https://www.dsbcproject.org/canon-text/book/874
+source_edition: 'Buddhist Studies Review. ed. Russel Webb. United Kingdom: UK Association for Buddhist Studies, 2003.'
 chapters_count: 1
 bibliography:
   Title: Buddhist Studies Review
@@ -27,7 +30,8 @@ technical_details:
 
 Paścattāpaḥ
 
-bhavan dharmaratna mitracarya|  
+bhavan dharmaratna mitracarya|
+
 lakṣmīr nirāmayo dīrgham āyuś ca bhavate bhavet|  
 ratnatrayānubhāvena śāsanasyābhivṛddhaye||1||
 
@@ -39,8 +43,6 @@ neyaṁ neyaṁ kṛśatvaṁ māṁ śiśleṣa yakṣiṇī jarā||3||
 
 indriyāṇāṁ balaṁ nāsti mama kutra gatā smṛtiḥ|  
 vātāhatakadalīva vapuḥ samprati vepate|| 4||
-
-(1)
 
 muhur muhur vepamāno namrapṛṣṭhaśirodharaḥ|  
 daṇḍapāṇir vārddhako 'yaṁ praskhalan nityam ācaret||5||
@@ -57,8 +59,6 @@ jalotkṣipto yathā mīnaḥ pāṇir bhūyaḥ pravepate||8||
 aho yauvanalakṣmīr māṁ kadā cit punar eti na|  
 mukharaṅge 'dhunā vāṇī na nṛtyati yathepsitam||9||
 
-(2)
-
 gatā matiḥ cyutā śaktir āyur yāti dinaṁ prati|  
 mṛtyur āsyaṁ hi vyādāya sammukhe mama tiṣṭhati|| 10||
 
@@ -71,12 +71,8 @@ parāmṛśanti tān adya kṛmayo mūṣikā api|| 12||
 sarve kṣayāntāḥ saṁsāre naivātmāpi bhavatraye|  
 munipradiṣṭakaivalyam akṣayaṁ hi kadā cana|| 13||
 
-(3)
-
 paścāttāpo varīvartti smarato yauvanasya me|  
 śośucyate hanta - yathā bhagnapucchajaradgavaḥ|| 14||
 
 ā janmano 'śitisaptavarṣiko jarayā hataḥ|  
 itaḥ paraṁ kathaṁ kuryāt padyabandhaṁ rasātmakam||15||
-
-(4)

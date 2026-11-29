@@ -1,10 +1,13 @@
 ---
 title: Kamalākarasarvatathāgatastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/sarvatathāgata
 category_path: Romanized»śāstrapiṭaka»stotra»sarvatathāgata
 book_id: 192
 source_url: https://www.dsbcproject.org/canon-text/book/192
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha

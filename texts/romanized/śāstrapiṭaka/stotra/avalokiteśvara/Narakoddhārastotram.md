@@ -1,10 +1,13 @@
 ---
 title: Narakoddhārastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 129
 source_url: https://www.dsbcproject.org/canon-text/book/129
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -48,7 +51,7 @@ durlaṅghyaṃ ca mayā dṛṣṭaṃ trāhi māṃ hi tathāgata || 6 ||
 dharmādharma na vijñātaṃ gamyāgamyaṃ na veditam |  
 acetano'smyahaṃ nātha trāhi māṃ hi tathāgata || 7 ||
 
-mātṛghātādikaṃ  pañcānantaryaṃ vā mayā kṛtam |  
+mātṛghātādikaṃ pañcānantaryaṃ vā mayā kṛtam |  
 pacyāmi narake ghore trāhi māṃ hi tathāgata || 8 ||
 
 kṛtaṃ mayā stūpabhedaṃ saṃghakāryaṃ vināśitam |  

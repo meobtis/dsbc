@@ -1,10 +1,13 @@
 ---
 title: Avalokiteśvarāṣṭakastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 121
 source_url: https://www.dsbcproject.org/canon-text/book/121
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,14 +28,13 @@ technical_details:
 
 # Avalokiteśvarāṣṭakastotram
 
-avalokiteśvarāṣṭakastotram
-
+avalokiteśvarāṣṭakastotram  
 om namo'valokiteśvarāya
 
 stutvā guṇairanupamairanubindupātraṃ stotraṃ mayā kṛtamidaṃ jaḍavāliśena |  
 lokeśvaraṃ guṇanidhiṃ guṇasāgaraṃ ca nityaṃ namāmi śirasāñjalisaṃpuṭena || 1 ||
 
-prāṇeṣu yan sravati yena rasāmbupārān  kṣuttṛṣṇaduḥkhaparipīḍitasarvasattvān |  
+prāṇeṣu yan sravati yena rasāmbupārān kṣuttṛṣṇaduḥkhaparipīḍitasarvasattvān |  
 evaṃvidhaṃ jagadidaṃ paripālanāya tasmai namo'stu satataṃ hi yathārthanāmne || 2 ||
 
 satkuṅkumāttamaruṇāṅkasamānavarṇaṃ dvātriṃśalakṣaṇavibhūṣitagātraśobham |  

@@ -1,10 +1,13 @@
 ---
 title: Potalakāṣṭakam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 130
 source_url: https://www.dsbcproject.org/canon-text/book/130
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,60 +30,44 @@ technical_details:
 
 potalakāṣṭakam
 
-jaya siddhasurāsuralokaguruṃ
-
+jaya siddhasurāsuralokaguruṃ  
 kamalāsanasaṃsthitapādayugam |  
-daśapāramitādikapadmadharaṃ
-
+daśapāramitādikapadmadharaṃ  
 praṇamāmi sadā varakāruṇikam || 1 ||
 
-bahukoṭinarādhipalabdhavaraṃ
-
+bahukoṭinarādhipalabdhavaraṃ  
 jaya susthitasusthitanāthamunim |  
-bhavasāgarapāragatādhikaraṃ
-
+bhavasāgarapāragatādhikaraṃ  
 śaraṇāgatasattvahitārthakaram || 2 ||
 
-kamalāsanacārusurupadharaṃ
-
+kamalāsanacārusurupadharaṃ  
 amitābhatathāgatamaulidharam |  
-kamalojjvalabhūṣitagātravaraṃ
-
+kamalojjvalabhūṣitagātravaraṃ  
 navabhāskaraśobhanadīptikaram || 3 ||
 
-mṛdutāmranakhāṅguliśobhamukhaṃ
-
+mṛdutāmranakhāṅguliśobhamukhaṃ  
 śaśibimbasamaprabhasaumyamukham |  
-ṣaḍabhijñaguṇākaravandyatanuṃ
-
+ṣaḍabhijñaguṇākaravandyatanuṃ  
 varasusthitanūpurahārayutam || 4 ||
 
-maṇikuṇḍalamaṇḍitagaṇḍayugaṃ
-
+maṇikuṇḍalamaṇḍitagaṇḍayugaṃ  
 ghanagarjitatulyagabhīrarutam |  
-girigahvaradyotanivāsakṛtaṃ
-
+girigahvaradyotanivāsakṛtaṃ  
 vṛṣavāhanahaṃsamṛgāyuśatam || 5 ||
 
-ṛṣidevagaṇādhipasaṃstutikaṃ
-
+ṛṣidevagaṇādhipasaṃstutikaṃ  
 jinarūpadharātmakabodhiparam |  
-dvipadottamanāthasurādhipatiṃ
-
+dvipadottamanāthasurādhipatiṃ  
 bahusattvavimocanamuktikaram || 6 ||
 
-dhvajachatrasuśobhitavāmakaraṃ
-
+dhvajachatrasuśobhitavāmakaraṃ  
 malayāgiricandanadhūparatim |  
-kamalotpalapāṭalidāmadharaṃ
-
+kamalotpalapāṭalidāmadharaṃ  
 praṇamāmyatha pāṭalivṛddhikaram || 7 ||
 
-jvararogavivarjitakuṣṭhaharaṃ
-
+jvararogavivarjitakuṣṭhaharaṃ  
 bahubodhimanāghanabhadrakaram |  
-navadurgatināśanamārgapradaṃ
-
+navadurgatināśanamārgapradaṃ  
 karuṇā-tathatādvayaviśvapatim || 8 ||
 
 śrīāryāvalokiteśvarasya potalakāṣṭakaṃ samāptam |

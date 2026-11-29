@@ -1,10 +1,13 @@
 ---
 title: Rūpastavaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 133
 source_url: https://www.dsbcproject.org/canon-text/book/133
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,172 +30,124 @@ technical_details:
 
 rūpastavaḥ
 
-sarvabhūtamaṇikampita tubhyaṃ
-
+sarvabhūtamaṇikampita tubhyaṃ  
 kṣāntimeva caritaṃ tava rūpam |  
-sarvarūpavaradivyasurūpaṃ
-
+sarvarūpavaradivyasurūpaṃ  
 taṃ namāmi daśabalavararūpam || 1 ||
 
-bhṛṅgarājaśikhimūrdhni sukeśaṃ
-
+bhṛṅgarājaśikhimūrdhni sukeśaṃ  
 kokilābhaśikhidivyasukeśam |  
-snigdhanīlamṛdukuñcitakeśaṃ
-
+snigdhanīlamṛdukuñcitakeśaṃ  
 taṃ namāmi daśabalavarakeśam || 2 ||
 
-śaṅkhakundakumudaṃ vimaromaṃ
-
+śaṅkhakundakumudaṃ vimaromaṃ  
 janmaduḥkhavigataṃ vimaromam |  
-rogaśokavimate vimaromaṃ
-
+rogaśokavimate vimaromaṃ  
 taṃ namāmi daśabalavararomam || 3 ||
 
-pūrṇacandradyutiśobhitavaktraṃ
-
+pūrṇacandradyutiśobhitavaktraṃ  
 tuṅganāsamaṇibhāśubhavaktram |  
-buddhapaṅkajinabhāmaravaktraṃ
-
+buddhapaṅkajinabhāmaravaktraṃ  
 taṃ namāmi daśabalavaravaktram || 4 ||
 
-raśmisahasravicitrasumūrdhni
-
+raśmisahasravicitrasumūrdhni  
 puṣpavarṣaśatapūjitamūrdhni |  
-ratnavarṣaśatapūjitamūrdhni
-
+ratnavarṣaśatapūjitamūrdhni  
 taṃ namāmi daśabalavaramūrdhni || 5 ||
 
-netrapatākavilambitaśīrṣaṃ
-
+netrapatākavilambitaśīrṣaṃ  
 kāñcanachatravaropitaśīrṣam |  
-netravitānasuśobhitaśīrṣaṃ
-
+netravitānasuśobhitaśīrṣaṃ  
 taṃ namāmi daśabalavaraśīrṣam || 6 ||
 
-divyāmbaramukuṭaṃ maṇimukuṭaṃ
-
+divyāmbaramukuṭaṃ maṇimukuṭaṃ  
 candraprabhāmukuṭāmaṇimukuṭam |  
-āgataśīrṣamakhaṇḍitamukuṭaṃ
-
+āgataśīrṣamakhaṇḍitamukuṭaṃ  
 taṃ namāmi daśabalavaramukuṭam || 7 ||
 
-cārudalāyatapaṅkajanetraṃ
-
+cārudalāyatapaṅkajanetraṃ  
 divyajñānavipulāyatanetram |  
-dhyānamokṣaśubhasaṃskṛtanetraṃ
-
+dhyānamokṣaśubhasaṃskṛtanetraṃ  
 taṃ namāmi daśabalavaranetram || 8 ||
 
-śuddhakarṇaśubhaśuddhasukarṇaṃ
-
+śuddhakarṇaśubhaśuddhasukarṇaṃ  
 śuddhaprajñavaraśobhitakarṇam |  
-śuddhajñānavaraśuddhasukarṇaṃ
-
+śuddhajñānavaraśuddhasukarṇaṃ  
 taṃ namāmi daśabalavarakarṇam || 9 ||
 
-śubhrakundaśaśipaṅkajadantaṃ
-
+śubhrakundaśaśipaṅkajadantaṃ  
 tīkṣṇasulakṣaṇanirmaladantam |  
-viśvapañcadaśapañcasudantaṃ
-
+viśvapañcadaśapañcasudantaṃ  
 taṃ namāmi daśabalavaradantam || 10 ||
 
-uccavākyasasurāsurajihvāṃ
-
+uccavākyasasurāsurajihvāṃ  
 dharmajñānakṛtapāpadajihvām |  
-gandhadhūpasasurāsurajihvāṃ
-
+gandhadhūpasasurāsurajihvāṃ  
 taṃ namāmi daśabalavarajihvām || 11 ||
 
-meghasudundubhināditaghoṣaṃ
-
+meghasudundubhināditaghoṣaṃ  
 satyadharmanayasuviditaghoṣam |  
-divyavādiparavāditaghoṣaṃ
-
+divyavādiparavāditaghoṣaṃ  
 taṃ namāmi daśabalavaraghoṣam || 12 ||
 
-grīvagrīvadaśagrīvasugrīvaṃ
-
+grīvagrīvadaśagrīvasugrīvaṃ  
 kṣāntivīryaṃ tava grīvasugrīvam |  
-hemavarṇamaṇigrīvasugrīvaṃ
-
+hemavarṇamaṇigrīvasugrīvaṃ  
 taṃ namāmi daśabalavaragrīvam || 13 ||
 
-siṃhakāyahimakundasukāyaṃ
-
+siṃhakāyahimakundasukāyaṃ  
 dhyānakāyaguṇasāgarakāyam |  
-aṣṭasulakṣaṇanirmalakāyaṃ
-
+aṣṭasulakṣaṇanirmalakāyaṃ  
 taṃ namāmi daśabalavarakāyam || 14 ||
 
-śvetaraktaśubhaśobhitavastraṃ
-
+śvetaraktaśubhaśobhitavastraṃ  
 nīlapītaharitāyitavastram |  
-hāradhavalaśubhaśobhitavastraṃ
-
+hāradhavalaśubhaśobhitavastraṃ  
 taṃ namāmi daśabalavaravastram || 15 ||
 
-hemanāgakarasaṃskṛtabāhū
-
+hemanāgakarasaṃskṛtabāhū  
 puṣpadānakṛtaśobhitabāhū |  
-dhīravīryasumanoharabāhū
-
+dhīravīryasumanoharabāhū  
 taṃ (tau) namāmi daśabalavarabāhū || 16 ||
 
-cāmaracakrasuśobhitahastaṃ
-
+cāmaracakrasuśobhitahastaṃ  
 vimalasukomalapaṅkajahastam |  
-bhūtapretaśaraṇāgatahastaṃ
-
+bhūtapretaśaraṇāgatahastaṃ  
 taṃ namāmi daśabalavarahastam || 17 ||
 
-rāgadveṣatanuvarjitacittaṃ
-
+rāgadveṣatanuvarjitacittaṃ  
 kalpakoṭisamabhāvitacittam |  
-śīlajñānasamabhāvitacittaṃ
-
+śīlajñānasamabhāvitacittaṃ  
 taṃ namāmi daśabalavaracittam || 18 ||
 
-padmanābhaśubhaśobhitanābhaṃ
-
+padmanābhaśubhaśobhitanābhaṃ  
 padmayoniśubhaśobhitanābham |  
-brahmajyotisuśobhitanābhaṃ
-
+brahmajyotisuśobhitanābhaṃ  
 taṃ namāmi daśabalavaranābham || 19 ||
 
-cakrasulakṣaṇabhūṣitapādaṃ
-
+cakrasulakṣaṇabhūṣitapādaṃ  
 aṅkuśaśaktivirājitapādam |  
-nāgayakṣagaṇavanditapādaṃ
-
+nāgayakṣagaṇavanditapādaṃ  
 taṃ namāmi daśabalavarapādam || 20 ||
 
-bhāskaradyutirājitapādaṃ
-
+bhāskaradyutirājitapādaṃ  
 devadānavagaṇavanditapādam |  
-sarvadevagaṇavanditapādaṃ
-
+sarvadevagaṇavanditapādaṃ  
 taṃ namāmi daśabalavarapādam || 21 ||
 
-sarvadevagaṇapūjitaśīrṣaṃ
-
+sarvadevagaṇapūjitaśīrṣaṃ  
 sūryakoṭisamabhāvitaśīrṣam |  
-divyajvālajvalitārpitaśīrṣaṃ
-
+divyajvālajvalitārpitaśīrṣaṃ  
 taṃ namāmi daśabalavaraśīrṣam || 22 ||
 
-puṣpadhūpaśatapūjitaśīrṣaṃ
-
+puṣpadhūpaśatapūjitaśīrṣaṃ  
 dīpagandhaśatapūjitaśīrṣam |  
-mālyavastraśatapūjitaśīrṣaṃ
-
+mālyavastraśatapūjitaśīrṣaṃ  
 taṃ namāmi daśabalavaraśīrṣam || 23 ||
 
-tribhuvanadharmakalābhyuṣṇīṣa-
-
+tribhuvanadharmakalābhyuṣṇīṣa-  
 ratnachatramukuṭādipūjitam |  
-ye paṭhanti sugatastavamenaṃ
-
+ye paṭhanti sugatastavamenaṃ  
 te labhanti śubhamokṣapathādhigamam || 24 ||
 
 śrīmadāryāvalokiteśvarabhaṭṭārakasya rūpastavaṃ samāptam |

@@ -1,10 +1,13 @@
 ---
 title: Pramāṇavārtikam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/pramāṇa
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 298
 source_url: https://www.dsbcproject.org/canon-text/book/298
+source_edition: 'Pramāṇavārtikam. ed. Pandey, R.C. Delhi, India: Motilal Banarsidas, 1989.'
 chapters_count: 4
 bibliography:
   Title: Pramāṇavārtikam
@@ -13,6 +16,18 @@ bibliography:
   Place of Publication: Delhi, India
   Year: '1989'
   Book in Other version: N/A
+technical_details:
+  Text Version: Romanized
+  Input Personnel: DSBC Staff
+  Input Date: '2007'
+  Proof Reader: Miroj Shakya
+  Supplier: Nagarjuna Institute of Exact Methods
+  Sponsor: University of the West
+  Parallel Devanāgarī version:
+  - प्रथमः परिच्छेदः
+  - द्वितीयः परिच्छेदः
+  - तृतीयः स्वार्थानुमानपरिच्छेदः
+  - परार्थानुमाननामा चतुर्थः परिच्छेदः
 ---
 
 # Pramāṇavārtikam
@@ -21,18 +36,16 @@ bibliography:
 
 pramāṇavārtikam
 
-prathamaḥ paricchedaḥ
+### prathamaḥ paricchedaḥ
 
 pramāṇasiddhiḥ
 
 vidhūtakalpanājālagambhīrodāramūrtaye |  
 namaḥ samantabhadrāya samantaspharaṇatviṣe ||1||
 
-prāyaḥ prākṛtasaktirapratibalaprajño janaḥ kevalam
-
+prāyaḥ prākṛtasaktirapratibalaprajño janaḥ kevalam  
 nānarthyeva subhāṣitaiḥ parigato vidveṣṭyapīrṣyāmalaiḥ |  
-tenāyaṃ na paropakāra iti naścintāpi cetaściram
-
+tenāyaṃ na paropakāra iti naścintāpi cetaściram  
 sūktābhyāsavivardhitavyasanamityatrānubaddhaspṛham ||2||
 
 pramāṇamavisaṃvādi jñānamarthakriyāsthitiḥ |  
@@ -159,7 +172,8 @@ yādṛśyākṣepikā sā'sīt paścādapyastu tādṛśī |
 tajjñānairupakāryatvāduktaṃ kāyāśritaṃ manaḥ ||43||
 
 yadyapyakṣairvinā buddhirna tānyapi tayā vinā |  
-tathāpyanyo'nyahetutvaṃ tato'pyanyo'nyahetuke ||44|  
+tathāpyanyo'nyahetutvaṃ tato'pyanyo'nyahetuke ||44|
+
 nākramāt kramiṇo bhāvo nāpyapekṣyā'viśeṣiṇaḥ |  
 kramād bhavantī dhīḥ kāyāt kramaṃ tasyāpi śaṃsati ||45||
 
@@ -535,7 +549,7 @@ yad rūpaṃ dṛśyatāṃ yātaṃ tad rūpaṃ prāṅ na dṛśyate ||168||
 śatadhā viprakīrṇe'pi hetau tad vidyate katham |  
 rāgādyaniyamo'pūrvaprādurbhāve prasajyate ||169||
 
-bhūtātmatā'natikrāntaḥ sarvo  rāgādimān yadi |  
+bhūtātmatā'natikrāntaḥ sarvo rāgādimān yadi |  
 sarvaḥ samānarāgaḥ syād bhūtātiśayato na cet ||170||
 
 bhūtānāṃ prāṇatā'bhede'pyayaṃ bhedo yadāśrayaḥ |  
@@ -749,7 +763,8 @@ tyajatyasau yathātmānaṃ vyarthā'to duḥkhabhāvanā |
 duḥkhabhāvanayā'pyeṣa duḥkhameva vibhāvayet ||240||
 
 pratyakṣaṃ pūrvamapi tat tathāpi na virāgavān |  
-yadyapyekatra doṣeṇa tatkṣaṇaṃ calitā matiḥ ||241|  
+yadyapyekatra doṣeṇa tatkṣaṇaṃ calitā matiḥ ||241|
+
 virakto naiva tatrāpi kāmīva vanitāntare |  
 tyājyopādeyabhede hi saktiryaivaikabhāvinī ||242||
 
@@ -892,7 +907,7 @@ vyāptipradarśanāddhetoḥ sādhyenoktañca tat sphuṭam ||287||
 
 ## Dvitīyaḥ paricchedaḥ
 
-dvitīyaḥ paricchedaḥ
+### dvitīyaḥ paricchedaḥ
 
 pratyakṣam
 
@@ -1293,7 +1308,8 @@ avyāpṛtendriyasyānyavāṅ mātreṇāvibhāvanāt |
 na cānuditasambandhaḥ svayaṃ jñānaprasaṅgataḥ ||132||
 
 manaso yugapadvṛtteḥ savikalpāvikalpayoḥ |  
-vimūḍho laghuvṛttervā tayoraikyaṃ vyavasyati ||133|  
+vimūḍho laghuvṛttervā tayoraikyaṃ vyavasyati ||133|
+
 vikalpavyavadhānena vicchinnaṃ darśanaṃ bhavet |  
 iti ced bhinnajātīyavikalpe'nyasya vā katham ||134||
 
@@ -1696,8 +1712,7 @@ vedakāḥ svātmanaścaiṣāmarthebhyo janma kevalam ||266||
 arthātmā svātmabhūto hi teṣāṃ tairanubhūyate |  
 tenārthānubhavakhyātirālambastu tadābhatā ||267||
 
-kaścid bahiḥsthitāneva sukhādīnapracetanān
-
+kaścid bahiḥsthitāneva sukhādīnapracetanān  
 grāhyānāha na tasyāpi sakṛd yukto dvayagrahaḥ ||268||
 
 sukhādyabhinnarūpatvānnīlādeścet sakṛd grahaḥ |  
@@ -2218,7 +2233,7 @@ vyaktervyaktyantaravyaktāvapi doṣaprasaṅgataḥ |
 dṛṣṭyā vājñātasambandhaṃ viśinaṣṭi tayā katham ||441||
 
 yasmād dvayorekagatau na dvitīyasya darśanam |  
-dvayoḥ saṃsṛṣṭayordṛṣṭau syād dṛṣṭamiti niścayaḥ  ||442||
+dvayoḥ saṃsṛṣṭayordṛṣṭau syād dṛṣṭamiti niścayaḥ ||442||
 
 sarūpaṃ darśanaṃ yasya dṛśyate'nyena cetasā |  
 dṛṣṭākhyā tatra cet siddhaṃ sārūpyesya svavedanam ||443||
@@ -2526,8 +2541,7 @@ svopajñavṛttisahitaḥ
 pakṣadharmastadaṃśena vyāpto hetustridhaiva saḥ |  
 avinābhāvaniyamāddhetvābhāsāstato'pare ||1||
 
-kārya svabhāvairyāvadbhiravinābhāvi kāraṇe
-
+kārya svabhāvairyāvadbhiravinābhāvi kāraṇe  
 hetuḥ svabhāve bhāvo'pi bhāvamātrānurodhini ||2||
 
 apravṛttiḥ pramāṇānām apravṛttifalā'sati |  
@@ -3328,8 +3342,7 @@ sādhanaṃ pratyabhijñānaṃ satprayogādi yanmatam ||267||
 anudāharaṇaṃ sarvabhāvānāṃ kṣaṇabhaṅgataḥ |  
 dūṣyaḥ kuheturanyo'pi buddherapuruṣāśraye ||268||
 
-bādhābhyupetapratyakṣapratītānumitaiḥ samam
-
+bādhābhyupetapratyakṣapratītānumitaiḥ samam  
 ānupūrvyāśca varṇebhyo bhedaḥ sfoṭena cintitaḥ ||269||
 
 kalpanāropitā sā syāt kathaṃ vā'puruṣāśrayā |  
@@ -3551,7 +3564,7 @@ tenāsanniścayafalā'nupalabdhirnasidhyati |
 
 parārthānumānanāmā
 
-caturthaḥ paricchedaḥ
+### caturthaḥ paricchedaḥ
 
 parasya pratipādyatvāt adṛṣṭo'pi svayaṃ paraiḥ |  
 dṛṣṭasādhanamityeke tatkṣepāyātmadṛgvacaḥ ||1||
@@ -4165,7 +4178,7 @@ saṃyogyādiṣu yeṣvasti pratoibandho na tādṛśaḥ |
 na te hetava ityuktaṃ vyabhicārasya sambhavāt ||203||
 
 sati vā pratibandhe'stu sa eva gatisādhanaḥ |  
-niyamo hyavinābhāvo niyataśca  na sādhanam ||204||
+niyamo hyavinābhāvo niyataśca na sādhanam ||204||
 
 ekāntikatvaṃ vyāvṛtteravinābhāva ucyate |  
 tacca nāpratibaddheṣu tata evānvayasthitiḥ ||205||
@@ -4233,8 +4246,7 @@ vyavahāraḥ sa cāsatsu neti prāptātra mūkatā ||225||
 satāṃ ca na niṣedho'sti so'satsu ca na vidyate |  
 jagatyanena nyāyena nañarthaḥ pralayaṃ gataḥ ||226||
 
-deśakālaniṣedhaśced yathāsti sa niṣidhyate
-
+deśakālaniṣedhaśced yathāsti sa niṣidhyate  
 na thā na yathā so'sti tathāpi na niṣidhyate ||227||
 
 tasmādāśritya śabdārtha bhāvābhāvasamāśram |  

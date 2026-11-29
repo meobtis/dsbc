@@ -1,10 +1,13 @@
 ---
 title: Saṅgītamālikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/kāvya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 848
 source_url: https://www.dsbcproject.org/canon-text/book/848
+source_edition: Saṅgītamālikā. ed. saṅgītamālikā. Calcutta, 1960.
 chapters_count: 1
 bibliography:
   Title: Saṅgītamālikā
@@ -27,76 +30,51 @@ technical_details:
 
 yaśodharāviṣaye
 
-ḍakṭaraśvīyatīndravimala-caturdhurīṇena viracitā
-
-saṅgītamālikā
-
-tatra prathamaṁ saṅgītam
-
-śrīśrīyaśodharā-stutiḥ
-
-1
-
+ḍakṭaraśvīyatīndravimala-caturdhurīṇena viracitā  
+saṅgītamālikā  
+tatra prathamaṁ saṅgītam  
+śrīśrīyaśodharā-stutiḥ  
+1  
 janani jagadādhāra-bhaktacitta-prasādike |  
 avaguṇṭhanahārike putrasannyāsakārike |  
 tubhyaṁ namaḥ ||1|116||
 
-2
-
-janani yaśodhare suyaśoviśāle
-
-pāpatāpahāriṇi kāñcanaprojjvale
-
-sugatamohini prasūnasukomale
-
+2  
+janani yaśodhare suyaśoviśāle  
+pāpatāpahāriṇi kāñcanaprojjvale  
+sugatamohini prasūnasukomale  
 dehi te padaṁ mātayatipatibhāle ||2|117||
 
-viphale śrutiphale prāgatā bhūtale
-
-premapathavihāriṇi puṇyavimale
-
-kavitvasumadhure śāstrasamujjvale
-
+viphale śrutiphale prāgatā bhūtale  
+premapathavihāriṇi puṇyavimale  
+kavitvasumadhure śāstrasamujjvale  
 yatirnauti punastava padakamale ||3|118||
 
-3
-
+3  
 bimbasundari gope'mba bhaddakacce(1)subhaddake |  
 namastubhyaṁ dayāsāre phimpe(2) rāhulamātṛke ||
 
 tubhyaṁ namaḥ ||4|119||
 
-dvitīya-saṅgītam
-
-yaśodharā-janma
-
-"namo bhagavatorahato sammā saṁbuddhasya"
-
-kapilavāstunagare candrakaradhārāsāre
-
+dvitīya-saṅgītam  
+yaśodharā-janma  
+"namo bhagavatorahato sammā saṁbuddhasya"  
+kapilavāstunagare candrakaradhārāsāre  
 samāgato yadā tathāgataḥ |  
-vaiśākhapūrṇimātithau pāpatāpau ciradhautau
-
+vaiśākhapūrṇimātithau pāpatāpau ciradhautau  
 devagīti "rjāto raṇañjahaḥ" ||
 
-tadā tvamapi janani bhavaduḥkhanivāriṇi
-
+tadā tvamapi janani bhavaduḥkhanivāriṇi  
 gopā viṣamavirahabhītā |  
-yaśodharā yaśobhāgā viśvajana-manolobhā
-
+yaśodharā yaśobhāgā viśvajana-manolobhā  
 saṁjātā manoramā-duhitā ||
 
-[āsīstvaṁ rāmāvatāre jagajjananī sītā vasundharāsutā
-
-gopārūpā punarapi tvamāgatā
-
-yuge yuge pāpaharaṇa-mānasā mātā | ]
-
-chandakaścirasārathiḥ jāto hayo manogatiḥ
-
+[āsīstvaṁ rāmāvatāre jagajjananī sītā vasundharāsutā  
+gopārūpā punarapi tvamāgatā  
+yuge yuge pāpaharaṇa-mānasā mātā | ]  
+chandakaścirasārathiḥ jāto hayo manogatiḥ  
 kaṇṭako janmāntarānucaraḥ |  
-anye līlāsahacarā dharitrīpavitrīkarā
-
+anye līlāsahacarā dharitrīpavitrīkarā  
 (aho) mahollāsaściraśubhakaraḥ ||
 
 samameva āgatāḥ sarve te priyaparikarāḥ ||
@@ -104,8 +82,7 @@ samameva āgatāḥ sarve te priyaparikarāḥ ||
 (sadyaḥ) līlāprakīrtane mātarāśīrvādān dadasva naḥ |  
 tathāgataṁ tvayā sākaṁ yatirnauti punaḥ punaḥ ||
 
-tṛtīyaṁ saṅgītam
-
+tṛtīyaṁ saṅgītam  
 vivāhavāsare yaśodharā
 
 śrībuddhaika-jīvite janani nama'stu te |  
@@ -126,38 +103,31 @@ sadbuddhiṁ dehi putrebhyo mātargope dharāhite ||5||128||
 kaliyugapāvani mahājanani namastubhyaṁ namo'stu te |  
 sutādhamasya yatīndrasya sugopāyai namo'stu te ||6||129||
 
-caturthaṁ saṅgītam
-
+caturthaṁ saṅgītam  
 sukhado jananī-niyata-vikāśaḥ |  
 kleṣṭe bhuvane satya-prakāśaḥ ||1||130||
 
 aho dharitryā guru-santrāsaḥ ||2||232||
 
-āṇavakacūrṇahāso dānaveyasamullāso
-
+āṇavakacūrṇahāso dānaveyasamullāso  
 rusa-sphuṭaniko(1)'ntaka vilāsaḥ ||3||132||
 
 jananyā bhavatu paramollāsaḥ |  
 kaṣāya-bhuvane hitaprakāśaḥ ||4||133||
 
-prapañcita-pañcaśīlaṁ jagajjanapuṇyamūlaṁ
-
+prapañcita-pañcaśīlaṁ jagajjanapuṇyamūlaṁ  
 vardhayatu diśi varasaubhrātram |  
-pañcaskandhanivārakaṁ caturāryasatyādikaṁ
-
+pañcaskandhanivārakaṁ caturāryasatyādikaṁ  
 karotu viśvaṁ satatapavitram ||5||134||
 
-siṁhalabrahmaśyāma - cīnakambojanīpan -
-
+siṁhalabrahmaśyāma - cīnakambojanīpan -  
 bhūmipuñjaṁ satyadharmajitam |  
-vilasatu mātṛgānaiḥ putrajāgaraṇatānaiḥ
-
+vilasatu mātṛgānaiḥ putrajāgaraṇatānaiḥ  
 bhavatu bhārataṁ duhitṛ-nanditam ||6||135||
 
 prasaratu puṇyaṁ dhyānabṛṁhitam |  
 karmabhuvi lasatu puṇyamaviratam ||136||
 
-varade'yi jananīmaṇe deśe mama puṇyadhane
-
+varade'yi jananīmaṇe deśe mama puṇyadhane  
 ghaṭatāṁ bhrātṛdrohavināśaḥ |  
 mātarviśvasya parāśvāsaḥ ||8||137||

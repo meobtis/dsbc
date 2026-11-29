@@ -1,10 +1,13 @@
 ---
 title: Abhidharmakoṣakārikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 96
 source_url: https://www.dsbcproject.org/canon-text/book/96
+source_edition: 'Abhidharmakoṣabhāṣyam. ed. Pradhan, Prahlad. Patna, India: K.P.Jayaswal Research Institute, 1975.'
 chapters_count: 8
 bibliography:
   Title: Abhidharmakoṣabhāṣyam
@@ -13,37 +16,47 @@ bibliography:
   Place of Publication: Patna, India
   Year: '1975'
   Book in Other version: N/A
+technical_details:
+  Text Version: Romanized
+  Input Personnel: DSBC Staff
+  Input Date: '2007'
+  Proof Reader: Miroj Shakya
+  Supplier: Nagarjuna Institute of Exact Methods
+  Sponsor: University of the West
+  Parallel Devanāgarī version:
+  - प्रथमं कोशस्थानम्
+  - द्वितीयं कोशस्थानम्
+  - तृतीयं कोशस्थानम्
+  - चतुर्थं कोशस्थानम्
+  - पञ्चमं कोशस्थानम्
+  - षष्ठं कोशस्थानम्
+  - सप्तमं कोशस्थानम्
+  - अष्टमं कोशस्थानम्
 ---
 
 # Abhidharmakoṣakārikā
 
 ## Prathamaṃ kośasthānam
 
-abhidharmakoṣakārikā
+abhidharmakoṣakārikā
 
 prathamaṃ kośasthānam
 
 om namo buddhāya
 
-yaḥ sarvathāsarvahatāndhakāraḥ
-
+yaḥ sarvathāsarvahatāndhakāraḥ  
 saṃsārapaṅkājjagadujjahāra|  
-tasmai namaskṛtya yathārthaśāstre
-
+tasmai namaskṛtya yathārthaśāstre  
 śāstraṃ pravakṣyāmyabhidharmakośam||1||
 
-prajñā'malā sānucarā'bhidharmaḥ
-
+prajñā'malā sānucarā'bhidharmaḥ  
 tatprāptaye yāpi ca yacca śāstram|  
-tasyārthato'smin samanupraveśāt
-
+tasyārthato'smin samanupraveśāt  
 sa cā śrayo'syetyabhidharmakośam||2||
 
-dharmāṇāṃ pravicayamantareṇa nāsti
-
+dharmāṇāṃ pravicayamantareṇa nāsti  
 kleśānāṃ yata upaśāntaye'bhyupāyaḥ|  
-kleśaiśca bhramati bhavārṇave'tra loka-
-
+kleśaiśca bhramati bhavārṇave'tra loka-  
 staddhetorata uditaḥ kilaiṣa śāstrā||3||
 
 sāsravā'nāsravā dharmāḥ saṃskṛtā mārgavarjitāḥ|  
@@ -88,8 +101,7 @@ dhātavaḥ sapta ca matāḥ ṣaḍ vijñānānyatho mahaḥ||16||
 ṣaṇṇāmanantarātītaṃ vijñānaṃ yaddhi tanmanaḥ|  
 ṣaṣṭhāśrayaprasiddhayarthaṃ dhatavo'ṣṭādaśa smṛtāḥ||17||
 
-sarvasaṃgraha ekena skandhenāyatanena ca
-
+sarvasaṃgraha ekena skandhenāyatanena ca  
 dhātunā ca svabhāvena parabhāvaviyogataḥ||18||
 
 jātigocaravijñānasāmānyādekadhātutā|  
@@ -182,11 +194,11 @@ kāyavijñānamadharasvabhūmi aniyataṃ manaḥ||47||
 pañca bāhyā divijñeyāḥ nityā dharmā asaṃskṛtāḥ|  
 dharmārdhamindriyaṃ ye ca dvādaśādhyātmikāḥ smṛtāḥ||48||
 
-abhidharmakośabhāṣye dhātunirdeśo nāma
+abhidharmakośabhāṣye dhātunirdeśo nāma  
+prathamaṃ kośasthānaṃ samāptamiti|
 
-prathamaṃ kośasthānaṃ samāptamiti|  
 ye dharmā hetuprabhavā hetusteṣāṃ tathāgato hyavadat|  
-teṣāṃ ca yo nirodha  evaṃvādī mahāśramaṇaḥ||
+teṣāṃ ca yo nirodha evaṃvādī mahāśramaṇaḥ||
 
 likhāpitamidaṃ śrīlāmāvākeneti|
 
@@ -413,10 +425,8 @@ caturdhā'vyākṛtaṃ kāme rūpe śilpavivarjitam||72||
 kliṣṭe traidhātuke lābhaḥ ṣaṇṇāṃ ṣaṇṇāṃ dvayoḥ śubhe|  
 trayāṇāṃ rūpaje śaikṣe caturṇāṃ tasya śeṣite||73||
 
-abhidharmakośe indriyanirddeśo nāma
-
-dvitīyaṃ kośasthānaṃ
-
+abhidharmakośe indriyanirddeśo nāma  
+dvitīyaṃ kośasthānaṃ  
 samāptamiti|  
 śrīlāmāvākasya
 
@@ -424,7 +434,8 @@ samāptamiti|
 
 tṛtīyaṃ kośasthānam
 
-oṃ namo buddhāya|  
+oṃ namo buddhāya|
+
 narakapretatiryañco manuṣyāḥ ṣaḍ divaukasaḥ|  
 kāmadhātuḥ sa narakadvīpabhedena viṃśatiḥ||1||
 
@@ -731,20 +742,19 @@ na nityaṃ saha sattvena tadvimānodayavyayāt||101||
 saptāgninā adbhirekā evaṃ gate'bhdiḥ saptake punaḥ|  
 tejasā saptakaḥ paścādvāyusaṃvartanī tataḥ||102||
 
-abhidharmakośabhāṣye lokanirdeśo nāma
+abhidharmakośabhāṣye lokanirdeśo nāma  
+tṛtīyaṃ kośasthānam  
+samāptamiti|
 
-tṛtīyaṃ kośasthānam
-
-samāptamiti|  
-śrīlāmāvākasya
-
+śrīlāmāvākasya  
 yadatra puṇyam|
 
 ## Caturthaṃ kośasthānam
 
 caturthaṃ kośasthānam
 
-oṃ namo buddhāya|  
+oṃ namo buddhāya|
+
 karmajaṃ lokavaicitryaṃ cetanā tatkṛtaṃ ca tat|  
 cetanā mānasaṃ karma tajjaṃ vākkāyakarmaṇī||1||
 
@@ -1126,8 +1136,7 @@ lipimudre sagaṇanaṃ kāvyaṃ saṃkhyā yathākramam||126||
 sāvadyā nivṛtā hīnāḥ kliṣṭāḥ dharmāḥ śubhāmalāḥ|  
 praṇītāḥ saṃskṛtaśubhā sevyāḥ mokṣastvanuttaraḥ||127||
 
-abhidharmakośe karmanirddeśo nāma
-
+abhidharmakośe karmanirddeśo nāma  
 caturtha kośasthānamiti||
 
 ## Pañcamaṃ kośasthānam
@@ -1348,8 +1357,7 @@ ekāṃ dve pañca ṣaṭ kaścijjahātyāpnoti pañca na||70||
 
 samāptaḥ parijñāprasaṅgaḥ||
 
-abhidharmakośe'nuśayanirddeśo nāma
-
+abhidharmakośe'nuśayanirddeśo nāma  
 pañcamaṃ kośasthānaṃ samāptamiti||
 
 śrīlāmāvākasya yadatra puṇyam|
@@ -1597,8 +1605,7 @@ prahāṇadhāturanyeṣāṃ nirodhākhyastu vastunaḥ||78||
 nirvidyate duḥkhahetukṣāntijñānaiḥ virajyate|  
 sarvairjahāti yaiḥ evaṃ catuṣkoṭikasaṃbhavaḥ||79||
 
-abhidharmakośe mārgapudgalanirdeśo nāma
-
+abhidharmakośe mārgapudgalanirdeśo nāma  
 ṣaṣṭhaṃ kośasthānaṃ samāptamiti||
 
 ## Saptamaṃ kośasthānam
@@ -1673,11 +1680,10 @@ svādhobhūmi nirodhe'ntyaṃ svasatyākāraṃ yātnikam||21||
 ṣoḍaśe ṣaṭ sarāgasya vītarāgasya sapta tu|  
 sarāgabhāvanā mārge tadūrdhvaṃ saptabhāvanā ||22||
 
-saptabhūmijayā'bhijñākopyāptyākīrṇabhāvite
-
+saptabhūmijayā'bhijñākopyāptyākīrṇabhāvite  
 ānantaryapatheṣūrdhvaṃ muktimārgāṣṭake'pi ca||23||
 
-śaikṣottāpanamuktau vā ṣaṭ  saptajñānabhāvanā|  
+śaikṣottāpanamuktau vā ṣaṭ saptajñānabhāvanā|  
 ānantaryapathe ṣaṇṇāṃ bhavāgravijaye tathā||24||
 
 navānāṃ tu kṣayajñāne akopyasya daśa bhāvanā|  
@@ -1904,25 +1910,19 @@ dhyānānāṃ rūpadhātau tu tābhyāṃ dharmatayāpi ca||38||
 saddharmo dvividhaḥ śāsturāgamādhigamātmakaḥ|  
 dhātārastasya vaktāraḥ pratipattāra eva ca||39||
 
-kāśmīravaibhāṣikanītisiddhaḥ
-
+kāśmīravaibhāṣikanītisiddhaḥ  
 prāyo mayā'yaṃ kathito'bhidharmaḥ|  
-yaddurguhītaṃ tadihāsmadāgaḥ
-
+yaddurguhītaṃ tadihāsmadāgaḥ  
 saddharmanītau munayaḥ pramāṇam||40||
 
-nimīlite śāstari lokacakṣuṣi
-
+nimīlite śāstari lokacakṣuṣi  
 kṣayaṃ gate sākṣijane ca bhūyasā|  
-adṛṣṭatattvairniravagrahaiḥ kṛtaṃ
-
+adṛṣṭatattvairniravagrahaiḥ kṛtaṃ  
 kutārkikaiḥ śāsanametadākulam||41||
 
-gate'tha śāntiṃ paramāṃ svayaṃbhuvi
-
+gate'tha śāntiṃ paramāṃ svayaṃbhuvi  
 svayaṃbhuvaḥ śāsanadhūrdhareṣu ca|  
-jagatyanāthe gaṇaghātibhirmataiḥ
-
+jagatyanāthe gaṇaghātibhirmataiḥ  
 niraṅkuśaiḥ svairamihādya caryate||42||
 
 iti kaṇṭhagataprāṇaṃ viditvā śāsanaṃ muneḥ|  

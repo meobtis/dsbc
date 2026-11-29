@@ -1,10 +1,13 @@
 ---
 title: Sekoddeśaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/advayatantraṭīkā
 category_path: Romanized»śāstrapiṭaka»advayatantraṭīkā
 book_id: 105
 source_url: https://www.dsbcproject.org/canon-text/book/105
+source_edition: 'Dhih Journal. ed. Gnoli, Raniero. Sarnath: Central Institute of Higher Tibetan Studies, 1999.'
 chapters_count: 1
 bibliography:
   Title: Dhih Journal
@@ -25,17 +28,13 @@ technical_details:
 
 # Sekoddeśaḥ
 
-sekoddeśaḥ
-
-om namaḥ kālacakrāya
-
-sucandra āha-
-
+sekoddeśaḥ  
+om namaḥ kālacakrāya  
+sucandra āha-  
 sekaḥ saptavidhaḥ śāstastrividho'nuttarastathā|  
 laukikottarasiddhyarthaṃ saṃkṣepāt kathayasva me||1||
 
-bhagavānāha-
-
+bhagavānāha-  
 śṛṇu sucandra sekārthaṃ saptadhā trividhaṃ param|  
 nāḍīsaṃcāramāyāmamuddeśāt kathayāmi te||2||
 

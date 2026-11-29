@@ -1,16 +1,18 @@
 ---
 title: Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/prajñāpāramitā
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 70
 source_url: https://www.dsbcproject.org/canon-text/book/70
+source_edition: 'Mahāyāna-sūtra-saṃgrahaḥ ( part 1). ed. Vaidya, P.L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1961.'
 chapters_count: 1
 bibliography:
   Title: Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
   Editor: Vaidya, P.L
-  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit
-    Learning
+  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
   Year: '1961'
   Book in Other version: N/A
@@ -27,8 +29,7 @@ technical_details:
 # Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
 
 prajñāpāramitāhṛdayasūtram|  
-[saṃkṣiptamātṛkā]
-
+[saṃkṣiptamātṛkā]  
 || namaḥ sarvajñāya||
 
 āryāvalokiteśvarabodhisattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo vyavalokayati sma| pañca skandhāḥ, tāṃśca svabhāvaśūnyān paśyati sma||

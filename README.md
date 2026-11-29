@@ -53,10 +53,8 @@ flowchart LR
 
 3. **Converter (`dsbc convert`):**
    - Parses the cached HTML files offline without network dependencies.
-   - Normalizes Sanskrit verse stanzas:
-     - Half-verses (`|` / `।`) receive two trailing spaces (`  \n`) for Markdown hard breaks.
-     - Stanza endings (`||` / `॥`) receive a double newline (`\n\n`).
-     - Prose text is flowed into readable Markdown paragraphs.
+   - Lays out paragraphs and verse from the source's own line breaks, and leaves out page, folio and line numbers
+     (see [Conversion](#conversion)).
    - Injects YAML frontmatter with book ID, URLs, categorization, and technical metadata (input date, proofreader, parallel edition, etc.).
    - Emits structured files to `texts/<script>/<pitaka>/<category>/<book>.md`.
    - Generates/updates `texts/CATALOG.md` with links to all converted texts.
@@ -134,7 +132,7 @@ uv run dsbc convert --script devanagari
 # Convert a specific book
 uv run dsbc convert --book-id 7
 
-# Also output individual chapter files into subfolders
+# Also output individual chapter files into subfolders (the books in data/split_chapters.json always have them)
 uv run dsbc convert --split-chapters
 ```
 
@@ -154,7 +152,7 @@ uv run dsbc transliterate --book-id 364
 The files go to `texts/romanized/<category>/`, listed in [`texts/TRANSLITERATED.md`](texts/TRANSLITERATED.md). They are
 **machine transliterations**, and the Devanāgarī book remains the authoritative text. The front matter says so
 (`transliterated_from`, `transliteration`), and gives the book id as `<id>-iast`. Only Devanāgarī characters are
-transliterated, so the structure of the file is unchanged. Conventions: dandas `।` `॥` are written `|` `||` (not
+transliterated (and each line is escaped again for Markdown), so the structure of the file is unchanged. Conventions: dandas `।` `॥` are written `|` `||` (not
 Aksharamukha's `.` `..`), and a nukta is dropped, because in Sanskrit texts it is a typing artefact (`स्फ़ुट` is
 *sphuṭa*, not "sfuṭa"). To check that Aksharamukha follows the IAST of DSBC's own romanised editions, I compared it
 with the 338 books that exist in both scripts: the median agreement is 0.999 word for word, ignoring spelling of
@@ -193,11 +191,14 @@ Each converted Markdown file starts with YAML frontmatter:
 ```markdown
 ---
 title: Tattvajñānasaṁsiddhiṭīkā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 800
 source_url: https://www.dsbcproject.org/canon-text/book/800
+source_edition: …                          # where DSBC names an editor or publisher
 chapters_count: 1
 bibliography:
   Title: Tattvajñānasaṁsiddhiṭīkā
@@ -224,3 +225,40 @@ sarvākāraguṇānvitā jagadadhadhvā ntaughavidhvaṃsinī ||
 jyotirjñānanidhedhṛtiḥ smṛtinidheḥ śāntirmanīṣānidheḥ |  
 pāyādvajravirāsinī bhagavatī lokatrayaṃ durgateḥ || 1 ||
 ```
+
+---
+
+## Markdown layout
+
+The files are written to be read as they stand, in the same way in every MEOBTIS source repository:
+
+- A title, headings for chapters and sections, one paragraph per line, and one verse line per line with a blank line
+  between stanzas.
+- Section and verse numbers are kept. Line numbers, printed page numbers and manuscript folio numbers are left out;
+  cite from the printed edition or the source.
+- Words divided at a line end are joined.
+- Ordinary Markdown: signs in the text that Markdown would read as markup are escaped with a backslash.
+
+## Conversion
+
+```bash
+uv run dsbc convert && uv run dsbc transliterate
+```
+
+Both commands work offline from `data/raw`, and running them again changes nothing. Specific to this repository:
+
+- **Paragraphs and verse** come from DSBC's own line and paragraph breaks ([`layout.py`](src/dsbc/layout.py)). Pages
+  whose prose was wrapped at a fixed width have their lines joined. A double danda with more text after it starts a
+  new stanza only where it is numbered inside verse, or where two half-verses of matching length show verse. A hyphen
+  at a line end that introduces a quotation is kept, as is a hyphen between two verse lines. Very long paragraphs are
+  divided after a danda. A line becomes a chapter heading only where it is certainly one.
+- **Numbers** ([`numbers.py`](src/dsbc/numbers.py)): printed page numbers (`p. 12`, `(p 226)`, `-12-`, and the
+  sequences of bare or bracketed numbers listed there book by book), folio numbers (`[43a]`, `82a`) and the line
+  numbers of Amoghapāśakalparāja VI–VII and Udayananirākaraṇam are left out. Where it is not clear what a number
+  counts, it is kept.
+- **Editorial angle brackets** such as `<na>` or `<adhivāsayet>` are text, not HTML, and are kept.
+- Where two books of one category have the same title, the earlier one in DSBC's list has its book id in the file name.
+- [`data/split_chapters.json`](data/split_chapters.json) lists the books also written one file per chapter.
+- [`data/text_facts.json`](data/text_facts.json) lists the books whose front matter does not state `language` or
+  `buddhist`.
+- [`readable.py`](src/dsbc/readable.py) holds the Markdown rules shared with the other MEOBTIS source repositories.

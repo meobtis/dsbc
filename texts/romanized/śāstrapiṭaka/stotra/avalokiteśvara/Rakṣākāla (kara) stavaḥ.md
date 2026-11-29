@@ -1,10 +1,13 @@
 ---
 title: Rakṣākāla (kara) stavaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 131
 source_url: https://www.dsbcproject.org/canon-text/book/131
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -74,6 +77,5 @@ dayasva cāvalokeśa mocayasva ca māṃ kṣaṇāt || 14 ||
 sarvadekṣāsusampātaṃ vartayan kuru me'kṣayam |  
 astu te karuṇā mahyaṃ bhaktiṃ caivācalāṃ kuru || 15 ||
 
-śrīmadāryāvalokiteśvarabhaṭṭārakasya
-
+śrīmadāryāvalokiteśvarabhaṭṭārakasya  
 rakṣākāla(kara)stavaḥ samāptaḥ ||

@@ -1,10 +1,13 @@
 ---
 title: (Ārya)tārāṣṭottaraśatanāmastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/āryatārā
 category_path: Romanized»śāstrapiṭaka»stotra»āryatārā
 book_id: 115
 source_url: https://www.dsbcproject.org/canon-text/book/115
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,9 +28,9 @@ technical_details:
 
 # (Ārya)tārāṣṭottaraśatanāmastotram
 
-(ārya)tārāṣṭottaraśatanāmastotram
+(ārya)tārāṣṭottaraśatanāmastotram  
+oṃ namaḥ śrī āryatārāyai|
 
-oṃ namaḥ śrī āryatārāyai|  
 śrīmatpotalake ramye nānādhātuvirājite|  
 nānādrumalatākīrṇe nānāpakṣinikūjite|| 1||
 
@@ -147,7 +150,7 @@ jagaddhite sadodyuktā śaraṇyā bhaktavatsalā|| 39||
 vāgīśvarī śivā sūkṣmā nityā sarvakramānugā|  
 sarvārthasādhanī bhadrā goptrī dhātrī dhanapradā|| 40||
 
-abhayā gautamī puṇyā śrīmallokeśvarātmajā|| iti||(108)
+abhayā gautamī puṇyā śrīmallokeśvarātmajā|| iti|| (108)
 
 tārānāmaguṇānantā sarvāśāparipūrakā|| 41||
 
@@ -194,6 +197,5 @@ prītimāṃśca mahāvāgmī sarvaśāstraviśāradaḥ|| 54||
 kalyāṇamitrasaṃsevī bodhicittavibhūṣitaḥ|  
 sadā'virahito buddhairyatra yatropapadyate|| 55||
 
-śrīāryatārābhaṭṭārikāyā nāmāṣṭottaraśataṃ
-
+śrīāryatārābhaṭṭārikāyā nāmāṣṭottaraśataṃ  
 buddhaparibhāṣitaṃ parisamāptam|

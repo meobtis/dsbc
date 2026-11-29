@@ -1,10 +1,13 @@
 ---
 title: Kalyāṇapañcaviṃśatistotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/svayambhū
 category_path: Romanized»śāstrapiṭaka»stotra»svayambhū
 book_id: 194
 source_url: https://www.dsbcproject.org/canon-text/book/194
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,181 +30,130 @@ technical_details:
 
 kalyāṇapañcaviṃśatistotram
 
-śrīmānādyaḥ svayambhūramitaruciramoghābhigho'kṣobhyabuddhaḥ
-
+śrīmānādyaḥ svayambhūramitaruciramoghābhigho'kṣobhyabuddhaḥ  
 śrīmān vairocanākhyo maṇibhavamunirāḍ vajrasattvaḥ susattvaḥ|  
-śrīprajā vajradhātvī sakalaśubhakarī āryatārādikāstāḥ
-
+śrīprajā vajradhātvī sakalaśubhakarī āryatārādikāstāḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 1||
 
-devī sampatprasādā gaṇapatihṛdayā vajravidrāviṇo sā
-
+devī sampatprasādā gaṇapatihṛdayā vajravidrāviṇo sā  
 uṣṇīṣāparṇadevī kiṭivaravadanā mātṛkā khecarāṇām|  
-koṭolakṣākṣadevo svagaṇaparivṛtā pañcarakṣā surakṣā
-
+koṭolakṣākṣadevo svagaṇaparivṛtā pañcarakṣā surakṣā  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 2||
 
-ratne dīpaṅkarākhyo maṇikusumajinaḥ śrīvipaśyī śikhī ca
-
+ratne dīpaṅkarākhyo maṇikusumajinaḥ śrīvipaśyī śikhī ca  
 viśvambhuḥ śrīkakutsaḥ sa ca kanakamuniḥ kāśyapaḥ śākyasiṃhaḥ|  
-pratyutpannābhyabhūtaḥ sakaladaśabalo pāramāhātmyasindhuḥ
-
+pratyutpannābhyabhūtaḥ sakaladaśabalo pāramāhātmyasindhuḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 3||
 
-śrīmānāryāvalokeśvarajinajavaro maitreyānantagañjo
-
+śrīmānāryāvalokeśvarajinajavaro maitreyānantagañjo  
 buddhaḥ sāmantabhadraḥ kuliśavaradharo mañjunātho maheśaḥ|  
-sarvāghorī......kṣitija khagarbhābhidhānau mahāntau
-
+sarvāghorī......kṣitija khagarbhābhidhānau mahāntau  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 4||
 
-buddhādhiṣṭhānakandodbhavavarakamalo nāgadāsābhidhānaḥ
-
+buddhādhiṣṭhānakandodbhavavarakamalo nāgadāsābhidhānaḥ  
 satyāṃ tāṃ yauvanātho nijavarabhuvanājjyotirekaṃ sasarja|  
-ekāṃśaṃ pañca bhūtvā viharati satataṃ pañcabuddhātmako'sau
-
+ekāṃśaṃ pañca bhūtvā viharati satataṃ pañcabuddhātmako'sau  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 5||
 
-yā prajñā guhyarūpā tridalakamalajā santu devaprasādā
-
+yā prajñā guhyarūpā tridalakamalajā santu devaprasādā  
 nairātmā pīṭharūpā bahuvihitahitā brahmaviṣṇvīśavandyā|  
-durgāyāṃ mārgakṛtsne kṛtanativaradā prādurāsīdagādhaiḥ
-
+durgāyāṃ mārgakṛtsne kṛtanativaradā prādurāsīdagādhaiḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 6||
 
-maitrīyāṃśādabhūd yo vanamahadupare ratnacūḍāsyaratnaṃ
-
+maitrīyāṃśādabhūd yo vanamahadupare ratnacūḍāsyaratnaṃ  
 jyotiḥ saṃgamya bhavyaṃ bhavajaladhitarī ratnaliṅgeśvarākhyaḥ|  
-śrīvatso vītarāgāṣṭakakṛtamahimā vyaktarūpāḥ(paḥ)svayambhūḥ
-
+śrīvatso vītarāgāṣṭakakṛtamahimā vyaktarūpāḥ(paḥ)svayambhūḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 7||
 
-trātuṃ gokarṇaduṣṭaṃ japasi dhṛtamatiṃ lokanāthājñayā'bhūt
-
+trātuṃ gokarṇaduṣṭaṃ japasi dhṛtamatiṃ lokanāthājñayā'bhūt  
 padmākāraṃ khagañjābhidhajinatanayo vāgmatīpūratīre|  
-śrīgokarṇeśvaraḥ sa pitṛjanahatakṛd vāgmatīsaṃgame'smin
-
+śrīgokarṇeśvaraḥ sa pitṛjanahatakṛd vāgmatīsaṃgame'smin  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 8||
 
-kruddhaṃ nāgādhirājaṃ kulikasamavidhaṃ trāsayan kīlavad yo
-
+kruddhaṃ nāgādhirājaṃ kulikasamavidhaṃ trāsayan kīlavad yo  
 lokānāṃ bhadrahetoḥ gamanavadupari śrīgirau vītarāgaḥ|  
-śrī sāmantādyabhadro dhvajakṛtirabhavat kālināmā maheśaḥ
-
+śrī sāmantādyabhadro dhvajakṛtirabhavat kālināmā maheśaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 9||
 
-pātuṃ taṃ sarvapādaṃ kamaladharagirā vajrapāṇirjihīte
-
+pātuṃ taṃ sarvapādaṃ kamaladharagirā vajrapāṇirjihīte  
 lokānāṃ rakṣaṇārthaṃ punarapi kalaśākāratāṃśādabhūt saḥ|  
-śrīmān sarveśvarākhyo jinavaratanayo daṇḍaśūlau dadhānaḥ
-
+śrīmān sarveśvarākhyo jinavaratanayo daṇḍaśūlau dadhānaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 10||
 
-durbodhaṃ mañjugartavyajanasukharataṃ kaminīsuprabodhaṃ
-
+durbodhaṃ mañjugartavyajanasukharataṃ kaminīsuprabodhaṃ  
 kṛtvā prājñaṃ mahāntaṃ kavivaramakaronmañjudevastato'pi|  
-śvāsaṃ saṃdhāya bhavyaṃ sakalaguṇapadaṃ prāpya garteśasaṃjñāḥ
-
+śvāsaṃ saṃdhāya bhavyaṃ sakalaguṇapadaṃ prāpya garteśasaṃjñāḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 11||
 
-matsyākārābhirāsīt sakalavaraṇaviṣkambhināmā susattvaḥ
-
+matsyākārābhirāsīt sakalavaraṇaviṣkambhināmā susattvaḥ  
 sālaṅkāraḥ phaṇīndrairadadadakhilakāt yoḍiyākhyo yayāsau|  
-niṣkāśyāśaṃ phaṇīndreśvara iti samabhūd vītarāgo'pyarāgaḥ
-
+niṣkāśyāśaṃ phaṇīndreśvara iti samabhūd vītarāgo'pyarāgaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 12||
 
-sa śrīmānoḍiyāne vyatatapatapasā sātapatraḥ sutīre
-
+sa śrīmānoḍiyāne vyatatapatapasā sātapatraḥ sutīre  
 pṛthvīgarbhākhyabauddho.........jhaṭiti taṃ sthāpayāmāsa vāsam|  
-gandheśo vītarāgo'bhavadakhilasuhṛllokanāthāgratasthaḥ
-
+gandheśo vītarāgo'bhavadakhilasuhṛllokanāthāgratasthaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 13||
 
-śaṃkhaṃ dadhmau saharṣaḥ smaradamitasutaṃ vikramāt prāptasiddhiḥ
-
+śaṃkhaṃ dadhmau saharṣaḥ smaradamitasutaṃ vikramāt prāptasiddhiḥ  
 yasmāllokeśvarājñāvinihitaharayaḥ prādurāsīt khagarbhaḥ|  
-yaḥ svāśaṃ sthāpayitvā nijapuramagamad vikrameśābhidhānaṃ
-
+yaḥ svāśaṃ sthāpayitvā nijapuramagamad vikrameśābhidhānaṃ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 14||
 
-nāgastārkṣyeṇa yasmādalabhadanusukhaṃ puṇyanāmā sutīrthaḥ
-
+nāgastārkṣyeṇa yasmādalabhadanusukhaṃ puṇyanāmā sutīrthaḥ  
 pārvatyā yatra tepe kalahanivasane śāntatīrthaḥ praśāntaḥ|  
-taptaṃ rudreṇa durgābhilaṣitamanasā śaṅkarākhyastriveṇaḥ
-
+taptaṃ rudreṇa durgābhilaṣitamanasā śaṅkarākhyastriveṇaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 15||
 
-tīrtho rājābhidhāno yadalabhadavanīpālarājyaṃ virūpo
-
+tīrtho rājābhidhāno yadalabhadavanīpālarājyaṃ virūpo  
 vyādhaścaitaśca yasmāt surapatisadanaṃ prāgamat kāmatīrthaḥ|  
-vajrācāryeṇa paśyaṃ yadabhiṣavakṛtaḥ saṃgamo nirmalākhyaḥ
-
+vajrācāryeṇa paśyaṃ yadabhiṣavakṛtaḥ saṃgamo nirmalākhyaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 16||
 
-dīnairāptaṃ nidhānaṃ yadapacitiparairākarākhyo hi tīrtho
-
+dīnairāptaṃ nidhānaṃ yadapacitiparairākarākhyo hi tīrtho  
 jñairlabdhaṃ jñānamasmād yadudakamatibhirjñānasaṃjñaikatīrthaḥ|  
-cintāmaṇyākhyatīrthābhidhavadabhiṣavairyatra prāpto'bhilāṣaḥ
-
+cintāmaṇyākhyatīrthābhidhavadabhiṣavairyatra prāpto'bhilāṣaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 17||
 
-yatra snātairmudāptetisamabhidhamabhūd yaśca prāmodatīrthaḥ
-
+yatra snātairmudāptetisamabhidhamabhūd yaśca prāmodatīrthaḥ  
 prādāt sallakṣaṇaṃ yaḥ svapayasi saratāṃ tīrthasallakṣaṇākhyaḥ|  
-yatra snātvā balākhyaḥ surapatirajayad dvīpamākhyaṃbhatīrthaḥ
-
+yatra snātvā balākhyaḥ surapatirajayad dvīpamākhyaṃbhatīrthaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhātāṃ naumyahaṃ tāḥ|| 18||
 
-vidyādharyākhyadevī gaganapathagatā yoginī vajrapūrvā
-
+vidyādharyākhyadevī gaganapathagatā yoginī vajrapūrvā  
 hārītaḥ śrīhanūmān sagaṇapatimahākālacūḍākhyavandyāḥ|  
-brahmāṇyādyāśca devyaḥ saharisukhavarakṣāranāskandayuktāḥ
-
+brahmāṇyādyāśca devyaḥ saharisukhavarakṣāranāskandayuktāḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 19||
 
-vāgmatyā mūlapucchaprabhṛtaya upatīrthāstathā keśacaityāḥ
-
+vāgmatyā mūlapucchaprabhṛtaya upatīrthāstathā keśacaityāḥ  
 śaṅkhoccasthāśca jātoccayagirilalitaścaityabhaṭṭārako'sau|  
-phullocco draṣṭadevī tadanu bhagavatīdhyānaproccādisaṃsthāḥ
-
+phullocco draṣṭadevī tadanu bhagavatīdhyānaproccādisaṃsthāḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 20||
 
-mañjuśrīparvatastho'nucaraviracito mañjuśobhākhyacaityaḥ
-
+mañjuśrīparvatastho'nucaraviracito mañjuśobhākhyacaityaḥ  
 śāntaśrīnirmiteṣu prakṛtavasatayaḥ pañcadevāpureṣu|  
-pucchāgraścaityavaryo'bhyakathadanupamaṃ yatra śāketpurāśaṃ
-
+pucchāgraścaityavaryo'bhyakathadanupamaṃ yatra śāketpurāśaṃ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 21||
 
-ādhārākhyo hṛdisthaḥ sagaṇaphaṇipatirvidhnarājāntakaśca
-
+ādhārākhyo hṛdisthaḥ sagaṇaphaṇipatirvidhnarājāntakaśca  
 nāgaścānandaloke harihariharivāhākhyatrailokyavaṃśe|  
-lokeśāyākṣamatvastadanu saphalayāśābhilokaikanāthaḥ
-
+lokeśāyākṣamatvastadanu saphalayāśābhilokaikanāthaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 22||
 
-hevajraḥ saṃvaro'sau saparijanagaṇaścaṇḍavīrastrilokī
-
+hevajraḥ saṃvaro'sau saparijanagaṇaścaṇḍavīrastrilokī  
 vīro yogāmbaro'sau yamanidhanakarādyā daśakroḍha(dha)rājāḥ|  
-guhyā bāhyāśca sarve parimitapramukhā nāmasaṃgītivyākhyā
-
+guhyā bāhyāśca sarve parimitapramukhā nāmasaṃgītivyākhyā  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 23||
 
-śīrṣe prāgāt payo'sau sahitaparijanaścandrasāhositādriḥ
-
+śīrṣe prāgāt payo'sau sahitaparijanaścandrasāhositādriḥ  
 chitvā śoṣe hrade'smin puravarakamalo lokavāsāḥ parasya|  
-svasthībhūtāmbusaṃsthaḥ sakalajinavaraṃ prābhajanmañjunāthaḥ
-
+svasthībhūtāmbusaṃsthaḥ sakalajinavaraṃ prābhajanmañjunāthaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 24||
 
-saukhāvatyāśca vaṅgaṃ tadanu janahite potale prāgamad yaḥ
-
+saukhāvatyāśca vaṅgaṃ tadanu janahite potale prāgamad yaḥ  
 śānto'vagrāhadoṣe lalitapuravaraṃ prāviśan devahūtaḥ|  
-sa śrīmān vajrapāṇiḥ sajaṭadharahayagrīvapārṣadgaṇeśaḥ
-
+sa śrīmān vajrapāṇiḥ sajaṭadharahayagrīvapārṣadgaṇeśaḥ  
 kalyāṇaṃ vaḥ kriyāsuḥ kvacidapi saratāṃ tiṣṭhatāṃ naumyahaṃ tāḥ|| 25||
 
-śrī svayambhupurāṇoddhṛtā kalyāṇapañcaviṃśatistutiḥ
-
+śrī svayambhupurāṇoddhṛtā kalyāṇapañcaviṃśatistutiḥ  
 samāptā|

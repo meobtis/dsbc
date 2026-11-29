@@ -1,10 +1,13 @@
 ---
 title: Mahākālastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/mahākāla
 category_path: Romanized»śāstrapiṭaka»stotra»mahākāla
 book_id: 158
 source_url: https://www.dsbcproject.org/canon-text/book/158
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -43,22 +46,22 @@ vyāghracarmāmbaradharaṃ mahākrodhasvarūpiṇam |
 dvādaśādityasaṃkāśaṃ mahākāla namo'stu te || 5 ||
 
 mahādaṃṣṭrākarālāsyaṃ lalajjihvaṃ sabhairavam |  
-mahāraktābhanayanaṃ mahākāla  namo'stu te || 6 ||
+mahāraktābhanayanaṃ mahākāla namo'stu te || 6 ||
 
 vibhrannaraśiromālāṃ nāgarājavibhūṣitam |  
-śmaśrutundilakaṃ vandyaṃ mahākāla  namo'stu te || 7 ||
+śmaśrutundilakaṃ vandyaṃ mahākāla namo'stu te || 7 ||
 
 sabhrūbhaṅgaṃ trinetraṃ caivordhvapiṅgordhvakesaram |  
-yugāntānalapuñjābhaṃ mahākāla  namo'stu te || 8 ||
+yugāntānalapuñjābhaṃ mahākāla namo'stu te || 8 ||
 
 trāsakaṃ sarvadaityānā(masthya)sṛṅmāṃsabhakṣakam |  
 rakṣitāraṃ bhaktimatāṃ mahākāla namo'stu te || 9 ||
 
 siddhisādhanamantrasya viheṭhījyanarāśanam |  
-yugmasyāśvāsadātāraṃ mahākāla  namo'stu te || 10 ||
+yugmasyāśvāsadātāraṃ mahākāla namo'stu te || 10 ||
 
 saṃsārajaladheḥ pāraṃ naukā yānaikagāminī |  
-naukāyāne svatejāstvaṃ mahākāla  namo'stu te || 11 ||
+naukāyāne svatejāstvaṃ mahākāla namo'stu te || 11 ||
 
 mahākālastavaṃ caitad yaḥ paṭhed bhaktimān naraḥ |  
 bhayārto mucyate bhīteraricintā nivartate || 12 ||

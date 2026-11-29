@@ -1,10 +1,13 @@
 ---
 title: Yuktiṣaṣṭikārikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 255
 source_url: https://www.dsbcproject.org/canon-text/book/255
+source_edition: The Tibet Journal (Yuktiṣaṣṭika Kārikā). ed. Bimalendra Kumar. The Tibet Journal, 1993.
 chapters_count: 1
 bibliography:
   Title: The Tibet Journal (Yuktiṣaṣṭika Kārikā)
@@ -27,8 +30,7 @@ technical_details:
 
 yuktiṣaṣṭikārikā
 
-atha yuktiṣaṣṭikārikā nāma
-
+atha yuktiṣaṣṭikārikā nāma  
 mañjuśrikumārabhutāya namaḥ
 
 namastasmai munīndrāya pratītyopādadeśine |  
@@ -215,12 +217,9 @@ kleśasarpermathito'pi tīṇo'khinno bhavāmbuddheḥ ||59
 punyajñānakriyodbhūtam dvāvāptotu param tathā ||60
 
 iti yuktiṣaṣṭikārikā samāptā |  
-āryanāgārjunamukhaniḥ satam , śāstramidaṃ
-
-bhāratīyapaṇḍita muditaśripaṇḍitācchurtam
-
-ca bhoṭavāsinā pātchava prāntīya suryakīrtirnāma
-
+āryanāgārjunamukhaniḥ satam , śāstramidaṃ  
+bhāratīyapaṇḍita muditaśripaṇḍitācchurtam  
+ca bhoṭavāsinā pātchava prāntīya suryakīrtirnāma  
 bhoṭapaṇḍitena likhitaṃ bhoṭabhāṣāyamiti ||
 
 śubhamastu |

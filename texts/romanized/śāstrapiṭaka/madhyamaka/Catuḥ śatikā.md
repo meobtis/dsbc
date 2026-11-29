@@ -1,10 +1,13 @@
 ---
 title: Catuḥ śatikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 237
 source_url: https://www.dsbcproject.org/canon-text/book/237
+source_edition: 'Catuhsataka. ed. Jain, Bhagchandra. Nagpur: Alok Prakashan, 1971.'
 chapters_count: 1
 bibliography:
   Title: Catuhsataka

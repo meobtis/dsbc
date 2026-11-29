@@ -1,10 +1,13 @@
 ---
 title: (Ārya)tārāstutiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/āryatārā
 category_path: Romanized»śāstrapiṭaka»stotra»āryatārā
 book_id: 116
 source_url: https://www.dsbcproject.org/canon-text/book/116
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -31,74 +34,54 @@ technical_details:
 
 namastārāyai
 
-sukhadacakracārucūḍāmaṇiruciramarīcisaṃcaya-
-
+sukhadacakracārucūḍāmaṇiruciramarīcisaṃcaya-  
 pracuraśikhāpracāraparicumbitacarcitacaraṇacandrake|  
-jagati carācare'pi sācīkṛtacakitakṛpālulocane
-
+jagati carācare'pi sācīkṛtacakitakṛpālulocane  
 stutivacanopacāramucitācaratiṃ racayāmi devi te|| 1||
 
-nakharakaṭhorakoṭikuṭṭitakarikaṭataṭapāṭanotkaṭāḥ
-
+nakharakaṭhorakoṭikuṭṭitakarikaṭataṭapāṭanotkaṭāḥ  
 pravikaṭarudhirapaṭalapaṭapālitā aṭavīviluṇṭhakāḥ|  
-vikaṭasaṭāṭṭahāsaghaṭitāvaṭataṭaghaṭānodbhaṭāstvajjuṣi
-
+vikaṭasaṭāṭṭahāsaghaṭitāvaṭataṭaghaṭānodbhaṭāstvajjuṣi  
 jhaṭiti yānti saṭinaḥ kuṇṭhādapi kuṇṭhaśaktitām|| 2||
 
-malinamahākapolatalavigalitamadajalamalanavihvalāḥ
-
+malinamahākapolatalavigalitamadajalamalanavihvalāḥ  
 skhaladalijālabahalakolāhalalitavilāsalāsinaḥ|  
-vicalitakarṇatālapavanāhatalalitavilepadhūlayaḥ
-
+vicalitakarṇatālapavanāhatalalitavilepadhūlayaḥ  
 pathi na gajāścalanti kulaśailatulāstava lā(nā)malālitāḥ|| 3||
 
-mārutaghātajātarabhasocchaladanalaśikhākadambaka-
-
+mārutaghātajātarabhasocchaladanalaśikhākadambaka-  
 pratihatapurapurandhrihāhāravatvaritadigantabhairavaḥ|  
-uddhatadhūmradhūmadhūlidhutabaddhaghanāndhakārakaṃ
-
+uddhatadhūmradhūmadhūlidhutabaddhaghanāndhakārakaṃ  
 tvannatinītigatireti śamaṃ bahuśo hutāśanaḥ|| 4||
 
-calitalatāvitānakuṭilodgamadurgamagahanavartinaḥ
-
+calitalatāvitānakuṭilodgamadurgamagahanavartinaḥ  
 sapadi puro narasya tāreti manāgapi nāmadhāriṇaḥ|  
-sphītaphaṇaughaghoraphūtkāraparisphuratānalasphuṭa-
-
+sphītaphaṇaughaghoraphūtkāraparisphuratānalasphuṭa-  
 sphuraduruvisphuliṅgavisphāriṇi phaṇini viṣaṃ vinaśyati|| 5||
 
-kṣaṇakṛtakopakampakarakarṣitakharakaravālanirmala-
-
+kṣaṇakṛtakopakampakarakarṣitakharakaravālanirmala-  
 vyatikarakarakaravālavikarālamahābalabhujārgalaḥ|  
-prasthitapathikanikaṭakaṭavighaṭanapaṭuratiniṣṭhurāśayo
-
+prasthitapathikanikaṭakaṭavighaṭanapaṭuratiniṣṭhurāśayo  
 bhagavati bhaktivantumupasarpati tava na vane'pi taskaraḥ|| 6||
 
-yo'pi narendravīrahuṅkārakacagrahanigraho
-
+yo'pi narendravīrahuṅkārakacagrahanigraho  
 grahagrasta iva rajjuhiñjīravajarjaritāṅgapañjaraḥ|  
-pratipadakhanakhanāyamānamukharīkṛtakharakharaśṛṅkhalāvali-
-
+pratipadakhanakhanāyamānamukharīkṛtakharakharaśṛṅkhalāvali-  
 stvaccaraṇāravindamabhivandya sa nandati muktabandhanaḥ|| 7||
 
-kalakalakalilalolakallolajalollalatkālikānilā-
-
+kalakalakalilalolakallolajalollalatkālikānilā-  
 sphālitavipulabahalavelākulakūlatamālapallavāt|  
-sarabhasamakaranikarakharanakharasudustarato'pi sāgarāt
-
+sarabhasamakaranikarakharanakharasudustarato'pi sāgarāt  
 tāriṇi taralatārataratārakamāturametya rakṣasi|| 8||
 
-sūkṣmavirāvasārasaraghotkaranirbharaghoraghargharaghrāṇā
-
+sūkṣmavirāvasārasaraghotkaranirbharaghoraghargharaghrāṇā  
 ghṛṇāṅaghripāṇyasravisrīkṛtakvathitaśarīrapañjarā|  
-yatkṣaṇamahāprasādāveśatvatpraṇatā tāriṇi kāmarūpiṇā
-
+yatkṣaṇamahāprasādāveśatvatpraṇatā tāriṇi kāmarūpiṇā  
 tatkṣaṇalabdhalolakiraṇamaṇikuṇḍalamaṇḍitagaṇḍamaṇḍalā|| 9||
 
-yūkavikīrṇaśīrṇapaṭakarpaṭakaṭitaṭaveṣṭanodbhaṭaḥ
-
+yūkavikīrṇaśīrṇapaṭakarpaṭakaṭitaṭaveṣṭanodbhaṭaḥ  
 saṃkaṭapeṭṭapūramātrārjanaparapurapiṇḍatarkaṇaḥ|  
-yadi tava nāmakaṃ hṛdi karoti hi rākṣasaikakaḥ
-
+yadi tava nāmakaṃ hṛdi karoti hi rākṣasaikakaḥ  
 prauḍhavadhūvidhūtacāmīkarakhacitavicitracāmaram|| 10||
 
 śrīcandradāsaviracitā''ryatārāstutiḥ samāptā|

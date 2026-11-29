@@ -1,6 +1,8 @@
 ---
 title: Suprabhātastava
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 938
@@ -29,197 +31,135 @@ suprabhātastava
 
 oṁ namo buddhāya||
 
-stutam api surasaṁghaiḥ siddhagandharvamukhyair
-
+stutam api surasaṁghaiḥ siddhagandharvamukhyair  
 divi bhuvi ca viśiṣṭaiḥ stotravāgbhir yatīśaiḥ|  
-aham api kṛśaśaktiḥ staumi saṁbuddham āryaṁ
-
+aham api kṛśaśaktiḥ staumi saṁbuddham āryaṁ  
 nabhasi garuḍayāte kiṁ na yānti dvirephāḥ|| 1 [1] ||
 
-sakalaghanavitānakleśarātryandhakāre
-
+sakalaghanavitānakleśarātryandhakāre  
 jina jagati vibuddhaṁ tatkṣaṇajñānalābhāt|  
-kamalam iva niśānte tvāṁ tathā suprabuddhaṁ
-
+kamalam iva niśānte tvāṁ tathā suprabuddhaṁ  
 stutikusumakalāpair arthayiṣyāmi bhaktyā||2||
 
-kṣapitaduritapakṣaḥ kṣīṇaniḥśeṣadoṣo
-
+kṣapitaduritapakṣaḥ kṣīṇaniḥśeṣadoṣo  
 dravitakanakavarṇaḥ phullapadmāyatākṣaḥ|  
-surucirapariveṣaḥ suprabhāmaṇḍalaśrīr
-
+surucirapariveṣaḥ suprabhāmaṇḍalaśrīr  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 3[2] ||
 
-madanabalavijetuḥ kāpothocchedakartus
-
+madanabalavijetuḥ kāpothocchedakartus  
 tribhuvanahitakartuḥ strīlatājālahartuḥ|  
-śamasukharamavettur bhettur ajñānaśailaṁ
-
+śamasukharamavettur bhettur ajñānaśailaṁ  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 4 [3]||
 
-asurasuranarāṇāṁ yo 'grajanmāgradevaḥ
-
+asurasuranarāṇāṁ yo 'grajanmāgradevaḥ  
 sakalabhuvanadhātā lokasṛṣṭyaikaśabdaḥ|  
-svapiti jagati buddhaḥ padmapattrāyatākṣo
-
+svapiti jagati buddhaḥ padmapattrāyatākṣo  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 5 [4]||
 
-udayagiritaṭastho vidrumacchedatāmras
-
+udayagiritaṭastho vidrumacchedatāmras  
 timiranikarahantā cakṣur ekaṁ janānām|  
-ravir api madalolaḥ sarvathā so 'pi supto
-
+ravir api madalolaḥ sarvathā so 'pi supto  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 6 [5]||
 
-(1)
-
-dviradadaśanapāṇḍuḥ śītaraśmiḥ śaśāṅkas
-
+dviradadaśanapāṇḍuḥ śītaraśmiḥ śaśāṅkas  
 tilaka iva rajanyāḥ śarvacūḍāmaṇir yaḥ|  
-avigatamadarāgaś candramāḥ so 'pi supto
-
+avigatamadarāgaś candramāḥ so 'pi supto  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 7 [6]||
 
-pravarabhujacatuṣkaḥ ṣoḍaśārdhārdhavaktro
-
+pravarabhujacatuṣkaḥ ṣoḍaśārdhārdhavaktro  
 japaniyamavidhijñaḥ sāmavedapravaktā|  
-amalakamalayoniḥ so 'pi supto vidhātā
-
+amalakamalayoniḥ so 'pi supto vidhātā  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 8 [7]||
 
-kuvalayadalanīlaḥ puṇḍarīkāyatākṣaḥ
-
+kuvalayadalanīlaḥ puṇḍarīkāyatākṣaḥ  
 suraripubalahantā viśvakṛd viśvarūpī|  
-harir api cirasupto garbhavāsair amukto
-
+harir api cirasupto garbhavāsair amukto  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 9 [10]||
 
-himagiriśikharābhaḥ sarpayajñopavītī
-
+himagiriśikharābhaḥ sarpayajñopavītī  
 tripuradahanadakṣo vyāghracarmottarīyaḥ|  
-saha girivaraputryā nityasuptas triśūlī
-
+saha girivaraputryā nityasuptas triśūlī  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 10 [8]||
 
-kapilajaṭakalāpo raktatāmrāruṇākṣaḥ
-
+kapilajaṭakalāpo raktatāmrāruṇākṣaḥ  
 paśupatiratikāle saṅgabhaṅgaikadakṣaḥ|  
-smaraśaradalitāṅgaḥ so 'pi supto hutāśo
-
+smaraśaradalitāṅgaḥ so 'pi supto hutāśo  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 11 [11]||
 
-jvalitakuliśapāṇir durjayo dānavānāṁ
-
+jvalitakuliśapāṇir durjayo dānavānāṁ  
 surapatir api śacyā vibhramair mūḍhacetāḥ|  
-aniśi niśi ca suptaḥ kāmapaṅke nimagno
-
+aniśi niśi ca suptaḥ kāmapaṅke nimagno  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 12 [9]||
 
-himaśaśikumudābho madyapānāruṇākṣo
-
+himaśaśikumudābho madyapānāruṇākṣo  
 dṛḍhakaṭhinabhujāṅgo lāṅgalāsaktahastaḥ|  
-bala iha cirasupto revatīkaṇṭhalagno
-
+bala iha cirasupto revatīkaṇṭhalagno  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 13 [12]||
 
-(2)
-
-gajamukhadaśanaikaḥ sarvato vighnakarttā
-
+gajamukhadaśanaikaḥ sarvato vighnakarttā  
 vigalitamadavāriḥ ṣaṭpadodgītagaṇḍaḥ|  
-gaṇapatir api supto vāruṇīpānamatto
-
+gaṇapatir api supto vāruṇīpānamatto  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 14 [13]||
 
-atasikusumanīlā yasya śaktiḥ karāgre
-
+atasikusumanīlā yasya śaktiḥ karāgre  
 navakanakavapuṣmān ṣaṇmukhaḥ krauñcabhettā|  
-trinayanatanayo 'sau so 'pi suptaḥ kumāro
-
+trinayanatanayo 'sau so 'pi suptaḥ kumāro  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 15 [14]||
 
-yamavaruṇakuberā yakṣadaityoragendrā
-
+yamavaruṇakuberā yakṣadaityoragendrā  
 divi bhuvi gaganasthā lokapālās tathānye|  
-yuvatimadakaṭākṣair īkṣitās te 'pi suptā
-
+yuvatimadakaṭākṣair īkṣitās te 'pi suptā  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 16 [17]||
 
-ṛṣaya iha mahānto vatsabhṛgvaṅgiro
-
+ṛṣaya iha mahānto vatsabhṛgvaṅgiro  
 'drikratupulahavasiṣṭhavyāsavālmīkigārgyāḥ|  
-yuvatijaghanasaktās te 'pi nityaṁ prasuptā
-
+yuvatijaghanasaktās te 'pi nityaṁ prasuptā  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 17 [16]||
 
-aśānavasanahīnā mṛtyuyogānuraktā
-
+aśānavasanahīnā mṛtyuyogānuraktā  
 bahuvividhavighātāḥ pretavad dagdhadehāḥ|  
-ubhayagativihīnās te 'pi nagnāḥ prasuptā
-
+ubhayagativihīnās te 'pi nagnāḥ prasuptā  
 daśabala tava nityaṁ suprabhātaṁ prabhātam|| 18 [15]||
 
-yad api guṇalavaṁ te nātha saṁkīrtya bhaktyā
-
+yad api guṇalavaṁ te nātha saṁkīrtya bhaktyā  
 mama śubham upajātaṁ bhāvaśobhāvadātam|  
-tad iha jagati śīghraṁ dhvastasarvānukāraṁ
-
+tad iha jagati śīghraṁ dhvastasarvānukāraṁ  
 daśabala tava nityaṁ suprabhātaṁ prabhātam ||19||
 
-suprabhātaṁ tavaikasya
-
+suprabhātaṁ tavaikasya  
 jñānonmīlitacakṣuṣaḥ|  
-ajñānatimirāndhānāṁ
-
+ajñānatimirāndhānāṁ  
 nityam astamito raviḥ|| 20 [21]||
 
-(3)
-
-punaḥ prabhātaṁ punar udgato raviḥ
-
+punaḥ prabhātaṁ punar udgato raviḥ  
 punaḥ śaśāṅkaḥ punar eva śarvarī|  
-mṛtyur jarā janma tathaiva bhūyaśo
-
+mṛtyur jarā janma tathaiva bhūyaśo  
 gatāgataṁ mūḍhadhiyā na budhyate|| 21 [22]||
 
-ajñānanidrarajanītamasi prasupte
-
+ajñānanidrarajanītamasi prasupte  
 tṛṣṇāviśalaśayane viṣayopadhāne|  
-loke śubhāśubhaphalaiḥ parivartamāne
-
+loke śubhāśubhaphalaiḥ parivartamāne  
 jāgarti yaḥ satatam eva namo 'stu tasmai||22 [19]||
 
-suprabhātaṁ sunakṣatraṁ
-
+suprabhātaṁ sunakṣatraṁ  
 śriyā pratyabhinanditam|  
-buddhaṁ dharmaṁ ca saṁghaṁ ca
-
+buddhaṁ dharmaṁ ca saṁghaṁ ca  
 praṇamāni dine dine|| 23 [23]||
 
-tīrtheṣu gokulaśatāni pibanti toyaṁ
-
+tīrtheṣu gokulaśatāni pibanti toyaṁ  
 tṛptiṁ vrajanti na ca tat kṣayam abhyupaiti|  
-tadvan muneḥ kavivarair api saṁstutasya
-
+tadvan muneḥ kavivarair api saṁstutasya  
 na kṣīyate guṇanidhir guṇasāgarasya|| 24 [20]||
 
-stutvā lokaguruṁ mahāmunivaraṁ
-
-saddharmapuṇyodadhiṁ
-
-nirdvandvaṁ hatarāgadoṣatimiraṁ
-
+stutvā lokaguruṁ mahāmunivaraṁ  
+saddharmapuṇyodadhiṁ  
+nirdvandvaṁ hatarāgadoṣatimiraṁ  
 śāntendriyaṁ nispṛham|  
-yat puṇyaṁ samupārjitaṁ pṛthu mayā
-
-tenāśu loko 'khilaḥ
-
-pratyūṣastutiharṣite daśabale
-
+yat puṇyaṁ samupārjitaṁ pṛthu mayā  
+tenāśu loko 'khilaḥ  
+pratyūṣastutiharṣite daśabale  
 śraddhāṁ parāṁ vindatām|| 25 [24]||
 
-suprabhātastavaḥ samāptaḥ||  ||
+suprabhātastavaḥ samāptaḥ|| ||
 
 kṛtir iyaṁ rājñaḥ śrīharṣasya|| |||
-
-(4)

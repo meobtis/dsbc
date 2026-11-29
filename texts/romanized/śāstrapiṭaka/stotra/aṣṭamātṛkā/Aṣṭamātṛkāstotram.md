@@ -1,10 +1,13 @@
 ---
 title: Aṣṭamātṛkāstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/aṣṭamātṛkā
 category_path: Romanized»śāstrapiṭaka»stotra»aṣṭamātṛkā
 book_id: 118
 source_url: https://www.dsbcproject.org/canon-text/book/118
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,7 +30,8 @@ technical_details:
 
 aṣṭamātṛkāstotram
 
-om namaḥ śrīvighneśvarāṣṭamātṛkābhyaḥ |  
+om namaḥ śrīvighneśvarāṣṭamātṛkābhyaḥ |
+
 vighneśvara mahāvīra siddhirūpāya vṛddhaye |  
 vighnanāśāya devāya gaṇeśāya namāmyaham || 1 ||
 
@@ -41,7 +45,7 @@ paścime cendrāṇī devī gajamāruhya saṃsthitā |
 kuṅkumābhā vajrahastā śrīindrāṇi namo'stu te || 4 ||
 
 uttare māheśvarī devī vṛṣamāruhya saṃsthitā |  
-śvetavarṇaprabhā devī  māheśvari namo'stu te || 5 ||
+śvetavarṇaprabhā devī māheśvari namo'stu te || 5 ||
 
 āgneye bālakaumārī mayūrakāntipūraṇī |  
 raktavarṇā śaktihastā śrīkaumāri namo'stu te || 6 ||

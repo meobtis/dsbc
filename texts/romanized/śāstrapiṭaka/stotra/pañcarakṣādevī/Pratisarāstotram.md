@@ -1,10 +1,13 @@
 ---
 title: Pratisarāstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/pañcarakṣādevī
 category_path: Romanized»śāstrapiṭaka»stotra»pañcarakṣādevī
 book_id: 169
 source_url: https://www.dsbcproject.org/canon-text/book/169
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -29,103 +32,76 @@ pratisarāstotram
 
 om namaḥ śrīpratisarāyai
 
-pratisarai ! amaraughaiḥ pūjitāṃ tvāṃ nato'smi
-
+pratisarai ! amaraughaiḥ pūjitāṃ tvāṃ nato'smi  
 pratipadajanarakṣākāriṇīṃ sarvakālam |  
-bhṛgudahanasamudrāpātaduḥkhe surakṣāṃ
-
+bhṛgudahanasamudrāpātaduḥkhe surakṣāṃ  
 ripuviṣabhayahatrīṃ rājyabhogādikartrīm || 1 ||
 
-parivṛtanijavargān bhaktadattāpavargān
-
+parivṛtanijavargān bhaktadattāpavargān  
 kalitaduritavargān mokṣalābhaikamārgān |  
-kṛtanarasurasargān kāritānaṅgabhaṅgān
-
+kṛtanarasurasargān kāritānaṅgabhaṅgān  
 stutikṛtamunigargān sarvarakṣaikasaṅgān || 2 ||
 
-prahṛtasakalavighne sarvalokaikamānye
-
+prahṛtasakalavighne sarvalokaikamānye  
 daśabalakṛtadhanye pañcadevīvareṇye |  
-viṣamapadaśaraṇye sarvadā tvāṃ namasye
-
+viṣamapadaśaraṇye sarvadā tvāṃ namasye  
 vasita iva araṇye dāvadagdhe virasye || 3 ||
 
-sakalajanasuvāñchāpūraṇe kāmadhenu-
-
+sakalajanasuvāñchāpūraṇe kāmadhenu-  
 mabhilaṣitaphalāptyai kalpavṛkṣāgravallīm |  
-asurasuranarādyairvanditāṅghryabjayugmā-
-
+asurasuranarādyairvanditāṅghryabjayugmā-  
 murasi lalitānānāratnamālādiyuktām || 4 ||
 
-uḍupatiśatadīptāṃ śaṅkhakundāvadātāṃ
-
+uḍupatiśatadīptāṃ śaṅkhakundāvadātāṃ  
 grahabhayapariśāntāṃ vajrasattvātmikāṃ tām |  
-śravaṇalalitalole kuṇḍale saṃvahantīṃ
-
+śravaṇalalitalole kuṇḍale saṃvahantīṃ  
 mukuṭamaṇiśikhābhiḥ kāśitāṃ tāṃ namāmi || 5 ||
 
-janani sakaladuḥkhāttāraṇī tvaṃ prasīda
-
+janani sakaladuḥkhāttāraṇī tvaṃ prasīda  
 sapadi vigatarakṣāṃ rakṣa me mātaraṃ ca |  
-sakaruṇaruditaṃ māṃ tvaddayāsvasthabhūtaṃ
-
+sakaruṇaruditaṃ māṃ tvaddayāsvasthabhūtaṃ  
 kṛtasarasinipātāṃ tvaṃ gatistvaṃ gatirnau || 6 ||
 
-paṭhati pratisarāyāḥ stotrametatsadā yo
-
+paṭhati pratisarāyāḥ stotrametatsadā yo  
 jvalanajalaviṣāṇāṃ coraśārdūlakānām |  
-sagadanidhanakānāṃ bhītayā nāśayantī
-
+sagadanidhanakānāṃ bhītayā nāśayantī  
 pratipadamalabhagnaṃ kāmunā dhairyalābham || 7 ||
 
-nijajanapariyuktā dharmakāmārthavṛddhā
-
+nijajanapariyuktā dharmakāmārthavṛddhā  
 ripugaṇaparimuktā saukhyameva prabhuktā |  
-dadati vipulabhogyaṃ kāmadā sarvadā'sau
-
+dadati vipulabhogyaṃ kāmadā sarvadā'sau  
 nihatasakalapāpaṃ mokṣamāyānti cānte || 8 ||
 
-vigalitanayanāmbuḥ sāñjaliḥ saṃvilāpī
-
+vigalitanayanāmbuḥ sāñjaliḥ saṃvilāpī  
 stutimiti pracakāra traibhavānāṃ jananyāḥ |  
-bhavatu mama tu saṃpat sarvabhāvā kṛśāno
-
+bhavatu mama tu saṃpat sarvabhāvā kṛśāno  
 tanu kuśalasurakṣā itthamevaṃ sucittaḥ || 9 ||
 
-vipacatu mayi sarvaṃ mādṛśaṃ karma bhogyaṃ
-
+vipacatu mayi sarvaṃ mādṛśaṃ karma bhogyaṃ  
 sasuranaracayānāṃ bhrātṛmātṛdruhāṇām |  
-kuruta kuruta dhairyaṃ yena mokṣaṃ sulabhyaṃ
-
+kuruta kuruta dhairyaṃ yena mokṣaṃ sulabhyaṃ  
 jaṭharanilayavāsaṃ māstu pāpaṃ kadācit || 10 ||
 
-udaranarakavāsaṃ ye tadā sāvatāraṃ
-
+udaranarakavāsaṃ ye tadā sāvatāraṃ  
 satataśubhasucetāḥ sādhayiṣyāmi bodhim |  
-kṛtajagati surakṣāṃ yena kaivalyaprāptiḥ
-
+kṛtajagati surakṣāṃ yena kaivalyaprāptiḥ  
 iti muditasucetāḥ karmaṇā digdhacittaḥ || 11 ||
 
-pratisara avatāryāṃ sāmbikāṃ mā vilamba
-
+pratisara avatāryāṃ sāmbikāṃ mā vilamba  
 aniśamitivadan so nindayan vai svakarma |  
-pratibhayaviṣadigdhastasthivānarbhakaḥ san
-
+pratibhayaviṣadigdhastasthivānarbhakaḥ san  
 muhuriha hi śaraṇyāṃ tāṃ smaran sarvarakṣām || 12 ||
 
 aho sudhanyā jagadekamātā prakrāntadaivā ripuvargabhītā |  
 yasyāḥ prabhāvādvihitātyapāpāt prayāti vahnirjalaśītalatvam || 13 ||
 
-prabhāvatāho punareva tasyāḥ
-
+prabhāvatāho punareva tasyāḥ  
 vahniṃ jalaṃ cāpi giriṃ sthalaṃ vai |  
-yasyāḥ smṛtenaiva savismatīyān
-
+yasyāḥ smṛtenaiva savismatīyān  
 vaiśvānaraḥ prāpa dvidhākṛtiṃ tām || 14 ||
 
 gopāśarīraṃ hradapātaśītaṃ śaitaṃ tvanāśārthamivādhikoṣṇām |  
 daivādidattābhijane samantānnitāntadūrādatipāpadattām || 15 ||
 
-śrībhadrakalpāvadānoddhṛtaṃ yaśodharāgarbhasthabālakṛtaṃ
-
+śrībhadrakalpāvadānoddhṛtaṃ yaśodharāgarbhasthabālakṛtaṃ  
 pratisarāstotraṃ samāptam |

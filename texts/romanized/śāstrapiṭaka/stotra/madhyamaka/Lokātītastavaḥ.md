@@ -1,10 +1,13 @@
 ---
 title: Lokātītastavaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»stotra»madhyamaka
 book_id: 153
 source_url: https://www.dsbcproject.org/canon-text/book/153
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -36,7 +39,7 @@ sattvārthaṃ ca parikhedamagamastvaṃ mahāmune || 2 ||
 te'pi skandhāstvayā dhīman dhīmadbhayaḥ saṃprakāśitāḥ |  
 māyāmarīcigandharvanagarasvapnasannibhāḥ || 3||
 
-hetutaḥ saṃbhavo yeṣāṃ tadabhāvānna  santi ye |  
+hetutaḥ saṃbhavo yeṣāṃ tadabhāvānna santi ye |  
 kathaṃ nāma na tatspaṣṭaṃ pratibimbasamāgatāḥ || 4 ||
 
 bhūtānyacakṣurgrāhyāṇi tanmayaṃ cākṣuṣaṃ katham |  
@@ -52,7 +55,7 @@ kartā svatantraḥ karmā'pi tvayoktaṃ vyavahārataḥ |
 parasparāpekṣikī tu siddhiste'bhimatā'nayoḥ || 8 ||
 
 na kartā'sti na bhoktā'sti puṇyāpuṇyaṃ pratītyajam |  
-yatpratītya  na tajjātaṃ proktaṃ vācaspate tvayā || 9 ||
+yatpratītya na tajjātaṃ proktaṃ vācaspate tvayā || 9 ||
 
 ajñāpyamānaṃ na jñeyaṃ vijñānaṃ tadvinā na ca |  
 tasmāt svabhāvato na sto jñānajñeye tvamūcivān || 10 ||

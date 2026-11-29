@@ -1,10 +1,13 @@
 ---
 title: Santānāntarasiddhiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/pramāṇa
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 303
 source_url: https://www.dsbcproject.org/canon-text/book/303
+source_edition: 'Santānāntarasiddhi kārikā ṭīkā. ed. Negi, J.S. Sarnath: Central Institute of Higher Tibetan Studies, 1997.'
 chapters_count: 1
 bibliography:
   Title: Santānāntarasiddhi kārikā ṭīkā
@@ -25,10 +28,8 @@ technical_details:
 
 # Santānāntarasiddhiḥ
 
-dharmakīrtipraṇītā
-
-santānāntarasiddhiḥ
-
+dharmakīrtipraṇītā  
+santānāntarasiddhiḥ  
 buddhipūrvāṃ kriyāṃ dṛṣṭvā svadehe'nyatra tadgrahāt |  
 jñāyate yadi dhīścittamātre'pyeṣa nayaḥ samaḥ ||
 
@@ -45,17 +46,20 @@ tena hyatra kriyāviśeṣamātreṇa spandanasya pratītiritī yujyate | tatra 
 
 yadi tatra pratibhāsinyoḥ spandananimittakatvamucyate, svapnāvasthāyāmapi kinnocyate ? sarva samānam | paro'pi svapnopalabdhaparakriyābhilāpau spandananimittakāviti kinna vadati ? tayorabhāvāditi cet | tathopalabdhisāpyāt kinna staḥ ? atha middhenopahatatvāt puruṣasya arthaśūnyaṃ vijñānaṃ jāyata iti cet | paramate'pi tasmādeva parādhipatyaśūnyaṃ vijñānamupajāyate | 27-32]
 
-atha svapne'pi jñānasyārthavattvāttadopalabhyamānā api parasantānā eveti cet |  
+atha svapne'pi jñānasyārthavattvāttadopalabhyamānā api parasantānā eveti cet |
+
 paraṃ prativigrahītuṃ yadi yuktyāgamarahitastathāvidho'sad vādaḥ samāśriyeta, tadā parābhimataṃ tasya parāyattatvaṃ na ko'pi nivārayet | etatkeṣañcinmata eva sarvāṇi tathāvidhāni jñānāni santānāntarāyattāni | viṣeṣastu sākṣātparamparayā ca | kadācit svapne'pi tasya sākṣāt santānāntarayattā iṣṭaiva; devādyadhiṣṭhānataḥ satyasvapnadarśanāt | tasmādasya naitadasadvādasamāśrayaḥ | [33-38]
 
 tāvattayā kriyayā'pi taccittaṃ kathaṃ jñāyate ? cittasya kāryatvāt | tasya kāryatvaṃ tu cittāntare'pi tulyamiti kathanna jñāyate ? api ca, yadi tatkriyā svasattāmātreṇa svasantānaṃ pratyāyet , tadānupalabhyamānenāpi syāttathā pratipattiḥ | na; jñānāpekṣatvālliṅgasya iti cet | tada tatra kimanayā paramparayā - paracittāt kriyā, kriyātaḥ jñānam, jñānāt tasya pratipattiriti | [39-44]
 
 paracittaprabhavadharmi kriyāpratibhāsijñānamevāsya gamakaṃ bhavati | tasyādhigatistu antaśaḥ tadāśritatvāt | spandanamātrasāmānyaṃ kriyābhilāpajñānasāmānyasya kāraṇatvāt kāryeṇa kāraṇasya gatiḥ | tatra ātmaspandananimittakasyāntarmukhavṛttiḥ , anyasyānyathā | prāyeṇādhikṛtyāsau bhedaḥ | etayoḥ saḥ kāryakāraṇabhāvaḥ svāpādyavasthāyāmitarasyāmapi ca samānaḥ | bhrāntyavasthāyāṃ yathāsvaṃ pratyayaviśeṣopāśrayāt paraspandanadinimittodbhūtavijñānavāsanaiva kadācitparābhogādeḥ vyavahitādapi vṛttiṃ labhate: na tvatyantāsadābhogāt | tasmāt sarvāvasthāsu kriyādivijñapteḥ cittaspandanamanumīyata eva | [45-51]
 
-kriyātaḥ spandanapratipattau svāpa itarasmiñca syātpratipattiratha vā naiva kadācana |  
+kriyātaḥ spandanapratipattau svāpa itarasmiñca syātpratipattiratha vā naiva kadācana |
+
 paraspandanabhāve'pi kriyālambanodayāt | bhavatvālambanodayaḥ, na tu kriyā | kriyayā spandanaṃ gamyate | bhrāntyavasthānāṃ kriyaiva na bhavati, arthaśūnyajñānodayānna doṣaḥ | sarvaprakāravyapadeśasāmyāt kadācijjñānamarthaśūnyam, anyadānyathā ityeṣo'dhikāraḥ kuto labdhaḥ ? atha middhādinā'vasthā'nyathābhāvaścet | yadyevaṃ sambhavet, bhavatu avidyopaplutatvāttathodayaḥ | tathā sati arthāntaravādahānyā ete'nekāśakyanigūhanadoṣaprasaṅgāḥ mahākṛcchrā uttereṇaikena nihatā bhavanti |[52-58]
 
-nanu tayoḥ darśanāt kāyavāgvijñaptibhyāṃ svamutthāpakacittasyānumānamiti nyāyyam | na tu santānāntarasambaddhavijñaptipratibhāsijñāne paravijñaptī bhavitumarhataḥ, tayoranupādānopādeyatvāditi cet | nocyate paracittasamutthitavijñaptirūpatvāttatra pratibhāsijñānena samutthāpakacittaṃ gamyata iti |  
+nanu tayoḥ darśanāt kāyavāgvijñaptibhyāṃ svamutthāpakacittasyānumānamiti nyāyyam | na tu santānāntarasambaddhavijñaptipratibhāsijñāne paravijñaptī bhavitumarhataḥ, tayoranupādānopādeyatvāditi cet | nocyate paracittasamutthitavijñaptirūpatvāttatra pratibhāsijñānena samutthāpakacittaṃ gamyata iti |
+
 kiṃ tarhi ? tasya kāryatvāt | vijñaptiriti samutthāpakacittasantānājjāte kriyāvāgākārake jñāne eva | samutthāpakacittaṃ ca tayorevopādānakāraṇam, santānāntarajñānayoḥ tvadhipatipratyayaḥ | vijñapterupādānātte janite | tatsambandhenopacārād vijñaptī bhavataḥ | bhavatu svaparayoḥ svasvapratibhāsasyānubhavaḥ, taimirikadvayadṛṣṭadvicandravat; tathāvidhavijñānasya hetuḥ vāsanotpādasvabhāvabiśeṣo'nādikālikaikārthagrāhādhyavasāyitvāt | ekahetusambhūtayoḥ svaparavoijñaptijñānayoḥ vijñaptivenopacāraḥ | [59-64]
 
 kiñca kriyādipratibhāsivijñānāt kāryaliṅgājjātaṃ yatparacittajñānaṃ tatparacittaṃ viṣayīkriyata āhosvinna ? viṣayīkaraṇe'rthāntaraṃ syāt | aviṣayatve tu kathaṃ jñānena paracittasattā pratīyate ? tatsvarūpājñāne tatsiddhairasambhavāditi cet 3? eṣa prasaṅgo'pi samaḥ | kriyāvāgbhyāṃ paracittaṃ pratipattimatāmapi tatsvarūpaviṣayīkaraṇe svacittajñānavat tadākārasyāpi jñānaṃ prasajyeta | tadajñāne tu tena tatsvarūpasya grahaṇaṃ katham ? [65-67]
@@ -68,6 +72,9 @@ paracittānumāne'pyabhipretārthāvisaṃvādo'styeva | tatpravartanadvāreṇa
 
 nanu svapne'pi pūrvajñānāduttarārthapratibhāsijñānamutpadyate | na tanmātreṇa pūrvajñānasya prāmāṇyaṃ yujyate, tadānīṃ sarveṣāṃ jñānānāṃ bhrāntatvāt | tatra vijñaptijñānaṃ na kadāciccittaspandanādhipatyena vinā udbhavatītyataḥ tābhyāṃ ye anumīyate | bhrāntivaśāt kadācid vyavahite'pi udeti, na tu tadādhipatyarahitatvam | viśeṣastvasti sākṣātparamparayā cetyuktam | tatra yathā pūrvavijñaptijñānānāṃ paramparayā spandanādhipatyādudayaḥ tathā taduttarāvasthābhāvināmapi | vijñaptijñānāśrayaspandanottarāvasthācittasantānādeva paramparayotpādaḥ | tatrāpi yādṛganumānaṃ tādṛgavisaṃvādo vyavahāraścāpyastyeveti kenāpi na gṛhyate | [82-86]
 
-paracittānumānena tatsvarūpāgrahe'pyavisaṃvādād bhavatu tathā prāmāṇyam | sākṣāt paracittavidāṃ tu katham ? yadi te paracittasya svarūpaṃ sākṣājjānanti, tadā tasyārthāntaragrahaṇaṃ syāt| atha na jānanti, kathaṃ te sākṣādvidaḥ ? kathaṃ nāma pratyakṣeṇārthasvarūpasya agrahaṇaṃ ca bhavati | atha na gṛhyate, kathaṃ tarhi pramāṇamiti cet ? aprahīṇagrāhyagrāhaka vikalpayogināṃ paracittajñānamapi vyavahāre'visaṃvādādeva pramāṇam, rūpādidarśanavat; āśrayāparāvṛteḥ | yogabalāddhi teṣāṃ jñānaṃ paracittākāraviśeṣānukāri sfuṭābhamupajāyate, karmadevādyadhiṣṭhānabalāt satyasvapnadarśanavat | teṣāmapi na paracittaviṣayitvena jñānamudeti, te'pi tadākārasadṛśasvacittapratibhāsameva jānantītyevamavadhāraṇād paracittavida iti vyavahāraḥ | tadākārānukārisfuṭābhatvāt tatpratyakṣam, avisaṃvāditvācca pramāṇam iti matam | acintyo hi bhagavataḥ sarvārthādhigamaḥ, sarvathā jñānabhidhānaviṣayātītatvāt || [87-93] ||
+paracittānumānena tatsvarūpāgrahe'pyavisaṃvādād bhavatu tathā prāmāṇyam | sākṣāt paracittavidāṃ tu katham ? yadi te paracittasya svarūpaṃ sākṣājjānanti, tadā tasyārthāntaragrahaṇaṃ syāt| atha na jānanti, kathaṃ te sākṣādvidaḥ ? kathaṃ nāma pratyakṣeṇārthasvarūpasya agrahaṇaṃ ca bhavati | atha na gṛhyate, kathaṃ tarhi pramāṇamiti cet ? aprahīṇagrāhyagrāhaka vikalpayogināṃ paracittajñānamapi vyavahāre'visaṃvādādeva pramāṇam, rūpādidarśanavat; āśrayāparāvṛteḥ | yogabalāddhi teṣāṃ jñānaṃ paracittākāraviśeṣānukāri sfuṭābhamupajāyate, karmadevādyadhiṣṭhānabalāt satyasvapnadarśanavat | teṣāmapi na paracittaviṣayitvena jñānamudeti, te'pi tadākārasadṛśasvacittapratibhāsameva jānantītyevamavadhāraṇād paracittavida iti vyavahāraḥ |
+
+tadākārānukārisfuṭābhatvāt tatpratyakṣam, avisaṃvāditvācca pramāṇam iti matam |  
+acintyo hi bhagavataḥ sarvārthādhigamaḥ, sarvathā jñānabhidhānaviṣayātītatvāt || [87-93] ||
 
 ācāryadharmakīrtipraṇītaṃ santānāntarasiddhiprakaraṇaṃ samāptam ||

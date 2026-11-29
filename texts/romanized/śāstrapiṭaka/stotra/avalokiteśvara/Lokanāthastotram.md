@@ -1,10 +1,13 @@
 ---
 title: Lokanāthastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 126
 source_url: https://www.dsbcproject.org/canon-text/book/126
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,53 +30,39 @@ technical_details:
 
 lokanāthastotram
 
-kalpādike bhavasi ko hi mamāgabhāva
-
+kalpādike bhavasi ko hi mamāgabhāva  
 sarvasvasāra karuṇāmaya viśvamūrte |  
-kāryādike praṇamatīti samantakaṃ tvāṃ
+kāryādike praṇamatīti samantakaṃ tvāṃ  
+śrīlokanātha tava pādayugaṃ name'ham || 1 ||
 
-śrīlokanātha  tava pādayugaṃ name'ham || 1 ||
-
-ākṛṣṇakena rajasā vinivartamāna-
-
+ākṛṣṇakena rajasā vinivartamāna-  
 ścāyāsi saumya sakalaḥ prativāsare ca |  
-hemasvarūparathakena samujjvalena
-
+hemasvarūparathakena samujjvalena  
 śrīlokanātha tava pādayugaṃ name'ham || 2 ||
 
-brahmā tvameva hi sa viprakulaprasiddho
-
+brahmā tvameva hi sa viprakulaprasiddho  
 viṣṇuśca vaiṣṇavamate varadharmaketuḥ |  
-sarvajñako'si vimate prabhavo'vyayaśca
-
+sarvajñako'si vimate prabhavo'vyayaśca  
 śrīlokanātha tava pādayugaṃ name'ham || 3 ||
 
-bauddhānvaye bhavasi vajrakasūryarūpo
-
+bauddhānvaye bhavasi vajrakasūryarūpo  
 yogeśvaro hi śubhayogakamārgakeṣu |  
-gaṅgādharo bhavabhayasya vināśakāri
-
+gaṅgādharo bhavabhayasya vināśakāri  
 śrīlokanātha tava pādayugaṃ name'ham || 4 ||
 
-kāruṇyabhāvahṛdayaḥ sahajaḥ saroci-
-
+kāruṇyabhāvahṛdayaḥ sahajaḥ saroci-  
 rvicchinnakalmaṣacayo guṇasāgaraśca |  
-cintāmaṇistvamasi lokaguruḥ kṛpeśa
-
+cintāmaṇistvamasi lokaguruḥ kṛpeśa  
 śrīlokanātha tava pādayugaṃ name'ham || 5 ||
 
-bandhūkavarṇa bahurūpa viśālanetra
-
+bandhūkavarṇa bahurūpa viśālanetra  
 sarvaprasūtikṛtaniṣkṛtikaḥ sudanta |  
-tvaṃ padmapāṇi vimalottama mitrarūpaḥ
+tvaṃ padmapāṇi vimalottama mitrarūpaḥ  
+śrīlokanātha tava pādayugaṃ name'ham || 6 ||
 
-śrīlokanātha tava pādayugaṃ name'ham  || 6 ||
-
-tava bahulacaritraṃ kaḥ samartho'sti vaktuṃ
-
+tava bahulacaritraṃ kaḥ samartho'sti vaktuṃ  
 tadapi mukharabhāvaiḥ stūyase tvaṃ mayātra |  
-yadapi padamaśuddhaṃ sarvametat kṣamasva
-
+yadapi padamaśuddhaṃ sarvametat kṣamasva  
 stutiriti kusumasrak bhaktimātrārcanaṃ syāt || 7 ||
 
 śrīmadāryāvalokiteśvarabhaṭṭārakasya stotraṃ samāptam |

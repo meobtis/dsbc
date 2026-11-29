@@ -1,16 +1,18 @@
 ---
 title: Ratnāvalī
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/lekha
 category_path: Romanized»śāstrapiṭaka»lekha
 book_id: 233
 source_url: https://www.dsbcproject.org/canon-text/book/233
+source_edition: 'Madhyamakaśāstra of Nāgārjuna. ed. Vaidya, P. L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1960.'
 chapters_count: 1
 bibliography:
   Title: Madhyamakaśāstra of Nāgārjuna
   Editor: Vaidya, P. L.
-  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit
-    Learning
+  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
   Year: '1960'
   Book in Other version: N/A
@@ -260,7 +262,7 @@ astināstyavyatikrāntā bhītā naśyantyamedhasaḥ||76||
 te naṣṭā nāśayantyanyānabhayasthānabhīravaḥ|  
 tathā kuru yathā rājān naṣṭairna vipraṇāśyase||77||
 
-* * * * * * 2 kadalī pāṭitā yadvanniḥśeṣāvayavaiḥ saha|  
+\* \* \* \* \* \* 2 kadalī pāṭitā yadvanniḥśeṣāvayavaiḥ saha|  
 na kiṃcitpuruṣastadvatpāṭitaḥ saha dhātubhiḥ||1||
 
 sarvadharmā anātmāna ityato bhāṣitaṃ jinaiḥ|  

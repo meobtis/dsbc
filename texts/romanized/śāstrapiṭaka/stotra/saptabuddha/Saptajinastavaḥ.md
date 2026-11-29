@@ -1,10 +1,13 @@
 ---
 title: Saptajinastavaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/saptabuddha
 category_path: Romanized»śāstrapiṭaka»stotra»saptabuddha
 book_id: 190
 source_url: https://www.dsbcproject.org/canon-text/book/190
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -39,8 +42,7 @@ sāgaraughamivāgāghaṃ jñānena vinayena ca || 3 ||
 yasyenduraśmipratimairyaśobhiralaṃkṛtā bhāti vasundhareyam |  
 audumbaraṃ puṣpamivādbhutaṃ taṃ vande kakupchandamahāmunīndram || 4 ||
 
-visāriṇā vigatamalena cetasā virāgiṇā satatahitānukāriṇā
-
+visāriṇā vigatamalena cetasā virāgiṇā satatahitānukāriṇā  
 hataṃ tamo vigatamalena yena taṃ surārcitaṃ kanakamuniṃ namāmyaham || 5 ||
 
 prataptacāmīkararaśmigauraṃ sahasrasūryādhikadīptatejasam |  

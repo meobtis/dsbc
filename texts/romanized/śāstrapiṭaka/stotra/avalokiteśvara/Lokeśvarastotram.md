@@ -1,10 +1,13 @@
 ---
 title: Lokeśvarastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 128
 source_url: https://www.dsbcproject.org/canon-text/book/128
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,74 +30,54 @@ technical_details:
 
 lokeśvarastotram
 
-nānākṛtiṃ sukṛtinaṃ jagataḥ śaraṇyaṃ
-
+nānākṛtiṃ sukṛtinaṃ jagataḥ śaraṇyaṃ  
 lokeśakeśavaharātmadharairavaśyam |  
-saṃsārasāgarataraṃ kamalāyatākṣaṃ
-
+saṃsārasāgarataraṃ kamalāyatākṣaṃ  
 śrīlokanāthavibudhaṃ śubhadaṃ bhajāmi ||1 ||
 
-rakṣākaraṃ sakalabhītivatāṃ janānāṃ
-
+rakṣākaraṃ sakalabhītivatāṃ janānāṃ  
 vāmānanaṃ kanakakuṇḍalacārukarṇam |  
-graiveyakādimaṇikābharaṇena śobhaṃ
-
+graiveyakādimaṇikābharaṇena śobhaṃ  
 śrīlokanāthavibudhaṃ śubhadaṃ bhajāmi || 2 ||
 
-bhaktyā natasya manujasya vipadvirāmaṃ
-
+bhaktyā natasya manujasya vipadvirāmaṃ  
 svargāpavargaphaladaṃ varadaṃ dayālum |  
-devādhidevamamaraṃ jinasaṃghavantaṃ
-
+devādhidevamamaraṃ jinasaṃghavantaṃ  
 śrīlokanāthavibudhaṃ śubhadaṃ bhajāmi ||3 ||
 
-santaptarūpatilakaṃ tilakaṃ surāṇāṃ
-
+santaptarūpatilakaṃ tilakaṃ surāṇāṃ  
 ratnākaraṃ kanakakuntakaśobhahastam |  
-bhrājiṣṇumābharaṇadhāraṇadikpradaṃ taṃ
-
+bhrājiṣṇumābharaṇadhāraṇadikpradaṃ taṃ  
 śrīlokanāthavibudhaṃ śubhadaṃ bhajāmi || 4 ||
 
-durgandhadurgatiharaṃ duritāpahāraṃ
-
+durgandhadurgatiharaṃ duritāpahāraṃ  
 durbhikṣanāśakaraṇaṃ karuṇākaraṃ tam |  
-vidyāpradaṃ guṇanidhiṃ śubhaśuddhadehaṃ
-
+vidyāpradaṃ guṇanidhiṃ śubhaśuddhadehaṃ  
 śrīlokanāthavibudhaṃ śubhadaṃ bhajāmi || 5 ||
 
-itthaṃ varaṃ sakalabhūtagaṇādhināthaṃ
-
+itthaṃ varaṃ sakalabhūtagaṇādhināthaṃ  
 trailokyanāthamamarairapi vandyamānam |  
-evaṃ kvacid rathavare sukhasaṃpraviṣṭaṃ
-
+evaṃ kvacid rathavare sukhasaṃpraviṣṭaṃ  
 śrīlokanāthavibudhaṃ śubhadaṃ bhajāmi || 6 ||
 
-yakṣādikinnaranarairmunibhiśca nāgai-
-
+yakṣādikinnaranarairmunibhiśca nāgai-  
 rvidyādharaiḥ suragaṇairdanujaiḥ piśācaiḥ |  
-sarvopakāranamitaṃ puṭitā grahastaiḥ
-
+sarvopakāranamitaṃ puṭitā grahastaiḥ  
 śrīlokanāthavibudhaṃ śubhadaṃ bhajāmi || 7 ||
 
-gandhādicandanayutaṃ mṛganābhibhiśca
-
+gandhādicandanayutaṃ mṛganābhibhiśca  
 karpūrakuṅkumavarairharicandanaiśca |  
-tasyānulepanakṛtena suśobhitāṅgaṃ
-
+tasyānulepanakṛtena suśobhitāṅgaṃ  
 śrīlokanāthavibudhaṃ śubhadaṃ bhajāmi || 8 ||
 
-rogādināśanakaraṃ bhajatāṃ sunāma
-
+rogādināśanakaraṃ bhajatāṃ sunāma  
 śokādiduḥkhaharaṇaṃ sukhacintanīyam |  
-pīyūṣatulyavacanaṃ mṛdujātagātraṃ
-
+pīyūṣatulyavacanaṃ mṛdujātagātraṃ  
 śrīlokanāthavibudhaṃ śubhadaṃ bhajāmi || 9 ||
 
-ājānulambitakaraṃ gajarājamadhyaṃ
-
+ājānulambitakaraṃ gajarājamadhyaṃ  
 saundaryakuṇḍaśikharaṃ sphaṭikābhadantam |  
-atyantasundaratanuṃ śubhalakṣaṇāṅgaṃ
-
+atyantasundaratanuṃ śubhalakṣaṇāṅgaṃ  
 śrīlokanāthavibudhaṃ śubhadaṃ bhajāmi || 10 ||
 
 ye lokanāthasya sadā surabhyaṃ stotraṃ paṭhiṣyanti janā sabhāvāḥ |  

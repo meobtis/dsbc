@@ -1,10 +1,13 @@
 ---
 title: Śatagāthā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/nīti
 category_path: Romanized»śāstrapiṭaka»nīti
 book_id: 275
 source_url: https://www.dsbcproject.org/canon-text/book/275
+source_edition: 'Śatagāthā. ed. Shastri, Losang Norbu. Sarnath: Central Institute of Higher Tibetan Studies, 2001.'
 chapters_count: 1
 bibliography:
   Title: Śatagāthā
@@ -50,18 +53,14 @@ ketakīgandhamāghrātuṃ svayamāyānti ṣaṭpadāḥ ||7||
 vidvatvaṃ ca nṛpatvaṃ ca naiva tulyaṃ kadācana |  
 svadeśe pūjyate rājā vidvān sarvatra pūjyate ||8||
 
-alpastu kālo vividhāśca vidhā ḥ
-
+alpastu kālo vividhāśca vidhā ḥ  
 simā''yuṣo yā kiyatī ? na buddhā|  
-haṃsā labhante ca yathā payo'dbhyas
-
+haṃsā labhante ca yathā payo'dbhyas  
 tathaiva tatvaṃ labhatāṃ ca yattat ||9||
 
-ekasthānanivāsino'tisamayāt syuste viyuktāḥ kila
-
+ekasthānanivāsino'tisamayāt syuste viyuktāḥ kila  
 vicchedānna hi cāntaraṃ kimapi tat tyājyaṃ na kiṃ tatsthalam |  
-vaivaśyādhdi viyogato manasi jāyante vidhātā ati
-
+vaivaśyādhdi viyogato manasi jāyante vidhātā ati  
 tatsthānaṃ yadi hīyate sahajataḥ syāccātiśāntiḥ sukham ||10||
 
 saha vasatāmapyasatāṃ jalaruhajalavadbhavatyasaṃśleṣaḥ |  
@@ -73,18 +72,17 @@ dinaṃ rogabhayānmuktaṃ śatābdāccāpi tad varam ||12||
 sarvathehāḥ parityājyāścedaśakyaṃ tadā punaḥ |  
 nirvāṇāptyunmukho bhūyāt tadiyaṃ tasya bheṣajam ||13||
 
-udayantvamūni subahūni mahāmahāṃsi cando
-
+udayantvamūni subahūni mahāmahāṃsi cando  
 cando'pyalaṃ bhuvanamaṇḍalamaṇḍanāya |  
-sūryādūte na tadudeti na cāstameti
-
+sūryādūte na tadudeti na cāstameti  
 yenoditena dinamastamitena rātriḥ ||14||
 
 yadudeti vinā sūrya tejasvi tanna jāyate |  
 sūryodayo varaṃ cāsti hyanyeṣāmudayena kim || ||15||
 
 kusumastabakasyeva dve gatī tu mahātmanām |  
-mūdhni vā sarvalokasya śīryate vana eva vā ||16|  
+mūdhni vā sarvalokasya śīryate vana eva vā ||16|
+
 vāṇi kaṭhorā bhaṇitā hi duṣṭairyā sarparupā sujanān hinasti |  
 te bheṣajaṃ kṣāntimayaṃ ca prajñāṃ saṃsevya cintārahitā bhavanti ||17||
 
@@ -151,21 +149,17 @@ bhikṣādravyaṃ nṛpadravyaṃ stokaṃ stokena vardhate ||37||
 hīnatā yācane yatra syāttatra na ca yācyatām |  
 kāmaṃ hi na bhavedindro himājjīvati tittariḥ ||38||
 
-mayūra !  grīṣmasya tu tāpayukta āśāyutaḥ khasya jale bhavestvam |  
+mayūra ! grīṣmasya tu tāpayukta āśāyutaḥ khasya jale bhavestvam |  
 kaṇṭhantu no nāmaya gauraveṇa nīre taḍāgasya tu dūṣitasya ||39||
 
-siṃho balī hariṇaraktapāmāṃsabhojī
-
+siṃho balī hariṇaraktapāmāṃsabhojī  
 saṃvatsareṇa kurute ratimekavāram |  
-yo gardabhaḥ khalu rajaḥkaṇamātrabhojī
-
+yo gardabhaḥ khalu rajaḥkaṇamātrabhojī  
 kāmī bhavedanudinaṃ vada ko'tra hetuḥ ||40||
 
-sarpāḥ pibanti pavanaṃ na ca durbalāste
-
+sarpāḥ pibanti pavanaṃ na ca durbalāste  
 śuṣkaistṛṇairvanagajā balino bhavanti |  
-kandaiḥ phalairmunivarā gamayanti kālam
-
+kandaiḥ phalairmunivarā gamayanti kālam  
 saṃtoṣa eva puruṣasya paraṃ nidhānam ||41||
 
 sa śobhate puṣpitapuṣpavacca sumaṇḍitaṃ yasya mukhaṃ suvarṇaiḥ |  
@@ -202,7 +196,7 @@ ardhajalabharaḥ kumbho mūrdhni yatnena dhāryate |
 krudhyanti durjanā nūnaṃ satkāreṇātisevayā ||52||
 
 stokenonnatimāyāti stoke nā'yātyadhogatim |  
-aho !  susadṛśī ceṣṭā tulāyaṣṭeḥ khalasya ca ||53||
+aho ! susadṛśī ceṣṭā tulāyaṣṭeḥ khalasya ca ||53||
 
 yathā bāryo na laśunasya gandhaḥ kastūrikācandanacandrasaṃjñaiḥ |  
 tathā na vāryā varaśāstraśikṣā'bhyāsena duṣṭasya ca duṣṭatā'pi ||54||
@@ -225,8 +219,7 @@ vṛthā dānaṃ samarthasya vṛthā hīnasya satkṛtiḥ ||59||
 padmāni satputramukhe lasanti rohanti nūnaṃ kulaṭāsutasya |  
 viṣasya patrāṇi yathā karoti duṣkarma yo vai labhate phalantat ||60||
 
-abhracchāyā khale prītiḥ sidhdamannaṃ ca yoṣitaḥ
-
+abhracchāyā khale prītiḥ sidhdamannaṃ ca yoṣitaḥ  
 tṛṇāgnirhimabinduśca ṣaḍete budbudopamāḥ||61||
 
 śuṣkaṃ māṃsaṃ striyo vṛdhdā madyaṃ ca taruṇaṃ dadhi |  
@@ -283,11 +276,9 @@ gūḍhe vacasi bhojye'sti prīti pṛthagjanasya ca ||78||
 śaile śaile na māṇikyaṃ mīne mīne na mauktim |  
 sādhavo he na sarvatra candanaṃ na vane vane ||79||
 
-haṃso na bhāti caturo bakayūthamadhye
-
+haṃso na bhāti caturo bakayūthamadhye  
 gomāyumaṇḍalagato na vibhāti siṃhaḥ |  
-jātyo na bhāti turagaḥ kharayūthamadhye
-
+jātyo na bhāti turagaḥ kharayūthamadhye  
 vidvān na bhāti puruṣeṣu nirakṣareṣu ||80||
 
 kokilānāṃ svaro rupaṃ nārīrupamapatrapā ca |  
@@ -348,7 +339,8 @@ alpā dṛḍhā ye mṛdubhāṣiṇaśca tebhyo'vadhānaṃ karaṇīyameva |
 niryāti sūryaḥ saghanādhdi meghāt syāt tatprakāśastu tadā'titīkṣṇaḥ ||99||
 
 śāntipriyāḥ syuḥ khalu yauvane'pi vaiduṣya evaṃ vinatā bhaveyuḥ |  
-sahiṣṇavastejasi cātinamrāḥ sudurlabhā evamarindamāḥ syuḥ ||100|  
+sahiṣṇavastejasi cātinamrāḥ sudurlabhā evamarindamāḥ syuḥ ||100|
+
 mleccheṣvapi samṛdhdāḥ syurvīrā evaṃ paśuṣvapi |  
 vaktāraḥ sārthakoktīnāṃ sajjanāḥ syuḥ sudurlabhāḥ||101||
 

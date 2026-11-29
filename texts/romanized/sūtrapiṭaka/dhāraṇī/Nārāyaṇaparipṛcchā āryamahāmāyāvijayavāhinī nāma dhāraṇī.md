@@ -1,10 +1,13 @@
 ---
 title: Nārāyaṇaparipṛcchā āryamahāmāyāvijayavāhinī nāma dhāraṇī
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/dhāraṇī
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 18
 source_url: https://www.dsbcproject.org/canon-text/book/18
+source_edition: 'Nārāyaṇaparipṛcchā sutra. ed. Banerjee, A.C. Calcutta: University of Calcutta, 1941.'
 chapters_count: 1
 bibliography:
   Title: Nārāyaṇaparipṛcchā sutra
@@ -25,8 +28,7 @@ technical_details:
 
 # Nārāyaṇaparipṛcchā āryamahāmāyāvijayavāhinī nāma dhāraṇī
 
-nārāyaṇaparipṛcchā āryamahāmāyāvijayavāhinī nāma dhāraṇī
-
+nārāyaṇaparipṛcchā āryamahāmāyāvijayavāhinī nāma dhāraṇī  
 namaḥ sarvabuddhabodhisattvebhyaḥ
 
 evaṃ mayā śrutamekasminsamaye bhagavān svarṇaśṛṅge parvatāgre vaiśravaṇasya gṛhe viharati sma| tatra devanāgayakṣagandharvāsuragaruḍakinnaramahoragavidyādharāpsaraḥprabhṛtibhirbahubhiḥ stutaṃ dharmālokamukhaṃ nāma dharmaparyāyaṃ deśayati sma| athāsurairnigṛhīto vinirdhūtaḥ parājitastejohīno nārāyaṇo yena bhagavāṃstenopasaṅkrāmadupasaṅkramya bhagavataḥ pādau śirasā'bhivandyaikānte sthitaḥ||1||
@@ -39,11 +41,23 @@ nārāyaṇa evamāha| iha bhagavan kāmāsurendreṇāsuramāyājito'ham| mṛt
 
 bhagavānāha| bhūtapūrvaṃ nārāyaṇātīte'dhvani magadhe rohitaparvate ratnaśrīrnāma rājā babhūva| tena kālena tena samayena sarveśvaro nāma tathāgataḥ arhansamyak sambuddho vidyācaraṇasampannaḥ sugato lokavidanuttaraḥ puruṣadamyasārathiḥ devamanuṣyāṇāṃ śāstā bhagavān buddhaḥ sambabhūva||5||
 
-tasya bhagavataḥ sarveśvarasya sakāśād mayā imāni mahāmāyāvijayavāhinī nāma vidyāmantrapadāni sugṛhītāni dhāritāti ca paṭhitāni avagatāni anumoditāni parasya ca vistareṇa samprakāśitāni| asyā dhāraṇyāḥ prabhāveṇa nārāyaṇa na jātu aribhayaṃ na akuśalabhayaṃ na corabhayaṃ vā bhavet| varṣaśatasahasrāṇi ca rājyaṃ dharmeṇa kṛtvā paśvātsaukhyena nagarānnagarāntaraṃ pramodavanayātrāmiva dhāraṇyāḥ prabhāveṇa gataḥ| janmāntare māndhātā nāma bodhisattvaścakravartī rājā babhūva| [saptaratnasamanvāgataśca | bhuvanatritayānteṣvājñāṃ pracāritavāna| pūrvaṃ dānapāramitāniṣpannatayā sarvasattvebhyo hitāya sukhāya ca yathābhilaṣitaṃ dhanaṃ vavarṣa| sarvasattvasukhakaraḥ sarvahitakaśca babhūva| tadyathā nārāyaṇāsyā dhāraṇyāḥ prabhāveṇānekakalpaśatasahasradānapāramitayā paripūriṃ cakāra| ye ca devanāgayakṣagandharvāsuragaruḍakinnaramahoragavidyādharamanuṣyāmanuṣyā yathādiśaṃ tiṣṭhanti na ca vaimukhyaṃ kurvanti|] sa catuḥṣaṣṭikalpasahasrāṇi pūrvaṃ yāpayitvā paścādekasmin janmani garuḍabhayānmuktaḥ saṃsthito nāgendra iva anuttaraḥ samyak sambuddho buddho hi lokānuttaro'rhan devagururbabhūva||6||
+tasya bhagavataḥ sarveśvarasya sakāśād mayā imāni mahāmāyāvijayavāhinī nāma vidyāmantrapadāni sugṛhītāni dhāritāti ca paṭhitāni avagatāni anumoditāni parasya ca vistareṇa samprakāśitāni| asyā dhāraṇyāḥ prabhāveṇa nārāyaṇa na jātu aribhayaṃ na akuśalabhayaṃ na corabhayaṃ vā bhavet| varṣaśatasahasrāṇi ca rājyaṃ dharmeṇa kṛtvā paśvātsaukhyena nagarānnagarāntaraṃ pramodavanayātrāmiva dhāraṇyāḥ prabhāveṇa gataḥ| janmāntare māndhātā nāma bodhisattvaścakravartī rājā babhūva| [saptaratnasamanvāgataśca | bhuvanatritayānteṣvājñāṃ pracāritavāna| pūrvaṃ dānapāramitāniṣpannatayā sarvasattvebhyo hitāya sukhāya ca yathābhilaṣitaṃ dhanaṃ vavarṣa|
 
-tena nārāyaṇa gṛhāṇatvaṃ mahāmāyāvijayavāhinīṃ nāma dhāraṇīmantrapadāṇi| tadyathā namo'stvadhvānugatapratiṣṭhitebhyaḥ sarvabuddhabodhisattvebhyaḥ| sarvamudrāmantrapadebhyaḥ| om māye mahāmāye mahāmāyādhāraṇi iyaṃ sā mahāmāyāmantreṇa mahāmāyārūpeṇa| bhrama bhrama sattvānāñca ye virūdhakaṃ cintayanti sarvaduṣṭasattvāstān bhrāmaya bhrāmaya mohaya mohaya mūrcchāpaya mūrcchāpaya māraya māraya vidhvaṃsaya vidhvaṃsaya| mara mara mahāmāye alalalale mahāmāyājālasahasramukhi sahasraśire sahasramuje jvalitanetre sarvatathāgatahṛdayagarbhe asidhanuparaśupāśatomarakanayaśaktinṛmuṇḍihaste mudgaracakrahaste ehyehi bhagavati sarvatathāgatasatyena devarṣigaṇasatyena mahāmāyāvijayavāhinī smara smara sarvatathāgatajñānarūpeṇa gaccha gaccha sarvāvaraṇakṣayaṅkari parasainyavidrāviṇi mohaya mohaya mama sarvasattvānāñca sarvaduṣṭān| rakṣa rakṣa māṃ sarvasattvāṃśca yakṣabhayopadravebhyaḥ svāhā| om mahāmāyādhāraṇīye svāhā| om mahāmaṇḍalādhiṣṭhite svāhā| om vajradharavanditapūjitaye svāhā| om padmapāṇipriyāya svāhā| om sarvadevanamaskṛte svāhā| om mātṛgaṇavanditapūjitāyai svāhā| om jaye svāhā| [om vijaye svāhā| om svāhā| om avidhite svāhā| om aparājite svāhā| om mohanīye svāhā| om stambhanāye svāhā| om jambhanīye svāhā| om jayantiye svāhā| om bhramaṇīye svāhā| om bhramaṇīye svāhā| om sarvāsuradamanīye svāhā| om mahākālavanditapūjitāyai svāhā| om kāmarūpiṇīye svāhā| om māyārākṣasīye svāhā| om rara svāhā| om rū rū hūṃ hūṃ phaṭ he he jaye māyā bhagavati mahāmāyāvijayavāhinī gṛhāṇa| śīghramāvilambasva mama sarvasattvānāṃca sarvakāryaṃ kuru kuru hūṃ hūṃ phaṭ phaṭ svāhā||7||
+sarvasattvasukhakaraḥ sarvahitakaśca babhūva| tadyathā nārāyaṇāsyā dhāraṇyāḥ prabhāveṇānekakalpaśatasahasradānapāramitayā paripūriṃ cakāra| ye ca devanāgayakṣagandharvāsuragaruḍakinnaramahoragavidyādharamanuṣyāmanuṣyā yathādiśaṃ tiṣṭhanti na ca vaimukhyaṃ kurvanti|] sa catuḥṣaṣṭikalpasahasrāṇi pūrvaṃ yāpayitvā paścādekasmin janmani garuḍabhayānmuktaḥ saṃsthito nāgendra iva anuttaraḥ samyak sambuddho buddho hi lokānuttaro'rhan devagururbabhūva||6||
 
-nārāyaṇa gṛhītvā tvamevaṃ mahāmāyāvijayavāhinīṃ nāma guhyamantrapadāni paṭhitvā ca parasya vistareṇa upadiśa| nārāyaṇa atha tasmin samparāye senayorubhayormadhye pañcasu sthāneṣu etaddhāraṇīcakraṃ rathapratikṛtau yuñjyāt| nārāyaṇa ubhayormadhye parasenāgre tasmin rathamadhye mahāmāyāvijayavāhiṇīṃ nāma vidyārājñīṃ anekaśatasahasrarūpāṃ anekaśatasahasrabhujāṃ trinetrāṃ lohitakṛṣṇavarṇāṃ dīptaiścaturvaktraiḥ parasenāṃ bhakṣayantīmiva cintayet| svayameva cakravartyākāraṃ kṛtvā madhyānhe dhāraṇīṃ kuṅkumena likhitvā rājā parasya ca senāṃ svabhāvena māyāsadṛśena cchādayan vividhena sāreṇa vijayī bhaviṣyati| nārāyaṇa ariyodhāḥ nirjitāḥ parājitāḥ kecit murcchitā bhūtale patantīti vadāmi| nārāyaṇa evaṃ patitāśca daśākuśalakarmabhiḥ mārgocchedād hriyante| teṣāṃ ca jīvitaṃ pratihataphalaṃ na bhavati| nārāyaṇa īdṛśaḥ prabhāvaḥ praśastāyā dhāraṇyāḥ| nārāyaṇa apica kasyacidetāni dhāraṇīmantrapadāni vā śuddhyāśuddhyā yogyāni| upavāsenānupavāsena vā yogyāni bhavanti| pratidinaṃ trivāramuccārayet| tenaiva kṛtamapi pañcānantaryapāparāśiṃ kṣapayitvā prāptapuṇyarāśirjātismaro bhavati| sarvasattveṣu sarvavyāpidhanopabhogī kuśaladharmabhirato'kuśalaviparītapātakeṣu na bhavati|] yaśca punarnārāyaṇā imāṃ [yogyāṃ] dhāraṇīṃ dhārayamāṇaḥ kulaputro vā kuladuhitā vā bhikṣurvā bhikṣuṇī vā upāsako vā upāsikā vā rājā vā rājaputro vā brāhmaṇo vā mṛtaḥ kālagataḥ saddharmabhāṇako vā dagdho bhasmībhūto vā punaśca puruṣo vā strī vā kācit spṛśet sa eva niyato jātismaro bhaviṣyati| [tato] bodhisattvasaṃvarīyo nārāyanaḥ aho [āścaryamiti] kṛtvā śaṅkhacakragadāpuṣpamālyayuktaḥ [utthāyāsanāt] bhagavantaṃ triḥpradakṣiṇīkṛtya praṇamya prahasitavadano bhūtvā bhagavantaṃ gāthayā stauti sma|  
+tena nārāyaṇa gṛhāṇatvaṃ mahāmāyāvijayavāhinīṃ nāma dhāraṇīmantrapadāṇi| tadyathā namo'stvadhvānugatapratiṣṭhitebhyaḥ sarvabuddhabodhisattvebhyaḥ| sarvamudrāmantrapadebhyaḥ| om māye mahāmāye mahāmāyādhāraṇi iyaṃ sā mahāmāyāmantreṇa mahāmāyārūpeṇa| bhrama bhrama sattvānāñca ye virūdhakaṃ cintayanti sarvaduṣṭasattvāstān bhrāmaya bhrāmaya mohaya mohaya mūrcchāpaya mūrcchāpaya māraya māraya vidhvaṃsaya vidhvaṃsaya| mara mara mahāmāye alalalale mahāmāyājālasahasramukhi sahasraśire sahasramuje jvalitanetre sarvatathāgatahṛdayagarbhe asidhanuparaśupāśatomarakanayaśaktinṛmuṇḍihaste mudgaracakrahaste ehyehi bhagavati sarvatathāgatasatyena devarṣigaṇasatyena mahāmāyāvijayavāhinī smara smara sarvatathāgatajñānarūpeṇa gaccha gaccha sarvāvaraṇakṣayaṅkari parasainyavidrāviṇi mohaya mohaya mama sarvasattvānāñca sarvaduṣṭān|
+
+rakṣa rakṣa māṃ sarvasattvāṃśca yakṣabhayopadravebhyaḥ svāhā| om mahāmāyādhāraṇīye svāhā| om mahāmaṇḍalādhiṣṭhite svāhā| om vajradharavanditapūjitaye svāhā| om padmapāṇipriyāya svāhā| om sarvadevanamaskṛte svāhā| om mātṛgaṇavanditapūjitāyai svāhā| om jaye svāhā| [om vijaye svāhā| om svāhā| om avidhite svāhā| om aparājite svāhā| om mohanīye svāhā| om stambhanāye svāhā| om jambhanīye svāhā| om jayantiye svāhā| om bhramaṇīye svāhā| om bhramaṇīye svāhā| om sarvāsuradamanīye svāhā| om mahākālavanditapūjitāyai svāhā| om kāmarūpiṇīye svāhā| om māyārākṣasīye svāhā| om rara svāhā|
+
+om rū rū hūṃ hūṃ phaṭ he he jaye māyā bhagavati mahāmāyāvijayavāhinī gṛhāṇa|  
+śīghramāvilambasva mama sarvasattvānāṃca sarvakāryaṃ kuru kuru hūṃ hūṃ phaṭ phaṭ svāhā||7||
+
+nārāyaṇa gṛhītvā tvamevaṃ mahāmāyāvijayavāhinīṃ nāma guhyamantrapadāni paṭhitvā ca parasya vistareṇa upadiśa| nārāyaṇa atha tasmin samparāye senayorubhayormadhye pañcasu sthāneṣu etaddhāraṇīcakraṃ rathapratikṛtau yuñjyāt| nārāyaṇa ubhayormadhye parasenāgre tasmin rathamadhye mahāmāyāvijayavāhiṇīṃ nāma vidyārājñīṃ anekaśatasahasrarūpāṃ anekaśatasahasrabhujāṃ trinetrāṃ lohitakṛṣṇavarṇāṃ dīptaiścaturvaktraiḥ parasenāṃ bhakṣayantīmiva cintayet| svayameva cakravartyākāraṃ kṛtvā madhyānhe dhāraṇīṃ kuṅkumena likhitvā rājā parasya ca senāṃ svabhāvena māyāsadṛśena cchādayan vividhena sāreṇa vijayī bhaviṣyati|
+
+nārāyaṇa ariyodhāḥ nirjitāḥ parājitāḥ kecit murcchitā bhūtale patantīti vadāmi| nārāyaṇa evaṃ patitāśca daśākuśalakarmabhiḥ mārgocchedād hriyante| teṣāṃ ca jīvitaṃ pratihataphalaṃ na bhavati| nārāyaṇa īdṛśaḥ prabhāvaḥ praśastāyā dhāraṇyāḥ| nārāyaṇa apica kasyacidetāni dhāraṇīmantrapadāni vā śuddhyāśuddhyā yogyāni| upavāsenānupavāsena vā yogyāni bhavanti| pratidinaṃ trivāramuccārayet| tenaiva kṛtamapi pañcānantaryapāparāśiṃ kṣapayitvā prāptapuṇyarāśirjātismaro bhavati| sarvasattveṣu sarvavyāpidhanopabhogī kuśaladharmabhirato'kuśalaviparītapātakeṣu na bhavati|] yaśca punarnārāyaṇā imāṃ [yogyāṃ] dhāraṇīṃ dhārayamāṇaḥ kulaputro vā kuladuhitā vā bhikṣurvā bhikṣuṇī vā upāsako vā upāsikā vā rājā vā rājaputro vā brāhmaṇo vā mṛtaḥ kālagataḥ saddharmabhāṇako vā dagdho bhasmībhūto vā punaśca puruṣo vā strī vā kācit spṛśet sa eva niyato jātismaro bhaviṣyati|
+
+[tato] bodhisattvasaṃvarīyo nārāyanaḥ aho [āścaryamiti] kṛtvā śaṅkhacakragadāpuṣpamālyayuktaḥ [utthāyāsanāt] bhagavantaṃ triḥpradakṣiṇīkṛtya praṇamya prahasitavadano bhūtvā bhagavantaṃ gāthayā stauti sma|
+
 aho hyasuradevānāṃ lokānāṃ jyeṣṭhaṃ śreṣṭho hyanuttarīkaḥ|  
 śivaḥ śānto'thāgrāhya lokātīto namo'stu te||
 

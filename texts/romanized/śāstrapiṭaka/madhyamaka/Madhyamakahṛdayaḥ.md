@@ -1,10 +1,13 @@
 ---
 title: Madhyamakahṛdayaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 240
 source_url: https://www.dsbcproject.org/canon-text/book/240
+source_edition: 'Madhyamakahṛdayaḥ. ed. Christian Lindtner. Adyar Library, Chennai, India: The Adyar Library and Research Center, 2001.'
 chapters_count: 11
 bibliography:
   Title: Madhyamakahṛdayaḥ
@@ -13,6 +16,25 @@ bibliography:
   Place of Publication: Adyar Library, Chennai, India
   Year: '2001'
   Book in Other version: N/A
+technical_details:
+  Text Version: ''
+  Input Personnel: ''
+  Input Date: ''
+  Proof Reader: ''
+  Supplier: ''
+  Sponsor: ''
+  Parallel version:
+  - प्रथमः परिच्छेदः
+  - द्वितीयः परिच्छेदः
+  - तृतीयः परिच्छेदः
+  - चतुर्थः परिच्छेदः
+  - पञ्चमः परिच्छेदः
+  - षष्ठः परिच्छेदः
+  - सप्तमः परिच्छेदः
+  - अष्टमः परिच्छेदः
+  - नवमः परिच्छेदः
+  - दशमः परिच्छेदः
+  - एकादशः परिच्छेदः
 ---
 
 # Madhyamakahṛdayaḥ
@@ -23,7 +45,7 @@ Madhyamakahṛdayam
 
 bhavyakṛtam
 
-prathamaḥ paricchedaḥ
+### prathamaḥ paricchedaḥ
 
 bodhicittāparityāgaḥ
 
@@ -134,8 +156,7 @@ nānuyāyādatīto'pi yat kat
 
 ## dvitīyaḥ paricchedaḥ
 
-dvitīyaḥ paricchedaḥ
-
+dvitīyaḥ paricchedaḥ  
 munivratasamāśrayaḥ
 
 evaṃ dṛḍhamahābodhisamādāno jagaddhite |  
@@ -187,8 +208,7 @@ varṇāḍhyaiḥ
 
 ## tṛtīyaḥ paricchedaḥ
 
-tṛtīyaḥ paricchedaḥ
-
+tṛtīyaḥ paricchedaḥ  
 tattvajñānaiṣaṇā
 
 yasya jñānamayaṃ cakṣuścakṣustasyāsti netarat |  
@@ -383,12 +403,10 @@ indriyatvād yathā ghrāṇaṃ cittahetutvato'pi vā ||63||
 darśanenaiva boddhavyā yathākathitavistarāt |  
 śravaṇaghrāṇarasanatvagindriyanirākriyāḥ ||64||
 
-sgra dang dri dang ro dang reg /
-
+sgra dang dri dang ro dang reg /  
 dgag pa'i tshul yang de yin te//
 
-mkhas pas gzu bo'i blo dag gis/
-
+mkhas pas gzu bo'i blo dag gis/  
 ci rigs par ni shes par bya // 65 //
 
 na yuktā paramārthena vedanānubhavātmikā|  
@@ -401,15 +419,13 @@ neṣṭāduḥkhāsukhā tadvat tṛṭphalatvād yathetarā |
 vivakṣitād vā vijñānasvabhāvapratiṣedhataḥ ||68||
 
 etena saṃjñā vyākhyātā saṃskārāścobhayātmakāḥ|  
-mkhas pas gzu boi blo dag gis/
-
+mkhas pas gzu boi blo dag gis/  
 ci rigs par ni shes par bya //69//
 
 na vastuprativijñaptisvabhāvaṃ tattvato manaḥ |  
 sālambanatvāt saṃjñāvannāśitvād vā pradīpavat ||70||
 
-phung po lnga po rnam dpyad pai/
-
+phung po lnga po rnam dpyad pai/  
 sgrub paji skad bstan pa des //
 
 skandhaistu dhātavo jñeyā jñeyānyāyatanāni ca ||71||
@@ -423,20 +439,16 @@ viruddho'pi hi hetuḥ syādasiddhārtho'pi vā yataḥ ||73||
 kāṭhinyaṃ lakṣaṇaṃ mahyā na mahītvena yujyate |  
 kāyavijñānahetutvādagnitve lakṣaṇaṃ katham ||74||
 
-blang gi mtshan nyid glang nyid kyis/
-
+blang gi mtshan nyid glang nyid kyis/  
 nog dang lkog shal songs mi 'dod//
 
-khyad par can gyi blos brtag phyir /
-
+khyad par can gyi blos brtag phyir /  
 dper na bong bu'i mtshan nyid bshin //75//
 
-gcig na ji ltar mtshan nyid yin/
-
+gcig na ji ltar mtshan nyid yin/  
 des ni de nyid mi mtshon phyir//
 
-gshan na ji ltar mtshan nyid yin/
-
+gshan na ji ltar mtshan nyid yin/  
 gshan gyis gshan nyid mi msthon phyir //76//
 
 agate paramārthena na gatiḥ saṃpratīyate |  
@@ -488,8 +500,7 @@ dravyasannāpyavācyatvād gandhavat pudgalo mataḥ |
 śyāmagauratayāvācyavandhyāputreṇa saṃśayet ||92||
 
 evaṃ nirātmakāḥ skandhā nirjīvāḥ sattvavarjitāḥ|  
-mkhas pas gzu bo'i blo dag gis/
-
+mkhas pas gzu bo'i blo dag gis/  
 ci rigs par ni shes par bya //93//
 
 śarīrendriyasaṃghāto nirātmā tattvato mataḥ|  
@@ -508,8 +519,7 @@ atha vijñānaviṣayo yathārtho'nyatra sādhyate |
 nityasarvagatatvādivirodhāt syād viruddhatā ||98||
 
 bandhamokṣāvato neṣṭau kasyacit paramārthataḥ |  
-song dang ma song bgom pa yis/
-
+song dang ma song bgom pa yis/  
 de dshin semsla lhag ma bshad//99//
 
 utpannaṃ hi yadā ceto vināśābhimukhaṃ tadā |  
@@ -518,8 +528,7 @@ rañjanaṃ kasya keneṣṭaṃ raktaṃ naṣṭaṃ na ceṣyate ||100||
 rajyate jāyamānaṃ cet tat kiṃ janmonmukhaṃ yadi |  
 nirāśrayakriyāyogāt tadajātasya neṣyate ||101||
 
-skye bshin skyes dang ma skyes par /
-
+skye bshin skyes dang ma skyes par /  
 brjod pa min la'ang chags pa med//
 
 avācyamapyavācyatvāccittaṃ raktaṃ na rāgavat ||102||
@@ -528,8 +537,7 @@ saktyākāreṇa cejjātaṃ cittaṃ raktamitīṣyate |
 raktasphaṭikadhīvat syāt tadbuddhiraktatā katham ||103||
 
 tadevaṃ rañjanābhāvāt sāṃvṛtī rāgakalpanā |  
-'dod chags bshin du chos rnams kun /
-
+'dod chags bshin du chos rnams kun /  
 ci rigs par ni shes par bya //104//
 
 bhāvo dravyāśrayo yuktaḥ sa ca tasmānna bhidyate |  
@@ -545,10 +553,8 @@ tasmāt samudayasyeṣṭa ekena samudāyinā |
 svotpattyapekṣo nirdeśo yathā kusumite tarau ||108||
 
 tatprahāṇānna nirvāṇaṃ yujyate tadayogataḥ |  
-mya ngan 'das pa don dam du /
-
-dngos dan dngos med
-
+mya ngan 'das pa don dam du /  
+dngos dan dngos med  
 mtshan nyid min //109//
 
 bhāvo hi yadi nirvāṇaṃ bhāvatvāt saṃskṛtaṃ hi tat |  
@@ -843,17 +849,15 @@ tenaiva tasyākaraṇāt tadanyenāpi cākṛteḥ |
 nānyasvakarmajanito deha ityatra kiṃ hi naḥ ||206||
 
 akarmajanitatve ca vidyate na nidarśanam |  
-shing la sogs padus skye ba /
-
+shing la sogs padus skye ba /  
 sems can las kyi dban gis te //207//
 
-sems dmyal gnas dang mtho ris na/
-
+sems dmyal gnas dang mtho ris na/  
 mtshon dang dpag bsam shing skye bshin //
 
 bhūtebhyaśca kathaṃ buddhistadatyantavilakṣaṇā ||208||
 
-acetanānāṃ bhūtānāṃ caitanyaṃ madaśaktivat  |  
+acetanānāṃ bhūtānāṃ caitanyaṃ madaśaktivat |  
 sūryakāntāgnivad vāpi jāyate jātimattvataḥ ||209||
 
 madaśakteracaitanyād dṛṣṭāntanyūnatā hi te |  
@@ -913,8 +917,7 @@ sadasattve'pi nirvāṇe netarasyāstyatikramaḥ ||227||
 yadyutpādo niruddhasya kathamevaṃ na śāśvatam |  
 anutpāde niruddhasya kathaṃ nocchedavāditā ||228||
 
-saṃtānādravyasattvācca kasmāducchedaśāśvataḥ
-
+saṃtānādravyasattvācca kasmāducchedaśāśvataḥ  
 tadabhāvādanutpādo yukto'nucchedaśāśvataḥ ||229||
 
 anutpādāya duḥkhasya buddhānāṃ dharmadeśanā |  
@@ -1329,8 +1332,7 @@ tattvajñānaiṣaṇā nāma
 
 ## caturthaḥ paricchedaḥ
 
-caturthaḥ paricchedaḥ
-
+caturthaḥ paricchedaḥ  
 śrāvakatattvaviniścayāvatāraḥ
 
 durvigāhāmimāṃ nītiṃ boddhuṃ durbalaśaktayaḥ |  
@@ -1569,8 +1571,7 @@ vākyārtha iti tattyāgāt pakṣahāniḥ kutaḥ satī ||73||
 
 ## pañcamaḥ paricchedaḥ
 
-pañcamaḥ paricchedaḥ
-
+pañcamaḥ paricchedaḥ  
 yogācāratattvaviniścayāvatāraḥ
 
 anye pracakṣate dhīrāḥ svanītāvabhimāninaḥ |  
@@ -1858,8 +1859,7 @@ nirvikalpāryadhīgrāhyo'nabhilapyaśca sarvathā ||94||
 bhāvābhāvasya bhāvo'pi svabhāvaḥ pāramārthikaḥ |  
 samāropāpavādāntamuktiste vidyate katham ||95||
 
-na bhāvastattvato'jāternābhāvastadabhāvataḥ
-
+na bhāvastattvato'jāternābhāvastadabhāvataḥ  
 bhāvābhāvadvayāpetamiṣṭaṃ tattvamato'dvayam ||96||
 
 nirālambo na śāstā syāt tathatālambanatvataḥ |  
@@ -1913,12 +1913,10 @@ dharma ukto munīndreṇa sa caivaṃ sati bādhyate ||112||
 ato yuktāgamopetaṃ tattvaṃ yat prāgudāhṛtam |  
 parīkṣyamāṇaṃ yuktyaivaṃ tadevāvyāhataṃ sthitam ||113||
 
-kha cig phun po'i ljon sin chags /
-
+kha cig phun po'i ljon sin chags /  
 kha cig rnam ses rgya la thogs //
 
-yan dag rntha' yi gyan sar yan /
-
+yan dag rntha' yi gyan sar yan /  
 ma lhun rgyal ba'i thugs sras rol //14//
 
 yogācāratattvaviniścayo nāma pañcamaḥ paricchedaḥd vitathā tathatālambanādapi |  
@@ -1930,14 +1928,12 @@ dharma ukto munīndreṇa sa caivaṃ sati bādhyate ||112||
 ato yuktāgamopetaṃ tattvaṃ yat prāgudāhṛtam |  
 parīkṣyamāṇaṃ yuktyaivaṃ tadevāvyāhataṃ sthitam ||113||
 
-kha cig phun po'i ljon sin chags /
-
+kha cig phun po'i ljon sin chags /  
 kha c
 
 ## ṣaṣṭhaḥ paricchedaḥ
 
-ṣaṣṭhaḥ paricchedaḥ
-
+ṣaṣṭhaḥ paricchedaḥ  
 sāṃkhyatattvāvatāraḥ
 
 acetanā hi prakṛtistriguṇā prasavātmikā |  
@@ -2092,8 +2088,7 @@ niṣkriyatvaṃ tu bhāvānāṃ prameyatvā
 
 ## saptamaḥ paricchedaḥ
 
-saptamaḥ paricchedaḥ
-
+saptamaḥ paricchedaḥ  
 vaiśeṣikatattvāvatāraḥ
 
 kāṇādairiṣyate muktau na pṛthivyāditattvadhīḥ |  
@@ -2108,8 +2103,7 @@ vaiśeṣikatattvāvatāro nāma saptamaḥ paricchedaḥ
 
 ## aṣṭamaḥ paricchedaḥ
 
-aṣṭamaḥ paricchedaḥ
-
+aṣṭamaḥ paricchedaḥ  
 vedāntatattvaviniścayāvatāraḥ
 
 vedāntavādinaḥ prāhurātmavid durlabho bahiḥ |  
@@ -2133,12 +2127,10 @@ tasmādamṛtatāyuktāprabodhāt puruṣe'mṛte ||6||
 yataḥ paraṃ paraṃ nāsti yato jyāyānna bidyate |  
 aṇīyān vāpi tenedaṃ viśvamekena saṃtatam ||7||
 
-de ni phra dan rags dan 1dan /
-
+de ni phra dan rags dan 1dan /  
 yan ldan gtso bo dban sgyur ba//
 
-rab phye 'dod pa;i mthar thug gan /
-
+rab phye 'dod pa;i mthar thug gan /  
 rnal 'byor ji ltar 'dod par 'gro //8//
 
 tasmin sarvāṇi bhūtāni bhavantyātmaiva paśyataḥ |  
@@ -2151,8 +2143,7 @@ ghaṭākāśavadekasya nānātvaṃ cedabhedataḥ |
 ghaṭabhedena caikatvaṃ sāmyaṃ sarvasya yanmatam ||11||
 
 yathā ghaṭādibhede'pi mṛdbhedo nāsti kaścana |  
-de bshin lus ni tha dad kyan /
-
+de bshin lus ni tha dad kyan /  
 bdag latha dad 'ga' yanmed //12//
 
 ghaṭākāśe yathaikasmin rajodhūmādibhirvṛte |  
@@ -2185,12 +2176,10 @@ yato bhāvitaḥ saṃsāro muktirapyuditā tataḥ ||21||
 taddṛṣṭau ced bhavecchāntirmadādiva madātyaye |  
 ajīrṇāt saṃnipannasya bhojanāt svasthatā bhavet ||22||
 
-rig byed smra bas bdag de ni /
-
+rig byed smra bas bdag de ni /  
 rnam pa gnis su 'dod byed de //
 
-lus shes byes ba bcins bdag dan /
-
+lus shes byes ba bcins bdag dan /  
 mchog na gnas pa grol pa'i bdag //23//
 
 na pareṣṭātmaviṣayā yathārthātmeti dhīryathā |  
@@ -2277,8 +2266,8 @@ na tasyātmā hyasau yukto yathā khaṃ devaśarmaṇaḥ ||50||
 dhyānajñānādi cediṣṭaṃ muktaye'rthāntarātmanaḥ |  
 anātmārthaḥ prayatnaḥ syānmartyaḥ syānnāmṛtaḥ katham||51||
 
-antarātmātmano'nyaścet ....................                        |  
-............................    pratijñā te ca hīyate ||52||
+antarātmātmano'nyaścet .................... |  
+............................ pratijñā te ca hīyate ||52||
 
 nāntarātmātmano'nyaścet pratijñā te ca hīyate |  
 ...............................................................||53||
@@ -2443,8 +2432,7 @@ dṛṣṭe vandhyāsutasyeva nāk
 
 ## navamaḥ paricchedaḥ
 
-navamaḥ paricchedaḥ
-
+navamaḥ paricchedaḥ  
 mīmāṃsātattvanirṇayāvatāraḥ
 
 eke'pavargasanmārgadhyānajñānāpavādinaḥ |  
@@ -2546,8 +2534,7 @@ nābhīṣṭāniṣṭaphaladā śāstroktervāpi dānavat ||32||
 mantrakarṣaṇacūrṇādyairāgamyāgamanaṃ hi yat |  
 tenānaikāntikaḥ pūrvo madyapānena cottaraḥ ||33||
 
-āyuśchedaprayogatvādiṣṭo mantraparigrahaḥ
-
+āyuśchedaprayogatvādiṣṭo mantraparigrahaḥ  
 aniṣṭaphaladaḥ karturviṣaśastraprayogavat ||34||
 
 svaśāstra eva cedukte siddhaḥ saṃsāramocakaḥ |  
@@ -2716,7 +2703,9 @@ sarve ca sṛṣṭihetutvaṃ bruvate svātmanaḥ pṛthak |
 kasyātra vacanaṃ bhūtamabhūtaṃ vā vikalpyatām ||89||
 
 tadekatvādadoṣaśced brahmāpi brahmahā katham |  
-ekatvapratiṣedhācca tadekatvamayuktimat ||90|| thismuc
+ekatvapratiṣedhācca tadekatvamayuktimat ||90||
+
+thismuc
 
 ātmabhede'pi cāyogāt tritayaṃ ceśanaṃ katham |  
 duḥkhahetau vimūḍhānāṃ tacchāntyuktau kathāstu kā ||91||
@@ -2894,8 +2883,7 @@ atītānāgatajñairvā tadukteścet prasādhyate ||148||
 
 [149-67 available only in Tibetan]
 
-mīmāṃsātattvanirṇayāvatāro nāma navamaḥ paricchedaḥ
-
+mīmāṃsātattvanirṇayāvatāro nāma navamaḥ paricchedaḥ  
 idrumavaiḍūryakeśahemāṅkurādibhiḥ |  
 vyabhicārāt tu taravo na sidhyanti sacittakāḥ ||145||
 
@@ -2903,12 +2891,10 @@ acittakatvādevaiṣāṃ dohadādyaprasiddhata
 
 ## daśamaḥ paricchedaḥ
 
-daśamaḥ paricchedaḥ
-
+daśamaḥ paricchedaḥ  
 sarvajñasiddhinirdeśaḥ
 
-.......................
-
+.......................  
 evaṃ saṃpaśyatā śāstrā pravrajanna nivāritaḥ ||13||
 
 paśyataḥ prātihāryāṇi dharmaṃ cāsyānuśṛṇvataḥ |  
@@ -2920,8 +2906,7 @@ sarvajñasiddhinirdeśo nāma daśamaḥ paricchedaḥ
 
 ## ekādaśaḥ paricchedaḥ
 
-ekādaśaḥ paricchedaḥ
-
+ekādaśaḥ paricchedaḥ  
 stutilakṣaṇanirdeśaḥ
 
 vyavahāre'pi saṃmūḍhaṃ dṛṣṭimālākulaṃ jagat |  
@@ -2933,16 +2918,13 @@ lokottaraśca yaḥ prāha tasmai lokavide namaḥ ||2||
 iti madhyamakasyedaṃ saṃkṣepād dhṛdayaṃ kṛtam |  
 dhīmatāṃ naikasūtrāntabimbadarśanadarpaṇam ||3||
 
-dbu ma'i snin po'i bstan bcos 'di /
-
+dbu ma'i snin po'i bstan bcos 'di /  
 yan dag bkrol nas dge ba ni //
 
-cun shig bdag gis gan thob des /
-
+cun shig bdag gis gan thob des /  
 'gro rnams byan chub snod gyur cig //4//
 
-stutilakṣaṇanirdeśo nāma ekādaśaḥ paricchedaḥ
-
+stutilakṣaṇanirdeśo nāma ekādaśaḥ paricchedaḥ  
 tarkajvālā nāma sūtraṃ samāptamkulaṃ jagat |  
 advaye vyomavat tattve ninīṣuḥ sattvabhavyatām ||1||
 
@@ -2952,10 +2934,8 @@ lokottaraśca yaḥ prāha tasmai lokavide namaḥ ||2||
 iti madhyamakasyedaṃ saṃkṣepād dhṛdayaṃ kṛtam |  
 dhīmatāṃ naikasūtrāntabimbadarśanadarpaṇam ||3||
 
-dbu ma'i snin po'i bstan bcos 'di /
-
+dbu ma'i snin po'i bstan bcos 'di /  
 yan dag bkrol nas dge ba ni //
 
-cun shig bdag gis gan thob des /
-
+cun shig bdag gis gan thob des /  
 'gro rnams byan chub snod gyur cig //4//

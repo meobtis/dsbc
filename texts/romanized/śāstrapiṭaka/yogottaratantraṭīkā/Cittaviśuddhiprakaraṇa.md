@@ -1,10 +1,13 @@
 ---
 title: Cittaviśuddhiprakaraṇa
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yogottaratantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 354
 source_url: https://www.dsbcproject.org/canon-text/book/354
+source_edition: 'Cittavisuddhiprakarna of Aryadeva. ed. Patel, Prabhubhai Bhikhabhai. Nagpur: Visva-Bharati, 1949.'
 chapters_count: 1
 bibliography:
   Title: Cittavisuddhiprakarna of Aryadeva

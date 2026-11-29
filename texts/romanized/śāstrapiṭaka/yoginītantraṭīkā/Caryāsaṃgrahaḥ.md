@@ -1,10 +1,13 @@
 ---
 title: Caryāsaṃgrahaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 856
 source_url: https://www.dsbcproject.org/canon-text/book/856
+source_edition: 'Caryāsaṃgrahaḥ. ed. Dr. Bhakti De. Varanasi, India: Central University of Tibetan Studies, 2012.'
 chapters_count: 1
 bibliography:
   Title: Caryāsaṃgrahaḥ
@@ -27,4624 +30,2726 @@ technical_details:
 
 Caryā saṁgrahaḥ
 
-(1)
+1\. (NC. 23 no. song)
 
-1. (NC. 23 no. song)
+oṁ namaḥ śrīcakrasamvarāya oṁ namo śrīvajravārāhyai sismābhatayā cacā kanthajula
 
-oṁ namaḥ śrīcakrasamvarāya
+rāgaḥ ahedi (āheri) tāla : mātha
 
-oṁ namo śrīvajravārāhyai
+hoḍābharaṇe (hāḍābharaṇa) kriyāyi re samvara dharayi dharayi kaṁvāchari (kapāli) re vyeśā (veśā) tuhme vorante maṇḍiyā muśāne (maśāne) mukuṭa keśa digamvarā|| [dhrū.||] re re re moru samvara rāya (leyā) samarasundari (sundarī) moru kolā hama virāhinī vajravārāhi (vajravārāhī) pheḍamahi (bhedanahi) re moru śālā|| śāriṁ (śāliṁ) bhojayene valaṁsuha mayane kappura bhava-i tavorā (tamvolā)
 
-sismābhatayā cacā kanthajula
-
-rāgaḥ ahedi (āheri)  tāla : mātha
-
-hoḍābharaṇe (hāḍābharaṇa) kriyāyi re samvara dharayi dharayi kaṁvāchari
-
-(kapāli) re vyeśā (veśā)
-
-tuhme vorante maṇḍiyā muśāne (maśāne) mukuṭa keśa digamvarā||
-
-[dhrū.||] re re re moru samvara rāya (leyā) samarasundari (sundarī) moru kolā
-
-hama virāhinī vajravārāhi (vajravārāhī) pheḍamahi (bhedanahi) re moru
-
-śālā||
-
-śāriṁ (śāliṁ) bhojayene valaṁsuha mayane kappura bhava-i tavorā
-
-(tamvolā)
-
-gagaṇa nilavarṇa (nīlavarṇa) vaṁndhi (vandhi) jodā (jāḍā) merumaṇḍala
-
+gagaṇa nilavarṇa (nīlavarṇa) vaṁndhi (vandhi) jodā (jāḍā) merumaṇḍala  
 bhavarīnā (bhavalīnā)||
 
-(2)
+triyaṁ ṣaḍaṣaṭa hū chādigora (chāḍijela) samvara pa-isayi (pa-irā-i) śunya bhaṭṭārā
 
-triyaṁ ṣaḍaṣaṭa hū chādigora (chāḍijela) samvara pa-isayi (pa-irā-i) śunya
-
-bhaṭṭārā
-
-hamavirāhinī (hamavirahinī) vajravārāhi (vajravārāhī) tumha vinu deyami
-
+hamavirāhinī (hamavirahinī) vajravārāhi (vajravārāhī) tumha vinu deyami  
 (dekhami) andhārā||
 
-gāvaṁntī (gāvanti) līlāvajra jvaliyā ure śataguruḥ caraṇa ārādhya
-
+gāvaṁntī (gāvanti) līlāvajra jvaliyā ure śataguruḥ caraṇa ārādhya  
 samayānande sphariyā maṇḍala samvara vajravārāhi (vajravārāhī)||
 
-2. (NC. 33 no. song)
+2\. (NC. 33 no. song)
 
-rāga : vibhāsa                     tāla : omits (NC. & NP. reads mātha)
+rāga : vibhāsa tāla : omits (NC. & NP. reads mātha)
 
-dhara dharahu dharā dharādhare dhāraya dhāraya cakrasire (cakraśire)
-
+dhara dharahu dharā dharādhare dhāraya dhāraya cakrasire (cakraśire)  
 mardana mardana vajradhṛka samaya kunduru yogya (yoga) suvira vare (suvīra vare)||
 
-kuru kuru vajradhara samaya tvaṁ ālolikaṁ karṇavole (karṇavare)
-
-(3)
-
+kuru kuru vajradhara samaya tvaṁ ālolikaṁ karṇavole (karṇavare)  
 kuṇḍala kuṇḍale dehadharu susamāka (suṣumnā?) cittakamala dhare||
 
-vajra śuryya (sūrya) āgyāna (ājñāna) tato (tamo) sovidha maya sadatomahaṁ
-
+vajra śuryya (sūrya) āgyāna (ājñāna) tato (tamo) sovidha maya sadatomahaṁ  
 ratnādhaka vala (vare) vajragire kaṇṭhī kaṇṭhaka māla dhare (kaṇṭhe kaṇṭhaka māla dhare)||
 
-sāsyata (śāśvata) nisvabhāva parama sāsvata (śāsvata) sahaja svabhāva dhare
-
+sāsyata (śāśvata) nisvabhāva parama sāsvata (śāsvata) sahaja svabhāva dhare  
 ehahi jinajika samaya kāyanivandhana locaka vare (rocaka vare)||
 
-hū hri (hīṁ) pragyādhṛka) samaya mekhala maṇḍita pranava (praṇava)
+hū hri (hīṁ) pragyādhṛka) samaya mekhala maṇḍita pranava (praṇava) sukhe
 
-sukhe
-
-hū phaṭa ādila (ādina) caraṇa cale (vare) praṇamāmi śuratavajragirā
-
+hū phaṭa ādila (ādina) caraṇa cale (vare) praṇamāmi śuratavajragirā  
 (suratavajragīta vare)||
 
-(4)
+3\. ( NC. not collect this song)
 
-3. ( NC. not collect this song)
-
-rāga: omits     tāla: ekatāla
+rāga: omits tāla: ekatāla
 
 oṁ namo śrīpadmanṛtyeśvarāya|  
-oṁ namo śrīcakrasamvarāya|  
-bhase (viśva) vahmāda (vrahmāṇḍa) khaṇḍagraha laviśasi (raviśaśi)
+oṁ namo śrīcakrasamvarāya|
 
-bhṛṭṭārakāmaruśṛṅgaṁ
+bhase (viśva) vahmāda (vrahmāṇḍa) khaṇḍagraha laviśasi (raviśaśi) bhṛṭṭārakāmaruśṛṅgaṁ
 
-bhrāmekcikra (bhrāmedicakra) vādaṁ (vātaṁ) prakṛti paribhava-i tatsukākāśa raudrā
-
-marjjata syelendra (śailendra) vindrāvana (vṛndāvana) saśi (śaśi) lalitaṁ
-
-sāgaraṁ tādrava vye ( tāṇḍava veśā )........
-
+bhrāmekcikra (bhrāmedicakra) vādaṁ (vātaṁ) prakṛti paribhava-i tatsukākāśa raudrā  
+marjjata syelendra (śailendra) vindrāvana (vṛndāvana) saśi (śaśi) lalitaṁ  
+sāgaraṁ tādrava vye ( tāṇḍava veśā )........  
 hastā hū kṣatrapāte bhavatu bhagavataḥ padmanṛtyesvarasyaṁ ( padmanṛtyeśvarasyaṁ )||
 
-apicāpā ( apica pāśā ) saṁśāra ( saṁsāra ) cakra viracayaṁti manāsanti yogā
+apicāpā ( apica pāśā ) saṁśāra ( saṁsāra ) cakra viracayaṁti manāsanti yogā maheto sādhita syetprasādā-i ( śvetaprasādāya ) vimati nijabhuve svāminā niṣprasya tañca pratyābhavedhya samudayati sukhakalpanājālamuktaṁ kuyī-i tasyadhipadmaṁ śirasi vinayaṁ sataguru sarvadākālaṁ||
 
-maheto
+4\. (NC. not collect this song)
 
-sādhita syetprasādā-i ( śvetaprasādāya ) vimati nijabhuve svāminā niṣprasya
+rāga: tāla omits NP. mentioned rāga : andhārabhairavi (gandhārabhairavi)
 
-tañca pratyābhavedhya samudayati sukhakalpanājālamuktaṁ kuyī-i tasyadhipadmaṁ
+oṁ namo śrīpadmanṛtyaśvarāya (nṛtyeśvarāya )|| oṁ namo śrīcakrasamvarāya|| dharmadhātu jina hṛdayāḥnandakālīkā (kālikā)|| jagadāloka locano|| kamalāsanastha saśi (śaśi ) varṇadharāḥ kalaṁkamalā||
 
-śirasi vinayaṁ sataguru sarvadākālaṁ||
-
-(5)
-
-4. (NC. not collect this song)
-
-rāga: tāla omits  NP. mentioned rāga : andhārabhairavi (gandhārabhairavi)
-
-oṁ namo śrīpadmanṛtyaśvarāya (nṛtyeśvarāya )||
-
-oṁ namo śrīcakrasamvarāya||
-
-dharmadhātu jina hṛdayāḥnandakālīkā (kālikā)||
-
-jagadāloka locano||
-
-kamalāsanastha saśi (śaśi ) varṇadharāḥ kalaṁkamalā||
-
-sahajānandakālikā
-
+sahajānandakālikā  
 nikhilaṁ jinahṛdayāḥ lhādasuṁdarā (sundarā)||
 
 narttate (nartate) maṁjukumārā (mañjukumārā)||
 
-5. (NC. 34 no. song)
+5\. (NC. 34 no. song)
 
-rāga : andhāri (gandhāri) [NC. & NP mentioned gandhārabhairavi]
+rāga : andhāri (gandhāri) [NC. & NP mentioned gandhārabhairavi] tāla : omits [NC. & NP. mentioned cappali]
 
-tāla : omits [NC. & NP. mentioned cappali]
-
-viśvasaroruha vidhuvimvā
-
+viśvasaroruha vidhuvimvā  
 mokāra (oṁkāra ) viyāpitamusaṁbhavā ( susambhavā )||
 
-namāmi namāmi vāgiśvara (vāgīśvara ) sayara (sakala ) munihṛdayā
+namāmi namāmi vāgiśvara (vāgīśvara ) sayara (sakala ) munihṛdayā virāśayi ( vilāsa-i ) kujaṁgāra (kuṭāgāra ) manohara sa-ala (sakala) jinahṛdaya||
 
-(6)
-
-virāśayi ( vilāsa-i ) kujaṁgāra (kuṭāgāra ) manohara sa-ala (sakala)
-
-jinahṛdaya||
-
-pitanirārūṇa (pītanīlāruṇa) sitavayane
-
+pitanirārūṇa (pītanīlāruṇa) sitavayane  
 paṁca (pañca) jinamukuṭa maṇirayanaṁ||
 
-surāsura namita varacaraṇā
-
+surāsura namita varacaraṇā  
 bhanayi paramādivajra jinaguṇarayanaṁ||
 
-6. (NC. 62 no. song)
+6\. (NC. 62 no. song)
 
-rāga : gandhārabhairavī          tāla : jhāpa
+rāga : gandhārabhairavī tāla : jhāpa
 
-harasira (haraśira ) mukuṭa kiranti maṇi bhāśvara (bhāsvara )
-
-caraṇajuge
-
-(7)
+harasira (haraśira ) mukuṭa kiranti maṇi bhāśvara (bhāsvara ) caraṇajuge
 
 dhrū.|| svahiya vajrasatva parameśvara paramapadaṁ||
 
-gāndhāsuni vahu pithanu kaṇṭha (vekaṇṭha ) dehadharu
-
+gāndhāsuni vahu pithanu kaṇṭha (vekaṇṭha ) dehadharu  
 cālitu phuraṇa saṁvāritu guhyakaṇṭha kalama juge||
 
-7. (NC. 5 no. song)
+7\. (NC. 5 no. song)
 
-rāga : bhairavī   tāla: (NP. reads sani)
+rāga : bhairavī tāla: (NP. reads sani)
 
-e mahi maṇḍala meru samudrā
-
+e mahi maṇḍala meru samudrā  
 janadhana jaḍabhana (jaḍavana ) udaka candrā||
 
-prekhure (pekhure ) anusmina (anudina ) locana gayena
+prekhure (pekhure ) anusmina (anudina ) locana gayena sphula (phulla ) parihāsa-i jinaguṇa lāyā
 
-sphula (phulla ) parihāsa-i jinaguṇa lāyā
-
-(8)
-
-kaṇṭhedhāri ( skandhadhāri ) indriya viṣaya sarva-ekā
-
+kaṇṭhedhāri ( skandhadhāri ) indriya viṣaya sarva-ekā  
 samudra taraṅga jina eku anekā||
 
-pavana duyi bhediyā dṛdha (dṛḍha) ṣire (thire) ciyā
-
+pavana duyi bhediyā dṛdha (dṛḍha) ṣire (thire) ciyā  
 jvalayi (jvala-i ) vajrānara (vajrānala ) dahadiha ( daśadiśa ) dāha||
 
-sugatamaṇi bhavayiyā nahāyila ( na ho-i re ) svadhā
-
+sugatamaṇi bhavayiyā nahāyila ( na ho-i re ) svadhā  
 suratavajra bhanayiyā (bhaṇa-i ) acintālaya vodhā||
 
-8. (NC. 54 no. song)
+8\. (NC. 54 no. song)
 
-rāga : gandhārabhairavī             tāla : jhāpa
+rāga : gandhārabhairavī tāla : jhāpa
 
-trībhuvana (tribhuvana) jvalita muruti anurāyana vinayavatiṁ (vinayavati)
+trībhuvana (tribhuvana) jvalita muruti anurāyana vinayavatiṁ (vinayavati) dhrū. || nācaire vajrasatva parameśvara riṇyavatiṁ (līnavati)||
 
-(9)
-
-dhrū. || nācaire vajrasatva parameśvara riṇyavatiṁ (līnavati)||
-
-rasmi sahasra daśa surya sahasravati
-
+rasmi sahasra daśa surya sahasravati  
 vahuvihara (vahūvidha ) rūpa raviśaśi anurāyane (anurāgena ) satvavatiṁ||
 
-9. (NC. not collect this song)
+9\. (NC. not collect this song)
 
-rāga : bhairavī  tāla: ekatāla
+rāga : bhairavī tāla: ekatāla
 
-akāla saṁjāta pṛthivana indra śiliṣa (śiriṣa) pādapaṁ asitāṇa
+akāla saṁjāta pṛthivana indra śiliṣa (śiriṣa) pādapaṁ asitāṇa (asitāṅga) bhairavā
 
-(asitāṅga) bhairavā
-
-vadhmāpati (vradhmāpati ) pitā vāsukināgā caṇḍogra bhiṣamā (mīṣaṇā ) ghurnita
-
+vadhmāpati (vradhmāpati ) pitā vāsukināgā caṇḍogra bhiṣamā (mīṣaṇā ) ghurnita  
 jaladā||
 
-dhrū. || oṁ gaṇapatikumāra mahākāra (mahākāla ) kṣetrapāla yoginigaṇā
+dhrū. || oṁ gaṇapatikumāra mahākāra (mahākāla ) kṣetrapāla yoginigaṇā madyamāṁsa matsya paṁcavidha (pañcavidha ) pujani gṛhatu (gṛhṇantu ) khādantu pivantu re|| kavargajāte nadinita dhanade pippara (pippala ) pādapaṁ pacaṁndra (pracaṇḍa ) bhairavā rudrāyani (rudrāni) śvetā takṣakanāgā ganadharasa (gambhīra) saśmāna (śmaśāna) garjita jaladā|| cavargajāte vihāra varuṇe aśvaka pādapaṁ ruruka bhairavā indrāyani kuṁkumā kakkoṭaka (karkaṭaka) nāgā jvālākulā nādita jaladā||
 
-madyamāṁsa matsya paṁcavidha (pañcavidha ) pujani gṛhatu (gṛhṇantu ) khādantu pivantu
-
-re||
-
-kavargajāte nadinita dhanade pippara (pippala ) pādapaṁ pacaṁndra (pracaṇḍa ) bhairavā
-
-rudrāyani (rudrāni) śvetā takṣakanāgā ganadharasa (gambhīra) saśmāna
-
-(śmaśāna) garjita jaladā||
-
-cavargajāte vihāra varuṇe aśvaka pādapaṁ ruruka bhairavā
-
-indrāyani kuṁkumā kakkoṭaka (karkaṭaka) nāgā jvālākulā nādita
-
-jaladā||
-
-(10)
-
-ṭavargajāte parvatasamane cutakapādapaṁ kapila bhairavā
-
+ṭavargajāte parvatasamane cutakapādapaṁ kapila bhairavā  
 vārāhi raktapadma bhujaṅgā (bhūjaṅgā ) kuraka bhairavā vartana jaladā||
 
-tavarga jāte ekavṛkṣāgrau karaṅga pādapaṁ krodhabhairavā
-
+tavarga jāte ekavṛkṣāgrau karaṅga pādapaṁ krodhabhairavā  
 kaumāri raktā mahāpadmanāgā aḍhutahāsā pracaṇḍa jaladā||
 
-pavargajāte mātṛgṛhādājata pakkoṭi pādapaṁ unmatta bhairavā
-
+pavargajāte mātṛgṛhādājata pakkoṭi pādapaṁ unmatta bhairavā  
 vaiṣṇavi śyāmā anantanāgā lakṣmivana hūtāsana puraṇajaladā||
 
-yavargajāte sunya (śunya) gṛhavātaṁ arjunapādapaṁ saṁhāra bhairavā
+yavargajāte sunya (śunya) gṛhavātaṁ arjunapādapaṁ saṁhāra bhairavā cāmuṇḍā ragtā (raktā) kulikanāgā ghondākārā (ghorāndhakāra ) vartanajaladā|| śavargajāte araṇye īśāne vartakapādapaṁ bhiṣaṇā (bhoṣaṇā ) bhairavā mahālakṣmi (mahālakṣmī ) śvetā śaṁkhapālanāgā kilikili lāvāvarṣaṇa jaladā|
 
-cāmuṇḍā ragtā (raktā) kulikanāgā ghondākārā (ghorāndhakāra )
-
-vartanajaladā||
-
-śavargajāte araṇye īśāne vartakapādapaṁ bhiṣaṇā (bhoṣaṇā ) bhairavā
-
-mahālakṣmi (mahālakṣmī ) śvetā śaṁkhapālanāgā kilikili lāvāvarṣaṇa
-
-jaladā|  
-kāmodā bhairavakālipāda bharaṇā dvādaśanayanā āliṅgacaraṇā
-
+kāmodā bhairavakālipāda bharaṇā dvādaśanayanā āliṅgacaraṇā  
 vedavadanaṁ ravikaravadanaṁ namāmi śrīheruka bhavabhayaharaṇaṁ||
 
-10. (NC. not collect this song)
+10\. (NC. not collect this song)
 
-rāga: kāmoda  tāla: khadakaṁkāla
+rāga: kāmoda tāla: khadakaṁkāla
 
-triyaṁtriśanātha kriyāyi re śacipati
-
+triyaṁtriśanātha kriyāyi re śacipati  
 gaccha svabhuvane ihanahi tiṣṭha||
 
-śvavikeśarā jālaṁ dhyuyi adhunā
-
+śvavikeśarā jālaṁ dhyuyi adhunā  
 hamanahi vole pāṁśu miva karaṇaṁ||
 
-jaṣubhuvaneśvarana (jayabhuvaneśvara ) tiṣṭhantu tuhmakiṁ
-
+jaṣubhuvaneśvarana (jayabhuvaneśvara ) tiṣṭhantu tuhmakiṁ  
 ahaṁkrodha āpantu chedanaṁ karaṇaṁ||
 
-(11)
-
-puṇyajanarājā ahaṁ karuṇāmaya
-
+puṇyajanarājā ahaṁ karuṇāmaya  
 hamabhuja dikṣantu aśicandra hāsā||
 
-uruṅgādhipati palāyantu sadya
-
+uruṅgādhipati palāyantu sadya  
 vajrapāśavandha ghāṭanakaraṇaṁ||
 
-samiraṇāmatejagacchatasthānaṁ
-
+samiraṇāmatejagacchatasthānaṁ  
 hama-eka tiṣṭhati aha nahi doṣaṁ||
 
-yakṣagaṇarājā gaccha laṁkāpuli (laṁkāpurī )
-
+yakṣagaṇarājā gaccha laṁkāpuli (laṁkāpurī )  
 nāthaheruva āgyā (ājñā ) vandhanakaraṇaṁ||
 
-rudragaṇeśvara naravighnakṛta śaktī (śakti )
-
+rudragaṇeśvara naravighnakṛta śaktī (śakti )  
 nāthasyā ājñā māpantu lājavantu yupaṁ||
 
-arddha urddhabhuvanenātha bahmā (brahmā) vyomacintā
-
+arddha urddhabhuvanenātha bahmā (brahmā) vyomacintā  
 khaḍgā ghoddhra viṣmatti bhaṣmamivakaraṇaṁ||
 
-buddhavaraṇāma ahaṁ krodhalāyā
-
+buddhavaraṇāma ahaṁ krodhalāyā  
 daśadigasthitā māra trāśana karomi||
 
-vācchali caraṇe bhujata dhariyā
-
+vācchali caraṇe bhujata dhariyā  
 gāvanti kuliśaśrī gīta caraṇā||
 
-11. (NC. not collect this song)
+11\. (NC. not collect this song)
 
-rāga : bhairavī  tāla: jhāpa
+rāga : bhairavī tāla: jhāpa
 
 oṁ khavajra kuvajra hūkārā re kāri (kāli ) rātri ripu cāpayiyā re||
 
 sphalayi ( spharayi ) anantara mahākrodhāre alapiya vighna samuhara re||
 
-(12)
+gha gha ghātaya ghātaya sarvaduṣṭa re kīlaya hū phaṭa pāpahara re|| oṁ vajra kilaya vajradhara āgyā (ājñā ) kāyavākacitta kilayanti|| śrīvajrasatva ārādhiyā re anuttarasiddhiprada mokṣaphalada|| purvādidvāre kākānare ( kākānana re) bhinnajana dhyuti (dyuti) ghorarūpā|| caṇḍogra miṣaṇa (bhīṣaṇa) mahāśmaśānā re devādhipatigaṇa kilayanti|| uttaradigadvāre ulukāna re (ulukānana re) śyāmavaṇītu bhima nayani|| raudragakara śmaśānā re yakṣādhipati gagaṇa kilayanti|| paścimadigadvāre śmaśānana re sidhurārūṇatanu vikaṭarūpā|| jvālākula mahāśmaśānā re bhutādhipatigaṇa kilayanti|| dakṣiṇadigadvāre sukarānana re (śukarānana re ) kanakanibheda dehā ghagharanādi|| kalaṁkabhairavamahāśmaśānā re pretādhipatigaṇa kilayanti|| dakṣiṇavarakoṇe devi (devī ) yamadādi kṛṣṇapītābhā pracaṇḍarūpā|| aṭuṭahāsa mahāśmaśānā re tejādhipatigaṇa kilayanti|| dvitiya (dvitīya) varakoṇe yamadyutire pitārūṇa tanu krodharūpā|| lakṣmīvana hūtāsanamahāśmaśānā re rakṣasādhipatigaṇa kilayanti||
 
-gha gha ghātaya ghātaya sarvaduṣṭa re kīlaya hū phaṭa pāpahara re||
-
-oṁ vajra kilaya vajradhara āgyā (ājñā ) kāyavākacitta kilayanti||
-
-śrīvajrasatva ārādhiyā re anuttarasiddhiprada mokṣaphalada||
-
-purvādidvāre kākānare ( kākānana re) bhinnajana dhyuti (dyuti) ghorarūpā||
-
-caṇḍogra miṣaṇa (bhīṣaṇa) mahāśmaśānā re devādhipatigaṇa kilayanti||
-
-uttaradigadvāre ulukāna re (ulukānana re) śyāmavaṇītu bhima nayani||
-
-raudragakara śmaśānā re yakṣādhipati gagaṇa kilayanti||
-
-paścimadigadvāre śmaśānana re sidhurārūṇatanu vikaṭarūpā||
-
-jvālākula mahāśmaśānā re bhutādhipatigaṇa kilayanti||
-
-dakṣiṇadigadvāre sukarānana re (śukarānana re ) kanakanibheda dehā ghagharanādi||
-
-kalaṁkabhairavamahāśmaśānā re pretādhipatigaṇa kilayanti||
-
-dakṣiṇavarakoṇe devi (devī ) yamadādi kṛṣṇapītābhā pracaṇḍarūpā||
-
-aṭuṭahāsa mahāśmaśānā re tejādhipatigaṇa kilayanti||
-
-dvitiya (dvitīya) varakoṇe yamadyutire pitārūṇa tanu krodharūpā||
-
-lakṣmīvana hūtāsanamahāśmaśānā re rakṣasādhipatigaṇa kilayanti||
-
-vāyudevakoṇe (vāyudevavarakoṇe) devi (devī) yama draṁṣṭi ye (re) ragta (rakta)
-
+vāyudevakoṇe (vāyudevavarakoṇe) devi (devī) yama draṁṣṭi ye (re) ragta (rakta)  
 śyāmatanu kalāla (karāla) vadani||
 
 ghorāndhakāra bhiṣana (bhīṣana) mahāśmaśānā re vātādhipatigaṇa kilayanti|  
 īśānavarakoṇe devi (devī) yamamathani ye (re) śyāmakṛṣṇābhā vikaṭarūpā||
 
-raudrakilikilārava mahāśmaśānā re bhūtādhipatigaṇa kilayanti||
+raudrakilikilārava mahāśmaśānā re bhūtādhipatigaṇa kilayanti|| uṣṇīṣacakravartī urddha sasthitā māravighnahara (haraṇa) pita (pīta) dehā|| brahmāraviśaśigaṇa sapara khecaramāragaṇa kilayanti|| sumbharāje krodhe atinīlamurati pātāra (pātāla) vāsinīmāraharaṇaṁ|| pṛthvī asuragaṇa śeṣanāgādikaṁ bhūcaramāragaṇa kilayanti|| dehadiha (daśadiśa) dāha hūkārā re praṇamāmi daśamahākrodhāre|| āsā (āśā) paripurayadānapati re māravighna niravāru re||
 
-uṣṇīṣacakravartī urddha sasthitā māravighnahara (haraṇa) pita (pīta) dehā||
+12\. (NC. 24 no. song)
 
-brahmāraviśaśigaṇa sapara khecaramāragaṇa kilayanti||
-
-sumbharāje krodhe atinīlamurati pātāra (pātāla) vāsinīmāraharaṇaṁ||
-
-pṛthvī asuragaṇa śeṣanāgādikaṁ bhūcaramāragaṇa kilayanti||
-
-dehadiha (daśadiśa) dāha hūkārā re praṇamāmi daśamahākrodhāre||
-
-āsā (āśā) paripurayadānapati re māravighna niravāru re||
-
-(13)
-
-12. (NC. 24 no. song)
-
-rāga : kāmoda  tāla: khadakaṁkāla
+rāga : kāmoda tāla: khadakaṁkāla
 
 prajvalita hūkārodbhavamurati indranilābha dhyuti (dyuti ) dehā|  
 viśvāvajasthita śṛṣṭhi (sṛṣṭhi ) karaṇaṁ ratnamakuṭa krodhādhipaṁ||
 
-dhrū.|| namāmi śrīpracanḍavīraṁ bhavasindhura karaṇaṁ
+dhrū.|| namāmi śrīpracanḍavīraṁ bhavasindhura karaṇaṁ viśvanātha tribhuvana vyāpitaṁ vedāridhvaṁśanakaraṇaṁ (dhvaṁsana karaṇaṁ )||
 
-viśvanātha tribhuvana vyāpitaṁ vedāridhvaṁśanakaraṇaṁ (dhvaṁsana karaṇaṁ )||
-
-anantajānusthita tribhuvanavīraṁ savye trihna (tīkṣṇa) khaṅgada udhānaṁ
-
+anantajānusthita tribhuvanavīraṁ savye trihna (tīkṣṇa) khaṅgada udhānaṁ  
 vāmatarjani hṛddhipāśadharaṁ bhavāridāsana (trāsana) vandhanakaraṇaṁ||
 
-nānāratnāhāra nopurā kati (kaṭi) mekharā (mekhalā) bhūṣitadehā
+nānāratnāhāra nopurā kati (kaṭi) mekharā (mekhalā) bhūṣitadehā draṁṣṭākarāra (karāla) bhiṣamaṁ (bhīṣaṇa) vadanaṁ tribhuvanalāyā (yayā) pracaṇḍavīrā||
 
-draṁṣṭākarāra (karāla) bhiṣamaṁ (bhīṣaṇa) vadanaṁ tribhuvanalāyā (yayā)
-
-pracaṇḍavīrā||
-
-vīrādhipatisarvabhayaharaṇaṁ pretapiśācādiśāntanamanaśā (manasā)
-
+vīrādhipatisarvabhayaharaṇaṁ pretapiśācādiśāntanamanaśā (manasā)  
 suranarayaḥ ādivaṁdita (vandita) pādaṁ sarvasiddhimokṣaphaladaṁ||
 
-13. (NC. not collect this song)
+13\. (NC. not collect this song)
 
-rāga : hoṇḍāra (hindola)  tāla : mātha
+rāga : hoṇḍāra (hindola) tāla : mātha
 
-hūkāra saṁjāta indranīlasa (indranīlasama) dyuti dehā
-
+hūkāra saṁjāta indranīlasa (indranīlasama) dyuti dehā  
 jvālājvalaṁ samajvālā samākulo||
 
-(14)
+dhrū . || jayaṁtu (jayatu) acala anega (aneka) muruti khaḍgapāśa vandhāri (karadhāri) jagatanātha jagatadārita (pālita) mahākrodharāyā||
 
-dhrū . || jayaṁtu (jayatu) acala anega (aneka) muruti khaḍgapāśa vandhāri
-
-(karadhāri)
-
-jagatanātha jagatadārita (pālita) mahākrodharāyā||
-
-avani nihita vāmajānu ghoravadana trilocanā
-
+avani nihita vāmajānu ghoravadana trilocanā  
 kekarākṣasa bhavabhayaṁkarā aṣila (akhila) vighnahantā||
 
-brahmaharihara madhyamāyā darpadahana śuvirā (suvīrā)
-
+brahmaharihara madhyamāyā darpadahana śuvirā (suvīrā)  
 draṁṣṭā nipīḍitadhara sadyakiraṇa vighnahantā||
 
-vividhi ratnābharaṇabhūṣita divyaratnamauri (mauli)
-
+vividhi ratnābharaṇabhūṣita divyaratnamauri (mauli)  
 jagatavāñchita sarvasampati siddhivaraphaladāyakaṁ||
 
-14. (NC. 47 no. song)
+14\. (NC. 47 no. song)
 
-rāga: madhumata (madhumantī)  tāla : durjabhāna
+rāga: madhumata (madhumantī) tāla : durjabhāna promoditadidaśa (pramodita dvādaśa) bhūmi sundarisama merumaṇḍala saṁsthita layanā (nayanā)
 
-promoditadidaśa (pramodita dvādaśa) bhūmi sundarisama merumaṇḍala saṁsthita
-
-layanā (nayanā)
-
-dvādaśa bhūja ca-ukdana susebhitā (suśobhitā) vajravārāhi kaṇṭha
-
+dvādaśa bhūja ca-ukdana susebhitā (suśobhitā) vajravārāhi kaṇṭha  
 āliṅgaṇā||
 
-dhrū.|| hū hū hū dahadi (daśadiśa) spharaṇa māra sayala sambodhiyā re
+dhrū.|| hū hū hū dahadi (daśadiśa) spharaṇa māra sayala sambodhiyā re dvaṁdā (dvandvā) āliṅgaṇa advaya sabhāve (svabhāve) nāca-i dāne (ḍāne) śrīsamvaralāyā||
 
-dvaṁdā (dvandvā) āliṅgaṇa advaya sabhāve (svabhāve) nāca-i dāne (ḍāne)
-
-śrīsamvaralāyā||
-
-(15)
-
-kuliśaghaṇṭagajacarma triśūlā kartiḍamaru śubhaśobhitā
-
+kuliśaghaṇṭagajacarma triśūlā kartiḍamaru śubhaśobhitā  
 marja purita kapāla khaṭvāṅgapāśaparaśu brahmaśile (brahmaśire) dharā||
 
-pañcajinavara mukuṭa ālaṁkṛtā ṣaḍamudrābharaṇavibhūṣitā
-
+pañcajinavara mukuṭa ālaṁkṛtā ṣaḍamudrābharaṇavibhūṣitā  
 ālikāli du-i āliḍha cāpayi vyāghracarmmanivāśa (vāsa) kṛṣṇatanu||
 
-naraśila (naraśira) mālālaṁva (mālālamva) śrīsamvarā divyacakṣu triṇi
+naraśila (naraśira) mālālaṁva (mālālamva) śrīsamvarā divyacakṣu triṇi karuṇahṛdayā janmajanmamaru tujupāya śaraṇā gāvanti paramādivajra gītā||
 
-karuṇahṛdayā
+15\. (NC. 57 no. song)
 
-janmajanmamaru tujupāya śaraṇā gāvanti paramādivajra gītā||
+rāga: bhairavī tāla : jhāpa
 
-15. (NC. 57 no. song)
-
-rāga: bhairavī     tāla : jhāpa
-
-madhye merumahāmaṇi karṇakarājite (kanakarājite) pūrvavidehara jambūdvīpaṁ
-
+madhye merumahāmaṇi karṇakarājite (kanakarājite) pūrvavidehara jambūdvīpaṁ  
 upara godā uttarakuru bhuvane pañcavarṇa pañcajina vyāpiyā re||
 
-dhrū.|| name (namo) pañcabuddhaṁ viśvaśṛjita (sṛjita) viśvahṛta (viśvahita) viśvāmṛta
+dhrū.|| name (namo) pañcabuddhaṁ viśvaśṛjita (sṛjita) viśvahṛta (viśvahita) viśvāmṛta pañcamuruti
 
-pañcamuruti
-
-aṣṭadvipānalā (aṣṭadīpānala) vahaṁti jinamānasā harantubhayatimila (timira)
-
+aṣṭadvipānalā (aṣṭadīpānala) vahaṁti jinamānasā harantubhayatimila (timira)  
 ghanaghorarūpaṁ||
 
-jātavedanasyayā upadipa (upadvīpa) ro-upadvipa (raupadvīpa) rijātudhyāne
+jātavedanasyayā upadipa (upadvīpa) ro-upadvipa (raupadvīpa) rijātudhyāne svasana rā-upadvipa (raupadvīpa) ca-uvidigaṁ bhune (bhuvane) vā upadvīpa śrīkhaṇḍaparaśu||
 
-svasana rā-upadvipa (raupadvīpa) ca-uvidigaṁ bhune (bhuvane) vā upadvīpa
+diradavana prāciya nararudhira śāciya sapta-aṣṭādala cumbīyā (cumbiyā) re avala (avara) rā upadiciya sāyakaṁ cakramaṇikulanidhinikhila vedayanti|| guruvaraṇa tivara (trivara) sā bhagati paribhāvanā manakusuma udakapari saphalipūjā praṇava paribhārathiya saptaparibhūṣitā bhavajalanidhi saṁtarani setubhutaṁ||
 
-śrīkhaṇḍaparaśu||
+16\. (NC. 16 no. song)
 
-(16)
+rāga : paṭamaṁjali (paṭamañjarī) tāla : mātha
 
-diradavana prāciya nararudhira śāciya sapta-aṣṭādala cumbīyā (cumbiyā) re
+anila anara (anala) jalojabhuva (bhuvana) mājhe gurumaṇḍala cakralāyā (cakrarāyā)
 
-avala (avara) rā upadiciya sāyakaṁ cakramaṇikulanidhinikhila
-
-vedayanti||
-
-guruvaraṇa tivara (trivara) sā bhagati paribhāvanā manakusuma udakapari
-
-saphalipūjā
-
-praṇava paribhārathiya saptaparibhūṣitā bhavajalanidhi saṁtarani setubhutaṁ||
-
-16. (NC. 16 no. song)
-
-rāga :  paṭamaṁjali (paṭamañjarī)                       tāla : mātha
-
-anila anara (anala) jalojabhuva (bhuvana) mājhe gurumaṇḍala cakralāyā
-
-(cakrarāyā)
-
-vajrapañjala (vajrapañjara) sarajālasaṁparibhedire (saṁparimedire) gurumaṇḍala
-
+vajrapañjala (vajrapañjara) sarajālasaṁparibhedire (saṁparimedire) gurumaṇḍala  
 cakralāyā ( rāyā)||
 
-dhrū.|| ḍamarukṣara-iyā (khela-iyā) śunyakaruṇā āliṅgaṇa heruvakṣariyā (khela-iyā)
+dhrū.|| ḍamarukṣara-iyā (khela-iyā) śunyakaruṇā āliṅgaṇa heruvakṣariyā (khela-iyā) vajavārāhi (vajravārāhi) āliṅgaṇa samvarakṣara-iyā (khela-iyā)|| chatriśavīravīreśvara saṁjahi tahi tahi aṣṭaśmaśāne anuhata (anāhata) sarvadeva (śavade) va (vajra) ṣoḍaśadevī bhiranti (bhilanti) ubhayana svabhāvye|| tribhuvana tuhma eku śayana bharāṇḍa tribhuvana tuhma eku viravirā (vīravīrā) trini bhuvana nava nāta (nāṭaka) saṁprasāri re pharigera (phaligela) ubhakākāra (ekākāra)|| ahiniśi sataguru vorantu (volantu) rāga chādigela (chaḍigela) bhāva abhāve
 
-vajavārāhi (vajravārāhi) āliṅgaṇa samvarakṣara-iyā (khela-iyā)||
-
-chatriśavīravīreśvara saṁjahi tahi tahi aṣṭaśmaśāne
-
-(17)
-
-anuhata (anāhata) sarvadeva (śavade) va (vajra) ṣoḍaśadevī bhiranti
-
-(bhilanti) ubhayana svabhāvye||
-
-tribhuvana tuhma eku śayana bharāṇḍa tribhuvana tuhma eku viravirā (vīravīrā)
-
-trini bhuvana nava nāta (nāṭaka) saṁprasāri re pharigera (phaligela)
-
-ubhakākāra (ekākāra)||
-
-ahiniśi sataguru vorantu (volantu) rāga chādigela (chaḍigela) bhāva
-
-abhāve
-
-janmamaraṇabhayabandhana chādigera (chāḍigela) bhaya (jaya) maru (mora) atiya
-
+janmamaraṇabhayabandhana chādigera (chāḍigela) bhaya (jaya) maru (mora) atiya  
 sahāve||
 
-17. (NC. 80 no. song)
+17\. (NC. 80 no. song)
 
-rāga : lalita                        tāla : jhāpa
+rāga : lalita tāla : jhāpa
 
-anutara (anuttara) tathatā vaṁkāra (evaṁkāra) saṁbhāve (svabhāve)
+anutara (anuttara) tathatā vaṁkāra (evaṁkāra) saṁbhāve (svabhāve) ratnarūpacitrita vicitra-kalaśaṁ oṁ āḥ hūkāra vajrāmṛtamudaka saptasaṁśedhita jñānamṛnmayaṁ||
 
-ratnarūpacitrita vicitra-kalaśaṁ
-
-oṁ āḥ hūkāra vajrāmṛtamudaka saptasaṁśedhita jñānamṛnmayaṁ||
-
-(18)
-
-caṇḍāmṛtarasa (candrāmṛtarasa) bodhiphaladāyakaṁ sarvajinavyāpita sahajakalaśaṁ
-
+caṇḍāmṛtarasa (candrāmṛtarasa) bodhiphaladāyakaṁ sarvajinavyāpita sahajakalaśaṁ  
 jagatamalaśodhaka śunyatākaruṇābhāvasaṁsāra nāśana virakṣarūpaṁ||
 
-vajraparamābhaya (vajropamabhaya) gandhāvu (gandhāmbu) saṁyukta śaṅkhaśedhita
+vajraparamābhaya (vajropamabhaya) gandhāvu (gandhāmbu) saṁyukta śaṅkhaśedhita pañcapīyuṣaṁ hūkāramantra puṣpasaṁvadya vajrasaṁsthāpita vipātrakalaśaṁ||
 
-pañcapīyuṣaṁ
-
-hūkāramantra puṣpasaṁvadya vajrasaṁsthāpita vipātrakalaśaṁ||
-
-ghaṭamabhyantara taptarūpabhāva ākṛṣya mandākiṇo (mandākini) jalarūpaṁ
-
+ghaṭamabhyantara taptarūpabhāva ākṛṣya mandākiṇo (mandākini) jalarūpaṁ  
 jhaṭiti sādhāraṇa devatācakra jñānasatvamāniya hṛdvijakalaśaṁ||
 
-pādyādi ācamana dānapuṇyasaraṁ samayasatva praveśita vimalakalaśaṁ
+pādyādi ācamana dānapuṇyasaraṁ samayasatva praveśita vimalakalaśaṁ mahārāgadravībhūya (bhūta) bodhiciya (citta) rūpaṁ samayasatva jñānasatva ekībhutaṁ||
 
-mahārāgadravībhūya (bhūta) bodhiciya (citta) rūpaṁ samayasatva jñānasatva
+18\. (NC. 29 no. song)
 
-ekībhutaṁ||
+rāga : gandhārabhairavī tāla : jhāpa
 
-18. (NC. 29 no. song)
-
-rāga : gandhārabhairavī                        tāla : jhāpa
-
-trini (tini) loyana (locana) ca-u bahmavihārāṁ (brahmavihārā)
-
+trini (tini) loyana (locana) ca-u bahmavihārāṁ (brahmavihārā)  
 karahu pratiṣṭhā maṇḍala home||
 
-dhrū.|| home homa kara-iyā hū hū nahi ca-umārā
+dhrū.|| home homa kara-iyā hū hū nahi ca-umārā rāgadveṣamoha vandhi re chādire ( chāḍi ā)||
 
-rāgadveṣamoha vandhi re chādire ( chāḍi ā)||
-
-prajñāghaṇṭa upāya re vajrā
-
+prajñāghaṇṭa upāya re vajrā  
 ravi śaśi cāpa-i ācārya viyathā (va-iṭhā)||
 
-(19)
-
-vāma dahina kare śruvāre (surā-i) pātra
-
+vāma dahina kare śruvāre (surā-i) pātra  
 jvariya (jvaliya) vajrānala āhūti dinā||
 
-karṇa vorante (volante) re abhyantara home
-
+karṇa vorante (volante) re abhyantara home  
 vajrapavana ghaṇaciya saṁbodhā||
 
-19. (NC. 59 no. song)
+19\. (NC. 59 no. song)
 
-rāga : nāṭa                        tāla : jaṭi
+rāga : nāṭa tāla : jaṭi
 
-raktavarṇa trini loyana (locana) saṁndari (sundarī)
-
+raktavarṇa trini loyana (locana) saṁndari (sundarī)  
 aṣṭādaśa bhūja prahana (praharana) kiraṇe||
 
-dhrū.|| tuhma devi (devī) vāruṇi (vāruṇī) māmaki devi (devī)
+dhrū.|| tuhma devi (devī) vāruṇi (vāruṇī) māmaki devi (devī) jagatapramodita re mayana surāge||
 
-jagatapramodita re mayana surāge||
-
-āgamavedapurāṇe bakhāṇe
-
+āgamavedapurāṇe bakhāṇe  
 yogadharma diśā (dīkṣā) guru upadeśe||
 
-pañcabuddha svarūpaka je tuhma
-
+pañcabuddha svarūpaka je tuhma  
 sayora (sayala) yogini mājhe heruvantu heruva||
 
-satagurucaraṇa śilyaṁ gata dhariyā ( thire gata dhariyā)
-
+satagurucaraṇa śilyaṁ gata dhariyā ( thire gata dhariyā)  
 bhana-i vākavajra suraśve (surahaṁsa) rūpī||
 
-(20)
+20\. (NC. 36 no. song)
 
-20. (NC. 36 no. song)
+rāga : bhairavī tāla : trihūrā (NP. trihulā)
 
-rāga :  bhairavī                       tāla : trihūrā (NP. trihulā)
-
-namohū akāra rūpa dharu
-
+namohū akāra rūpa dharu  
 svacchavisatva urtā dharu||
 
 dhrū.|| tenā hu hu tenā tete hu hu hu||
 
-dvandvā āliṅgana (āliṅgaṇa) yoga dharu
-
+dvandvā āliṅgana (āliṅgaṇa) yoga dharu  
 vajraghaṇṭamudrā dharu||
 
-dhavara (dhavala) suśakhuna (suśaṁkhuṇa) deha dharu
-
+dhavara (dhavala) suśakhuna (suśaṁkhuṇa) deha dharu  
 sarada susohiya candra maru||
 
-māyā deha riṇa (līna) jagu
-
+māyā deha riṇa (līna) jagu  
 svahiya karuṇā satva mahu||
 
-21. (NC. 81 no. song)
+21\. (NC. 81 no. song)
 
-rāga : śṛṁgāramāraśrī (śṛṅgāramālaśrī)              tāla : mātha
+rāga : śṛṁgāramāraśrī (śṛṅgāramālaśrī) tāla : mātha
 
-tricakra raviśaśi maṇḍalamājhe sthiti ānanda muruti dharā
-
+tricakra raviśaśi maṇḍalamājhe sthiti ānanda muruti dharā  
 vajravārāhī āliṅgaṇa samvarā nānāraśmi mahojvalā (mahojjvalā)||
-
-(21)
 
 dhrū.|| tenā hū hū tenā hū hū tenā tete hū hū hū||
 
-nīlavarṇa catuvakra (caturvakta) pratimukha trinetraṁ paramānanda muruti dharā
-
+nīlavarṇa catuvakra (caturvakta) pratimukha trinetraṁ paramānanda muruti dharā  
 viśvāvajra arddhacandra jaṭāmakuṭa dharā hāḍābharaṇa suśobhitā||
 
-vajaghaṇṭa (vajraghaṇṭa) gajacarma ḍamaru khaṭvāṅge viramānanda muruti dharā
-
+vajaghaṇṭa (vajraghaṇṭa) gajacarma ḍamaru khaṭvāṅge viramānanda muruti dharā  
 karati kapāla paraśu pāśa triśulā brahmaśiradharā vyārghacarma kaṭi veṣṭhitā||
 
-digaṁ vidagaṁ kākāsyādi yamaḍākini devī sahajānanda muruti dharā
-
+digaṁ vidagaṁ kākāsyādi yamaḍākini devī sahajānanda muruti dharā  
 namāmi namāmi śrīcakrasamvarā satagurucaraṇa ārādhitā||
 
-22. (NC. 60 no. song)
+22\. (NC. 60 no. song)
 
-rāga : pañcama                         tāla : jhāpa
+rāga : pañcama tāla : jhāpa
 
-jvalita vajranara (vajrānala) ravi śasi (śaśi) kuṁcita (kuñcita)
+jvalita vajranara (vajrānala) ravi śasi (śaśi) kuṁcita (kuñcita) drāva-i oṁkāra nādarūpī kunduruyoge tribhuvana riṇā (līṇā) pa-isa-i jina śaśi vindurūpī|| dhrū.|| paramānanda muruti rūpadhāri (rūpadhārī) krodhādhipaśrīmañjuśrīvajrā oṁ ā (āḥ) hu krodhādhipa śrīmaṁjuvajrā (śrīmañjuvajrā)|| kuliśakamalasaṁyoge sahajānanda pavana taraṁga (taraṅga) surina gati trayamukha (trimukha) ṣanbhuja (ṣaṭabhūja) ratnamukuṭadhārikṛṣṇa śitānana (sitānana) dahina vāme|| indu (indu) maṇḍalāparivajraparyaṁkāsana (paryaṅkāsana) kuṁkuma (rūṇa tanu prajvalitā vajrakhaḍga sara (śara) dahinakara dhārivāme ghaṇṭātpala cāpayi dhāri|| vicitraratna ābharaṇabhūṣita sphalayi (sphara-i) anega (aneka) mūruti rūpa śataguru (sataguru) caraṇakamala praśādā (prasādā) namāmi paramāmi (praṇamāmi) lilāpadaṁ (līlāpadaṁ)||
 
-drāva-i oṁkāra nādarūpī
+23\. (NC. 40 no. song)
 
-kunduruyoge tribhuvana riṇā (līṇā) pa-isa-i jina śaśi vindurūpī||
+rāga : dhanāśrī tāla : jaṭi
 
-dhrū.|| paramānanda muruti rūpadhāri (rūpadhārī) krodhādhipaśrīmañjuśrīvajrā
+sarvākrāntā mahāsukha kṣara ca-u ānanda dehā tribhuvana phalayi (sphara-i) mahāsukha rāyā candrasūrya du-i bheriyā (bhediyā) dhrū.|| na pāpariṇā (līnā) na punarīṇā (pūṇyalīnā) tribhuvana eka svarūpī sarvavikalpa vidhvaṁśani (vidhvaṁsani) devī anuttarajñānavaradāyanī amitābha maṇḍala vandīyāre sthiti kalpā nara miva rūpadhārī karati (karaṭi) kapārā (kapālā) khaṭvāṁga (khaṭvāṅga) dhārī prajñājñāna varadehā digamvara mukuṭa keśi cakrikuṇḍala kaṇṭhīdhārī rucaka mekhalā pāyaladhārī grīvye rūdra naraśila mālā sarvatathāgata jananī devī virahita bhāva abhāvye (abhāve) śrī vajrayoginīcaraṇa śilyagata (śiragata) gāvanti samarasavajrā
 
-(22)
+24\. (NC. 82 no. song)
 
-oṁ ā (āḥ) hu krodhādhipa śrīmaṁjuvajrā (śrīmañjuvajrā)||
+rāga : kāmoda tāla : ṣaṭakaṁkāla
 
-kuliśakamalasaṁyoge sahajānanda pavana taraṁga (taraṅga) surina gati
+hu vija (vīja) sambhava khasama dehā navarasa dvātriṁśa lakṣmaṇa dharā dvādaśabhūjā veda vadanā dvādaśa vaktra raktanetraṁ dhrū.|| namāmi śrītricakreśvara mārabhaya bhavabhayaharaṇaṁ caturaviṁśati piṭheśvara (pīṭheśvara) chatriśaṁ vīravīreśvarā ca-ucakra pradakṣiṇi parivṛtā devī saṁpuṭa prajvalita sthitā prajñāsaṁpuṭa ālikāli pradākrāntā atisundarā dvādaśadevī ekubhāvā namāmi śrīcakrasamvarā śataguru (sataguru) caraṇaṁ silyaṁgataṁ (siraṁgataṁ) dhārya bhanayi gīta śrīvajrakuliśā
 
-trayamukha (trimukha) ṣanbhuja (ṣaṭabhūja) ratnamukuṭadhārikṛṣṇa śitānana
+25\. (NC. omit this song)
 
-(sitānana) dahina vāme||
+rāga : śṛṁgāramāraśrī (śṛṅgāramālaśrī) tāla : mātha
 
-indu (indu) maṇḍalāparivajraparyaṁkāsana (paryaṅkāsana) kuṁkuma (rūṇa tanu
-
-prajvalitā
-
-vajrakhaḍga sara (śara) dahinakara dhārivāme ghaṇṭātpala cāpayi dhāri||
-
-vicitraratna ābharaṇabhūṣita sphalayi (sphara-i) anega (aneka) mūruti rūpa
-
-śataguru (sataguru) caraṇakamala praśādā (prasādā) namāmi paramāmi
-
-(praṇamāmi) lilāpadaṁ (līlāpadaṁ)||
-
-23. (NC. 40 no. song)
-
-rāga : dhanāśrī                        tāla : jaṭi
-
-sarvākrāntā mahāsukha kṣara ca-u ānanda dehā
-
-tribhuvana phalayi (sphara-i) mahāsukha rāyā candrasūrya du-i bheriyā (bhediyā)
-
-dhrū.|| na pāpariṇā (līnā) na punarīṇā (pūṇyalīnā) tribhuvana eka svarūpī
-
-sarvavikalpa vidhvaṁśani (vidhvaṁsani) devī anuttarajñānavaradāyanī
-
-(23)
-
-amitābha maṇḍala vandīyāre sthiti kalpā nara miva rūpadhārī
-
-karati (karaṭi) kapārā (kapālā) khaṭvāṁga (khaṭvāṅga) dhārī prajñājñāna
-
-varadehā
-
-digamvara mukuṭa keśi cakrikuṇḍala kaṇṭhīdhārī
-
-rucaka mekhalā pāyaladhārī grīvye rūdra naraśila mālā
-
-sarvatathāgata jananī devī virahita bhāva abhāvye (abhāve)
-
-śrī vajrayoginīcaraṇa śilyagata (śiragata) gāvanti samarasavajrā
-
-24. (NC. 82 no. song)
-
-rāga : kāmoda                        tāla : ṣaṭakaṁkāla
-
-hu vija (vīja) sambhava khasama dehā navarasa dvātriṁśa lakṣmaṇa dharā
-
-dvādaśabhūjā veda vadanā dvādaśa vaktra raktanetraṁ
-
-dhrū.|| namāmi śrītricakreśvara mārabhaya bhavabhayaharaṇaṁ
-
-caturaviṁśati piṭheśvara (pīṭheśvara) chatriśaṁ vīravīreśvarā
-
-ca-ucakra pradakṣiṇi parivṛtā devī saṁpuṭa prajvalita sthitā
-
-(24)
-
-prajñāsaṁpuṭa ālikāli pradākrāntā atisundarā
-
-dvādaśadevī ekubhāvā namāmi śrīcakrasamvarā
-
-śataguru (sataguru) caraṇaṁ silyaṁgataṁ (siraṁgataṁ) dhārya bhanayi gīta
-
-śrīvajrakuliśā
-
-25. (NC. omit this song)
-
-rāga :  śṛṁgāramāraśrī (śṛṅgāramālaśrī)                       tāla : mātha
-
-dvibhūja ekamukha raktavarṇa trinetrā
-
+dvibhūja ekamukha raktavarṇa trinetrā  
 mukuṭa (mukuṭa) keśa digambarā||
 
-dhrū.|| tenā hū tenā hū hū
+dhrū.|| tenā hū tenā hū hū tenā tete hū hū hū||
 
-tenā tete hū hū hū||
-
-vāma karoṭaka dahine karoti
-
+vāma karoṭaka dahine karoti  
 hāḍa āmaraṇa susobhitā (suśobhitā)||
 
-sūryamaṇḍala mājhe tāṇḍava muruti
-
+sūryamaṇḍala mājhe tāṇḍava muruti  
 vajramaṇḍita vibhūṣitā||
 
-śataguru (sataguru) caraṇa śilyagata (śiragata) dhariyā
-
+śataguru (sataguru) caraṇa śilyagata (śiragata) dhariyā  
 vajravārāhī tujupāya saraṇā (śaraṇā)||
 
-(25)
+26\. (NC. 2 no. extra pada)
 
-26. (NC. 2 no. extra pada)
+rāga : toḍi tāla : mātha
 
-rāga : toḍi                        tāla : mātha
+kolāyile (kolāyire) thiyā volā mumuni le (re) kanakolā ghanakapithihā-i vajra-i karuṇa kriyā-i na kolā dhrū.|| malayajaṁ kunduru vajra-i ḍiṇḍi mātā nahi vajra-ī tahi maru khājana gāṁdhe mayetā piva-i na yā-i hālekālesana (kāliṁjana) panayā-i duṇuru (dunduru) vajra nayā-ī ca-u sama kasturi silhā karpūra lova nayā-i malayajaṁ-i dhana (malayaṁja dhana) śāli jale stahi maru khājana yā-i prekhu nakṣatra karante śuddhāśuddha na muna-i nilaṁsuha aṁga (aṅga) candrāva-iyā tahi ja surā pānayā-i
 
-kolāyile (kolāyire) thiyā volā mumuni le (re) kanakolā
+27\. (NC. 50 no. song)
 
-ghanakapithihā-i vajra-i karuṇa kriyā-i na kolā
+rāga : trāvali (tārāvali) tāla : (mātha)
 
-dhrū.|| malayajaṁ kunduru vajra-i ḍiṇḍi mātā nahi vajra-ī
-
-tahi maru khājana gāṁdhe mayetā piva-i na yā-i
-
-hālekālesana (kāliṁjana) panayā-i duṇuru (dunduru) vajra nayā-ī
-
-ca-u sama kasturi silhā karpūra lova nayā-i
-
-malayajaṁ-i dhana (malayaṁja dhana) śāli jale stahi maru khājana yā-i
-
-prekhu nakṣatra karante śuddhāśuddha na muna-i
-
-nilaṁsuha aṁga (aṅga) candrāva-iyā tahi ja surā pānayā-i
-
-27. (NC. 50 no. song)
-
-rāga : trāvali (tārāvali)                         tāla : (mātha)
-
-sarvabuddha vibuddha maṇḍītā viśvamālaṁ (viśvamāra) chedani
-
+sarvabuddha vibuddha maṇḍītā viśvamālaṁ (viśvamāra) chedani  
 vajrayogini vaja (vajra) maṇḍīta kāragharā ( kālagharā) trilocani||
 
-dhrū.|| namāmi vāchali siddhiyogini gaṇa maṇḍītā
+dhrū.|| namāmi vāchali siddhiyogini gaṇa maṇḍītā aṣṭariddhi ( ṛddhi) sarvasiddhi yoginigaṇa maṇḍitā||
 
-aṣṭariddhi ( ṛddhi) sarvasiddhi yoginigaṇa maṇḍitā||
-
-ādityamaṇḍala teja samarasa dipa (dīpa) māla (mālā) śuvimvarā (suvimvarā)
-
-(26)
-
+ādityamaṇḍala teja samarasa dipa (dīpa) māla (mālā) śuvimvarā (suvimvarā)  
 cakrikuṇḍala kaṇṭhi (kaṇṭhī) locaka (rocaka) mekhalā vibhūṣitā||
 
-karati khatpara (kharpara) māla (māra) chedani mukuṭa keśa digambarā
+karati khatpara (kharpara) māla (māra) chedani mukuṭa keśa digambarā muṇḍamālā khaṭvāṁga (khaṭvāṅga) maṇḍītā lallajihvā (lolajihvā) bhayaṁkarā (bhayaṅkarā)||
 
-muṇḍamālā khaṭvāṁga (khaṭvāṅga) maṇḍītā lallajihvā (lolajihvā)
-
-bhayaṁkarā (bhayaṅkarā)||
-
-tuhma devī eku anekā sayara (sakala) viśvaviyāpitā (vyāpitā)
-
+tuhma devī eku anekā sayara (sakala) viśvaviyāpitā (vyāpitā)  
 tuju caraṇa śilyaṁ dhari (śiraṁdhari) avadhuva (avadhūta) karṇapā gāva-iyā||
 
-28. (NC. 37 no. song)
+28\. (NC. 37 no. song)
 
-rāga : vibhāsa                         tāla : mātha
+rāga : vibhāsa tāla : mātha
 
-uditā tara-iyā pavanadhutā (pavanadhūtā)
-
+uditā tara-iyā pavanadhutā (pavanadhūtā)  
 valaṁsuha dāmakakāśa lakṣatā||
 
-dhrū.|| ghora duṣṭāra (dustāra) bhavanita lalitā
+dhrū.|| ghora duṣṭāra (dustāra) bhavanita lalitā akhaya (akṣaya) niraṁjana (nirañjana) mokṣakṛtā||
 
-akhaya (akṣaya) niraṁjana (nirañjana) mokṣakṛtā||
-
-dinakara maṇḍala madhyegatā
-
+dinakara maṇḍala madhyegatā  
 karuṇāmṛta rasaṁ sevakṛtā||
 
-(27)
+dagdhā (dvandvā) āliṁgaṇa ( āliṅgaṇa) bhoya (bhaya) pratinihatā (pratiniyatā) devāsura naraśi (naraśira) namitā||
 
-dagdhā (dvandvā) āliṁgaṇa ( āliṅgaṇa) bhoya (bhaya) pratinihatā
-
-(pratiniyatā)
-
-devāsura naraśi (naraśira) namitā||
-
-gāvanti pavanapati gurubhaṭṭārā
-
+gāvanti pavanapati gurubhaṭṭārā  
 vajravārāhī tuju sire (śire) namitā||
 
-29. (NC. 38 no. song)
+29\. (NC. 38 no. song)
 
-rāga : gandhārabhairavī                        tāla : jhāpa
+rāga : gandhārabhairavī tāla : jhāpa
 
-vivihaṁ vihuna re mālavi (māra ravi) śaśi vadane
+vivihaṁ vihuna re mālavi (māra ravi) śaśi vadane devāsura nara bhuvana hetu kuruṇā dhrū. || nācai re namāmi śrīsamvara virā (vīrā) vajrayogini rati le (re) sāsama śṛṅgārā vajravārāhī āligaṇa (āliṅgaṇa) kaṇṭhe chatrisaṁ (chatriśaṁ) viraṁvireśvara (vīravīreśvara ) samvaramaṇḍala gokūdahana vimvumāṁsa (vimvumāṁsa) śubhakṣante karuṇārūṇa locana ciye sahāvye dvādaśa bhūja dhariyā cāri ca-uvadane nila (nīla) sahāvye gagaṇa tuju litā (līnā)
 
-devāsura nara bhuvana hetu kuruṇā
+30\. (NC. 87 no. song)
 
-dhrū. || nācai re namāmi śrīsamvara virā (vīrā)
+rāga : gandhārabhairavī tāla : jhāpa
 
-vajrayogini rati le (re) sāsama śṛṅgārā
+tridala padma guhye maṇḍala mahāsukhakṣare devī vajravirāsini (vajravilāsini) tatvajñānacakre dhrū.|| piva-i re mahārasa gokūdahane svargamokṣamārgasatva udhāraṇārtha (uddhāraṇārtha) vajravārāhī āliṅgaṇa gagaṇe tribhuvana devāsura nara devī pūjā pūjya guhyābhiṣeka anuttarakriyā satvanaracitta tatra kriyāsamucaye (samuccaya) gurupraśādena (guruprasādena) durgati nāśanaṁ bhana-i kuladatta ācārya caritā
 
-vajravārāhī āligaṇa (āliṅgaṇa) kaṇṭhe
+31\. (NC. 24 no. song)
 
-chatrisaṁ (chatriśaṁ) viraṁvireśvara (vīravīreśvara ) samvaramaṇḍala
+rāga : pañcama tāla : trihūrā
 
-gokūdahana vimvumāṁsa (vimvumāṁsa) śubhakṣante
+jaya vācchali heruva dharayi (dharaṇī) sayara (sakala) surāsura jagata udhāri dhrū.|| te he bhagavati pāśu (pāda) kamala mahimaṇḍala naupura rūṇaṁ jhuṇaṁ kārā||
 
-(28)
-
-karuṇārūṇa locana ciye sahāvye
-
-dvādaśa bhūja dhariyā cāri ca-uvadane
-
-nila (nīla) sahāvye gagaṇa tuju litā (līnā)
-
-30. (NC. 87 no. song)
-
-rāga : gandhārabhairavī                        tāla : jhāpa
-
-tridala padma guhye maṇḍala mahāsukhakṣare
-
-devī vajravirāsini (vajravilāsini) tatvajñānacakre
-
-dhrū.|| piva-i re mahārasa gokūdahane
-
-svargamokṣamārgasatva udhāraṇārtha (uddhāraṇārtha)
-
-vajravārāhī āliṅgaṇa gagaṇe
-
-tribhuvana devāsura nara devī
-
-pūjā pūjya guhyābhiṣeka anuttarakriyā
-
-satvanaracitta tatra kriyāsamucaye (samuccaya)
-
-(29)
-
-gurupraśādena (guruprasādena) durgati nāśanaṁ
-
-bhana-i kuladatta ācārya caritā
-
-31. (NC. 24 no. song)
-
-rāga : pañcama                         tāla : trihūrā
-
-jaya vācchali heruva dharayi (dharaṇī) sayara (sakala) surāsura jagata udhāri
-
-dhrū.|| te he bhagavati pāśu (pāda) kamala mahimaṇḍala naupura rūṇaṁ jhuṇaṁ kārā||
-
-hāḍābharaṁgaṁ (hāḍābharaṇaṁ) ābharaṇa vibhūṣitaṁ mekhara (mekhala) ghaṇṭa ulolā
-
+hāḍābharaṁgaṁ (hāḍābharaṇaṁ) ābharaṇa vibhūṣitaṁ mekhara (mekhala) ghaṇṭa ulolā  
 triṇi trini trinayani trini nayanā||
 
-karati khatpara (kharpara) jivye (grīvye) rudra naraśilaṁ (nara śiraṁ) mālā
-
+karati khatpara (kharpara) jivye (grīvye) rudra naraśilaṁ (nara śiraṁ) mālā  
 kuñcita khaṭvāṅgavara mukuṭa keśā||
 
-siraśaṁ (śirasi) sidura (sindhura) rāge kajala (kajjala) sphulā
-
-(sphūrā)
-
-(30)
+siraśaṁ (śirasi) sidura (sindhura) rāge kajala (kajjala) sphulā (sphūrā)
 
 kasturi karpūra tāmbula sukhasārā||
 
-bhana-i suratavajra vācchalidāsā
-
+bhana-i suratavajra vācchalidāsā  
 śrīvajradevī prasāde śrīheruva pāyā-i (pāyā)||
 
-32. (NC. not collect this song)
+32\. (NC. not collect this song)
 
-rāga : kāmoda                         tāla : khaṭakaṁkāla
+rāga : kāmoda tāla : khaṭakaṁkāla
 
-avani nihita jānu nila (nīla) sama dehā
-
+avani nihita jānu nila (nīla) sama dehā  
 kekara trinayana bhiṣama (bhīṣaṇa) vadanā||
 
-dhrū.|| tenā hū hū tenā hū hū
+dhrū.|| tenā hū hū tenā hū hū hū hū hū hū ! jāta acala krodha lāyā (śayā)|| nividita (nivedita) dhanadyuti śobhita bhage (aṅge) pāśa khaḍgadhārī tribhuvana nātha harihara brahmā indra ca-umālā|| māravighna dyuti śatrubhaya haraṇaṁ
 
-hū hū hū hū ! jāta acala krodha lāyā (śayā)||
-
-nividita (nivedita) dhanadyuti śobhita bhage (aṅge)
-
-pāśa khaḍgadhārī tribhuvana nātha
-
-harihara brahmā indra ca-umālā||
-
-māravighna dyuti śatrubhaya haraṇaṁ
-
-vividha ratna maulilaṁkṛta (mauli alaṁkṛta) dehā
-
+vividha ratna maulilaṁkṛta (mauli alaṁkṛta) dehā  
 jata (jagata) vāñchītabalaphaladāyakaṁ (vāñchitavaraphaladāyakaṁ)||
 
-(31)
+33\. (NC. not collect this song)
 
-33. (NC. not collect this song)
+rāga : kāmoda tāla : khaṭakaṁkāla
 
-rāga :  kāmoda                       tāla : khaṭakaṁkāla
+avani nihita vāma jānu khaṅga (khaḍga) karaṇe māra saṁtrāśā rāga dveṣa moha vaṁndhīra (vandhīre) pāśa tribhuvana lāyā (rāyā) acalavīrā dhrū.|| namāmi śrīcandramahāroṣaṇā jāta mṛtyubhaya hṛditā viśvanātha viśvavyāpita vīravikramamahākrodha rāyā atibhīṣaṇāda ūrdhvapracaṇḍā karāyā (karāla) vinduni kiraṇā piṇḍīta adharā kekara nayanā veri (vīra) saṁtrāśā rākhaha śaraṇā mādhava māyā puraṁndrabahmā (purandrabrahmā) raudra piśācāpāda ābharaṇā samarasa māyā raṁga (rāga) vimohā jñānalāyā (rāga) samohita dehā ratnābharaṇā prajvalita mauli keyura naupura rūṇaṁ rūṇaṁ kārā sunara (suranara) nāgā vandīta caraṇārāya (caraṇārāja) surāsu (surāsura) acalavīrā
 
-avani nihita vāma jānu khaṅga (khaḍga) karaṇe māra saṁtrāśā
+34\. (NC. 46 no. song)
 
-rāga dveṣa moha vaṁndhīra (vandhīre) pāśa tribhuvana lāyā (rāyā) acalavīrā
+rāga : vasanta tāla : durjabhāna
 
-dhrū.|| namāmi śrīcandramahāroṣaṇā jāta mṛtyubhaya hṛditā
-
-viśvanātha viśvavyāpita vīravikramamahākrodha rāyā
-
-atibhīṣaṇāda ūrdhvapracaṇḍā karāyā (karāla) vinduni kiraṇā
-
-piṇḍīta adharā kekara nayanā veri (vīra) saṁtrāśā rākhaha śaraṇā
-
-mādhava māyā puraṁndrabahmā (purandrabrahmā) raudra piśācāpāda ābharaṇā
-
-samarasa māyā raṁga (rāga) vimohā jñānalāyā (rāga) samohita dehā
-
-ratnābharaṇā prajvalita mauli keyura naupura rūṇaṁ rūṇaṁ kārā
-
-sunara (suranara) nāgā vandīta caraṇārāya (caraṇārāja) surāsu (surāsura)
-
-acalavīrā
-
-34. (NC. 46 no. song)
-
-rāga :  vasanta                       tāla : durjabhāna
-
-atasi kusuma dyuti deha prabhāśvarā (prabhāsvarā)
-
+atasi kusuma dyuti deha prabhāśvarā (prabhāsvarā)  
 vividhi ratnamaṇi mukuṭa vibhūṣitā||
 
-dhrū.|| nācai re śrī-acalavīrā
-
-tenā ca-u ānanda virāsa-i (vilāsa-i) acalā||
-
-vyoma udbhava bindu mudrā darśanā
-
-(32)
+dhrū.|| nācai re śrī-acalavīrā tenā ca-u ānanda virāsa-i (vilāsa-i) acalā|| vyoma udbhava bindu mudrā darśanā
 
 prajñā āliṁgaṇa (āliṅgaṇa) advaya mahāsuhāṁ (mahāsukhā)||
 
-virāgacandra (candra) dyuti bhavabhayaṁkarā (bhavabhayaṅkarā)
-
+virāgacandra (candra) dyuti bhavabhayaṁkarā (bhavabhayaṅkarā)  
 tasya nihita khaḍga tarjani pāśā||
 
-māla (māra) cartu (catura) dapaṇa (darpaṇa) niravighna (nikhilavighna) hantā
-
+māla (māra) cartu (catura) dapaṇa (darpaṇa) niravighna (nikhilavighna) hantā  
 ravi śaśi juganata gagaṇa virāśa-i (vilāsa-i) acalā||
 
-35. (NC. 14 no. song)
+35\. (NC. 14 no. song)
 
-rāga : mālava                         tāla : mātha (NC. omit)
+rāga : mālava tāla : mātha (NC. omit)
 
-jinabhuva avadhuta heruva lāyā
-
+jinabhuva avadhuta heruva lāyā  
 śrīhata gamane yogini pa-ise||
 
-dhrū.|| ānandaṁdida (ānandādi) vācchalī ānandādi devā (devo)
+dhrū.|| ānandaṁdida (ānandādi) vācchalī ānandādi devā (devo) pari nācati (nācanti) heruva manasā saṁpurṇā (sampūrṇā)||
 
-pari nācati (nācanti) heruva manasā saṁpurṇā (sampūrṇā)||
-
-puṣkasi tahi maru nijakula heruva
-
+puṣkasi tahi maru nijakula heruva  
 sarvari (śavarī) anehā pīva-i (piva-i) saṁtoke (santoṣe)||
 
-(33)
-
-śrīvaṁdiyāne (śrī-uḍiyāne) jvala-i caṇḍāli
-
+śrīvaṁdiyāne (śrī-uḍiyāne) jvala-i caṇḍāli  
 gīta anehā kṛdanti (krīḍanti) vājaṁnti (vājanti)||
 
-ālikāli du-i pāda dharaṁnte (dharante)
-
+ālikāli du-i pāda dharaṁnte (dharante)  
 e ca-u yogini maṅgala gīte||
 
-pa-isa-i dvamvī (ḍomvi) adaya (advaya) saṁbhāve (svabhāve)
-
+pa-isa-i dvamvī (ḍomvi) adaya (advaya) saṁbhāve (svabhāve)  
 kridanti (krīḍantī) kamalakuliśa vajabhive (vajrabhedi)||
 
-ghasmari (ghasasari) ghori caurivetāri (vetāli)
-
+ghasmari (ghasasari) ghori caurivetāri (vetāli)  
 lepana ca-usama heruva vālī||
 
-36. (NC. 1 no. song)
+36\. (NC. 1 no. song)
 
-rāga :  varṇādi ( karṇāṭi)                       tāla : jhāpa
+rāga : varṇādi ( karṇāṭi) tāla : jhāpa
 
-trihaṇḍā cāpa-i yogini deha kavādī (aṅkavālī)
-
+trihaṇḍā cāpa-i yogini deha kavādī (aṅkavālī)  
 kamalakuliśa ghaṇṭa karahū viyāra||
 
-dhrū.|| yogini tumha vinu khaṇahū na jiva-i
+dhrū.|| yogini tumha vinu khaṇahū na jiva-i torā (tora) muhacuṁviyā re kamasaṁ (kamalarasaṁ) piva-i||
 
-(34)
-
-torā (tora) muhacuṁviyā re kamasaṁ (kamalarasaṁ) piva-i||
-
-kṣepahayogini repa (lepa) na jā-i (jāya)
-
+kṣepahayogini repa (lepa) na jā-i (jāya)  
 maṇikula vahiyā re vaṁdiyāna (uḍiyāna) samāne (samā-a)||
 
-śāśva (śāsa) gharaṁ (dhara) dhore kuṁciya (kuñci-a) tāle (tāla)
-
+śāśva (śāsa) gharaṁ (dhara) dhore kuṁciya (kuñci-a) tāle (tāla)  
 candrasūrya du-i pakṣa na bharāḍo||
 
-bhana-i godāri hama kuru vīrā
-
+bhana-i godāri hama kuru vīrā  
 naraya (nara) nāri mājhe ubhaya nahaṁ vīrā||
 
-37. (NC. 45 no. song)
+37\. (NC. 45 no. song)
 
-rāga : gaḍagri ( gauḍī)                       tāla : ekatāla (NC. omit)
+rāga : gaḍagri ( gauḍī) tāla : ekatāla (NC. omit)
 
-cakri kuṇḍala kaṇṭhi locaka (rocaka) mekhala bhūṣitā grīvye rudra
+cakri kuṇḍala kaṇṭhi locaka (rocaka) mekhala bhūṣitā grīvye rudra naraśila (narathira) mālā
 
-naraśila (narathira) mālā
+śile (śire) cakri cakri la-iyā bhasma (bhaṣma) vibhūṣitā gagaṇa katoḍi vaṁdhuli (vandhuri) lāyā dhrū.|| prabhuśaśi heruva me moru kolā jugya nātha śrīsamvara lāyā (rāyā) vajrakaroṭaka hāta dhariyā kaṇṭhī kriyāḍa khaṭṭāge (khaṭṭavāṅge) saṁpuṭa yogini kamala vihāsi (vikaśi) gera (gela) mahāsukha meri praśāde (prasāde) vajravārāhī āliṅgaṇa samvara nāca-i vahuvihaṁ (vahuvidhaṁ) ra (rasa) bhaṁge (bhaṅge) vācchalī koli (kole) raiyā (laiyā) kridaṁnti (kṛḍanti) heruva ardhabhuvanaṁ sphuraṇa susaṁge sahaja saṁvṛti reyā (laiyā) gāvanti karṇapāra (karṇapāda) śrīheruva caraṇaprasāde prajñā āliṅgaṇa kridaṁnti (kṛḍanti) heruva virāsa-i (vilāsa-i) śunyakaruṇā
 
-(35)
+38\. (NC. 25 no. song)
 
-śile (śire) cakri cakri la-iyā bhasma (bhaṣma) vibhūṣitā gagaṇa katoḍi
+rāga : bhairavī (NC.) bhairava) tāla : matha
 
-vaṁdhuli (vandhuri) lāyā
+jayaṁ jayaṁ vāccha (vācchali) sayara (sakala) śubhāśaṁkarī (śubhāṅkarī) akha (akhaya) dukha saṁhāraṇi dhrū.|| ruṇaṁ jhuṇaṁ anehā hūkāra nāca-ī (nāca-i) māra nirvārūve (nirārūpe)|| jima parayāni re dehā pura re jina janani le (re) vajayogini (vajrayogini) jayaṁ jayaṁ hāḍābharaṇa suśobhā karati kapāla khaṭvāṅgadhāri||
 
-dhrū.|| prabhuśaśi heruva me moru kolā jugya nātha śrīsamvara lāyā (rāyā)
-
-vajrakaroṭaka hāta dhariyā kaṇṭhī kriyāḍa khaṭṭāge (khaṭṭavāṅge)
-
-saṁpuṭa yogini kamala vihāsi (vikaśi) gera (gela) mahāsukha meri praśāde
-
-(prasāde)
-
-vajravārāhī āliṅgaṇa samvara nāca-i vahuvihaṁ (vahuvidhaṁ) ra (rasa) bhaṁge
-
-(bhaṅge)
-
-vācchalī koli (kole) raiyā (laiyā) kridaṁnti (kṛḍanti) heruva
-
-ardhabhuvanaṁ sphuraṇa susaṁge
-
-sahaja saṁvṛti reyā (laiyā) gāvanti karṇapāra (karṇapāda) śrīheruva
-
-caraṇaprasāde
-
-prajñā āliṅgaṇa kridaṁnti (kṛḍanti) heruva virāsa-i (vilāsa-i)
-
-śunyakaruṇā
-
-(36)
-
-38. (NC. 25 no. song)
-
-rāga : bhairavī (NC.) bhairava)                         tāla : matha
-
-jayaṁ jayaṁ vāccha (vācchali) sayara (sakala) śubhāśaṁkarī (śubhāṅkarī) akha
-
-(akhaya) dukha saṁhāraṇi
-
-dhrū.|| ruṇaṁ jhuṇaṁ anehā hūkāra nāca-ī (nāca-i) māra nirvārūve (nirārūpe)||
-
-jima parayāni re dehā pura re jina janani le (re) vajayogini
-
-(vajrayogini)
-
-jayaṁ jayaṁ hāḍābharaṇa suśobhā karati kapāla khaṭvāṅgadhāri||
-
-jayaṁ jayaṁ raudraśmaśāne sthira grivye rudranaraśila (naraśira) mālā
-
+jayaṁ jayaṁ raudraśmaśāne sthira grivye rudranaraśila (naraśira) mālā  
 jayaṁ jayaṁ rākhahū jagatasaṁsāre praṇamāmi advaya saṁvācchali||
 
-36. (NC. 8 no. song)
+36\. (NC. 8 no. song)
 
-rāga : gvaḍagri (gauḍī)                        tāla : mātha
+rāga : gvaḍagri (gauḍī) tāla : mātha
 
-dvaṁvini (ḍombini) sarovara virāsa-i (vilāsa-i) ka-ise
+dvaṁvini (ḍombini) sarovara virāsa-i (vilāsa-i) ka-ise utha bharāḍo maṇḍala lāyā (rāyā)
 
-utha bharāḍo maṇḍala lāyā (rāyā)
+dhrū.|| hejaṁkāra (evaṁkāra) hamare (kamale) jagata nivosiyāre (nivāsiyāre) amiya amiya niraṁjana (nirañjana) deśe sahaja sundarī jina pa-iśe e ca-u yogini yele mele (ele mele) melā vajravārāhi āliṅgaṇa lā (kolā) uṭha bharāḍa karuṇa kvāri (kapāli) jayaṁ jayaṁ āliṅgaṇa nilavarṇa (nīlavarṇa) vāri (vālī)
 
-(37)
+40\. (NC. 17 no. song)
 
-dhrū.|| hejaṁkāra (evaṁkāra) hamare (kamale) jagata nivosiyāre (nivāsiyāre)
+rāga : lalita tāla : jhāpa
 
-amiya amiya niraṁjana (nirañjana) deśe
+sodaśa (ṣoḍaśa) hāyana taruṇa kiyā śilavāsā nāmi ṭore rājaya hārā
 
-sahaja sundarī jina pa-iśe
-
-e ca-u yogini yele mele (ele mele) melā
-
-vajravārāhi āliṅgaṇa lā (kolā)
-
-uṭha bharāḍa karuṇa kvāri (kapāli)
-
-jayaṁ jayaṁ āliṅgaṇa nilavarṇa (nīlavarṇa) vāri (vālī)
-
-40. (NC. 17 no. song)
-
-rāga : lalita                         tāla : jhāpa
-
-sodaśa (ṣoḍaśa) hāyana taruṇa kiyā śilavāsā nāmi ṭore rājaya
-
-hārā
-
-hāḍamāra (hāḍamāla) ābharaṇa kimiti tuju sarāyana pāvaṇa (pāvana)
-
+hāḍamāra (hāḍamāla) ābharaṇa kimiti tuju sarāyana pāvaṇa (pāvana)  
 sila (śira) muniya hārā||
 
-(38)
-
-devī ka-ī tuliya kimiti tujaṁ rāta sāriya (śarīrā)
-
+devī ka-ī tuliya kimiti tujaṁ rāta sāriya (śarīrā)  
 dahini āliha mohadhara siddhi vīrā trini nayana ati guruvo||
 
-niraṁ surata maṇḍa (maṇḍala ) majhe vaśasi satāyā aguhya dharasi nakkapālā
+niraṁ surata maṇḍa (maṇḍala ) majhe vaśasi satāyā aguhya dharasi nakkapālā (narakapālā)
 
-(narakapālā)
-
-kara (karaṭi) kapāla khaṭvāṁga mṛgahārā pañcasi (pañcaśira) jaṭāmakuṭa
-
+kara (karaṭi) kapāla khaṭvāṁga mṛgahārā pañcasi (pañcaśira) jaṭāmakuṭa  
 keśa kariyā||
 
-pañcatathāgata dahasi ca-udevī kahaṇitha devī pācani jayaṁ
+pañcatathāgata dahasi ca-udevī kahaṇitha devī pācani jayaṁ jagata māruṇa sana (māra nāśana) sayara (sayala) jagumātā jagatā sasisa (aśeṣa) mo-i apakoṭiyaṁ||
 
-jagata māruṇa sana (māra nāśana) sayara (sayala) jagumātā jagatā sasisa
-
-(aśeṣa) mo-i apakoṭiyaṁ||
-
-bhavadukha bheta (bhīta) savinaya suratavajra kasya jānu devi guruprasāde
-
+bhavadukha bheta (bhīta) savinaya suratavajra kasya jānu devi guruprasāde  
 aciya ciya citu disye jahatāthi janani bhava abhāve||
 
-(39)
+41\. (NC. 13 no. song)
 
-41. (NC. 13 no. song)
+rāga : bhairavī tāla : ekatāla (NC. omit)
 
-rāga : bhairavī                         tāla : ekatāla (NC. omit)
+bhāsvara ṣaḍamuha vajacitta (vajracitta) re dhamodayā (dhammodayā) paribhūmi re kuṭāṁgāra (kuṭāgāra) manohara maṇḍala vajadhātu (vajradhātu) hiyā kamala vare|| dhrū.|| dṛḍha bhāvaṁntu re (bhāvantu re) hiyā hṛdayakamala hiyacakra re ṛddhi siddhi kara vighnavināśana ho-ī (ho-i) mahāmudrā siddhi re||
 
-bhāsvara ṣaḍamuha vajacitta (vajracitta) re dhamodayā (dhammodayā) paribhūmi re
-
-kuṭāṁgāra (kuṭāgāra) manohara maṇḍala vajadhātu (vajradhātu) hiyā kamala
-
-vare||
-
-dhrū.|| dṛḍha bhāvaṁntu re (bhāvantu re) hiyā hṛdayakamala hiyacakra re
-
-ṛddhi siddhi kara vighnavināśana ho-ī (ho-i) mahāmudrā siddhi re||
-
-ādibuddha hiyā śasadhara (śaśadhara) maṇḍala virāsa-i (vilāsa-i) khahadā
-
+ādibuddha hiyā śasadhara (śaśadhara) maṇḍala virāsa-i (vilāsa-i) khahadā  
 cakrere||
 
-nira (nīla) niravarṇa (nīlavarṇa) śilegata (śiregata) śrīmantradhātu
-
+nira (nīla) niravarṇa (nīlavarṇa) śilegata (śiregata) śrīmantradhātu  
 paribhūmire||
 
-praśādi re (prasāri re) dahadiha (daśadiśa) raśmibuddha re dikṣāta jata
+praśādi re (prasāri re) dahadiha (daśadiśa) raśmibuddha re dikṣāta jata (jagata) udhāri re
 
-(jagata) udhāri re
-
-sayara (sakala) buddhahiyā eka kula-iyā nijavījaṁyā (vijayā)
-
+sayara (sakala) buddhahiyā eka kula-iyā nijavījaṁyā (vijayā)  
 paribhūmi re||
 
-(40)
-
-guru upadeśe śijjha-i puṁgala mā kuru citta vibhaṁga (vibhaṅga) re
-
+guru upadeśe śijjha-i puṁgala mā kuru citta vibhaṁga (vibhaṅga) re  
 satagurucaraṇa śilegata (śiregata) dhariyā bhana-i suratavaja (suratavajra) tatvare||
 
-42. (NC. omit)
+42\. (NC. omit)
 
-rāga :  bhairavī                       tāla : ekatāla
+rāga : bhairavī tāla : ekatāla
 
-gajajina urddhara hāye (hāthe) dhara-iyā kamalakuliśa advaya vāri
+gajajina urddhara hāye (hāthe) dhara-iyā kamalakuliśa advaya vāri ḍamaru karati kuṭhāra triśulā vāma khaṭvāṅga kapāladharā dhrū.|| śrīsamvara lāyā (la-iyā) vācchali tuhma jugeriṇā (jugelīnā) māra-i re cāpa-īyā ( cāpayiyā) re māyā sāśu bhavantu mudrāsiddhi re pāśa brahmamudrā vāmahāthe dhariyā tu naraśilamālā (nasaśiramālā) nīlaharīta lohita kanakābhava ca-umukha ativi (ativikaṭa) karāla adharā ālidhaprayo bhaikha (bhairava) cāpa-īyā (cāpayiyā) re kāli rātri vimvumudrā viśvakuliśa advayacandra jayama (jaṭā) yukta vyāghracarma ṣaḍamudrā chatriśavīravīreśvarā nāyaka trinicakra maho vīraṁvīrā karuṇa śṛṁgāra (śṛṅgāra) vīravīreśvara bhūja-ī (mūja-i) saṁyara (sakala) saṁsāradharā|
 
-ḍamaru karati kuṭhāra triśulā vāma khaṭvāṅga kapāladharā
+43\. (NC. 71 no. song)
 
-dhrū.|| śrīsamvara lāyā (la-iyā) vācchali tuhma jugeriṇā (jugelīnā)
+rāga : lalitagujali (lalitagurjarī) tāla : jaṭi
 
-māra-i re cāpa-īyā ( cāpayiyā) re māyā sāśu bhavantu mudrāsiddhi re
-
-pāśa brahmamudrā vāmahāthe dhariyā tu naraśilamālā (nasaśiramālā)
-
-nīlaharīta lohita kanakābhava ca-umukha ativi (ativikaṭa) karāla
-
-adharā
-
-ālidhaprayo bhaikha (bhairava) cāpa-īyā (cāpayiyā) re kāli rātri vimvumudrā
-
-viśvakuliśa advayacandra jayama (jaṭā) yukta vyāghracarma ṣaḍamudrā
-
-chatriśavīravīreśvarā nāyaka trinicakra maho vīraṁvīrā
-
-karuṇa śṛṁgāra (śṛṅgāra) vīravīreśvara bhūja-ī (mūja-i) saṁyara (sakala)
-
-saṁsāradharā|  
-(41)
-
-43. (NC. 71 no. song)
-
-rāga : lalitagujali (lalitagurjarī)               tāla : jaṭi
-
-uragābharaṇa śrīrita (śrīcitta) tanu śobhā
-
+uragābharaṇa śrīrita (śrīcitta) tanu śobhā  
 indranīla dyuti piṅgalakeśā||
 
-dhrū.|| jagatanukaṁpā (jagadanukampā) kṛpāguṇa devī
+dhrū.|| jagatanukaṁpā (jagadanukampā) kṛpāguṇa devī duṣṭamāra vighnanāśanī devi||
 
-duṣṭamāra vighnanāśanī devi||
-
-ragta (rakta) nayanatrini rudramālā
-
+ragta (rakta) nayanatrini rudramālā  
 khaḍga karati kapāla nīlotpalā||
 
-vyāghracarmavasra pratyāliṇā
-
+vyāghracarmavasra pratyāliṇā  
 sarvalambodara sarvākrāntā||
 
-caraṇa śaraṇa śrī-ugratāruṇimā (mātā)
-
+caraṇa śaraṇa śrī-ugratāruṇimā (mātā)  
 bhana-i (bhanayi) amoghavajragīta caritā||
 
-44. (NC. 20 no. song)
+44\. (NC. 20 no. song)
 
-rāga : niveda                        tāla : mātha
+rāga : niveda tāla : mātha
 
-akhaya niraṁjana (nirañjana) advaya anupama gagaṇa kamaleje (kamalaje) śādhanā
-
+akhaya niraṁjana (nirañjana) advaya anupama gagaṇa kamaleje (kamalaje) śādhanā  
 śunyatā virāsita rāya śrīciya devi prāṇabindusamaya jolitā (jvalitā)||
 
-dhrū.|| namāmi nirālamba nirakṣarasvabhāva hetusphuraṇa saṁprāpitā
+dhrū.|| namāmi nirālamba nirakṣarasvabhāva hetusphuraṇa saṁprāpitā sarada (śarada) candrasama tejaprakāśita jalajacandrasama tejaprakāśita||
 
-sarada (śarada) candrasama tejaprakāśita jalajacandrasama tejaprakāśita||
+khaṅgayogāvara (ṣaḍaṅgayogāmvara) sādhi re cakravarti merumaṇḍala bhavataritā nirmala hṛdayā cakra dhyāyita ahiniśi kṣacara yaṁntamaya (yantrasamaya) sādhanā|| ānanda paramānanda viramānanda sahaja caturānanda je saṁbhavā paramā viramāmājhe na chādile (chāḍi re) mahāsukha sugata saṁpada (sampada) varaprāpitā|| hevajrakālacakra śrīcakrasamvara anantakoṭi siddhā pāraṁgatā śrīhata vaṁdiyāne (uḍiyāne) purṇagiri jālaṁdhari (jālandharī) prabhu mahāsukha jānahū||
 
-(42)
+45\. (NC. 55 no. song)
 
-khaṅgayogāvara (ṣaḍaṅgayogāmvara) sādhi re cakravarti merumaṇḍala bhavataritā
+rāga : karṇāḍhi (kannaḍi) tāla : jhāpa
 
-nirmala hṛdayā cakra dhyāyita ahiniśi kṣacara yaṁntamaya (yantrasamaya)
-
-sādhanā||
-
-ānanda paramānanda viramānanda sahaja caturānanda je saṁbhavā
-
-paramā viramāmājhe na chādile (chāḍi re) mahāsukha sugata saṁpada (sampada)
-
-varaprāpitā||
-
-hevajrakālacakra śrīcakrasamvara anantakoṭi siddhā pāraṁgatā
-
-śrīhata vaṁdiyāne (uḍiyāne) purṇagiri jālaṁdhari (jālandharī) prabhu mahāsukha
-
-jānahū||
-
-45. (NC. 55 no. song)
-
-rāga : karṇāḍhi (kannaḍi)                         tāla : jhāpa
-
-nirmala gaganatu svahita agne
-
+nirmala gaganatu svahita agne  
 trimuha triloyana (trilocana) samara suhave||
 
-dhrū.|| bhāva-i re śrīyogāmbara virā
-
-yogini jāre (jāle) karuṇe nāca-i||
-
-ḍākini maṇḍalacakra phara-iyā (phala-iyā)
-
-(43)
+dhrū.|| bhāva-i re śrīyogāmbara virā yogini jāre (jāle) karuṇe nāca-i|| ḍākini maṇḍalacakra phara-iyā (phala-iyā)
 
 maṇḍala konye (kone) pujakara-iyā||
 
-vaji (vajrī) ghorī viyāri (vetāli) caṇḍāli
-
+vaji (vajrī) ghorī viyāri (vetāli) caṇḍāli  
 siṁghini vyāghri jambuka ulukini||
 
-ḍākini dvipini ca-usikaṁ vojani
-
+ḍākini dvipini ca-usikaṁ vojani  
 samayara (sakala) samara bhaya bandhana moca-i||
 
-46. (NC. 48 no. song)
+46\. (NC. 48 no. song)
 
-rāga : mālava                         tāla : mātha (NC. omit)
+rāga : mālava tāla : mātha (NC. omit)
 
-vaji (vajri) ghori vetāli caṇḍāri (caṇḍāli) devi
+vaji (vajri) ghori vetāli caṇḍāri (caṇḍāli) devi siṁghrīni (siṅghrini) vyāghrini jamvuka ulukini dhrū.|| namāmi śrīyogāmbara-i jñāneśvariyā trininetra devi tribhuvana pa-ise purva (pūrva) uttara paścima dakṣiṇadiga devi ḍākini ca-usika vojani cartudiga (caturdiga) tuhma phalantu devi trininetra devi nācanti devi
 
-siṁghrīni (siṅghrini) vyāghrini jamvuka ulukini
-
-dhrū.|| namāmi śrīyogāmbara-i jñāneśvariyā
-
-trininetra devi tribhuvana pa-ise
-
-purva (pūrva) uttara paścima dakṣiṇadiga devi
-
-ḍākini ca-usika vojani
-
-cartudiga (caturdiga) tuhma phalantu devi
-
-trininetra devi nācanti devi
-
-(44)
-
-harihara bahmā (brahmā) indra asura ganamane (gamane)
-
+harihara bahmā (brahmā) indra asura ganamane (gamane)  
 ṣoḍaśa yogini samarasa bhāve||
 
-47. (NC. 32 no. song)
+47\. (NC. 32 no. song)
 
-rāga : mārasi (mālaśrī)                         tāla : mātha
+rāga : mārasi (mālaśrī) tāla : mātha
 
-vajayogini (vajrayogini) heruya (heruva) lāyā (rāyā)
-
+vajayogini (vajrayogini) heruya (heruva) lāyā (rāyā)  
 tribhuvananātha dehi me prāṇe||
 
-dhru.|| piva-i re mahārasa mahāsukha kṣara-iyā
+dhru.|| piva-i re mahārasa mahāsukha kṣara-iyā vajadevi (vajradevi) phaliyā anuttarajñāne||
 
-vajadevi (vajradevi) phaliyā anuttarajñāne||
-
-urddhanāri (urddhanāḍi) tridala kamala saṁyoge
-
+urddhanāri (urddhanāḍi) tridala kamala saṁyoge  
 dehi virāśa (vilāsa-i) pavana saṁbheda-i||
 
-bhuṁja-i (bhūñja-i) paṁñca (pañca) mahāsukha kṣali (kṣariyā)
-
+bhuṁja-i (bhūñja-i) paṁñca (pañca) mahāsukha kṣali (kṣariyā)  
 pañcasira (pañcaśira) savija (saṁvīja) vāruṇi||
 
-sataguru caraṇaprasāde caturthābhiṣeka
-
+sataguru caraṇaprasāde caturthābhiṣeka  
 prāṇeśvari saṁsāra samudrā||
 
-(45)
+48\. (NC. 95 no. song)
 
-48. (NC. 95 no. song)
+rāga : mālasi (mālaśrī) tāla : mātha (NC. omit)
 
-rāga : mālasi (mālaśrī)                        tāla : mātha (NC. omit)
-
-namāmi śrīvajrayogini lohita
-
+namāmi śrīvajrayogini lohita  
 taruṇimaṇḍalamājhe prajvalita dehā||
 
-dhrū.|| nomi (namāmi) śrīvajrayogini lohita varṇābhā
+dhrū.|| nomi (namāmi) śrīvajrayogini lohita varṇābhā anuttarabodhi pradāyani devi||
 
-anuttarabodhi pradāyani devi||
-
-tribhuvana vyāpita dahina karati dhāri
-
+tribhuvana vyāpita dahina karati dhāri  
 sahajānanda śvarūpi (svarūpi) devi||
 
-kuṭāṁgāra manohara maṇḍalāṁ
-
+kuṭāṁgāra manohara maṇḍalāṁ  
 vāma khatpara (kharpara) ketu khaṭṭāṁgadhāri||
 
-ragta (rakta) ghammodayā cāpa-i tāndava (tāṇḍava)
-
+ragta (rakta) ghammodayā cāpa-i tāndava (tāṇḍava)  
 praṇamāmi vācachali guhyaśvari (guhyeśvari)||
 
-49. (NC. omit)
+49\. (NC. omit)
 
-rāga : nāṭa                        tāla : jaṭi
+rāga : nāṭa tāla : jaṭi
 
-udayāgiri tata (tala) lagati saṁkāsā
+udayāgiri tata (tala) lagati saṁkāsā kuliśa karoṭaka dhārita devi dhrū. || mukuṭa keśa trini locani devi tuhma devi bhāskara vidyādhari devi ālokika (ālolika) cakra udayā le (re) sthiti marupradakṣiṇa dinarātri jagataravāṁcchata (jagata re vāñchīta) paripuritā guhya devi mārita vidyādhari devi juguti re bheda rajani saṁdhisthi (sandhiritha) nakṣa (nakṣatra) viṣṭi (vṛṣṭi) udakā khane śuṣka rakā saṁhāra karatā sṛṣṭi saṁkaratā tuhmadevi guhyarādvidyādhari devi marta pātāla tribhuvana cakṣu tuhmadevi rakṣa sarvadeva dṛṣṭa ujyoti re dayābhava devane dṛṣṭa tuhma devi bhāsura (bhāsvara) vidyādhari devi raśmi pañcavarṇa chulitā lakṣato raṣṭa (naṣṭa) timira sarvasatva naṣṭa svaraśmiṁ kara sarvasatva na dṛṣṭa tuhmadevi chādira ananasye devi
 
-kuliśa karoṭaka dhārita devi
-
-dhrū. || mukuṭa keśa trini locani devi
-
-tuhma devi bhāskara vidyādhari devi
-
-ālokika (ālolika) cakra udayā le (re) sthiti
-
-marupradakṣiṇa dinarātri
-
-jagataravāṁcchata (jagata re vāñchīta) paripuritā
-
-(46)
-
-guhya devi mārita vidyādhari devi
-
-juguti re bheda rajani saṁdhisthi (sandhiritha)
-
-nakṣa (nakṣatra) viṣṭi (vṛṣṭi) udakā khane śuṣka rakā
-
-saṁhāra karatā sṛṣṭi saṁkaratā
-
-tuhmadevi guhyarādvidyādhari devi
-
-marta pātāla tribhuvana cakṣu
-
-tuhmadevi rakṣa sarvadeva dṛṣṭa
-
-ujyoti re dayābhava devane dṛṣṭa
-
-tuhma devi bhāsura (bhāsvara) vidyādhari devi
-
-raśmi pañcavarṇa chulitā lakṣato
-
-raṣṭa (naṣṭa) timira sarvasatva naṣṭa
-
-svaraśmiṁ kara sarvasatva na dṛṣṭa
-
-tuhmadevi chādira ananasye devi
-
-devāri pāśa khaṅgata guru-upadeśe
-
+devāri pāśa khaṅgata guru-upadeśe  
 tuhmadevi kalavira vidyādhari devi||
 
-50. (NC. 97 no. song)
+50\. (NC. 97 no. song)
 
-rāga :  karṇāṭi                       tāla : jhāpa
+rāga : karṇāṭi tāla : jhāpa
 
-śrīhevajra nerātmā devi tribhuvana nāthā
-
+śrīhevajra nerātmā devi tribhuvana nāthā  
 pañcajina vyāpita pañcavarṇadehā||
 
-namāmi śrīgocchāgra (śrīgopucchāgra) caityā
-
+namāmi śrīgocchāgra (śrīgopucchāgra) caityā  
 heruka śrīguhyeśvari vaja (vajra) yogini śunyatā||
 
-pūrvādigasthita bhairava nilavarṇa (nīlavarṇā)
-
+pūrvādigasthita bhairava nilavarṇa (nīlavarṇā)  
 dahina pātradhāri vāmabindu dharā||
 
-(47)
-
-ghasmari cauri yogini devi
-
+ghasmari cauri yogini devi  
 gāṁvati (gāvanti) nirāvarja (līlāvajra) hūkāra saṁvajā (saṁvajrā)||
 
-51. (NC. 28 no. song)
+51\. (NC. 28 no. song)
 
-rāga : lalita                        tāla : jhāpa
+rāga : lalita tāla : jhāpa
 
-viṣaya viṣaya vinu pavana saṁyoge jvara-i (jvala-i) candrāri (caṇḍāli)
+viṣaya viṣaya vinu pavana saṁyoge jvara-i (jvala-i) candrāri (caṇḍāli) nābhikamale
 
-nābhikamale
-
-daha-i jinavimvu śaśi jharayi śurata (surata) jina tri-āmā vasamaya syāma
-
+daha-i jinavimvu śaśi jharayi śurata (surata) jina tri-āmā vasamaya syāma  
 sayaraṁ||
 
-dhrū.|| name namo mañjughoṣa kālacakra hevajra saṁvara (samvara) viśvarūpaṁ
+dhrū.|| name namo mañjughoṣa kālacakra hevajra saṁvara (samvara) viśvarūpaṁ pa-i paduma saṁyoge saṁbhava niścarā sahajā ānandamaya jñānarūpaṁ vajraparyyakaśana (vajraparyyaṅkāsana) kuṅkumāruṇa tanu nāmasaṁgiti (saṅgīti) akṣobhya dhyānaṁ jagata dukha nāśana bodhiphaladāyakaṁ yogadharmamoha bhāva hṛdayaṁ||
 
-pa-i paduma saṁyoge saṁbhava niścarā sahajā ānandamaya jñānarūpaṁ
-
-vajraparyyakaśana (vajraparyyaṅkāsana) kuṅkumāruṇa tanu nāmasaṁgiti (saṅgīti)
-
-akṣobhya dhyānaṁ
-
-jagata dukha nāśana bodhiphaladāyakaṁ yogadharmamoha bhāva hṛdayaṁ||
-
-guruvākya dṛḍha dhariyā arddhapavana kuṁciya maṇimakuṭa candradi ato dhariyā
-
+guruvākya dṛḍha dhariyā arddhapavana kuṁciya maṇimakuṭa candradi ato dhariyā  
 ca-u cakra pātra śarīra surya (sūrya) bhūmo moru vārāha bhuvanaṁ||
 
-(48)
+sapramāyādṛśa bhāvaparibhāvanā buddhadharmasaṁgha (saṅgha) saraṇā (śaraṇā) gatiyaṁ gurucaraṇaśilyagata (śiregata) dhariyā gāvanti suratavajra janma janma morū buddhaśaraṇaṁ||
 
-sapramāyādṛśa bhāvaparibhāvanā buddhadharmasaṁgha (saṅgha) saraṇā (śaraṇā) gatiyaṁ
+52\. (NC. omit)
 
-gurucaraṇaśilyagata (śiregata) dhariyā gāvanti suratavajra janma janma morū
+rāga : madhamata (madhumanta) tāla : durjamāna
 
-buddhaśaraṇaṁ||
-
-52. (NC. omit)
-
-rāga : madhamata (madhumanta)                        tāla : durjamāna
-
-vajramaya bhūmi śodhiya maṇḍala bhedani vajribhava vajravandha hū
-
+vajramaya bhūmi śodhiya maṇḍala bhedani vajribhava vajravandha hū  
 saptarasottara (saptarasātala) bhūmi nivāsayamāraṁ saśara (sakala) satrāśarakaraṇaṁ||
 
-kṣumani (śumani) gṛhna hū phaṭa gṛhna gṛhna hū phaṭa gṛhnāpaya hū phaṭa
-
+kṣumani (śumani) gṛhna hū phaṭa gṛhna gṛhna hū phaṭa gṛhnāpaya hū phaṭa  
 āmeho bhagavaṁta vidyārāja hū phaṭa khedaya alikhedaya (arikhedaya)||
 
-hāta karājiya cinta uchiya vajraprākāra hū va hū
-
+hāta karājiya cinta uchiya vajraprākāra hū va hū  
 aṣṭadigamāra palāyata re sarvavighna kṛta khaṇḍara||
 
-nagaṇa nirāvandhakuliśa nivāraya vajravitāna hū kha hū
-
+nagaṇa nirāvandhakuliśa nivāraya vajravitāna hū kha hū  
 vajrapaṁjala (vajrapañcara) hū jvalitāṅgī vajra sarajālasaṁtrāsaṁ||
 
-kriḍati maṇḍala rāyavīreśvara sarvasatvahiyā pramodakara
-
+kriḍati maṇḍala rāyavīreśvara sarvasatvahiyā pramodakara  
 sataguru ājñāśilyagata (śiregata) dhariyā bhana-i lilāvajra- bhūmiśvadhare||
 
-(49)
+53\. (NC. omit)
 
-53. (NC. omit)
+rāga : mallāra tāla : mātha
 
-rāga :  mallāra                       tāla : mātha
-
-gandhamaṇḍala madhye vaṁkāra saṁjātā
-
+gandhamaṇḍala madhye vaṁkāra saṁjātā  
 dvibhūja ekamukha prithvī devi (pṛthvī devī)||
 
-dhrū.|| tuhma hi mahādevi priśidi (pṛthivī) māte
+dhrū.|| tuhma hi mahādevi priśidi (pṛthivī) māte sarvaratnasampūrṇa vībhuṣitā (vibhūṣitā)||
 
-sarvaratnasampūrṇa vībhuṣitā (vibhūṣitā)||
-
-pitavarṇa (pītavarṇa) saumyarūpīni devi
-
+pitavarṇa (pītavarṇa) saumyarūpīni devi  
 sarvama bhayaṁkara loke saṁtāraṇi||
 
-kanakabhadra ghaṇṭavāmakaradhāri
-
+kanakabhadra ghaṇṭavāmakaradhāri  
 savākala (sarvekara) abhaya lokasaṁtārani||
 
-divyālaṁkāra bhūṣita dehā
-
+divyālaṁkāra bhūṣita dehā  
 hāranaupura nirghoṣa vasundharā||
 
-54. (NC. omit)
+54\. (NC. omit)
 
-rāga :  bhairavī                       tāla : ekatāla
+rāga : bhairavī tāla : ekatāla
 
-nirmāṇāmbuja madhyegata kalaśā pañcāmṛtamaya paripuritā
+nirmāṇāmbuja madhyegata kalaśā pañcāmṛtamaya paripuritā vidhamaya (viṣamaya) garbhita pañcaparacāra (paṁcopacāra) nīlavarṇa raja śirasi sthāpita||
 
-vidhamaya (viṣamaya) garbhita pañcaparacāra (paṁcopacāra) nīlavarṇa raja śirasi
-
-sthāpita||
-
-hū karahū vajrācārya mantra vinyāśita karmavajrī sahitā prajñvāsvarūpiṇi
-
+hū karahū vajrācārya mantra vinyāśita karmavajrī sahitā prajñvāsvarūpiṇi  
 vajra siṣyābhimata paripūrṇa hetunā bhava samudra taraṇi timira haraṇā||
 
-pūrvadala gata pañcasūtra saraṁjātā pañcaviṁśati bhedita buddhakārya
-
+pūrvadala gata pañcasūtra saraṁjātā pañcaviṁśati bhedita buddhakārya  
 dakṣiṇadalagata vajra khasama svarūpaṁ tribhuvana samarasa pāya viśuddhi||
 
-paścimadalagata pañcaśodhita dhavalavarṇasiddhi rasaṁ bhājitā
-
+paścimadalagata pañcaśodhita dhavalavarṇasiddhi rasaṁ bhājitā  
 uttaradalagata ghaṇṭāghoṣa nāditā jñānasvarūpini viśvajanani||
 
-urddhādidalagata śvetapītārūṇārakta śyāmavarṇarajapiyāre
+urddhādidalagata śvetapītārūṇārakta śyāmavarṇarajapiyāre puṣpa vinyāsita vidhamaya (viṣamaya) pujitā (pūjitā) praṇamāmi vajrasatva sirasāṁdhitā (śirasādhitā) ||
 
-puṣpa vinyāsita vidhamaya (viṣamaya) pujitā (pūjitā) praṇamāmi vajrasatva
+55\. (NC. 73 no. song)
 
-sirasāṁdhitā (śirasādhitā) ||
+rāga : bhairavī tāla : ekatāla
 
-(50)
-
-55. (NC. 73 no. song)
-
-rāga :  bhairavī                       tāla : ekatāla
-
-praviśatu bhagavana mahāmokṣapura le (re) deśa-i anuttara bodhipadaṁ
-
+praviśatu bhagavana mahāmokṣapura le (re) deśa-i anuttara bodhipadaṁ  
 jarāmaraṇabhaya bandhana mocaya paramāmṛta bhaya paramaguru||
 
-dhrū.|| ehi vatsa mahāyāna nayottama dehi cintāmṛta pānarakta
+dhrū.|| ehi vatsa mahāyāna nayottama dehi cintāmṛta pānarakta deśa-i rakṣa hama gocara guhyaka tathatānuttara bodhipadaṁ||
 
-deśa-i rakṣa hama gocara guhyaka tathatānuttara bodhipadaṁ||
-
-sarvatathāgata pūjanayā ghātayāmi le (re) pāpatanu
-
+sarvatathāgata pūjanayā ghātayāmi le (re) pāpatanu  
 paryyupāśa dikṣīta parivesthita (pariveṣṭhita) kamalakuliśa paribhrāmare||
 
-kusuma udaka mukuṭāśani kamalā jinakulasayācārya (samayācayi) padaṁ
-
+kusuma udaka mukuṭāśani kamalā jinakulasayācārya (samayācayi) padaṁ  
 mantrādijala darpaṇa śarakṣepa daśavalamati pada bhāsuraṁ||
 
-namāmi śrīcakrasamvara guruvā (guruvākya) dṛḍha dhāriyā (dhariyā)
-
+namāmi śrīcakrasamvara guruvā (guruvākya) dṛḍha dhāriyā (dhariyā)  
 sataguru caraṇakamala prasāde anuttarasiddhipadamokṣa phaladaṁ||
 
-56. (NC. 41 no. song)
+56\. (NC. 41 no. song)
 
-rāga : nāṭa                       tāla : jaṭi
+rāga : nāṭa tāla : jaṭi
 
-sahaja saroruha heruva lāyā (rāyā)
-
+sahaja saroruha heruva lāyā (rāyā)  
 tribhuvananātha dehi virāsā||
 
-(51)
-
-bhuja-i (bhūñja-i) mahārasa guhyābhiṣeka
-
+bhuja-i (bhūñja-i) mahārasa guhyābhiṣeka  
 kamalakuliśa saṁyogasaṁbhavā||
 
-urddha dveṣa ṇādi (nāḍi) rudhiyā praveśā
-
+urddha dveṣa ṇādi (nāḍi) rudhiyā praveśā  
 prāṇa binduḥsa (sama) mahāsukha dātā||
 
-jñānasvara (jñāneśvara) rūpini devi viśvavyāpini
-
+jñānasvara (jñāneśvara) rūpini devi viśvavyāpini  
 kridani (kriḍanti) saraṇā mahāsukha rāyā||
 
-guruprasādā anuttarakṛpā
-
+guruprasādā anuttarakṛpā  
 dehi me mātā saṁsāra samudrā||
 
-57. (NC. 9 no. song)
+57\. (NC. 9 no. song)
 
-rāga : māraśrī (mālaśrī)                       tāla : mātha
+rāga : māraśrī (mālaśrī) tāla : mātha
 
-vāma dahine edu-i gharaṇe
-
+vāma dahine edu-i gharaṇe  
 mājhe virāsa-i (vilāsa-i) mahāsurata kṣada-iyā (kṣara-iyā)||
 
-(52)
+dhrū.|| bhūja-ī (bhūñja-i) re jo-iyā sahajā ānde (sahajānande) sayala virāśa-ī (vilāsa-i) e paribhāvye||
 
-dhrū.|| bhūja-ī (bhūñja-i) re jo-iyā sahajā ānde (sahajānande)
-
-sayala virāśa-ī (vilāsa-i) e paribhāvye||
-
-gayane mayane citta virāśa-iyā
-
+gayane mayane citta virāśa-iyā  
 kāyavāktti (kāyavākacitta) eku kariyā||
 
-eka dhāva-i ājya (ājñā) la-iyā
-
+eka dhāva-i ājya (ājñā) la-iyā  
 āca-i re pāna gāhyā (gāndhā) dhāri (vāri)||
 
-pāva-i re guru pāya prasāde
-
+pāva-i re guru pāya prasāde  
 bhana-i vākavaja (vākavajra) śunya samādhi||
 
-58. (NC. 11 no. song)
+58\. (NC. 11 no. song)
 
-rāga : nāṭa                        tāla : jaṭi (NC. omit)
+rāga : nāṭa tāla : jaṭi (NC. omit)
 
 kavane rūpa lokeśvara kavane rūpa buddhaṁ||
 
-(53)
+akhaya nirajaṁna (nirañjana) sayārā (sayala) viśudhā|| dhrū.|| nācai avadhuta kānaka māne||
 
-akhaya nirajaṁna (nirañjana) sayārā (sayala) viśudhā||
+59\. (NC. omit)
 
-dhrū.|| nācai avadhuta kānaka māne||
+rāga : nāṭa tāla : jaṭi
 
-59. (NC. omit)
-
-rāga :  nāṭa                      tāla : jaṭi
-
-sakala jagata guru samvara virā (vīrā)
-
+sakala jagata guru samvara virā (vīrā)  
 anupama karuṇa kāre sukhacitto||
 
-dhrū.|| samvara kurumayi toṣaṁ
+dhrū.|| samvara kurumayi toṣaṁ khaṭvāṅga ḍamaru grivye naraśiramālā|| dhrū.|| nācai-ā vividha vikalpa vināśana rūdhā samvara aṅkurasya nirajanaṁ (nirañjana) aṅkura vihenā||
 
-khaṭvāṅga ḍamaru grivye naraśiramālā||
-
-dhrū.|| nācai-ā vividha vikalpa vināśana rūdhā
-
-samvara aṅkurasya nirajanaṁ (nirañjana) aṅkura vihenā||
-
-anuttara dhanagati sayala viśuddhā
-
+anuttara dhanagati sayala viśuddhā  
 nācai-ā devi vārāhi tuhma maṇḍita dehā||
 
-(54)
-
-bhavabhaya haraṇaviśāla viśeṣā
-
+bhavabhaya haraṇaviśāla viśeṣā  
 samvara kehu vore (vole) hetuvajra kehu vore (vole) nirā||
 
-avadhuta kāhana gatiṁ sahasra nedrā (netrā)
-
+avadhuta kāhana gatiṁ sahasra nedrā (netrā)  
 nācai-ā sakara (sakala) vighna hanti mati pratirūṇā||
 
-ratipati svarjja nivāsana ruddho
-
+ratipati svarjja nivāsana ruddho  
 samvara phalahu hama bhamala śucchandro||
 
 tribhuvana nātha eku samvara rāyā
 
-nācai-ā bhāvābhāva kṛtāhati mati citto
-
+nācai-ā bhāvābhāva kṛtāhati mati citto  
 anupama śukharasa (sukharasa) magna sukhacitto||
 
-60. (NC. not collect this song)
+60\. (NC. not collect this song)
 
-rāga : toḍi                       tāla : mātha
+rāga : toḍi tāla : mātha
 
-śuprati maṇḍita maṇḍala cakraṁ
-
+śuprati maṇḍita maṇḍala cakraṁ  
 ucchīta chatra pratāka (patāka) vitānaṁ||
 
-supati nādita turya manekaṁ
-
+supati nādita turya manekaṁ  
 tadanucagita vareṇa manojñaṁ||
 
-pañcabuddhātmaka sarva yajñāyaṁ
-
+pañcabuddhātmaka sarva yajñāyaṁ  
 pasya (paśya) kunāṭa kucitta kudivyaṁ||
 
-jātrāhi eku mahāsukha nāmā
-
+jātrāhi eku mahāsukha nāmā  
 nṛtyaṁtu gita sanakara sela||
 
 śrāvakayāna misikṣita bhikṣāyaṁ
 
-(55)
-
 mātha cakhira athatave varivaraṁ||
 
-buddha cari cara buddha guṇeśaṁ
-
+buddha cari cara buddha guṇeśaṁ  
 ekha nidānaṁ bhavatikṣaṁ svayaṁbhu||
 
-vadhatu jena jaṭā parimucchita tena buddhaṁ
-
+vadhatu jena jaṭā parimucchita tena buddhaṁ  
 buddhavibhāvanayā viparita midaṁ sakalāyaṁ||
 
-61. (NC. 10 no. song)
+61\. (NC. 10 no. song)
 
-rāga : varāḍi                       tāla : jhāpa
+rāga : varāḍi tāla : jhāpa
 
-ko-ile vaṁśā vāji re vinā
-
+ko-ile vaṁśā vāji re vinā  
 anuhata sarvadeva tribhuvana riṇā (līnā)||
 
-dhrū. || anupama pujire dāraka la-iyā
+dhrū. || anupama pujire dāraka la-iyā bheri re ṛddhi siddhi rohi praśāde||
 
-bheri re ṛddhi siddhi rohi praśāde||
-
-gaṁgā jamunā e du-i tanti
-
+gaṁgā jamunā e du-i tanti  
 śvaṣire ravi śaśi gagaṇa duvāre||
 
-udi gera (gela) candrā ravi astāṁge
+udi gera (gela) candrā ravi astāṁge gagaṇa śekhara (śikhara) mājhe pavana heṇḍore pavana pañcāre eku re vaddhā viparita karame dāraka siddhā||
 
-gagaṇa śekhara (śikhara) mājhe pavana heṇḍore
+62\. (NC. 49 no. song)
 
-(56)
+rāga : bhairavī tāla : ekatāla (NC. omit)
 
-pavana pañcāre eku re vaddhā
+caṇḍāgra muśāne śiriśa vrikṣā (vṛkṣā) vāsuki nāgā garjita meghā gahvara śmaśāne aśvaka vṛkṣā ghurnita meghā takṣaka nāgā dhru.|| indrayamajalayakṣa bhutavahnivāyu rākṣasadigavidiga valideva tire aṣṭaśmaśāne chatriśaṁ vīreśvara nāca-i sahajānanda re kaṁkari ghoṁrā vartita meghā jvālākulā kakoṭaka nāgā karaṁka (kalaṅka) bhai (bhairavā) vartitameghā sarasija nāgā cuṭaka vṛkṣā atuta hāsā śaṁkhapāla nāgā pracaṇḍa meghā vartamari rūhā (mahīrūhā) lakṣmīvānā karaṁjavṛkṣā ghūrnita meghā mahāpadmanāgā ghora śmaśāne pakati vṛkṣā ananta nāgā puraṇameghā kilikili lāvā (rāvā) arjuna vṛkṣā kulika nāgā varṣaṇa meghā dvādaśabhūjā dvādaśabhuvanā ca-u vahma (vrahma) vadanā dvādaśanayanā bhana-i karṇāpā rākhahu śaraṇā kālirātri ripu cāpa-i mardanā
 
-viparita karame dāraka siddhā||
+63\. (NC. not collect this song)
 
-62. (NC. 49 no. song)
+rāga : gandhārabhairavī tāla : campati
 
-rāga : bhairavī                        tāla : ekatāla (NC. omit)
-
-caṇḍāgra muśāne śiriśa vrikṣā (vṛkṣā) vāsuki nāgā garjita meghā
-
-gahvara śmaśāne aśvaka vṛkṣā ghurnita meghā takṣaka nāgā
-
-dhru.|| indrayamajalayakṣa bhutavahnivāyu rākṣasadigavidiga valideva tire
-
-aṣṭaśmaśāne chatriśaṁ vīreśvara nāca-i sahajānanda re
-
-kaṁkari ghoṁrā vartita meghā jvālākulā kakoṭaka nāgā
-
-karaṁka (kalaṅka) bhai (bhairavā) vartitameghā sarasija nāgā cuṭaka vṛkṣā
-
-atuta hāsā śaṁkhapāla nāgā pracaṇḍa meghā vartamari rūhā (mahīrūhā)
-
-lakṣmīvānā karaṁjavṛkṣā ghūrnita meghā mahāpadmanāgā
-
-ghora śmaśāne pakati vṛkṣā ananta nāgā puraṇameghā
-
-kilikili lāvā (rāvā) arjuna vṛkṣā kulika nāgā varṣaṇa meghā
-
-(57)
-
-dvādaśabhūjā dvādaśabhuvanā ca-u vahma (vrahma) vadanā dvādaśanayanā
-
-bhana-i karṇāpā rākhahu śaraṇā kālirātri ripu cāpa-i mardanā
-
-63. (NC. not collect this song)
-
-rāga : gandhārabhairavī                       tāla : campati
-
-ghumāṁgāri candra karāri (caṇḍa karāli)
-
+ghumāṁgāri candra karāri (caṇḍa karāli)  
 bhiṣama piṅgara (piṅgala) keśa vayanā||
 
-dhrū.|| bhūṁjayi (bhūñja-i) re hū hū hū hūkāra karaṇe
+dhrū.|| bhūṁjayi (bhūñja-i) re hū hū hū hūkāra karaṇe nānā vihā raudra mahāvali pūjā||
 
-nānā vihā raudra mahāvali pūjā||
-
-samayā rakṣantu yogāmvara devā
-
+samayā rakṣantu yogāmvara devā  
 vāhuri vāhura ca-umukha nayanā||
 
-śitaya karaṁka cchatrā vali śobhā
-
+śitaya karaṁka cchatrā vali śobhā  
 puṣṭi karaṁka samākula vayane||
 
-raudra mahāvali pitṛvana gayane
-
+raudra mahāvali pitṛvana gayane  
 madyamāṁsa maccha (matsa) rudhira āhāre||
 
-64. (NC. 56 no. song)
+64\. (NC. 56 no. song)
 
-rāga : bhairavī                        tāla : ekatāla
+rāga : bhairavī tāla : ekatāla
 
-nirmāṇādicatuṣaṣṭidala saroruha madhyegata kādivṛta nādarūpī
+nirmāṇādicatuṣaṣṭidala saroruha madhyegata kādivṛta nādarūpī samire (suṣire) prerita laligābhini (lalitorddhagāmini) naranira (nalanila) sutopadmajvalarūpi||
 
-(58)
+dhū.|| oṁ namāmi devi śrīvajravilāsini tribhavaharaṇa khasama jñānadevi vaṁdiyāna (uḍiyāna) purṇagiri kāmarūpi śrīhata śruviśuddha (suviśuddha) maṇḍala nṛtyayanti||
 
-samire (suṣire) prerita laligābhini (lalitorddhagāmini) naranira
-
-(nalanila) sutopadmajvalarūpi||
-
-dhū.|| oṁ namāmi devi śrīvajravilāsini tribhavaharaṇa khasama jñānadevi
-
-vaṁdiyāna (uḍiyāna) purṇagiri kāmarūpi śrīhata śruviśuddha (suviśuddha)
-
-maṇḍala nṛtyayanti||
-
-vasudala saroruhavaraṁ dharmacakra ṣoḍaśadala samabhoga (sambhoga) cakraṁ
-
+vasudala saroruhavaraṁ dharmacakra ṣoḍaśadala samabhoga (sambhoga) cakraṁ  
 dvātriṁśatadala kamala mahāsukhacakra hūkārarūpa śrīherukanātha||
 
-daha-i jinavidhyādi titayā bhedani śrāva-i mṛtadhārayā (amṛtadhārayā)
+daha-i jinavidhyādi titayā bhedani śrāva-i mṛtadhārayā (amṛtadhārayā) nādarūpi pīṭhādi daśabhūmi sugatapūjani jinajñāna dāyanī vīreśvarī||
 
-nādarūpi
-
-pīṭhādi daśabhūmi sugatapūjani jinajñāna dāyanī vīreśvarī||
-
-darpaṇa pratibimbu jalajacandropama ahinihi (ahiniśi) sumarante vajradevi
-
+darpaṇa pratibimbu jalajacandropama ahinihi (ahiniśi) sumarante vajradevi  
 janmajanmamoru tuṁjuṁ pāya śaraṇā durgati nāśana mokṣapradātā||
 
-65. (NC. 35 no. song)
+65\. (NC. 35 no. song)
 
-rāga : bhairavī                        tāla : jhāpa
+rāga : bhairavī tāla : jhāpa
 
-gokudahana pañcajñāna svarūpa
-
+gokudahana pañcajñāna svarūpa  
 pañcāmṛta rasa pañcasāri (pañcasāli) pujiyā||
 
-(59)
+dhrū.|| tuhma devi varirāya (valirāya) tribhuvanavīrā vimala lopañjaka samayā ānande||
 
-dhrū.|| tuhma devi varirāya (valirāya) tribhuvanavīrā
-
-vimala lopañjaka samayā ānande||
-
-viravīreśvara sahajānande
-
+viravīreśvara sahajānande  
 karaṁra (kalaṁ) kamalāsana (kalaṁkamalāsana) hṛdayānande||
 
-pañcabuddha pañcaskandha svarūpaṁ
-
+pañcabuddha pañcaskandha svarūpaṁ  
 devāsura nara pramudita hṛdayā||
 
-oṁ ā hū hrīṁ kha svadhana (śodhana) karite
-
+oṁ ā hū hrīṁ kha svadhana (śodhana) karite  
 ḍamaru ghaṇṭā dhvani viramānande||
 
-66. (NC. 79 no. song)
+66\. (NC. 79 no. song)
 
-rāga : karṇāṭi                     tāla : jhāpa
+rāga : karṇāṭi tāla : jhāpa
 
-ṣaṭayogini devi tribhuvana vyāpini
-
+ṣaṭayogini devi tribhuvana vyāpini  
 vighna māra duṣṭa darpa vināśini||
 
-dhrū.|| namāmi śrīvajravārāhi
+dhrū.|| namāmi śrīvajravārāhi ṛddhi siddhi dāyani jagata janani|| purvadalaṁgata raktavarṇāṅgī īśāne yamini devi niravadanā (nīlavadanā)
 
-ṛddhi siddhi dāyani jagata janani||
-
-purvadalaṁgata raktavarṇāṅgī
-
-īśāne yamini devi niravadanā (nīlavadanā)
-
-vāyuvye mohini devi śvetavarṇābhā
-
+vāyuvye mohini devi śvetavarṇābhā  
 paścime saṁcāriṇī devi gauravarṇa dehā||
 
-(60)
-
-naimṛtya (naiṛtye) saṁtrāsini devi harita varṇābhā
-
+naimṛtya (naiṛtye) saṁtrāsini devi harita varṇābhā  
 dahane (dahine) caṇḍīkā devi ghumaṁvarṇāṅgī||
 
-caturabhūja śakānanā (ekānanā) pañcamudrābharaṇā
-
+caturabhūja śakānanā (ekānanā) pañcamudrābharaṇā  
 sva sva bīja saṁbhavā (sambhavā) navarasa digamvarā||
 
-67. (NC. not collect this song)
+67\. (NC. not collect this song)
 
-rāga : bhairavī                    tāla : jhāpa
+rāga : bhairavī tāla : jhāpa
 
-oṁ āḥ hū phaṭa antare svāhā mantra uccāraṇa re
+oṁ āḥ hū phaṭa antare svāhā mantra uccāraṇa re pūjā pujyaka pujya bhāvye tatva svarūpa vali bhāvyeta dhrū.|| kha kha khāhi valipura re gha gha ghāṭaya vighna hare paṁcamiyā rasa (pañcāmṛta rasa) pañcasāri (pañcasāli) re pañcajñāna sarvariṇā (sarvalīnā)||
 
-pūjā pujyaka pujya bhāvye tatva svarūpa vali bhāvyeta
-
-dhrū.|| kha kha khāhi valipura re gha gha ghāṭaya vighna hare
-
-paṁcamiyā rasa (pañcāmṛta rasa) pañcasāri (pañcasāli) re pañcajñāna sarvariṇā
-
-(sarvalīnā)||
-
-sarvayakṣa rākṣasa bhuta preta piśācotamā paramāre
-
+sarvayakṣa rākṣasa bhuta preta piśācotamā paramāre  
 ḍākaḍākini du-i aṣṭaśmaśāne idaṁ vaji gṛhatu re (gṛhantu re)||
 
-dānapati sarvakārya tatvayā sarvasukha saṁpanti śānta re
-
+dānapati sarvakārya tatvayā sarvasukha saṁpanti śānta re  
 jathaiva tathaiva tujartha piśeva jighratha mātrakā (mātṛkā) martha (mantra) re||
 
-samaya rakṣantu dānaprati re sarvasiddhi sampada śāntire
-
+samaya rakṣantu dānaprati re sarvasiddhi sampada śāntire  
 āsaṁsāra tathāgata vacana sarvasiddhi sampada vṛddhire||
 
-(61)
+68\. (NC. not collect this song)
 
-68. (NC.  not collect this song)
+rāga : vibhāsa tāla : mātha
 
-rāga : vibhāsa                     tāla : mātha
-
-dvibhūja ekamukha raktavarṇā
-
+dvibhūja ekamukha raktavarṇā  
 nagana mukuṭa keśa trini rocani (locani)||
 
-dhrū.|| namo devi buddhaḍākini viśvajanani
+dhrū.|| namo devi buddhaḍākini viśvajanani tribhuvana vyāpita jinajñāna dāyani||
 
-tribhuvana vyāpita jinajñāna dāyani||
-
-dahine karavajra virāsita dagdhaṁti
-
+dahine karavajra virāsita dagdhaṁti  
 vāme kaṭoṭaka caturmāra saṁpivathi||
 
-taruṇi maṇḍala mājhe udiyāna (uḍiyāna) gamane
-
+taruṇi maṇḍala mājhe udiyāna (uḍiyāna) gamane  
 ratna naupu (naupura) vala śatata (satata) praveśitā||
 
-śrīvidyādhari devi suranara sahitā
-
+śrīvidyādhari devi suranara sahitā  
 sakala ṛddhi siddhi dehi me mātā||
 
-69. (NC. not collect this song)
+69\. (NC. not collect this song)
 
-rāga : nāṭa                     tāla : jaṭi
+rāga : nāṭa tāla : jaṭi
 
-pañcasūtra gurutatva
-
+pañcasūtra gurutatva  
 tripadma utpati vajravirāśi (vilāsinī) devi||
 
-dhrū. || namāmi śrīkuladattavajrā
+dhrū. || namāmi śrīkuladattavajrā devi prasādena mokṣaphaladaṁ||
 
-devi prasādena mokṣaphaladaṁ||
-
-ḍākinya graheṣu puriśa vṛkṣa kagvā
-
+ḍākinya graheṣu puriśa vṛkṣa kagvā  
 khaṇḍārohā lānyā syāmārtha vāme||
 
-(62)
-
-kanaka sana mādakṣiṇe rūpi niṣṭhā
-
+kanaka sana mādakṣiṇe rūpi niṣṭhā  
 pūjopātra catura kuṇa patridigavidiga||
 
-pañcapiyuṣapūrṇā pradoṣṭhā sthāna doṣā
-
+pañcapiyuṣapūrṇā pradoṣṭhā sthāna doṣā  
 jayatu bhagavatu ḍākini vārāhikoṣṭhe||
 
-70. (NC. not collect this song)
+70\. (NC. not collect this song)
 
-rāga : madhumanta                    tāla : durjamāna
+rāga : madhumanta tāla : durjamāna
 
-likṣma (lakṣmī) kṣaṇahina (bhanayi) sarasūtra
-
+likṣma (lakṣmī) kṣaṇahina (bhanayi) sarasūtra  
 yesya devi yogini gaṇamaṇḍa (gaṇamaṇḍala)||
 
-namohū śrīvajravirāsini (śrīvajravilāsini)
-
+namohū śrīvajravirāsini (śrīvajravilāsini)  
 catura viṁśati pithveśvarī gaṇamaṇḍalā||
 
-yasmābhāryyā sva sva sthāne ānandamuruti
-
+yasmābhāryyā sva sva sthāne ānandamuruti  
 vajramaṇḍala padmāvali nida||
 
-aṣṭaśmaśāne jājvalamāna
-
+aṣṭaśmaśāne jājvalamāna  
 candrasūrya dinarātri tāture||
 
-dānaprati sarvavighna nivāraṇaṁ
-
+dānaprati sarvavighna nivāraṇaṁ  
 guru upadeśa mokṣaphalaṁ||
 
-(63)
+71\. (NC. 90 no. song)
 
-71. (NC. 90 no. song)
+rāga : mallāra tāla : mātha
 
-rāga : mallāra                     tāla : mātha
+śaśiyā kiraṇa dyuti lalītāsana (lalitāsana) kiratiratna rajitaṁ (rañjita) susvabhā (suśobhā) dhrū.|| namāmi śrīvasuṁdhārā devi jinajanani cintita manasāranidhāri bhadrakaleśa (bhadrakalaśa) vāmakara dhāri dhānyamaṁjuśrī prajñāpustaka dhāri nidhidarasana ratna maṁjali (mañjari) gurucaṇe (gurucaraṇe) praṇamita dhāri lokeśvaravajrapāṇi ilādevi jambhala varuṇa maṇḍala jakṣā (yakṣa)
 
-śaśiyā kiraṇa dyuti lalītāsana (lalitāsana)
+72\. (NC. not collect this song)
 
-kiratiratna rajitaṁ (rañjita) susvabhā (suśobhā)
+rāga : bhairavī tāla : jhāpa
 
-dhrū.|| namāmi śrīvasuṁdhārā devi jinajanani
-
-cintita manasāranidhāri
-
-bhadrakaleśa (bhadrakalaśa) vāmakara dhāri
-
-dhānyamaṁjuśrī prajñāpustaka dhāri
-
-nidhidarasana ratna maṁjali (mañjari)
-
-gurucaṇe (gurucaraṇe) praṇamita dhāri
-
-lokeśvaravajrapāṇi ilādevi
-
-jambhala varuṇa maṇḍala jakṣā (yakṣa)
-
-72. (NC. not collect this song)
-
-rāga : bhairavī                     tāla : jhāpa
-
-kumbhanirājana pañcajñāna svabhāve rakṣa ravi jamutpannā
-
+kumbhanirājana pañcajñāna svabhāve rakṣa ravi jamutpannā  
 nibhātvasi mahāsvabhāvaṁ māmaki sura sundarīta vajrayogini||
 
-dhrū.|| namāmi devi śrīvāruṇi rasita vajrā tubhiṣe jamutpannā
+dhrū.|| namāmi devi śrīvāruṇi rasita vajrā tubhiṣe jamutpannā āliṅgaṇe savineya sanasthitā ekamukha trinilocani devi||
 
-āliṅgaṇe savineya sanasthitā ekamukha trinilocani devi||
-
-aṣṭādaśabhujadhārika karandhakavāra śarakṣapa diti kare
-
-(64)
-
+aṣṭādaśabhujadhārika karandhakavāra śarakṣapa diti kare  
 pāśāṅkuśa khapta (khatpara) dhvajā gaḍā vajrana valaṁ dapa thamesave||
 
-apara uddhakara pheṭaka dhanuvajra vandha khaṭvāṅga kamalante
-
+apara uddhakara pheṭaka dhanuvajra vandha khaṭvāṅga kamalante  
 triśura (triśula) vajra vṛśebhyo gaṇapatridanuka monure||
 
-oṁ ha hoḥ hrī hūkāra harante varṇa samṛtyākāraṁ bhāvayeta
-
+oṁ ha hoḥ hrī hūkāra harante varṇa samṛtyākāraṁ bhāvayeta  
 tenābhava ahini saṁkula vāruṇe sopamadā vajrabhavamālā||
 
-73. (NC. 77 no. song)
+73\. (NC. 77 no. song)
 
-rāga : lalita                     tāla : jhāpa
+rāga : lalita tāla : jhāpa
 
-mahāpañcapātra samayācāri tu va-iḍhā ve
-
+mahāpañcapātra samayācāri tu va-iḍhā ve  
 daśadiga daśavala ārādhiyā re samayānanda bharanti ho||
 
-dhrū.|| vīravīreśvara vara-iyā (va-iḍhā) ne maṇḍalamohani viśvaphaliya
+dhrū.|| vīravīreśvara vara-iyā (va-iḍhā) ne maṇḍalamohani viśvaphaliya ehakārā validāna devi dānapatiya vighna nivāraya||
 
-ehakārā validāna devi dānapatiya vighna nivāraya||
-
-pūrva vailocane (vairocana) ratnasaṁbhava (ratnasambhava) amitābha paścime viyāpitā
-
+pūrva vailocane (vairocana) ratnasaṁbhava (ratnasambhava) amitābha paścime viyāpitā  
 utara (uttara) amoghasiddhi mājhe akṣobhye samayā ānande bhāti ho-i||
 
-siṁhanāde vājiyā re ḍamarūprasāde aṣṭayogini dānapuṇye
+siṁhanāde vājiyā re ḍamarūprasāde aṣṭayogini dānapuṇye jālandhara puṇye avadhura-iyā (avadhuta la-iyā) karṇapā caraṇa bhavaranti ho (bharanti) ho||
 
-jālandhara puṇye avadhura-iyā (avadhuta la-iyā) karṇapā caraṇa bhavaranti ho
+74\. (NC. not collect this song)
 
-(bharanti) ho||
+rāga : mālava tāla : mātha
 
-(65)
-
-74. (NC. not collect this song)
-
-rāga : mālava                    tāla : mātha
-
-merumaṇḍala paralobhala pavita (pavitra) devāśura asuravīrā
-
+merumaṇḍala paralobhala pavita (pavitra) devāśura asuravīrā  
 sarvalambodara bhiṣaṇa vayane piṁgalakeśa nilavarṇābhā||
 
-netā sadādi vājiyā re ānanda nāca-i
-
+netā sadādi vājiyā re ānanda nāca-i  
 devavali mahākāla yogini bodhiyā re||
 
-aṣṭanāga vibhūṣita vayane kati (karati) khaṭvāṁga kapālā
-
+aṣṭanāga vibhūṣita vayane kati (karati) khaṭvāṁga kapālā  
 hū hūkāla (hūkāra) nāda carma-iyāre rudhira gaṇa-i muṇḍamālā||
 
-vyāghracarma ābharaṇa nāga vibhūṣita calaṇā (caraṇā) mahākāladeva
+vyāghracarma ābharaṇa nāga vibhūṣita calaṇā (caraṇā) mahākāladeva atibhayānaka tādava (tāṇḍava) nāca-i mayana pi-īvaṁ (piva-i) ulamattā (unmattā)||
 
-atibhayānaka tādava (tāṇḍava) nāca-i mayana pi-īvaṁ (piva-i) ulamattā
-
-(unmattā)||
-
-dharmacakravarti indrabhūṣita layiyā mahākāla u-esi
-
+dharmacakravarti indrabhūṣita layiyā mahākāla u-esi  
 saṁvṛti paramārthasiddhi svabhāvye (svabhāve)||
 
-75. (NC. not collect this song)
+75\. (NC. not collect this song)
 
-rāga : nāṭa                     tāla : mātha
+rāga : nāṭa tāla : mātha
 
-pūrvadvāra ḍākini śvetavarṇa pretarūṇa (pratorūṇa)
-
+pūrvadvāra ḍākini śvetavarṇa pretarūṇa (pratorūṇa)  
 damaru khaṭvāṅga sahita kārttipātradharā||
 
-(66)
+dhrū.|| dakṣiṇadvāre pretārūdhā (pretārūṇā) lāmā sthāpita varṇa karati pātra ḍamaru khaṭvāṅga dharā||
 
-dhrū.|| dakṣiṇadvāre pretārūdhā (pretārūṇā) lāmā sthāpita varṇa
-
-karati pātra ḍamaru khaṭvāṅga dharā||
-
-paścimadvāre khaṇḍārohā raktavarṇa
-
+paścimadvāre khaṇḍārohā raktavarṇa  
 pretārūṇa ḍamaru khaṭvāṅga pātra karati dhāri||
 
-utara (uttara) dvāre pretādvāre rūpini śyāmāvarṇa
-
+utara (uttara) dvāre pretādvāre rūpini śyāmāvarṇa  
 kartipātra khaṭvāṅga ḍamaru sahitā||
 
-pañcarakta sūtra vaja (vajra) kiraṇa
-
+pañcarakta sūtra vaja (vajra) kiraṇa  
 praṇamāmi śrīvajravirāśini (śrīvajravilāsini)||
 
-76. (NC. 88 no. song)
+76\. (NC. 88 no. song)
 
-rāga : toḍi                     tāla : mātha (NC. omit)
+rāga : toḍi tāla : mātha (NC. omit)
 
-vārāhivye sthita tridala saṁrojā (sarojā) dinakara maṇḍalamadhye sthitā
-
+vārāhivye sthita tridala saṁrojā (sarojā) dinakara maṇḍalamadhye sthitā  
 rakta dharmodayā cāpiyā tādevi (tāṇḍavī) mukuṭakeśa digamvarā||
 
-dhrū.|| praṇamāmi vācchali śrīvajrayogini anutara (anuttara) bodhi pradāyani
+dhrū.|| praṇamāmi vācchali śrīvajrayogini anutara (anuttara) bodhi pradāyani dvibhūja ekamukha trinilocanā lohitavarṇa prajvalitā||
 
-dvibhūja ekamukha trinilocanā lohitavarṇa prajvalitā||
-
-tribhuvanavyāpini dahina karoti dhāri marjapurita kapāladhāri
-
+tribhuvanavyāpini dahina karoti dhāri marjapurita kapāladhāri  
 cakrīkuṇḍala kaṇṭhidhāri hāthe locaka vibhuṣiṇi||
 
-caraṇe naupure dahine karaṭi mekhalā naraśilamālā vibhūṣitā
+caraṇe naupure dahine karaṭi mekhalā naraśilamālā vibhūṣitā viśvajanani paramaguhyeśvari bhavabhaya tāraṇi vīreśvarī sahajānandaśvarūpini (svarūpini) deviṛddhisiddhi caraṇa prasādāyani||
 
-(67)
+77\. (NC. not collect this song)
 
-viśvajanani paramaguhyeśvari bhavabhaya tāraṇi vīreśvarī
+rāga : bhairavī tāla : jhāpa
 
-sahajānandaśvarūpini (svarūpini) deviṛddhisiddhi caraṇa prasādāyani||
-
-77. (NC. not collect this song)
-
-rāga : bhairavī                     tāla : jhāpa
-
-pūrvadvārāsita udayāgiri vividhapuṣpa phalavṛkṣasaṁyutā
-
+pūrvadvārāsita udayāgiri vividhapuṣpa phalavṛkṣasaṁyutā  
 sucarasarā gandharvapāśā āditya kiraṇajvala ābhāsā||
 
-dhrū.|| puṣpadala vāvakṣa vṛkṣādi bhramara kokila lādera maṇi
+dhrū.|| puṣpadala vāvakṣa vṛkṣādi bhramara kokila lādera maṇi arciyāre pramuditā vighnavāraṇa dhuradharā śrīsataguru ājñā digaṁvidigaṁ pujitā|| dakṣiṇadvāre gandhanādane giri nivāsita devāsura saṁgatā vihaṁgaṇa gaṇā bhramara nināda vikāśita puṣpamanoharā utavikṣāvyena varaye pārā āmodabhūṣaya utasitikṣe|| paścimadvāre suyesthagiri (sūryasthagiri) acandravṛkṣā dhanavārā vaiduryaratnā rasapūrṇa devadānavagaṇa śeṣyamānā deviṣya mānā śikharavikirṇā ghanatarūpa (dhanada) śobhitā|| uttaradvāresita ravirājo hima kanakaya puṣparūtā gaṁgātirthādi vahavya bhāvā yakṣayakṣaṇigaṇa virāsita nābhigaṁ śunyandhamanohara sirayā sarvatrasiddhārayabhūmi udasā||
 
-arciyāre pramuditā vighnavāraṇa dhuradharā śrīsataguru ājñā digaṁvidigaṁ pujitā||
+78\. (NC. 51 no. song)
 
-dakṣiṇadvāre gandhanādane giri nivāsita devāsura saṁgatā
+rāga : vasanta tāla : jhāpa
 
-vihaṁgaṇa gaṇā bhramara nināda vikāśita puṣpamanoharā utavikṣāvyena varaye pārā
-
-āmodabhūṣaya utasitikṣe||
-
-paścimadvāre suyesthagiri (sūryasthagiri) acandravṛkṣā dhanavārā
-
-vaiduryaratnā rasapūrṇa devadānavagaṇa śeṣyamānā deviṣya mānā śikharavikirṇā
-
-ghanatarūpa (dhanada) śobhitā||
-
-uttaradvāresita ravirājo hima kanakaya puṣparūtā
-
-gaṁgātirthādi vahavya bhāvā yakṣayakṣaṇigaṇa virāsita nābhigaṁ śunyandhamanohara
-
-sirayā sarvatrasiddhārayabhūmi udasā||
-
-78. (NC. 51 no. song)
-
-rāga : vasanta                     tāla : jhāpa
-
-caṇḍa āditala saphalajña
-
+caṇḍa āditala saphalajña  
 advaya vipāka vimarddalakṣa||
 
-(68)
+dhrū.|| nācaiśrīsamvara nāṭeśvara vajravārāhi gāṇdhā (gāḍha) āliṅgaṇā||
 
-dhrū.|| nācaiśrīsamvara nāṭeśvara
-
-vajravārāhi gāṇdhā (gāḍha) āliṅgaṇā||
-
-anuhata jñara janmataragira
-
+anuhata jñara janmataragira  
 karuṇa śṛṁgāra virājita rasya||
 
-catvāra candra rinaṁtare (rinantare)
-
+catvāra candra rinaṁtare (rinantare)  
 vicitra vipāka virakṣa (vilakṣa)||
 
-ālokā ālokābhāsyaṁ
-
+ālokā ālokābhāsyaṁ  
 ālokara vaṁdi (vandi) prabhāsvara||
 
-79. (NC. not collect this song)
+79\. (NC. not collect this song)
 
-rāga : pañcama                    tāla : mātha
+rāga : pañcama tāla : mātha
 
-aṣṭanāri aṣṭaprākāle (prākāre)
-
+aṣṭanāri aṣṭaprākāle (prākāre)  
 aṣṭayogini vacane||
 
-dhrū.|| sirasi (śirasi) sindhura (siṁdura) kaṁjala (kajjala) sphurā
+dhrū.|| sirasi (śirasi) sindhura (siṁdura) kaṁjala (kajjala) sphurā devi prasādena mokṣamārga||
 
-devi prasādena mokṣamārga||
-
-narasatva aśiraṁ prāṇakālaṁ (prāṇakāraṁ)
-
+narasatva aśiraṁ prāṇakālaṁ (prāṇakāraṁ)  
 guruvākyena ārogye||
 
-kulavaṁsa (kulavaṁśa) mātu tatvaphaladaṁ
-
+kulavaṁsa (kulavaṁśa) mātu tatvaphaladaṁ  
 kuvuddhi kucittānāśa phaladaṁ||
 
-(69)
-
-tatva sirasi (śirasi) siddhiphaladaṁ prasādaṁ
-
+tatva sirasi (śirasi) siddhiphaladaṁ prasādaṁ  
 janma janmavajavirāsini (vajravilāsini) śaraṇaṁ||
 
-80. (NC. 4 no. song)
+80\. (NC. 4 no. song)
 
-rāga : rāmakeli                     tāla : mātha
+rāga : rāmakeli tāla : mātha
 
-śūnye nirañjana paramaprabhu śunyemāyā saṁhā-u
-
+śūnye nirañjana paramaprabhu śunyemāyā saṁhā-u  
 bhāvaha ciya saṁhāvatā no nāsima-i jāmvu||
 
-na-u bhava na-u nirvāṇaṁ tahi ehu so mahāsukhavajra
-
+na-u bhava na-u nirvāṇaṁ tahi ehu so mahāsukhavajra  
 yo bhāva-i mana bhāvata so parasāhayi karjja||
 
-akṣara mantra vivarjjayo na so bindu na citta
-
+akṣara mantra vivarjjayo na so bindu na citta  
 ehu so parama mahāsuho no bhedi na citta||
 
-jima parivindu saṁhāvadā tini bhāva-i manabhāve
-
+jima parivindu saṁhāvadā tini bhāva-i manabhāve  
 śunya niraṁjana paramaprabhu no ta-i punye na pā-u||
 
-jima jala mājhecandra sahito svaccha na miccha
-
+jima jala mājhecandra sahito svaccha na miccha  
 tini so maṇḍala cakraḍātana ye saṁhāvye svaccha||
 
-81. (NC. not collect this song)
+81\. (NC. not collect this song)
 
-rāga : lalita                     tāla : mātha
+rāga : lalita tāla : mātha
 
-citta cakrāṣṭhā re hū vija saṁjātā re nilavandhita pullita pīṭhastha
-
+citta cakrāṣṭhā re hū vija saṁjātā re nilavandhita pullita pīṭhastha  
 khaṇḍa kapālādi vira pracaṇḍādyā saṁpuṭa nilavarṇa ca-uhātha atiśobhitā||
 
-(70)
+dhrū.|| name (namo) nātha tuhma jina bhuvaneśvara daśadiga sthita bhavatārakaraṇaṁ vāhyakāṣṭhā re āḥkārodbhavāruṇa kāmarūpa pīṭhasvabhāva akuryādivīre|| airāvatyādi saṁyoge raktāsya veda vāha vajraghaṇṭa khaṭvāṅga ḍamaru dhāritā kāyacakrāṣṭhā re oṁ bhava śukra vajravandha pīṭha pretapurī mahāvārādi (mahāvārāhi) vira||
 
-dhrū.|| name (namo) nātha tuhma jina bhuvaneśvara daśadiga sthita bhavatārakaraṇaṁ
-
-vāhyakāṣṭhā re āḥkārodbhavāruṇa kāmarūpa pīṭhasvabhāva akuryādivīre||
-
-airāvatyādi saṁyoge raktāsya veda vāha vajraghaṇṭa khaṭvāṅga ḍamaru dhāritā
-
-kāyacakrāṣṭhā re oṁ bhava śukra vajravandha pīṭha pretapurī mahāvārādi
-
-(mahāvārāhi) vira||
-
-cakravegādyāliṅgita śuklā śuca-u bhūjā indu śuklavarṇābhāmadhyalaṁkṛtā
-
+cakravegādyāliṅgita śuklā śuca-u bhūjā indu śuklavarṇābhāmadhyalaṁkṛtā  
 caturaviṁśavireśvara pracaṇḍādyāliṅgita tribhuvana kampita triyānasaṁsthitā||
 
 chatriśaṁ vīra devi ekaśunya svabhāvā gamane bhanayi śrīkuliśanīla prasādāṁ||
 
-82. (NC. not collect this song)
+82\. (NC. not collect this song)
 
-rāga : kāmoda                    tāla : khaṭakaṁkāla
+rāga : kāmoda tāla : khaṭakaṁkāla
 
-rpu(pūrva) digaṁpati ati nīlavarṇā ve (re)
-
+rpu(pūrva) digaṁpati ati nīlavarṇā ve (re)  
 pracaṇḍa trāśani kāka vadanā||
 
-utarādhipati (uttarādhipati) haritavarṇā
-
+utarādhipati (uttarādhipati) haritavarṇā  
 urukānana (ulukānana) bhimayakṣabhayaharaṇaṁ||
 
-pannagādhipati rākṣā (lākṣā) rasavarṇā
-
+pannagādhipati rākṣā (lākṣā) rasavarṇā  
 śvānānana bhimanāgabhayaharaṇaṁ||
 
-yamapati ghoraṁ gauravarṇābhā
-
+yamapati ghoraṁ gauravarṇābhā  
 kolāsyā iva yamabhayaṁ haraṇaṁ||
 
-dhanaṁjaya (dhanañjaya) pati nilapitābhā
-
+dhanaṁjaya (dhanañjaya) pati nilapitābhā  
 vandhibhayabandhana mahākrodhavadanaṁ||
 
-pātu dhāneśvara rākṣasabhayaharaṇaṁ
-
+pātu dhāneśvara rākṣasabhayaharaṇaṁ  
 pītāruṇavarṇa lollavadanaṁ||
 
 bhutādhipati nibhutekara|  
 mārutādhipati lohita syāmāṁ (śyāmāṁ) ||
 
-vātāri nāśana draṁṣṭakavadanā
-
+vātāri nāśana draṁṣṭakavadanā  
 bhutādhipati nibhutakaraṇa||
 
 krodhavadanaṁ haritani (harita) nīlābhā
-
-(71)
 
 dvādaśavīraṁ mahākrodhavadanaṁ ḍākinyādi devi āliṅganā||
 
 śrīcakrasamvara prade (praśāde) gāva-i gita śrīkuliśā||
 
-83. (NC. not collect this song)
+83\. (NC. not collect this song)
 
-rāga : vasanta                    tāla : mātha
+rāga : vasanta tāla : mātha
 
-bhāskara bindumaṇḍala mājhe suśobhitā
-
+bhāskara bindumaṇḍala mājhe suśobhitā  
 pañca ḍākaḍākini susaṁvṛtā||
 
-dhrū.|| naumi śrīvirāśini pāda caraṇa pujā
+dhrū.|| naumi śrīvirāśini pāda caraṇa pujā vīravīreśvarigaṇa dvandāliṅgaṇā||
 
-vīravīreśvarigaṇa dvandāliṅgaṇā||
-
-vedāsya trinetraṁ vajrādha (vajrāyudha) śuklamudrā
-
+vedāsya trinetraṁ vajrādha (vajrāyudha) śuklamudrā  
 mauli kuṇḍala kaṇṭhi mekhalā naupura||
 
-pavighaṇṭa (pavitraghaṇṭā) nāgacarmaḍamaru khaṭvāṅgā
-
+pavighaṇṭa (pavitraghaṇṭā) nāgacarmaḍamaru khaṭvāṅgā  
 pātra paraśu pāśa triśula muṇḍumālā||
 
-padma ḍāki (ḍākini) gaṇādhipa herukanāthaṁ
-
+padma ḍāki (ḍākini) gaṇādhipa herukanāthaṁ  
 gurupāda śriredhārya (śiredhārya) vegaphalāptā||
 
-84. (NC. not collect this song)
+84\. (NC. not collect this song)
 
-rāga : bhairavī                     tāla : trihūrā
+rāga : bhairavī tāla : trihūrā
 
-namāmi namāmi śrīherukacandraśekhara virā viśvakuliśa jatā (jaṭā)
-
+namāmi namāmi śrīherukacandraśekhara virā viśvakuliśa jatā (jaṭā)  
 pañcakapālālaṁkṛta śobhita naraśila (naraśira) tanu||
 
-tenā hū hū tenā hū hū sayara (sakala) viyāpita śobhita naraśira
-
-karuṇāmayasatva udhāraśrīsamvarā
-
-(72)
+tenā hū hū tenā hū hū sayara (sakala) viyāpita śobhita naraśira karuṇāmayasatva udhāraśrīsamvarā
 
 namāmi gajacarma vibhūṣita vyāghracarma ṣaḍamudrā||
 
-gāḍhāliṅgana advayasamādhi vajraghaṇṭa āli (āliṅgaṇa) padā
-
+gāḍhāliṅgana advayasamādhi vajraghaṇṭa āli (āliṅgaṇa) padā  
 namāmi ālikāli pracāpita dvādaśabhūja bhuvaneśvarā||
 
-ḍamaru karoti kuṭhāra triśulā khaṭvāṅga kapāla pāśa vahmaśirā (vrahmaśilā)
-
+ḍamaru karoti kuṭhāra triśulā khaṭvāṅga kapāla pāśa vahmaśirā (vrahmaśilā)  
 namāmi caturviṁśati pīṭheśvara vira viyāpita trinilocanā||
 
 chatriśaṁ viravireśvara nāthā namostu||
 
-85. (NC. 30 no. song)
+85\. (NC. 30 no. song)
 
-rāga : vasanta                     tāla : jhāpa (NC. omit)
+rāga : vasanta tāla : jhāpa (NC. omit)
 
-jinavara jananī prabhāsvara ramaṇi
-
+jinavara jananī prabhāsvara ramaṇi  
 virāsa-i (vilāsa-i) samarasa dvaṁdā (dandā) āliṅgaṇā||
 
-dhrū.|| niraṁsuha suraya śṛṁgāra saṁpurṇā (sampūrṇā)
+dhrū.|| niraṁsuha suraya śṛṁgāra saṁpurṇā (sampūrṇā) gāḍhā āliṅgaṇa ānanda nayane||
 
-gāḍhā āliṅgaṇa ānanda nayane||
-
-cāpa-i sambhoga sayara dhi mayane
-
+cāpa-i sambhoga sayara dhi mayane  
 rāga virāga du-i mājhe niṣarṇā||
 
-avajakuliśa saṁbhoga vimukhanā (vibhūṣaṇā)
+avajakuliśa saṁbhoga vimukhanā (vibhūṣaṇā)  
+sura nara pramukha dvaṁdā (dvandvā) āliṅgaṇā||
 
-sura nara pramukha dvaṁdā  (dvandvā) āliṅgaṇā||
-
-dahadiha (daśadiśa) bhuvane śrīyogāmvarā
-
+dahadiha (daśadiśa) bhuvane śrīyogāmvarā  
 praṇamāmi jñāneśvari āliṁgaṇā (āliṅgaṇā)||
 
-(73)
+86\. (NC. 58 no. song)
 
-86. (NC. 58 no. song)
+rāga : rāmakeli tāla : mātha
 
-rāga : rāmakeli                     tāla : mātha
-
-hū hū hū dehadharu saṁsāra tanu
-
+hū hū hū dehadharu saṁsāra tanu  
 dvaṁdā (dvandvā) āliṅgaṇa yogadharu||
 
-dhrū.|| hevajra tuhma tenā hū hū
+dhrū.|| hevajra tuhma tenā hū hū tenā tete hū hū hū|| sura nara vaṁdita (vandita) ....
 
-tenā tete hū hū hū||
+87\. (NC. not collect this song)
 
-sura nara vaṁdita (vandita) ....
+rāga : madhumanta tāla : durjamāna
 
-87. (NC. not collect this song)
+samiraya hūta bhūja kamala dhara-i cakra sauvarṇa varajala jayana prasphuliya (prasphurita) dinamani sāyara gaura mantra kathita yuga ālidhapadaṁ (āliṅgaṇapadaṁ)|| dhrū. || hū hū hū āḥ oṁ āḥ hū āḥ hū hū hū|| muṇḍumāla vyāghra carma bhuṣita ṣaḍamudrā hārākāra vasa śobhākaraṁ daha-itha (daśahātha) prasāri re māra vidāra mantravaka bhiṣaṇa liya śamukhaṁ (samukhaṁ)||
 
-rāga : madhumanta                     tāla : durjamāna
-
-samiraya hūta bhūja kamala dhara-i cakra sauvarṇa varajala jayana
-
-prasphuliya (prasphurita) dinamani sāyara gaura mantra kathita yuga ālidhapadaṁ
-
-(āliṅgaṇapadaṁ)||
-
-dhrū. || hū hū hū āḥ oṁ āḥ hū āḥ hū hū hū||
-
-muṇḍumāla vyāghra carma bhuṣita ṣaḍamudrā hārākāra vasa śobhākaraṁ
-
-daha-itha (daśahātha) prasāri re māra vidāra mantravaka bhiṣaṇa liya śamukhaṁ
-
-(samukhaṁ)||
-
-viśvavajra paṅkaśira nārā śaṁkha śeṣa re sohiya nādavalaṁ
-
+viśvavajra paṅkaśira nārā śaṁkha śeṣa re sohiya nādavalaṁ  
 jvalita kuliśa ghaṇṭa mṛdutara dvibhūja heruka āliṅgaṇa liṇaciyaṁ||
 
-(74)
-
-samala sumaha vociya nāda-i nāṭaka raṅgena samala bhuvaṁ
-
+samala sumaha vociya nāda-i nāṭaka raṅgena samala bhuvaṁ  
 avadhuva payiśa-i sahajaśrī samvara anila taraṅga nalina gati||
 
-88. (NC. 19 no. song)
+88\. (NC. 19 no. song)
 
-rāga : vibhāsa (NC. omit)                     tāla : jhāpa (NC. omit)
+rāga : vibhāsa (NC. omit) tāla : jhāpa (NC. omit)
 
-parama rato na ca bhāva na bhāvaka
-
+parama rato na ca bhāva na bhāvaka  
 na ca gṛha na ca śrāvako grāhaka||
 
-māśa (māṁsa) na śvanita (śonita) mutra na viṣṭhā
-
+māśa (māṁsa) na śvanita (śonita) mutra na viṣṭhā  
 na ca ghṛṇa moha na sauca (śauca) na pavitra||
 
-rāga dveṣana moha na īrṣā
-
+rāga dveṣana moha na īrṣā  
 na ca peśunya samāna na darpa||
 
-bhāva abhāva na mitra na mantra
-
+bhāva abhāva na mitra na mantra  
 nirataraṅga sahaja viśuddhi||
 
-(75)
-
-yena tuye na tu buddha tiloka
-
+yena tuye na tu buddha tiloka  
 tena tu tena tu buddha mucya||
 
-lokā bhudyati vetti na tatva
-
+lokā bhudyati vetti na tatva  
 tatva vivarjita siddhi na lapye||
 
-tasmā tu gandha na śabda na rūpa
-
+tasmā tu gandha na śabda na rūpa  
 naiva rase na ca citta viśuddhi||
 
-sparśa na dharma na sayara viśuddhi
-
+sparśa na dharma na sayara viśuddhi  
 śuddha svabhāva na jago jagu janme||
 
-89. (NC. not collect this song)
+89\. (NC. not collect this song)
 
-rāga : bhairavī                     tāla : trihūrā
+rāga : bhairavī tāla : trihūrā
 
-deva digamvara dhavara (dhavala) karati gajacarma vibhūṣita nāca-i samabhūja nayana
+deva digamvara dhavara (dhavala) karati gajacarma vibhūṣita nāca-i samabhūja nayana rante (ratne) bhairava kālirātritala cāpa-i praṇamāmi hū hūkārā||
 
-rante (ratne)
-
-bhairava kālirātritala cāpa-i praṇamāmi hū hūkārā||
-
-uthabharāḍo samvara karuṇāmaya dehā
-
+uthabharāḍo samvara karuṇāmaya dehā  
 janma janma tuju saraṇāgati (śaraṇāgati)||
 
-pralayānala jarāmaraṇabhayaṁmiva jvalajvalantaṁ sahaja guṇa joṭirūpa ānanda
+pralayānala jarāmaraṇabhayaṁmiva jvalajvalantaṁ sahaja guṇa joṭirūpa ānanda muruti puṣpa śarirā jarāmaraṇaṁ bhava duḥkha vināśana praṇamāmi hū hūkārā||
 
-muruti puṣpa śarirā
+90\. (NC. 67 no. song)
 
-jarāmaraṇaṁ bhava duḥkha vināśana praṇamāmi hū hūkārā||
+rāga : gauḍī (NC. omit) tāla : mātha (NC. omit)
 
-(76)
+vāma khatpara (kharppara) dhara dahina karti pāyala naupura muṇḍu (muṇḍa) naraśira mālā dhrū.|| devi nāca-i ekajaṭi vaja (vajra) yogini trini netra devi tribhuvana payise (pa-iśe)||
 
-90. (NC. 67 no. song)
-
-rāga : gauḍī (NC. omit)                    tāla : mātha (NC. omit)
-
-vāma khatpara (kharppara) dhara dahina karti
-
-pāyala naupura muṇḍu (muṇḍa) naraśira mālā
-
-dhrū.|| devi nāca-i ekajaṭi vaja (vajra) yogini
-
-trini netra devi tribhuvana payise (pa-iśe)||
-
-kāla mṛtyu dvi-i pāśena vadhire (vandhire)
-
+kāla mṛtyu dvi-i pāśena vadhire (vandhire)  
 rāga dveṣa moha kartina cchede||
 
-sthura (sthūla) sukṣma (sūkṣma) devi tribhuvana devi
-
+sthura (sthūla) sukṣma (sūkṣma) devi tribhuvana devi  
 śunyapātra devi śunya svabhāve||
 
-śṛṣṭi (sṛṣṭi) saṁhāra rāyā karuṇaka rāyā
-
+śṛṣṭi (sṛṣṭi) saṁhāra rāyā karuṇaka rāyā  
 mokṣamārga tuhma devi sevita devi||
 
-(77)
+91\. (NC. 39 no. song)
 
-91. (NC. 39 no. song)
+rāga : nāṭa tāla : jaṭi (NC. omit)
 
-rāga : nāṭa                     tāla : jaṭi (NC. omit)
-
-sakala jagata guru samvara virā
-
+sakala jagata guru samvara virā  
 anupama karuṇa karita (kalita) sukhacitto||
 
-samvara samvara kuru ma-itoṣa
-
+samvara samvara kuru ma-itoṣa  
 vividhi kalpa vināsana (vināśana) rudhaṁ||
 
-devi vārāhi tuhma maṇḍita dehā
+devi vārāhi tuhma maṇḍita dehā bhavabhaya haraṇa viśāla viśeṣo
 
-bhavabhaya haraṇa viśāla viśeṣo
-
-sakala vighna hanti matiprati rugo
-
+sakala vighna hanti matiprati rugo  
 ratipati svarga nivāsa rūḍhā (ruddho)||
 
-bhāvābhāva kṛtāhati maticitto
-
+bhāvābhāva kṛtāhati maticitto  
 anupama sukharasa magna sukhacitto||
 
-92. (NC. 42 no. song)
+92\. (NC. 42 no. song)
 
-rāga : varāṭi (NC.) varāḍi kāmoda)                   tāla : khaṭakaṁkāla (NC. omit)
+rāga : varāṭi (NC.) varāḍi kāmoda) tāla : khaṭakaṁkāla (NC. omit)
 
-sarvāthāre kāla vikāle sphuliyā ule trinikāle
-
+sarvāthāre kāla vikāle sphuliyā ule trinikāle  
 sarva virūpate pūjika jimajala ragaṁle māyā||
 
-(78)
-
-hū tu jaṁ tu vaja kavāle (vajra kapāle) ma-i pariśvahiyaṁ valiyā re
-
+hū tu jaṁ tu vaja kavāle (vajra kapāle) ma-i pariśvahiyaṁ valiyā re  
 pañcāmṛta rasa kuliśa ullola gokudahana pañcaśāle||
 
-oṁ āḥ hū phaṭa kavaliya vule ciya samaya raviśaśiyāre
-
+oṁ āḥ hū phaṭa kavaliya vule ciya samaya raviśaśiyāre  
 caraṇa pharaṇa saṁhāre advaya mahākurubhūte||
 
-indra yama yakṣāre bhuta vahi vāyu rakṣāre
-
+indra yama yakṣāre bhuta vahi vāyu rakṣāre  
 candrasūrya du-i kandhāre tāla pātāla aṣṭa nāgā||
 
-idaṁ vali jighrāre phala dhupamāṁsa svahiyā re
-
+idaṁ vali jighrāre phala dhupamāṁsa svahiyā re  
 kṣānti bha (kṣobha) phaṭa kandhāre dānapati re sarvakārya sādhare||
 
-karṇapā vali adhiṣṭhāna vali mārabhaya bhaṁgāre
-
+karṇapā vali adhiṣṭhāna vali mārabhaya bhaṁgāre  
 rājā dānaprati sayara satva āyu ārogya||
 
-93. (NC. not collect this song)
+93\. (NC. not collect this song)
 
-rāga : karṇāṭi                   tāla : jhāpa
+rāga : karṇāṭi tāla : jhāpa
 
-nīla gayane sobhita (śobhita) aṁge (aṅge)
-
+nīla gayane sobhita (śobhita) aṁge (aṅge)  
 trimukha trilocanani kamala svabhāve||
 
-bhāvāre śrīyogāmvara virā
-
+bhāvāre śrīyogāmvara virā  
 yogini jñāneśvara karuṇa nācayi||
 
-ḍākini maṇḍala cakraphaliyā
-
+ḍākini maṇḍala cakraphaliyā  
 maṇḍala koṇe vidigana saṁsthitā||
 
-vajiṁ (vajrī) ghori vetāli caṇḍāli
-
+vajiṁ (vajrī) ghori vetāli caṇḍāli  
 siṁghini vyāghri jambuka ulukini||
 
-(79)
-
-ḍākini dvipini ca-usikaṁ bhojani
-
+ḍākini dvipini ca-usikaṁ bhojani  
 janma janma bhaya dukha vināsini (vināśini)||
 
-94. (NC not collect this song)
+94\. (NC not collect this song)
 
-rāga : śṛṅgāramālaśrī                     tāla : mātha
+rāga : śṛṅgāramālaśrī tāla : mātha
 
-ṣodaśa (ṣodaśa) bhūja catumukha (caturmukha) trinetra
-
+ṣodaśa (ṣodaśa) bhūja catumukha (caturmukha) trinetra  
 nīlavarṇa caturpāda piṅgalakeśā||
 
-tenā hū tenā hū tenā na hū hū hū
-
+tenā hū tenā hū tenā na hū hū hū  
 dahina khatpara vāmapātra āliṇapadaṁ||
 
-harihara brahmā indra caturamāra
-
+harihara brahmā indra caturamāra  
 kṛṣṇavarṇadvibhūja trinilocanā||
 
-dahina karti vāma khaṭvāṅga pātra
+dahina karti vāma khaṭvāṅga pātra namo hū śrīhevajra nairātmā devi
 
-namo hū śrīhevajra nairātmā devi
+95\. (NC not collect this song)
 
-95. (NC not collect this song)
+rāga : tārāvalī tāla : mātha
 
-rāga : tārāvalī                     tāla : mātha
-
-hūkāla (hūkāra) saṁjāta śukradehā
-
+hūkāla (hūkāra) saṁjāta śukradehā  
 dvibhūja ekāsya trinayaṇaṁ (trinayanaṁ)||
 
-dhrū. || tenā hū hū tenā hū hū
+dhrū. || tenā hū hū tenā hū hū cakri kuṇḍala vala (vara) kaṇṭhi sobhā (śobhā)||
 
-cakri kuṇḍala vala (vara) kaṇṭhi sobhā (śobhā)||
-
-(80)
-
-rucaka kepura (keyura) brahmāsutra (brahmasutra)
-
+rucaka kepura (keyura) brahmāsutra (brahmasutra)  
 mekhala naupura pāyala||
 
-ghāghara vyāghracarma jaṭā makuṭa viśvavajra
-
+ghāghara vyāghracarma jaṭā makuṭa viśvavajra  
 śuklamuṇḍa arddhacandra cakra||
 
-savye kara vajra vāme ghaṇṭa
-
+savye kara vajra vāme ghaṇṭa  
 bhairava kāli āliṇapadaṁ||
 
-96. (NC. not collect this song)
+96\. (NC. not collect this song)
 
-rāga : karṇāṭi                    tāla : jhāpa
+rāga : karṇāṭi tāla : jhāpa
 
-tina hūkāra prajvalita kilaṇa (kiraṇa)
+tina hūkāra prajvalita kilaṇa (kiraṇa) urddha piṅgala keśā śrīhevaja (śrīhevajra) lāyā (rāyā) dhrū.|| ṇīla (nīla) varṇa devi karati kapāla dharā jagata mokṣakari śrīnairātmā devi||
 
-urddha piṅgala keśā śrīhevaja (śrīhevajra) lāyā (rāyā)
-
-dhrū.|| ṇīla (nīla) varṇa devi karati kapāla dharā
-
-jagata mokṣakari śrīnairātmā devi||
-
-krodhavīra diṣṭi āligaṇa (āliṅgaṇa) samādhi
-
+krodhavīra diṣṭi āligaṇa (āliṅgaṇa) samādhi  
 ṣodaśa (ṣoḍaśa) bhūja karoṭaka dhariyā||
 
-bhasma (bhaṣma) vibhūṣita ṣaṭamudrābharaṇa
-
+bhasma (bhaṣma) vibhūṣita ṣaṭamudrābharaṇa  
 vyāghracarma parahira (parihita) narasila (naraśira) mālā||
 
-bahmā (brahmā) maheśvara nārāyaṇa (nārāyana) indra
-
+bahmā (brahmā) maheśvara nārāyaṇa (nārāyana) indra  
 cāpa-i ca-ucaraṇe caturmāra mardana||
 
-(81)
+97\. (NC. 52 no. song)
 
-97. (NC. 52 no. song)
+rāga : vibhāsa tāla : jhāpa
 
-rāga : vibhāsa                     tāla : jhāpa
-
-kaṭi-e karuta devi rudramāla cchāde (hāthe)
-
+kaṭi-e karuta devi rudramāla cchāde (hāthe)  
 sahaja ānanda vācchali devi||
 
-dhrū.|| nāca-i e kāli tribhuvana brahma sye e kāli
+dhrū.|| nāca-i e kāli tribhuvana brahma sye e kāli sayā (sa-ala) ravi brahma sye tuhma e kāli||
 
-sayā (sa-ala) ravi brahma sye tuhma e kāli||
-
-tuhma vācchali devi nānā rūpe
-
+tuhma vācchali devi nānā rūpe  
 ekapāda tori gayene (gagane) ra-iyā (la-iyā)||
 
-tuhma vācchali devi jagata ulani
-
+tuhma vācchali devi jagata ulani  
 toha bharāṁta śrīheruva la-iyā||
 
-pāli bhairava ubhaya saṁcarane
-
+pāli bhairava ubhaya saṁcarane  
 sacarācara vaja (vajra) yogini nāca-i||
 
-(82)
+98\. (NC. not collect this song)
 
-98. (NC. not collect this song)
+rāga : gurjarī tāla : mātha
 
-rāga : gurjarī                     tāla : mātha
+karaya karoṭaka ṣodaśa (ṣoḍaśa) bhūjā haṁsā paṁkti jaisā ṣamudrā (samudrā) bharaṇa dhariya karasāṁ dhira nāca-i śrīheru lāyā (la-iyā) meru maṇḍala vasahe padamāra vahmā cāpi re caturamukha harihara indrā sahaja yogini leyā (la-iyā) digaṁvayi (digamvarī) caṇḍara (caṇḍāli) mājhe vahmāyani (vrahmāyani) indrāyani rācchi gauri upabhāve svāmi hamāre cāpa-i ghare śrīheruva vajralāyā śaśi navaka-i (canaka-i) kumamalaka (kūrmamalaka) giri rāyā sātha (sāta) samudra haleka (hareka) lāyā gāvanti karṇa rāyā||
 
-karaya karoṭaka ṣodaśa (ṣoḍaśa) bhūjā haṁsā paṁkti jaisā
+99\. (NC. not collect this song)
 
-ṣamudrā (samudrā) bharaṇa dhariya karasāṁ
+rāga : vasanta tāla : jhāpa
 
-dhira nāca-i śrīheru lāyā (la-iyā)
-
-meru maṇḍala vasahe padamāra
-
-vahmā cāpi re caturamukha harihara indrā
-
-sahaja yogini leyā (la-iyā) digaṁvayi (digamvarī) caṇḍara (caṇḍāli) mājhe
-
-vahmāyani (vrahmāyani) indrāyani rācchi gauri upabhāve
-
-svāmi hamāre cāpa-i ghare śrīheruva vajralāyā
-
-śaśi navaka-i (canaka-i) kumamalaka (kūrmamalaka) giri rāyā
-
-sātha (sāta) samudra haleka (hareka) lāyā gāvanti karṇa rāyā||
-
-99. (NC. not collect this song)
-
-rāga : vasanta                    tāla : jhāpa
-
-kṛṣṇavarṇa tanu dvādaśa bhūja grivye
-
+kṛṣṇavarṇa tanu dvādaśa bhūja grivye  
 ca-umukha caraṇa bhairavakāli||
 
-dhrū.|| nācai re śrīsamvara lāyā
+dhrū.|| nācai re śrīsamvara lāyā vajravārāhi āliṁgaṇa (āliṅgaṇa) sobhita (śobhita) nācai re||
 
-vajravārāhi āliṁgaṇa (āliṅgaṇa) sobhita (śobhita) nācai re||
-
-ḍākini rāmā khaṇḍārohā
-
+ḍākini rāmā khaṇḍārohā  
 rūpinipañcajasiddhipradāyakaṁ||
 
-(83)
-
-kāyavākacittavajraśire
-
+kāyavākacittavajraśire  
 kore kaumukha ca-udvāre||
 
-kridanti maṇḍala chatrisaṁ (chatriśaṁ) vireśvara
-
+kridanti maṇḍala chatrisaṁ (chatriśaṁ) vireśvara  
 praṇamāmi advayasiddhipradāyani||
 
-100. (NC. not collect this song)
+100\. (NC. not collect this song)
 
-rāga : mālava                     tāla : jhāpa
+rāga : mālava tāla : jhāpa
 
-gauri cauri vetāli ghaśmari puṣkali (puṣkari)
-
+gauri cauri vetāli ghaśmari puṣkali (puṣkari)  
 sarvali (śavari) caṇḍāli ḍombi maṇḍala praveśā||
 
-dhrū.|| ānanda nāca-i heruva ra-iyā (la-iyā)
+dhrū.|| ānanda nāca-i heruva ra-iyā (la-iyā) nairātmāśanikole ra-iyā (la-iyā)||
 
-nairātmāśanikole ra-iyā (la-iyā)||
-
-caraṇaghāghare ve pañcabhūṣaṇa vibhūṣita caṇḍamālā digamvarā
-
+caraṇaghāghare ve pañcabhūṣaṇa vibhūṣita caṇḍamālā digamvarā  
 paṁcāmiya (pañcāmṛta) rasa gokudahane||
 
-daladravye bhūja tapaṁ mṛmayanā
-
+daladravye bhūja tapaṁ mṛmayanā  
 vimara (vibhala syamvu) kusumataṁ vole||
 
 bhana-i amoghavajra heruva kole||
 
-(84)
+101\. (NC. not collect this song)
 
-101. (NC. not collect this song)
+rāga : mallāra tāla : jhāpa
 
-rāga : mallāra                     tāla : jhāpa
-
-viśvakamalopari pavye kapāla suryaythā
-
+viśvakamalopari pavye kapāla suryaythā  
 hūkāra saṁjāta kṛṣṇavarṇa dehā||
 
-namāmi śrīheruvavaja (śrīheruvavajra) tribhuvana nāthā
-
+namāmi śrīheruvavaja (śrīheruvavajra) tribhuvana nāthā  
 urddha piṁgala (piṅgala) keśa mauli viśvakuliśā||
 
-trimukha ṣaṭbhūjā prativakra trinetrā
-
+trimukha ṣaṭbhūjā prativakra trinetrā  
 mula kṛhna (kṛṣṇa) śita (sita) ragta (rakta) samaya talo||
 
-prathama bhūjadvaya vaja (vajra) ghaṇṭa karati triśula dharā
-
+prathama bhūjadvaya vaja (vajra) ghaṇṭa karati triśula dharā  
 ṣaḍamudrābhūṣaṇa naraśilamālā (naraśiramālā)||
 
 sakala ṛddhi siddhi mokṣa praśādā (prasādā)||
 
-102. (NC. 22 no. song)
+102\. (NC. 22 no. song)
 
-rāga : rāmakeli                     tāla : jaṭi
+rāga : rāmakeli tāla : jaṭi
 
-urddha ragta (rakta) netra piṅgala (piṅgala) keśā
-
+urddha ragta (rakta) netra piṅgala (piṅgala) keśā  
 nāca-i heruka unamoruva (unmatta) bheśā (veśā)||
 
-dhrū.|| heruva heruva de moru kolā
+dhrū.|| heruva heruva de moru kolā dvaṁvi (ḍomvi) caṇḍāli reyā (la-iyā) bhūrbhūruṇa bhorā||
 
-dvaṁvi (ḍomvi) caṇḍāli reyā (la-iyā) bhūrbhūruṇa bhorā||
-
-(85)
-
-vāme dvaṁvi (ḍomvi) dahine caṇḍāli
-
+vāme dvaṁvi (ḍomvi) dahine caṇḍāli  
 mājhe virāsa-i (vilāsa-i) heruva vāri (vāli)||
 
-dahine ḍamaru vāme khaṭvāṁgaṁ
-
+dahine ḍamaru vāme khaṭvāṁgaṁ  
 aṣṭa yogini meri heruva saṁge||
 
-gāvanti karṇapā herudāsa (heruvadāsa)
-
+gāvanti karṇapā herudāsa (heruvadāsa)  
 kāyavākacitta heruva nilasya (nirasya)||
 
-103. (NC. not collect this song)
+103\. (NC. not collect this song)
 
-rāga : toḍi                     tāla : mātha
+rāga : toḍi tāla : mātha
 
-dinakara maṇḍala maṁdire (mandire) vā ravi śaśi vahni dvādaśa nayanā
-
+dinakara maṇḍala maṁdire (mandire) vā ravi śaśi vahni dvādaśa nayanā  
 nira (nīla) śyāma lohita pitābhā krodha mādhi (samādhi) vikaṭa nayanā||
 
-dhrū.|| yogika (yogini kara) saruvejñeyāligaṇa (svarūpe āliṅgaṇa) herukā
+dhrū.|| yogika (yogini kara) saruvejñeyāligaṇa (svarūpe āliṅgaṇa) herukā kuliśa ghaṇṭa gajacarma ḍamaru ve dhariyā tu paraśu karati pāśā||
 
-kuliśa ghaṇṭa gajacarma ḍamaru ve dhariyā tu paraśu karati pāśā||
-
-vāma khaṭvāṅga kapāla triśula dhariyā re vahma (vrahma) kapālā
-
+vāma khaṭvāṅga kapāla triśula dhariyā re vahma (vrahma) kapālā  
 āli du-i cāpa-i yāgāṁdha nāṭanavara (nāṭanaravara) suprasāri re||
 
-viśvakuliśa arddhacandra suta bhūṣiyā paṁca (pañca) kapālā
-
+viśvakuliśa arddhacandra suta bhūṣiyā paṁca (pañca) kapālā  
 vārāhi āliṅgaṇa śobhā travaka bhīṣaṇa vadana nayane||
 
-(86)
-
-cakri kuṇḍala mudrā śilamālā (śiramālā) chatrisaṁ (chatriśaṁ) viragaṇāyakā
-
+cakri kuṇḍala mudrā śilamālā (śiramālā) chatrisaṁ (chatriśaṁ) viragaṇāyakā  
 sahajānande phaliyā re maṇḍala praṇamāmi śrīheruva lāyā (rāyā)||
 
-104. (NC. not collect this song)
+104\. (NC. not collect this song)
 
-rāga : gauḍi                     tāla : jhāpa
+rāga : gauḍi tāla : jhāpa
 
-cakri cakri sodire dahini caṇḍāli
-
+cakri cakri sodire dahini caṇḍāli  
 īsthaṁ kāle amoghasiddhi ratnasaṁbhava (ratnasambhava)||
 
-dhrū.|| jiyā heruva vajravārāhi
+dhrū.|| jiyā heruva vajravārāhi kṣana (kṣaṇa) hū chādi (chāḍi) re nilavarṇabhāve||
 
-kṣana (kṣaṇa) hū chādi (chāḍi) re nilavarṇabhāve||
-
-hethaṁkāre ādhati heru (heruvo) sahaja śvabhāve (svabhāve)
-
+hethaṁkāre ādhati heru (heruvo) sahaja śvabhāve (svabhāve)  
 sarvasaṁ uddhāri re śire cakri muṇḍe||
 
-pañcatathāgata kaṇṭhadhāri indri
-
+pañcatathāgata kaṇṭhadhāri indri  
 prajñopāya uddhāri re ḍamaru khaṭvāṅge||
 
-moru śrīheruva ruṇḍa muke (muṇḍake) vāge
-
+moru śrīheruva ruṇḍa muke (muṇḍake) vāge  
 bhananti gosāmini amāna bhāve||
 
-105. (NC. 53 no. song)
+105\. (NC. 53 no. song)
 
-rāga : vibhāsa                    tāla : mātha
+rāga : vibhāsa tāla : mātha
 
-e mahi maṇḍala mājhe utabhavitā
-
+e mahi maṇḍala mājhe utabhavitā  
 sasumanā (suṣumnā) sanā sahaja samānatā||
 
-dhrū.|| devi bhramaśita urddhagatā
+dhrū.|| devi bhramaśita urddhagatā gagaṇa śikhara mājhe caṇagatā||
 
-gagaṇa śikhara mājhe caṇagatā||
-
-(87)
-
-dahi (dahine) karaṭi rasapātra dhāri
-
+dahi (dahine) karaṭi rasapātra dhāri  
 vāma khaṭvāṅga dhvajadhāri (dhvajadhārī)||
 
-sarva kolamukhī māla (māra) saṁtrāśitā
-
+sarva kolamukhī māla (māra) saṁtrāśitā  
 narathila (naraśira) māra viratā||
 
-gāvanti suratavaja (suratavajra) durgati bhītā
-
+gāvanti suratavaja (suratavajra) durgati bhītā  
 janma janma tuṁju pa-isyevitā (pa-isevitā)||
 
-106. (NC. not collect this song)
+106\. (NC. not collect this song)
 
-rāga : bhairavī                    tāla : jhāpa
+rāga : bhairavī tāla : jhāpa
 
-jinajika ratnodhṛ (ratnodhṛka) ālokika (ālolika) prajñādhṛka
-
+jinajika ratnodhṛ (ratnodhṛka) ālokika (ālolika) prajñādhṛka  
 rāgarati dveṣarati moharati vaja (vajra) rati re||
 
-dhrū.|| hū namo hū hū namo hū||
+dhrū.|| hū namo hū hū namo hū|| prabhu śrīyasamājā vajra advayasaṁka (śaṅka) rājā suratavaja (suratavajra) devi saṁta (santa) jo-i-ā (jā-iyā) jānami sahajaka rājā rūpa savada (śabda) gandhā rasa vajā (vajrā) rati sāya suvajā (suvajrā)||
 
-prabhu śrīyasamājā vajra advayasaṁka (śaṅka) rājā
-
-suratavaja (suratavajra) devi saṁta (santa) jo-i-ā (jā-iyā) jānami sahajaka
-
-rājā
-
-rūpa savada (śabda) gandhā rasa vajā (vajrā) rati sāya suvajā (suvajrā)||
-
-ājita kṣiti garbha kuliśaka rājā gagaṇa garbhadhā rājā
-
+ājita kṣiti garbha kuliśaka rājā gagaṇa garbhadhā rājā  
 kamalakulākula varaya (valaya) dhavarā (dhavalā) bhiskaṁbhina samantabhadrā||
 
-prajñāntakṛtā varaṭaki rājā nila ḍaṇḍa (daṇḍa) mahāvala
-
+prajñāntakṛtā varaṭaki rājā nila ḍaṇḍa (daṇḍa) mahāvala  
 uṣṇīṣacakra subha (śubha) rājā re sobhita (śobhita) vimvamaṇḍalā||
 
-(88)
+107\. (NC. not collect this song)
 
-107. (NC. not collect this song)
+rāga : pañcama tāla : mātha
 
-rāga : pañcama                     tāla : mātha
-
-hūkāra saṁjāta sahajānanda rūpadharā vasuloka pāla caitya saṁvṛtā
-
+hūkāra saṁjāta sahajānanda rūpadharā vasuloka pāla caitya saṁvṛtā  
 kāvākacītta (kāyavākacitta) sadyamaṇḍala vividha pūjitā||
 
-dhrū.|| praṇamāmi śrīdvibhūjasamvara vaja (vajra) vārāhi śunyatā karuṇāmaya
+dhrū.|| praṇamāmi śrīdvibhūjasamvara vaja (vajra) vārāhi śunyatā karuṇāmaya abhyantara jvālāvali cartudvāra catura saṁkuṭāgāra manoharā||
 
-abhyantara jvālāvali cartudvāra catura saṁkuṭāgāra manoharā||
-
-dahina kara vaja (vajra) vāmaghaṇṭā jaṭā makuṭa arddhacandra gajacarma bhūṣitā
-
+dahina kara vaja (vajra) vāmaghaṇṭā jaṭā makuṭa arddhacandra gajacarma bhūṣitā  
 caraṇa naupura jhṛjhṛṁrā vibhūṣita muṇḍamālā digamvara dehā||
 
-śṛṣṭi (sṛṣṭi) saṁhāranāthā ānanda nāca-i advaya samādhi vyāpitā
-
+śṛṣṭi (sṛṣṭi) saṁhāranāthā ānanda nāca-i advaya samādhi vyāpitā  
 ṣaḍamudrā gāḍhāliṅgaṇa maṇḍala paramānanda muruti||
 
-gāvanti ratnavajra bhana-i gītā guru caraṇa śilegata (śiregata) dhariya
-
+gāvanti ratnavajra bhana-i gītā guru caraṇa śilegata (śiregata) dhariya  
 khaṅgati bhaya durgati nāśana aṣṭa ṛddhisiddhivala praśādā (prasādā)||
 
-108. (NC. not collect this song)
+108\. (NC. not collect this song)
 
-rāga : karṇāṭi                     tāla : mātha
+rāga : karṇāṭi tāla : mātha
 
-viśvasaroruha dinesa (dineśa) maṇḍala
-
+viśvasaroruha dinesa (dineśa) maṇḍala  
 varja (vajra) yogini āliṅgaṇa nāca-i||
 
-dhrū.|| namo hū śrīheruva lāyā (rāyā)
+dhrū.|| namo hū śrīheruva lāyā (rāyā) hūkāra saṁbhava (sambhava) kṛṣṇavarṇa dehā||
 
-hūkāra saṁbhava (sambhava) kṛṣṇavarṇa dehā||
-
-trimukha ṣaṭabhūja śuklāruṇa trinetrā
-
+trimukha ṣaṭabhūja śuklāruṇa trinetrā  
 viśvakuliśā dvendu (indu) jaṭā mukuṭa||
 
-prathamabhūja dvaya kuliśa ghaṇṭā
-
+prathamabhūja dvaya kuliśa ghaṇṭā  
 dvitīya bhūja danti carmotariyā||
 
-tritīyabhūja ḍamaru khaṭvāṅga kapāla
-
+tritīyabhūja ḍamaru khaṭvāṅga kapāla  
 ṣaṭamudrā muṇḍamālā vibhūṣitā||
 
-(89)
-
-āli kāli du-i āligha cāpa-i
-
+āli kāli du-i āligha cāpa-i  
 praṇamāmi caraṇe siddhi pradātā||
 
-109. (NC. not collect this song)
+109\. (NC. not collect this song)
 
-rāga : kāmoda                     tāla : khaṭakaṁkāla
+rāga : kāmoda tāla : khaṭakaṁkāla
 
-kākānana bhīmāṅga nilavarṇabhā (nīlavarṇābhā) savye ḍamaru karati ughānaṁ
-
+kākānana bhīmāṅga nilavarṇabhā (nīlavarṇābhā) savye ḍamaru karati ughānaṁ  
 itaretu pātra khaṭvāṅga pañca prāco dvāre sthita pratyāliṇacaraṇaṁ||
 
-dhrū .|| urukāsya (ulukāsya) ghorākaṁ śyāmavarṇābhā dakṣiṇa ghanakakartidadhānaṁ
+dhrū .|| urukāsya (ulukāsya) ghorākaṁ śyāmavarṇābhā dakṣiṇa ghanakakartidadhānaṁ vāmapātra khaṭvāṅga śara udici dvāre sthita pratyāliṇa padaṁ|| svānānānana (śvānānana) bhīmāṅga raktavarṇābhā savye ghanakakartidadhānaṁ dutare pātutra (pātra) khaṭvāṅga vāṇapratici (pratīcī) dvāre sthita pratyāliṇacaraṇaṁ||
 
-vāmapātra khaṭvāṅga śara udici dvāre sthita pratyāliṇa padaṁ||
-
-svānānānana (śvānānana) bhīmāṅga raktavarṇābhā savye ghanakakartidadhānaṁ
-
-dutare pātutra (pātra) khaṭvāṅga vāṇapratici (pratīcī) dvāre sthita pratyāliṇa-
-
-caraṇaṁ||
-
-satkarānana (kṣukarānana) ghorāṅga pītavarṇābhā savye ḍamarukartidadhānaṁ
-
+satkarānana (kṣukarānana) ghorāṅga pītavarṇābhā savye ḍamarukartidadhānaṁ  
 vāmapātra khaṭvāṅga īṣu prācidvāre sthita pratyāliṇapadaṁ||
 
-tribhuvananātha surana (suranara) vandyā vedavadanā trinetra suśobhā
+tribhuvananātha surana (suranara) vandyā vedavadanā trinetra suśobhā  
+dvādaśabhūjā ṣaḍamudrāṁgācakra madhyesthā āliṇacaraṇā||
 
-dvādaśabhūjā ṣaḍamudrāṁgācakra madhyesthā  āliṇacaraṇā||
+110\. (NC. 85 no. song)
 
-110. (NC. 85 no. song)
+rāga : śṛṅgāramālasi (śṛṅgāramālaśrī) tāla : mātha (NC. omit)
 
-rāga : śṛṅgāramālasi (śṛṅgāramālaśrī)                    tāla : mātha (NC. omit)
-
-dvibhūja ekamukha trinetra nilavarṇa raviśaśi maṇḍala mājhe
-
+dvibhūja ekamukha trinetra nilavarṇa raviśaśi maṇḍala mājhe  
 viśvavajra arddhacaṇḍa (candra) jaṭāmakuṭadharā hāḍābharaṇa suśobhitā||
-
-(90)
 
 dhrū.|| tenā hū hū tenā hū hū tenā tete hū hū hū||
 
-vajravārāhi āliṅgaṇa samvarā bhūjadvayana (bhūjadvayena) vajraghaṇṭādharā
-
+vajravārāhi āliṅgaṇa samvarā bhūjadvayana (bhūjadvayena) vajraghaṇṭādharā  
 kālibhairava pāda bharaṇā digaṁvidigaṁ kākāśyādi yamaḍākini devi||
 
-śrīvajradevicaraṇaprasādena satagurucaraṇaśilyagata (śiregata) dhariyā
-
+śrīvajradevicaraṇaprasādena satagurucaraṇaśilyagata (śiregata) dhariyā  
 gāvanti śrīratnavajrakuliśā janma janma śrīsamvaraṇā (śrīsamvaraśaraṇā)||
 
-111. (NC. not collect this song)
+111\. (NC. not collect this song)
 
-rāga : dhanāsi (dhāne śrī)                     tāla : camapati
+rāga : dhanāsi (dhāne śrī) tāla : camapati
 
-gajamukha trinayana tāṁdava (tāṇḍava) paravata nṛtyādhipati gaṇeśvarā
-
+gajamukha trinayana tāṁdava (tāṇḍava) paravata nṛtyādhipati gaṇeśvarā  
 maṇi muktā ratnābharaṇa taruṇi kiraṇa saṁkāśa||
 
-dhrū.|| māliyā (māriyā) vighna māliyā (māriyā) darpa māliyā (māriyā) dukhaḥ
+dhrū.|| māliyā (māriyā) vighna māliyā (māriyā) darpa māliyā (māriyā) dukhaḥ vināśanaṁ māliyā (māriyā) māla (māra) saṁtrāśā meruva (heruva) padma dukhavināśitā||
 
-vināśanaṁ
-
-māliyā (māriyā) māla (māra) saṁtrāśā meruva (heruva) padma dukhavināśitā||
-
-paraśu vānā kuśavajra khaṅga bhiṁdiyāla dahina karā
-
+paraśu vānā kuśavajra khaṅga bhiṁdiyāla dahina karā  
 musala dhanu khaṭvāṅga khatpara karati vāme||
 
-vicitra vaktra kandu kaṭivye śājaya (sājaya) maṇi maṇḍītā
+vicitra vaktra kandu kaṭivye śājaya (sājaya) maṇi maṇḍītā lambodara taradhṛta (taladhṛta) lambodhara śvabhā (śobhā) pāyala jhilijhili (jhirijhiri) vājante||
 
-lambodara taradhṛta (taladhṛta) lambodhara śvabhā (śobhā) pāyala jhilijhili
-
-(jhirijhiri) vājante||
-
-ratnātaradhṛta (ratnātaladhṛta) ratnājvalitā muṣika atisundarā
-
+ratnātaradhṛta (ratnātaladhṛta) ratnājvalitā muṣika atisundarā  
 dinadatyāsama sukha dātā namostu namostu gaṇādhipati||
 
-(91)
+112\. (NC. 83 no. song)
 
-112. (NC. 83 no. song)
+rāga : todi (toḍi) tāla : khaṭakaṁkāla
 
-rāga : todi (toḍi)                     tāla : khaṭakaṁkāla
+pañcakapāla dhālita (dhārita) mauli pañcajñāna pañcamudrābhaṇā (pañcamudrābharaṇā) naraśila (naraśira) mālā gṛvye (grīvye) śvamā (śobhā) vyāghracarma kati (kaṭi) bhūṣita layanā (nayanā)||
 
-pañcakapāla dhālita (dhārita) mauli pañcajñāna pañcamudrābhaṇā (pañcamudrābharaṇā)
+dhrū.|| hū hū hūkāra saṁjāta vadanā parva (sarva) lambodarā nalasama (nīlasama) dehā krodhādhipati śrīmahākālā pañcāmṛta darpabhavalinā bhoyana vahma (vrahma) kapāladharā|| raktavatura (raktavartula) trini nayanā ghorabhayaṁkara (bhayaṅkara) bhiṣama (bhīṣaṇa) vadanā
 
-naraśila (naraśira) mālā gṛvye (grīvye) śvamā (śobhā) vyāghracarma kati
-
-(kaṭi) bhūṣita layanā (nayanā)||
-
-dhrū.|| hū hū hūkāra saṁjāta vadanā parva (sarva) lambodarā nalasama (nīlasama) dehā
-
-krodhādhipati śrīmahākālā
-
-pañcāmṛta darpabhavalinā bhoyana vahma (vrahma) kapāladharā||
-
-raktavatura (raktavartula) trini nayanā ghorabhayaṁkara (bhayaṅkara) bhiṣama (bhīṣaṇa)
-
-vadanā
-
-urddhaprajvalitā piṁgala (piṅgala) keśā ullumatta (unmatta) bhośa
-
+urddhaprajvalitā piṁgala (piṅgala) keśā ullumatta (unmatta) bhośa  
 karuṇāmaya||
 
-karati kapāladhāri khaṭvāṅgā nāgākuṇḍala hā (hārā)
-
+karati kapāladhāri khaṭvāṅgā nāgākuṇḍala hā (hārā)  
 nāgaśila (nāgaśira) siddhā naupura nāgā aṣṭanāgā ābharaṇa suśobhā||
 
-jinavara mauli dhāriṇa me tā buddhaśāsanaśā rakṣa (rakṣaka) virā
+jinavara mauli dhāriṇa me tā buddhaśāsanaśā rakṣa (rakṣaka) virā pretāruṇa tāṁdava (tāṇḍava) bhāvā sāśvata (śāśvata) kuliśā attara (anuttara) śaraṇā||
 
-pretāruṇa tāṁdava (tāṇḍava) bhāvā sāśvata (śāśvata) kuliśā attara
+113\. (NC. not collect this song)
 
-(anuttara) śaraṇā||
+rāga : mallāra tāla : jhāpa
 
-(92)
+ekavadana ratnamukuṭa ālaṁkṛtā (ālaṅkṛtā) catubhūja (jaturbhūja) khaḍga puṣtaka (pustaka) saradānu (śaradhanu) dhāri dhrū.|| namā (namāmi śrīmañjuśrīpadmanṛtyeśvarā sayara (sayala) āsā (āśā) paripurita udhāritā dahine śrīgaṇapati vāme śrīmahākāla sagaṇa maṇḍa (maṇḍala) mājhe prajvalitā sthita śṛṣṭi (sṛṣṭi) saṁhāra lāyā (rāyā) viśvaviyāpitā aṣṭabhaya vahūvyādhi durita haraṇā vajradhara prasādi re dāsa bhana-iyā gurucaraṇa moru siddhivala prasādā
 
-113. (NC. not collect this song)
+114\. (NC. 71 no. song)
 
-rāga : mallāra                     tāla : jhāpa
+rāga : gurjarī tāla : jaṭi
 
-ekavadana ratnamukuṭa ālaṁkṛtā (ālaṅkṛtā)
-
-catubhūja (jaturbhūja) khaḍga puṣtaka (pustaka) saradānu (śaradhanu) dhāri
-
-dhrū.|| namā (namāmi śrīmañjuśrīpadmanṛtyeśvarā
-
-sayara (sayala) āsā (āśā) paripurita udhāritā
-
-dahine śrīgaṇapati vāme śrīmahākāla
-
-sagaṇa maṇḍa (maṇḍala) mājhe prajvalitā sthita
-
-śṛṣṭi (sṛṣṭi) saṁhāra lāyā (rāyā) viśvaviyāpitā
-
-aṣṭabhaya vahūvyādhi durita haraṇā
-
-vajradhara prasādi re dāsa bhana-iyā
-
-gurucaraṇa moru siddhivala prasādā
-
-114. (NC. 71 no. song)
-
-rāga : gurjarī                     tāla : jaṭi
-
-uragābharaṇa śrīlalita tanu śobhā
-
+uragābharaṇa śrīlalita tanu śobhā  
 indranīla dyuti piṅgala keśā||
 
-jagadu kampa kṛpāguṇa devi
-
+jagadu kampa kṛpāguṇa devi  
 duṣṭamāra vināśini devi||
 
-raktanayana trini rudramālā
-
+raktanayana trini rudramālā  
 kharṅga karaṭi kapāla nīlotpalā||
 
-vyāghracarmavastra pratyāliṇā
-
+vyāghracarmavastra pratyāliṇā  
 sarva lambodara sarvākrāntā||
 
-caraṇa śaraṇa śrī-ugratāruṇī mātā
-
+caraṇa śaraṇa śrī-ugratāruṇī mātā  
 bhana-i amoghavajra carita gītā||
 
-(93)
+115\. (NC. not collect this song)
 
-115. (NC. not collect this song)
+rāga : rāmakeli tāla : jaṭi
 
-rāga : rāmakeli                    tāla : jaṭi
+jinavaratanaya tibhuvana (tribhuvana) śrīkāprotala (śrīkāpotala) nivāsaya nirmara (nirmala) maṇinā
 
-jinavaratanaya tibhuvana (tribhuvana) śrīkāprotala (śrīkāpotala) nivāsaya
-
-nirmara (nirmala) maṇinā
-
-nepāla maṇḍala mājhe śaśibhana (suśobhita) kiraṇe jagata maṇḍala mājhe
-
+nepāla maṇḍala mājhe śaśibhana (suśobhita) kiraṇe jagata maṇḍala mājhe  
 maṇinā||
 
-dhrū.|| triyogatigaṁbhīyāre (gambhīyāre) avatārayā re deva praṇamāmi tumaṁgalalokeśvara
+dhrū.|| triyogatigaṁbhīyāre (gambhīyāre) avatārayā re deva praṇamāmi tumaṁgalalokeśvara deva siddhāyogi vandhudatta parikramayā bhuvaṁpati cuḍāmaṇi narendradeva||
 
-deva
-
-siddhāyogi vandhudatta parikramayā bhuvaṁpati cuḍāmaṇi narendradeva||
-
-rātrikamala vimvuprakāśita vodhiyā re vāmakamala dhara hātha
-
+rātrikamala vimvuprakāśita vodhiyā re vāmakamala dhara hātha  
 tumha śubharante roga kuṣṭaka dāridra dukhabhayaharaṇā||
 
-hū hū bhagavati namāmi śrīvugamala lokeśvaradevaṁ
-
+hū hū bhagavati namāmi śrīvugamala lokeśvaradevaṁ  
 namāmi namāmi śrīnarendra deva svargamadhye pātāladevaṁ||
 
-daśabhūmi dvātriśata lakṣmaṇa dhariyā jagatanātha abhayadātā
+daśabhūmi dvātriśata lakṣmaṇa dhariyā jagatanātha abhayadātā śrī-amṛtābha (śrī-amitābha) śilyagata (śiragata) dhariyā śrīlokeśvara śaraṇagatiyaṁ||
 
-śrī-amṛtābha (śrī-amitābha) śilyagata (śiragata) dhariyā śrīlokeśvara śaraṇa-
+116\. (NC. 84 no. song)
 
-gatiyaṁ||
+rāga : maṅgalavasanta tāla : khaṭakaṁkāla
 
-116. (NC. 84 no. song)
-
-rāga : maṅgalavasanta                    tāla : khaṭakaṁkāla
-
-madhuripu tripurā du-i nikurālā
-
+madhuripu tripurā du-i nikurālā  
 sakala devagaṇa vandita caraṇe||
 
-dhrū.|| maitri (maitrī) ādibuddha śrīmañjukumārā
+dhrū.|| maitri (maitrī) ādibuddha śrīmañjukumārā tva (tvaṁ) abhivaṁdhuli (abhivaṁdhuri) padmanṛtyeśvarā||
 
-tva (tvaṁ) abhivaṁdhuli (abhivaṁdhuri) padmanṛtyeśvarā||
-
-(94)
-
-kuṁkuma (kuṅkuma) rucirā suraciraviṣamā
-
+kuṁkuma (kuṅkuma) rucirā suraciraviṣamā  
 śunyā gambhīrakaruṇāvihārā||
 
-viṣaya vibhakuṭa (viṣamakuṭa) pāragama (pāraṅgama) na sā
-
+viṣaya vibhakuṭa (viṣamakuṭa) pāragama (pāraṅgama) na sā  
 viśvaviyāpita śivaguru svayamabhu (svayaṁbhu)||
 
-satagurucaraṇe vindu ārādhya
-
+satagurucaraṇe vindu ārādhya  
 gāvanti tava gī (gīta) pavanakuliśā||
 
-117. (NC. 31 no. song)
+117\. (NC. 31 no. song)
 
-rāga : varāṭi                   tāla : mātha (NC. omit)
+rāga : varāṭi tāla : mātha (NC. omit)
 
-śata śata hāthye tolā maṇḍalakaro koṭi hāthye tolā dehā
+śata śata hāthye tolā maṇḍalakaro koṭi hāthye tolā dehā koṭi hāthye tolā yogini vinduyāre vāsphacita kara (vākacittakāya) devā|| dhrū.|| oṁ oṁ oṁkāla (oṁkāra) maṇḍala lo spharinā re yogini vṛndayāre vajaghāteśvari (vajraghātveśvarī) kaṇṭha āliṁgaṇa (āliṅgaṇa) tāsphu savāla majhe (mājhe)||
 
-koṭi hāthye tolā yogini vinduyāre vāsphacita kara (vākacittakāya)
-
-devā||
-
-dhrū.|| oṁ oṁ oṁkāla (oṁkāra) maṇḍala lo spharinā re yogini vṛndayāre
-
-vajaghāteśvari (vajraghātveśvarī) kaṇṭha āliṁgaṇa (āliṅgaṇa) tāsphu
-
-savāla majhe (mājhe)||
-
-pūrvacakra cihnuyāre dakṣiṇa ratna visphuliyā re (visphuriyā re)
-
+pūrvacakra cihnuyāre dakṣiṇa ratna visphuliyā re (visphuriyā re)  
 paścima padmaprakāśa re uttara khaḍga dhariyā re||
 
-(95)
-
-saṁpuṭa yoga bharāṇḍa niśiya svakaṭariyā (svakaṭiviyā) re
-
+saṁpuṭa yoga bharāṇḍa niśiya svakaṭariyā (svakaṭiviyā) re  
 kāyavākacitta maṇḍala rophaṇi nāra gagaṇa kuhediyā re||
 
-rūpa sarūpa (svarūpa) śabda gandharvaśa (gandhavarṇa) ithi miliyā dharmadhātu
+rūpa sarūpa (svarūpa) śabda gandharvaśa (gandhavarṇa) ithi miliyā dharmadhātu ho-i karṇapāra (karṇapāda) maṇḍala caryā gāvaya vāhira pujana ho-i||
 
-ho-i
+118\. (NC. 92 no. song)
 
-karṇapāra (karṇapāda) maṇḍala caryā gāvaya vāhira pujana ho-i||
+rāga : bhairavī (NC. mālaśrī) tāla : trihurā (NC. omit)
 
-118. (NC. 92 no. song)
-
-rāga : bhairavī (NC. mālaśrī)                     tāla : trihurā (NC. omit)
-
-namāmi namāmi jinadhātu karaṁdaka caturamuruti āliṁgitā (āliṅgitā)
-
+namāmi namāmi jinadhātu karaṁdaka caturamuruti āliṁgitā (āliṅgitā)  
 pañcajñāna pañcadhātu śvarūpā (svarūpā) buddhadharma ālayaśvarā||
 
 dhrū.|| tenā hū hū tenā hū hū jagata saṁsāra udhāriyā manohara namostu pañcajineśvarā||
 
-namāmi namāmi śrīśāntipureśvarā ṛddhisiddhivalapradāyani
-
+namāmi namāmi śrīśāntipureśvarā ṛddhisiddhivalapradāyani  
 duritaharaṇe sarvapāpa kṣayaṁkara (bhayaṁkara) dānapuṇyaya hū mokṣapradā||
 
-namāmi namāmi dharmadhātu vāgīśvara ṣoḍaśa duvāla (duvāra) parimaṇḍitā
-
+namāmi namāmi dharmadhātu vāgīśvara ṣoḍaśa duvāla (duvāra) parimaṇḍitā  
 ṣoḍaśa tora ruṇaṁrūṇaṁkāra sarvadeva parimaṇḍitā||
 
-namāmi namāmi vāgīśvara maṇḍala padmagiri nivāsitā
-
+namāmi namāmi vāgīśvara maṇḍala padmagiri nivāsitā  
 satvaviramohitā (vimohitā) dukhavināśita praṇamāmi jinarakteśvarā||
 
-(96)
+119\. (NC. not collect this song)
 
-119. (NC. not collect this song)
+rāga : nāṭa tāla : jaṭi
 
-rāga : nāṭa                     tāla : jaṭi
-
-namāmi namāmi jinadharmadhātu bhū (svayaṁbhū)
-
+namāmi namāmi jinadharmadhātu bhū (svayaṁbhū)  
 tribhuvana anutara (anuttara) dharmadhātuvāgīśvaraṁ||
 
-dhrū.|| namāmi namāmi jinapañcajina namostu
+dhrū.|| namāmi namāmi jinapañcajina namostu daśabhūmi dvātriśata mahāsukha rāyā||
 
-daśabhūmi dvātriśata mahāsukha rāyā||
-
-śvarga (svarga) madhye pātāla bhuvane śrīkāpoṭala
-
+śvarga (svarga) madhye pātāla bhuvane śrīkāpoṭala  
 ya (e) ca-u niraṁjana (nirañjana) mahāmuni dharā||
 
-dharmaśrīmitra jñāneśvari mitra
-
+dharmaśrīmitra jñāneśvari mitra  
 nepālamaṇḍala mājhe surārūpi (surā svarūpī)||
 
-vāmabhūja pustaka dhanudharā
-
+vāmabhūja pustaka dhanudharā  
 dahiṇe tṛṣṇā (tikṣṇa) khaḍgeśvaradharā||
 
-śrīlokeśvara maṇḍala mahāsukha rāyā
-
+śrīlokeśvara maṇḍala mahāsukha rāyā  
 rājādhirāja śrīnarendramalladevaṁ||
 
-śrīvajrācārya vandhudatta ācārya
-
+śrīvajrācārya vandhudatta ācārya  
 bhana-i vākavajragita caritā||
 
-120. (NC. not collect this song)
+120\. (NC. not collect this song)
 
-rāga : nāṭa                     tāla : jaṭi
+rāga : nāṭa tāla : jaṭi
 
-sakara (sakala) jagata saṁsāra pahaṁ (pāraṁ)
-
+sakara (sakala) jagata saṁsāra pahaṁ (pāraṁ)  
 sarvarūpadhara hartā kartā haṁ||
 
-devi tribhuvana eku acalā
-
+devi tribhuvana eku acalā  
 jagatabuddhameyaṁ (mayaṁ) sarvamidaṁ rūpohaṁ||
 
-(97)
-
-ahaṁ buddhi ahaṁ siddhi sathāvara (sthāvara) jagata mohaṁ
-
+ahaṁ buddhi ahaṁ siddhi sathāvara (sthāvara) jagata mohaṁ  
 ahaṁ strī ahaṁ puruṣa napuṁsakohaṁ||
 
-devā subhahaṁ (surāhaṁ) janma janakohaṁ
-
+devā subhahaṁ (surāhaṁ) janma janakohaṁ  
 ahaṁ janma ahaṁ mṛtyu vighnasiddhiharaṁ||
 
-121. (NC. not collect this song)
+121\. (NC. not collect this song)
 
-rāga : niṣāda (NC.) niveda)                     tāla : mātha
+rāga : niṣāda (NC.) niveda) tāla : mātha
 
-kamala vikaśita sthiti bhāsvara kumudapriya varṇasama dehā
-
+kamala vikaśita sthiti bhāsvara kumudapriya varṇasama dehā  
 catura vadana kuvalayadalapadmanetra prakāśitā||
 
-dhrū.|| namāmi namāmi śrīmahāmañjuśrī sakala guṇa rāyā surata guru
+dhrū.|| namāmi namāmi śrīmahāmañjuśrī sakala guṇa rāyā surata guru kumati dahana jñānavaraprada sarvajña jñānanidhi pāritā (pālitā)|| prathama kara dvaya vajraghaṇṭādhara mudrā āliṅgaṇa rājitā dvitīya aṅkuśadhara tṛtīyajñānaskandha caturtha kharḍga sarvakṣara dharā abhaya bhūjapāśa bhuvanadharmacārya caturtha vāma dhṛ (dhṛta) pustakā ratnamukuṭa keśī prajvalita kilviṣasna madhyasta rucivarā||
 
-kumati dahana jñānavaraprada sarvajña jñānanidhi pāritā (pālitā)||
-
-prathama kara dvaya vajraghaṇṭādhara mudrā āliṅgaṇa rājitā
-
-dvitīya aṅkuśadhara tṛtīyajñānaskandha caturtha kharḍga sarvakṣara dharā
-
-abhaya bhūjapāśa bhuvanadharmacārya caturtha vāma dhṛ (dhṛta) pustakā
-
-ratnamukuṭa keśī prajvalita kilviṣasna madhyasta rucivarā||
-
-nirvuddhi buddhi ho-i re mitabhāmitā sarvajña jñāna vipu (vipula) sāgarā
-
+nirvuddhi buddhi ho-i re mitabhāmitā sarvajña jñāna vipu (vipula) sāgarā  
 ehū śaraṇāgati paramādivajra janmane||
 
-122. (NC. not collect this song)
+122\. (NC. not collect this song)
 
-rāga : karṇāṭi                     tāla : jhāpa
+rāga : karṇāṭi tāla : jhāpa
 
-śrīmañjunāthavara mahācina vijayā
-
+śrīmañjunāthavara mahācina vijayā  
 candrahāsa kharḍgadhāri nāgavāsana hṛdastha hū||
 
-(98)
-
-namāmi namāmi śrīmañjukumārā
-
+namāmi namāmi śrīmañjukumārā  
 jagadīśvara jagataguru bhuvana vyāpitā||
 
-pustakahāra śubha paramaguru lāyā
-
+pustakahāra śubha paramaguru lāyā  
 śrīdharmadhātusthāne nepālamaṇḍalalaṁkṛtā||
 
 sarvaśāstra viśāra (viśāla) paṇḍita nirañjanā||
 
-123. (NC. 26 no. song)
+123\. (NC. 26 no. song)
 
-rāga : deśāra (deśa)                    tāla : mātha (NC. omit)
+rāga : deśāra (deśa) tāla : mātha (NC. omit)
 
-māyājāṁla (jāla) vimvu śadṛśa (sadṛśa) dvarirā (śarīrā)
-
+māyājāṁla (jāla) vimvu śadṛśa (sadṛśa) dvarirā (śarīrā)  
 mohamāyā na darpa cchādire (chāḍire) māyā moha||
 
-e śaṁsāra (saṁsāra) asārā asārā
-
+e śaṁsāra (saṁsāra) asārā asārā  
 rāga dveṣa moha cchādi (chāḍi) re ni-rāsā (nirāśā)||
 
-anamikha (animikha) nayana dṛṣṭa kurupā
-
+anamikha (animikha) nayana dṛṣṭa kurupā  
 ḍama janma marikika (marīcikā) dukhaṇā re śunya du||
 
-sahaja śabhāva (svabhāva) naya udanāgata dhariyā
-
+sahaja śabhāva (svabhāva) naya udanāgata dhariyā  
 eśva (esau) parama saṁvāsara rūrapo||
 
-(99)
-
-avadhuta uya (udaya) candra pāya prasādā
-
+avadhuta uya (udaya) candra pāya prasādā  
 gāvanti niradukha pāpabhaya cakra tori ke vore||
 
-124. (NC. not collect this song)
+124\. (NC. not collect this song)
 
-rāga : bhairavī                     tāla : jhāpa
+rāga : bhairavī tāla : jhāpa
 
-pavanamaṇḍalayaṁ vijaya re svodbhava vahinamaṇḍala
-
+pavanamaṇḍalayaṁ vijaya re svodbhava vahinamaṇḍala  
 trayamuṇḍa (trimuṇḍa) pariśutra padmapātra bhaktādi paripuraya||
 
-idaṁ vali gṛhanaṁ (gṛhaṇaṁ) hara hara sarvavighnanāśāya nāśāya
-
+idaṁ vali gṛhanaṁ (gṛhaṇaṁ) hara hara sarvavighnanāśāya nāśāya  
 cartumārānutrāśaṁ chinda bhinda duṣṭa vidha (vividha) citta kāna bhasmi kuru hū||
 
-pañcavīja jatadvijādhiṣṭhita pañcamṛtaṁ (pañcāmṛtaṁ) pañcapadvīpaṁ (pradīpaṁ)
-
+pañcavīja jatadvijādhiṣṭhita pañcamṛtaṁ (pañcāmṛtaṁ) pañcapadvīpaṁ (pradīpaṁ)  
 samiraya prerita prajvalita oṁ jātāmṛtabhaya khaḍga||
 
-oṁ āḥ hū taya sunā daśadi jvati (daśadigavatī) vireśvarī
-
+oṁ āḥ hū taya sunā daśadi jvati (daśadigavatī) vireśvarī  
 sakala piyusa (pīyuṣa) dravya mānita tadevorakṣa supraviśye||
 
-oṁkārādi kramaśa vilinaṁ tyakṣarādhiṣṭhita?
-
+oṁkārādi kramaśa vilinaṁ tyakṣarādhiṣṭhita?  
 dānapatināṁ bhaktimuktipadaṁ bhana-i ratnavajravalitatvaṁ||
 
-125. (NC. 98 no. song)
+125\. (NC. 98 no. song)
 
-rāga : vibhāsa (NC. bhāsa)                     tāla : mātha (NC. omit)
+rāga : vibhāsa (NC. bhāsa) tāla : mātha (NC. omit)
 
-tridala kamala varṇakusuma saṅge madhukala (madhukara) heru hariṇā
-
+tridala kamala varṇakusuma saṅge madhukala (madhukara) heru hariṇā  
 śrīvirūpākṣa khagamukha devibhedanepālaya thāpitā||
 
-(100)
+namāmi śrīnairātmādevi tribhuvanamātā vacchalādevi śrīmṛgasthari sayara (sakala) śurāśura (surāsura) vanditacaraṇe anaṁga (aneka) ṛddhi siddhi valapraśādā (valaprasādā)|| nandranavanamiva (nandanavanamiva) candranataruve (candanataruve) anaṁga (aneka) kusumapārijātavane nitya gaṅgāsama vāgamati tothī anega (aneka tīrthā surakṣatra vadanaṁ|| aṣṭabhairava aṣṭayogini devi anega (aneka) surakṣatra pāraṁ aṣṭamahābhaya durita nira vāruni anega (aneka) vighna vivāruṇi (nivāruṇi)||
 
-namāmi śrīnairātmādevi tribhuvanamātā vacchalādevi śrīmṛgasthari
-
-sayara (sakala) śurāśura (surāsura) vanditacaraṇe anaṁga (aneka) ṛddhi
-
-siddhi valapraśādā (valaprasādā)||
-
-nandranavanamiva (nandanavanamiva) candranataruve (candanataruve) anaṁga (aneka)
-
-kusumapārijātavane
-
-nitya gaṅgāsama vāgamati tothī anega (aneka tīrthā surakṣatra vadanaṁ||
-
-aṣṭabhairava aṣṭayogini devi anega (aneka) surakṣatra pāraṁ
-
-aṣṭamahābhaya durita nira vāruni anega (aneka) vighna vivāruṇi
-
-(nivāruṇi)||
-
-viśvaviyāpita vāruṇi devi akhaya nirañjana jotimaya
-
+viśvaviyāpita vāruṇi devi akhaya nirañjana jotimaya  
 abhimata sukhaphaladāyani devi janmajanma tuṁju pāyaśaraṇā||
 
-126. (NC. not collect this song)
+126\. (NC. not collect this song)
 
-rāga : toḍi                     tāla : mātha
+rāga : toḍi tāla : mātha
 
-aṣṭacatvāriṁśata padmadala mājhe hū bījakṛṣṇārddha śyāmārddha dehā
+aṣṭacatvāriṁśata padmadala mājhe hū bījakṛṣṇārddha śyāmārddha dehā ṇila (nīla) harita raktapītavarṇābhā saptadaśāsye ekapañcāśaṁ (ekapañcāśataṁ) netrā||
 
-ṇila (nīla) harita raktapītavarṇābhā saptadaśāsye ekapañcāśaṁ
-
-(ekapañcāśataṁ) netrā||
-
-(101)
-
-mukha bhṛṣa (bhīṣaṇa) sannibhā viśvavajrorddhandu ṣaṭasaptabhūjā
-
+mukha bhṛṣa (bhīṣaṇa) sannibhā viśvavajrorddhandu ṣaṭasaptabhūjā  
 prathama puṭa vara vahnija nāmā ṣati sāre ḍākini vajraḍākādi||
 
-dvitīye ākāśa vāyu bhedinisyā kinnarī yogini sarvākrāntā
-
+dvitīye ākāśa vāyu bhedinisyā kinnarī yogini sarvākrāntā  
 tṛtīya vartara agni jala jñānā devi nityedaka (nityodaka) hastakanyādi dhṛtā||
 
-catarasa (caturrasa) catu (catura) cita (citta) vāgbhāṣaṇāgi aṣṭaśityadhṛka
+catarasa (caturrasa) catu (catura) cita (citta) vāgbhāṣaṇāgi aṣṭaśityadhṛka (aṣṭaśirodhṛta) ca-uśata nāthā
 
-(aṣṭaśirodhṛta) ca-uśata nāthā
-
-catu unaṁ sahasra bodhisatva vṛrtā (vṛttā) dvāra ṣoḍaśa dvātriṁśata śmaśānā
-
+catu unaṁ sahasra bodhisatva vṛrtā (vṛttā) dvāra ṣoḍaśa dvātriṁśata śmaśānā  
 ḍākārṇavamaṇḍala pradakṣaṇā gurupāda śiledhṛta (śiredhṛta) oṁkāravajra||
 
-127. (NC. not collect this song)
+127\. (NC. not collect this song)
 
-rāga : varāṭi (NP. tārāvali)                     tāla : mātha
+rāga : varāṭi (NP. tārāvali) tāla : mātha
 
-lamvakarṇa lambodara trinilocanā
-
+lamvakarṇa lambodara trinilocanā  
 kaṇṭhi śobhākara sindhura bhūṣitā||
 
 tenā hū hū tenā hū hū tenā tete hū hū||
 
-ghāghara naupura hāthe paraśudharā
-
+ghāghara naupura hāthe paraśudharā  
 bhūjamukha akṣasūtradharā||
 
-jambhāni stambhāni mohani ākarṣaṇi
-
+jambhāni stambhāni mohani ākarṣaṇi  
 ādi anta kalyāṇakarakṣā||
 
-svargamarta pātāla tribhuvana gaṇapati
-
+svargamarta pātāla tribhuvana gaṇapati  
 pujiyā re sarvakāryasiddhi||
-
-(102)
 
 ṛddhisiddhivala
 
-jayavighnaśvara
-
+jayavighnaśvara  
 tribhuvanavyāpitā||
 
-128. (NC. not collect this song)
+128\. (NC. not collect this song)
 
-rāga : bhairavī                     tāla : trihūrā
+rāga : bhairavī tāla : trihūrā
 
-namāmi namāmi śrīhārati mahāyakṣaṇi devi
-
+namāmi namāmi śrīhārati mahāyakṣaṇi devi  
 pañcaputra parivāraṇi devi||
 
-namāmi padumani māmaki devi jagata saṁsāra paripālitā
-
+namāmi padumani māmaki devi jagata saṁsāra paripālitā  
 janma janma ṛddhi siddhi mokṣa mukti praśādā (prasādā)||
 
 tenā hū hū tenā hū hū||
 
-namāmi namāmi śrīsūryadhanadeva vijaya śobhitā
-
+namāmi namāmi śrīsūryadhanadeva vijaya śobhitā  
 dvadaśavarṣa putra pautri vicāritā||
 
-namāmi namāmi śrīcuḍānāma bhikṣuṇi devi
-
+namāmi namāmi śrīcuḍānāma bhikṣuṇi devi  
 dharmadhātu paricārita nityeyanti||
 
-namāmi namāmi śrīmañjuvajrena gita caritā
-
+namāmi namāmi śrīmañjuvajrena gita caritā  
 praṇamāmi śrīpadumani devi ṛddhi siddhi dehi me||
 
-129. (NC. not collect this song)
+129\. (NC. not collect this song)
 
-rāga : kāmoda                    tāla : ṣaṭakaṁkāla
+rāga : kāmoda tāla : ṣaṭakaṁkāla
 
-mṛgendravātoparisaṁsthitataṁ buddhegri mudrāṁkita śubhravarṇa
-
+mṛgendravātoparisaṁsthitataṁ buddhegri mudrāṁkita śubhravarṇa  
 śrībaddhaḍāki (ḍākini) śaśi maṇḍalastha nakāra saṁjāta praṇamāmi śāntaṁ||
 
-aśvendra sūryoparisaṁsthita ratnāṁka mudrāṁkita (mudrāṅkita) pītavarṇa
-
+aśvendra sūryoparisaṁsthita ratnāṁka mudrāṁkita (mudrāṅkita) pītavarṇa  
 śrīratnaḍāka ravimaṇḍalastha nakāra sañjāta praṇamāmi śāntaṁ||
 
-(103)
-
-mayura mudrāparisaṁsthitataṁ padmākaṁmudrāṅkita raktavarṇa
-
+mayura mudrāparisaṁsthitataṁ padmākaṁmudrāṅkita raktavarṇa  
 śrīpadmaḍāka ravimaṇḍalasya yakāraṁ saṁjāta praṇamāmi śāntaṁ||
 
-khageśa śakrāparisasthitaṁ taṁkkapāśamudrāṅkita śādvarāmaṁ
-
+khageśa śakrāparisasthitaṁ taṁkkapāśamudrāṅkita śādvarāmaṁ  
 viśvaḍāka ravimalasthaṇuṁ (ravimaṇḍalasthaṇuṁ) makārasaṁjāta praṇamāmi śāntaṁ||
 
-vahmrendra viṣṇoparisaṁsthitataṁ ḍamorimudrāṅkita nīlavarṇa
-
+vahmrendra viṣṇoparisaṁsthitataṁ ḍamorimudrāṅkita nīlavarṇa  
 śrīvajraḍāka śaśimaṇḍalasthaṁ makāra saṁjāta praṇamāmi śāntaṁ||
 
-130. (NC. not collect this song)
+130\. (NC. not collect this song)
 
-rāga : bhairavī                     tāla : omit (NP. jhāpa)
+rāga : bhairavī tāla : omit (NP. jhāpa)
 
-namāmi namāmi śrīmañjuvajrā saptasūryāsana viśvavibhāśvarā (vibhāsvarā)
-
+namāmi namāmi śrīmañjuvajrā saptasūryāsana viśvavibhāśvarā (vibhāsvarā)  
 pañcabuddhātmaka trayavaktra padmanṛtyeśvara mañjuvajrā||
 
-dhrū.|| tenā hū hū tenā hū hū||
+dhrū.|| tenā hū hū tenā hū hū|| saka (sakala) vidyādhipa karuṇāmaya muti (murati) jñānapradhāna sahitā||
 
-saka (sakala) vidyādhipa karuṇāmaya muti (murati) jñānapradhāna sahitā||
-
-namāmi namāmi  vāgiśvara bhāvābhāva rahita candrasanā (candrāsanā)
-
+namāmi namāmi vāgiśvara bhāvābhāva rahita candrasanā (candrāsanā)  
 gāḍhāliṅgaṇa tadvaya (advaya) bhujena vajra vajraghaṇṭā kramāta||
 
-namāmi namāni mañjukumārā mudrā ṣaḍabhūṣita śobhanā
-
+namāmi namāni mañjukumārā mudrā ṣaḍabhūṣita śobhanā  
 nānāratnabhūṣita dehā tantra vidhikramaśāstra dharāna||
 
-namāmi namāmi tribhuvaneśvara sarvamokṣārtha kāraṇāta
-
+namāmi namāmi tribhuvaneśvara sarvamokṣārtha kāraṇāta  
 jñānamārga sadāpātu trilokaika- namo jagata||
 
-namāmi namāmi śrīvajrasatva janma janmatuju śaraṇā
-
+namāmi namāmi śrīvajrasatva janma janmatuju śaraṇā  
 sataguru caraṇe bhāvapraśāde (bhāvaprasāde) dehitatva anubhāvye||
 
-(104)
+131\. (NC. not collect this song)
 
-131. (NC. not collect this song)
+rāga : śṛṅgāramālaśrī tāla : mātha
 
-rāga : śṛṅgāramālaśrī                     tāla : mātha
+pavana śikhijala sumeru mājhe sthiti viśvakuliśopari kuṭāgāraṁ caturamu (mukha) caturadvāra toraṇa śobhita viśvavajramadhye hūkārabīja jaṁ tenā hū hū tenā tene hū hū|| nīlavarṇa dvinetra dveṣa brahmāliṅgita ratnamukuṭa ratnābharaṇa śobhitā khaḍgapāśadhara pratyālina muruti draṣṭāṣṭu pīḍita bhiṣmamurutidharā (bhīṣaṇamurutidharā) purvādi digastha śvetācalā virā asi pāśadhara caturānanda murutidharā vidigasthita mohavajrādi cartudevya kartikapāladhṛtamohajvala rūpā padmāvali jvālāvali jvālāmṛtacakraṁ śakrādi daśadikapati śobhitaṁ vajrasatva janmotpati śrīcandravīraṁ janmajanmatujuṁ pāyaśaraṇaṁ
 
-pavana śikhijala sumeru mājhe sthiti viśvakuliśopari kuṭāgāraṁ
+132\. (NC. not collect this song)
 
-caturamu (mukha) caturadvāra toraṇa śobhita viśvavajramadhye hūkārabīja jaṁ
+rāga : bhairavī tāla : jhāpa
 
-tenā hū hū tenā tene hū hū||
-
-nīlavarṇa dvinetra dveṣa brahmāliṅgita ratnamukuṭa ratnābharaṇa śobhitā
-
-khaḍgapāśadhara pratyālina muruti draṣṭāṣṭu pīḍita bhiṣmamurutidharā (bhīṣaṇa-
-
-murutidharā)
-
-purvādi digastha śvetācalā virā asi pāśadhara caturānanda murutidharā
-
-vidigasthita mohavajrādi cartudevya kartikapāladhṛtamohajvala rūpā
-
-padmāvali jvālāvali jvālāmṛtacakraṁ śakrādi daśadikapati śobhitaṁ
-
-vajrasatva janmotpati śrīcandravīraṁ janmajanmatujuṁ pāyaśaraṇaṁ
-
-132. (NC. not collect this song)
-
-rāga : bhairavī                     tāla : jhāpa
-
-namāmi śrīcaṇḍamahāroṣaṇa devāśubharatna pāpabhaya haraṇā
-
+namāmi śrīcaṇḍamahāroṣaṇa devāśubharatna pāpabhaya haraṇā  
 jagata paritrānaṁ bhavadukhaharaṇaṁ māraripu dveṣanatru (śatru) haraṇaṁ||
 
-hū hū dharaṇi maṇḍala upari raviśaśimaṇḍala jānupādanesthi (sthita)
+hū hū dharaṇi maṇḍala upari raviśaśimaṇḍala jānupādanesthi (sthita) acalavīrā
 
-acalavīrā
-
-garjadāna (ghana) jimuta nīlavarṇabhā (nīlavarṇābhā) nividhagaṇa krodha-
-
+garjadāna (ghana) jimuta nīlavarṇabhā (nīlavarṇābhā) nividhagaṇa krodha-  
 trilokavīrā||
 
-dahina khaḍga anena parṇaśavari saṁpuṭa khaḍga hastaḥ
+dahina khaḍga anena parṇaśavari saṁpuṭa khaḍga hastaḥ bhirmākalilālavahā (kilirāvaha) pitṛvarṇa (pitṛvaṇa) īśadi dustaṁgaṇa (duṣṭagaṇa) ghāṭakaraṇī||
 
-(105)
-
-bhirmākalilālavahā (kilirāvaha) pitṛvarṇa (pitṛvaṇa) īśadi dustaṁgaṇa
-
-(duṣṭagaṇa) ghāṭakaraṇī||
-
-śrīvajrata urddha uṣṇīṣacakre śveta sahanane mahāpratisarā saṁpuṭacakrahastaṁ
-
-khecara lavi (ravi) vidhu viṣudra (viśuddha) sagaṇa brahmādi dustagaṇa
-
+śrīvajrata urddha uṣṇīṣacakre śveta sahanane mahāpratisarā saṁpuṭacakrahastaṁ  
+khecara lavi (ravi) vidhu viṣudra (viśuddha) sagaṇa brahmādi dustagaṇa  
 ghāṭakaraṇaṁ|  
-śrīvajrata adhasumbharāja nilāgra saṁhanana stambhīnisaṁpuṭa vajrahastaṁ
-
+śrīvajrata adhasumbharāja nilāgra saṁhanana stambhīnisaṁpuṭa vajrahastaṁ  
 bhūcari vema (vyoma) citra pṛthvīlagaṇa śeṣādi dustagaṇa ghāṭakaraṇaṁ||
 
-tribhuvaṇakampita jvalita hūkāra vajrahūkāra nīladehaṁ
-
+tribhuvaṇakampita jvalita hūkāra vajrahūkāra nīladehaṁ  
 praṇamāmi daśakrodharājasarvaprasatiṁ (praśānti) pradadaṁ (pradānaṁ)||
 
-133. (NC. not collect this song)
+133\. (NC. not collect this song)
 
-rāga : mallāra                     tāla : mātha
+rāga : mallāra tāla : mātha
 
-viśvakamala madhye hūkāra sambhava
-
+viśvakamala madhye hūkāra sambhava  
 khaḍgapāśadhara ratnamakuṭābharaṇa||
 
-namāmi śrīcadramahāroṣaṇavīraṁ
+namāmi śrīcadramahāroṣaṇavīraṁ dveṣavaddhāliṅgaṇa bhavabhayaharaṇaṁ
 
-dveṣavaddhāliṅgaṇa bhavabhayaharaṇaṁ
-
-purvādigasthita kunduruvarṇa
-
+purvādigasthita kunduruvarṇa  
 mohabaddhāliṅgaṇa śvetācalanāthaṁ||
 
-dakṣiṇapitācala piśuna vajrisahitaṁ
-
+dakṣiṇapitācala piśuna vajrisahitaṁ  
 taptakāñcanābhaṁ piśunanāśakaṁ||
 
-paścima śrīraktācala lohitavarṇā
-
+paścima śrīraktācala lohitavarṇā  
 bhava rāga nāśa (nāśana) vajra-i||
 
-utare (uttare) durvāvarṇa śrīśyāmācalaṁ
-
+utare (uttare) durvāvarṇa śrīśyāmācalaṁ  
 irṣṣāna baddhāliṅgaṇa jadijñā nāśanaṁ||
 
-(106)
-
-praṇamāmi trailokyavīraṁ tribhuvana daraṇaṁ (dahaṇaṁ)
-
+praṇamāmi trailokyavīraṁ tribhuvana daraṇaṁ (dahaṇaṁ)  
 gurupāda śilyedhṛta (śiredhṛta) bhana-eka (bhana-i) ratnakuliśa||
 
-134. (NC. not collect this song)
+134\. (NC. not collect this song)
 
-rāga : bhairavī                     tāla : trihūrā
+rāga : bhairavī tāla : trihūrā
 
-namāmi śrīherukacandraśekharavīrā viśvakuliśa jaṭā
-
+namāmi śrīherukacandraśekharavīrā viśvakuliśa jaṭā  
 pañcakapālālakṛṁtā (pañcakapālālaṅkṛtā) śobhita naraśira nilatanu||
 
-tenā hū hū tenā hū hū sayara (sakala) viyāpita karuṇāmayasatva uddhāra
+tenā hū hū tenā hū hū sayara (sakala) viyāpita karuṇāmayasatva uddhāra śrīsamvarā namāmi namāmi gajacarma ṣaḍamudrā (samudrā)||
 
-śrīsamvarā
-
-namāmi namāmi gajacarma ṣaḍamudrā (samudrā)||
-
-gāḍhāliṅgaṇa advaya samādhi vajraghaṇṭa āliṇaṁpadā
-
+gāḍhāliṅgaṇa advaya samādhi vajraghaṇṭa āliṇaṁpadā  
 namāmi namāmi ālikāli pracāpita dvādaśabhūja bhuvaneśvarā||
 
-ḍamaru karaṭi kuṭhāra triśulā khaṭṭāṅga kapālapāśa brahmaśilā
-
+ḍamaru karaṭi kuṭhāra triśulā khaṭṭāṅga kapālapāśa brahmaśilā  
 namāmi namāmi caturaviṁśati pīṭheśvavīraviyāpita trilocanā||
 
 chatriśaṁmvīra (chatriśaṁvīra) vīreśvarānātha namostu||
 
-135. (NC. not collect this song)
+135\. (NC. not collect this song)
 
-rāga : deśa                     tāla : mātha
+rāga : deśa tāla : mātha
 
-śāśveta (śaśvata) vajra virājita mauli re makuṭa keśā
-
+śāśveta (śaśvata) vajra virājita mauli re makuṭa keśā  
 vāma khaṭvāṅga kapāla dhariyā hāthe karati dhariyā||
 
-tenā hū hū hūkāra sahajānanda
-
+tenā hū hū hūkāra sahajānanda  
 karuṇasaṁhāva (karuṇasvabhāva) śunya turināṁ namāhu ke (re) sahajānandaṁ||
 
-(107)
-
-alakha sumaṇḍala deha dharu dhariyāḍa naraśira mālā
-
+alakha sumaṇḍala deha dharu dhariyāḍa naraśira mālā  
 tini dhā (dhātu) tuhma hara kilaya le (re) tuhma devi eka anekā||
 
-sva sva viśeṣana nara dhara khaṇḍa loyana krodhavāri
-
+sva sva viśeṣana nara dhara khaṇḍa loyana krodhavāri  
 bhakhana (bhīṣana) dipani bahudhā nara kaṇṭhi sohiya dehā||
 
-cārimāri upasthāpiyā racala brahma vihārā
-
+cārimāri upasthāpiyā racala brahma vihārā  
 satagurupāya prasāda kiyela gāvanti paramādivajra||
 
-136. (NC. not collect this song)
+136\. (NC. not collect this song)
 
-rāga : lalita                      tāla : jhāpa
+rāga : lalita tāla : jhāpa
 
-jaya vighnāṭaka hū yogi vijvalana kapanaṁ ( kampana) su (sura) asura
-
+jaya vighnāṭaka hū yogi vijvalana kapanaṁ ( kampana) su (sura) asura  
 etarja śakti pāśadhara durdānta duṣṭa rupu vadha karaṇaṁ||
 
-ati ghoṣanandita raudrabhayaṅkara trayalocana (trilocana) trilokakaraṇaṁ
-
+ati ghoṣanandita raudrabhayaṅkara trayalocana (trilocana) trilokakaraṇaṁ  
 duṣṭataraya mahābhaya śabda daśadiga māra santrāśakaraṇaṁ||
 
-pañcatathāgata sphuraṇa saṁharaṇaṁ vighnavidhvaṁśana acalavirā
-
+pañcatathāgata sphuraṇa saṁharaṇaṁ vighnavidhvaṁśana acalavirā  
 atimadhye paramādivajra...................................................................||
 
-137. (NC. not collect this song)
+137\. (NC. not collect this song)
 
-rāga : hindola                    tāla : khaṭakaṁkāla
+rāga : hindola tāla : khaṭakaṁkāla
 
-hū vīja saṁjāta dhavara (dhavala) varṇābhā
-
+hū vīja saṁjāta dhavara (dhavala) varṇābhā  
 buddhavara nāma mahākrodha rāyā||
 
-namāmi śrīnanda vīreśvarā
-
+namāmi śrīnanda vīreśvarā  
 janma mṛtyu vināśitā||
 
-(108)
-
-raktavarṇābhā hū bīja saṁjāta
-
+raktavarṇābhā hū bīja saṁjāta  
 jvālāmāri nāma mahākrodheśvarā||
 
-ativara (ativala) vega mahākrodharāyā
-
+ativara (ativala) vega mahākrodharāyā  
 saṁvīja sambhūta mahākṛṣṇa varṇā||
 
-rakāra saṁjāta mahāvara (mahāvala) nāmā
-
+rakāra saṁjāta mahāvara (mahāvala) nāmā  
 ati jīmutavarṇā mahākrodhādhipaṁ||
 
-aparājita nāma mahākrodharājā
-
+aparājita nāma mahākrodharājā  
 kaṁvīja sambhūta arjunavarṇā||
 
-jakāra saṁjāta atinīla varṇā
-
+jakāra saṁjāta atinīla varṇā  
 samvartaka nāma mahākrodha rāyā||
 
-yamāntaka nāma mahākrodha rāyā
-
+yamāntaka nāma mahākrodha rāyā  
 yaṁbīja saṁjāta atinīla varṇā||
 
-saṁvīja sambhava kokarṇa varṇā
-
+saṁvīja sambhava kokarṇa varṇā  
 kelikili nāma mahākrodheśvarā||
 
-mahākelikili saṁvīja saṁjāta
-
+mahākelikili saṁvīja saṁjāta  
 parāsarvajha atikrodha rājā||
 
-138. (NC. not collect this song)
+138\. (NC. not collect this song)
 
-rāga :  bhairavī                    tāla : jhāpa
+rāga : bhairavī tāla : jhāpa
 
-indra yamāntaka nila sahanana varja (vajra) vetāli saṁpuṭa caṇḍāgra śmaśāne
-
+indra yamāntaka nila sahanana varja (vajra) vetāli saṁpuṭa caṇḍāgra śmaśāne  
 vajramudgala hāra viravīreśvara inadrādi (indrādi) duṣṭagaṇa ghāṭakaraṇaṁ||
 
-dhrū.|| gha gha ghāṭaya ghāṭaya sarvaduṣṭa re kilaya hū phaṭa pāpa hare
+dhrū.|| gha gha ghāṭaya ghāṭaya sarvaduṣṭa re kilaya hū phaṭa pāpa hare oṁ vajra kilaya vajradhara ājñā kāyavākacitta kilayaṁti (kilayanti) vajrasatva ārādhiyā re anuttarasiddhiprada mokṣaphaladaṁ||
 
-oṁ vajra kilaya vajradhara ājñā kāyavākacitta kilayaṁti (kilayanti)
-
-vajrasatva ārādhiyā re anuttarasiddhiprada mokṣaphaladaṁ||
-
-yampā prajñāntaka ni (nīla) sahanane raudrakaraṁka (kalaṅka) bhairava preta nilaya
-
+yampā prajñāntaka ni (nīla) sahanane raudrakaraṁka (kalaṅka) bhairava preta nilaya  
 aparājitāliṅgita daṇḍa śubharaṇa śamanādi duṣṭagaṇa ghāṭakaraṇaṁ||
 
-dhrū.|| paścima padmāntaka rakta sahanane jvālākula pitṛvaṇa bhṛkuṭyāliṅgita
+dhrū.|| paścima padmāntaka rakta sahanane jvālākula pitṛvaṇa bhṛkuṭyāliṅgita padmāntaka daṇḍadhara viravikrama nāgādi duṣṭagaṇa ghāṭakaraṇaṁ||
 
-padmāntaka daṇḍadhara viravikrama nāgādi duṣṭagaṇa ghāṭakaraṇaṁ||
+uttara vighnāṁtaka (vighnāntaka) nila sahanane ekajaṭā saṁpuṭa gahara (gahana) śmaśāne viśvavajrāṅkita daṇḍa bharaṇā kuverā (kuverādi) duṣṭagaṇa ghāṁṭakaraṇaṁ||
 
-(109)
-
-uttara vighnāṁtaka (vighnāntaka) nila sahanane ekajaṭā saṁpuṭa gahara (gahana)
-
-śmaśāne
-
-viśvavajrāṅkita daṇḍa bharaṇā kuverā (kuverādi) duṣṭagaṇa ghāṁṭakaraṇaṁ||
-
-dahanādi ghvartaki jakāra sahanane vajradevi saṁpuṭa vajrahastaṁ
-
+dahanādi ghvartaki jakāra sahanane vajradevi saṁpuṭa vajrahastaṁ  
 aṭuṭahāsa mahāpitṛvaṇa dahanādi duṣṭagaṇa ghāṭakaraṇaṁ||
 
-naiṛtye nīladaṇḍa nila sahanane vajra śṛṅkhalāsaṁpuṭavajra daṇḍina
-
+naiṛtye nīladaṇḍa nila sahanane vajra śṛṅkhalāsaṁpuṭavajra daṇḍina  
 lakṣmīvana hūtāsana mahāpitṛvaṇe diti jāti duṣṭagaṇa ghāṭakaraṇaṁ||
 
-mārute mahāvala dhavala anena vajragandhāri saṁpuṭa triśūla hastaṁ
-
+mārute mahāvala dhavala anena vajragandhāri saṁpuṭa triśūla hastaṁ  
 ghorāndhakāra mahāśmaśāne vātādiduṣṭagaṇa ghāṭakaraṇaṁ||
 
-īśāne acalanilābha sahananavarṇasavari (parṇaśavari) saṁpuṭa kharḍgahastaṁ
+īśāne acalanilābha sahananavarṇasavari (parṇaśavari) saṁpuṭa kharḍgahastaṁ urddha uṣṇīṣacakra śveta sahanane mahāpratisarā saṁpuṭacakrahastaṁ khecara vividhi vivuddha sagaṇa vrahmādi duṣṭagaṇa ghāṭakaraṇaṁ||
 
-urddha uṣṇīṣacakra śveta sahanane mahāpratisarā saṁpuṭacakrahastaṁ
-
-khecara vividhi vivuddha sagaṇa vrahmādi duṣṭagaṇa ghāṭakaraṇaṁ||
-
-adhaḥ sumbharāja niyama (nilābha) sananasaṁtabhini saṁpuṭavajra hastā
-
+adhaḥ sumbharāja niyama (nilābha) sananasaṁtabhini saṁpuṭavajra hastā  
 bhūjari vema (vyoma) citra pṛthvisagaṇaṁ sakhādiduṣṭagaṇa ghāṭakaraṇaṁ||
 
-tribhuvana kampita jvara (jvalita) hūkāra vīradehaṁ
-
+tribhuvana kampita jvara (jvalita) hūkāra vīradehaṁ  
 praṇamāmi daśakrodharājaṁ sarvasampatiṁ karamokṣaphaladaṁ||
 
-139. (NC. not collect this song)
+139\. (NC. not collect this song)
 
-rāga : lalita                    tāla : mātha
+rāga : lalita tāla : mātha
 
-kalpādi vyestita (veṣṭhita) akṣobhyamaulinā siddhi āliṅgaṇa tribhuvana
+kalpādi vyestita (veṣṭhita) akṣobhyamaulinā siddhi āliṅgaṇa tribhuvana sarvalamvodara jvalita hūkārā aṣṭanāgābharaṇa kṛṣṇāvaraṇā dhrū.|| asurabhayaharaṇa................................................ vividha ripu khaṇḍanaṁ vighna chedana indrādi daśadiga trāsana karanaṁ dahina karaṭi dhara pracaṇḍa trinilocana rana dvaya manasā sumatigamanaṁ vāma khaṭvāṅga vala brahma kapālā bhavasamudra sāgaramantrapātra ghora kundura vira ayuta hāsa .............................. karālavadanā vyārgha carma nivāsanā naramuṇḍamālā asthi valamādana ṛddhiphaladaṁ gāvanti suratavajrasatva dhyāna ...............................||
 
-sarvalamvodara jvalita hūkārā aṣṭanāgābharaṇa kṛṣṇāvaraṇā
+140\. (NC. not collect this song)
 
-dhrū.|| asurabhayaharaṇa................................................
+rāga : bhāṣa (vibhāsa) tāla : jhāpa
 
-vividha ripu khaṇḍanaṁ vighna chedana indrādi daśadiga  trāsana karanaṁ
-
-dahina karaṭi dhara pracaṇḍa trinilocana rana dvaya manasā sumatigamanaṁ
-
-vāma khaṭvāṅga vala brahma kapālā bhavasamudra sāgaramantrapātra
-
-ghora kundura vira ayuta hāsa .............................. karālavadanā
-
-vyārgha carma nivāsanā naramuṇḍamālā asthi valamādana ṛddhiphaladaṁ gāvanti
-
-suratavajrasatva dhyāna ...............................||
-
-(110)
-
-140. (NC. not collect this song)
-
-rāga : bhāṣa (vibhāsa)                   tāla : jhāpa
-
-potakā (potalakā) nagare ārādhiyāre
-
+potakā (potalakā) nagare ārādhiyāre  
 siddhāyogi vandhudatta narendradevaṁ||
 
-namāmi namāmi śrīlokeśvara tribhuvananāthaṁ
-
+namāmi namāmi śrīlokeśvara tribhuvananāthaṁ  
 karuṇāmaya jagata udhāriyā||
 
-harihara brahmā indra digapālā
-
+harihara brahmā indra digapālā  
 nāga yakṣagaṇa vandita caraṇe||
 
-tuhma surante pāpabhaya haraṇā
-
+tuhma surante pāpabhaya haraṇā  
 vyādhi dāridra duḥkha haraṇā||
 
-sukhāvati bhuvane dharmasaraṇe (śaraṇe)
-
+sukhāvati bhuvane dharmasaraṇe (śaraṇe)  
 śrīlokeśvara janma janma saraṇā (śaraṇā)||
 
-141. (NC. 76 no. song)
+141\. (NC. 76 no. song)
 
-rāga : nāṭa                    tāla : jaṭi (NC. omit)
+rāga : nāṭa tāla : jaṭi (NC. omit)
 
-padmopari indu maṇḍalāsanastha
-
+padmopari indu maṇḍalāsanastha  
 savyekara varada vāme padmadharaṁ||
 
-dhrū.|| namāmi namāmi śrī trailokyanātha
+dhrū.|| namāmi namāmi śrī trailokyanātha amṛtābha (amitābha) siredhṛta (śiredhṛta) jaṭāmakuṭaṁ||
 
-amṛtābha (amitābha) siredhṛta (śiredhṛta) jaṭāmakuṭaṁ||
-
-(111)
-
-indukoṭi sunirmala sarvalakṣmaṇa saṁpuṇā (sampūrṇā)
-
+indukoṭi sunirmala sarvalakṣmaṇa saṁpuṇā (sampūrṇā)  
 himakara koṭi sama dhavara (dhavala) sudehaṁ||
 
-bhavasama samabhāvaṁ sarvabhāva śvabhāvaṁ (svabhāvaṁ)
-
+bhavasama samabhāvaṁ sarvabhāva śvabhāvaṁ (svabhāvaṁ)  
 naraka gati gatohataṁ mokṣavaradāyakaṁ||
 
-surāsura nara cittāpi (cirnttāpita) vanditaṁ
-
+surāsura nara cittāpi (cirnttāpita) vanditaṁ  
 bhana-i śrīmahāsukhavajra caritā||
 
-142. (NC. not collect this song)
+142\. (NC. not collect this song)
 
-rāga : mallāra                    tāla : jhāpa
+rāga : mallāra tāla : jhāpa
 
-viśvakamalopari vinduvimvāṁ
-
+viśvakamalopari vinduvimvāṁ  
 jakāra saṁjāta lamvodara dehā||
 
-dhrū.|| namāmi namāmi samvaranātha śrīvasudhārā āliṅgatā
+dhrū.|| namāmi namāmi samvaranātha śrīvasudhārā āliṅgatā sarvāśā paripuraya ratnādi dehi me||
 
-sarvāśā paripuraya ratnādi dehi me||
-
-hemavarṇātanu divyālaṁkṛtā (divyālaṅkṛtā)
-
+hemavarṇātanu divyālaṁkṛtā (divyālaṅkṛtā)  
 dvibhūja ekamukha rūparasaṁ jali (jvalita) śobhitā||
 
-sarvakleśa vyādhi vija purantaṁ
-
+sarvakleśa vyādhi vija purantaṁ  
 apara sacyena kulavala (kulavara) sobhitā (śobhitā)||
 
-prācyādi vidi (vidhi) humānibhadrā
-
+prācyādi vidi (vidhi) humānibhadrā  
 śva śva varṇata yakṣani yakṣa vyevasthitā||
 
-(112)
+143\. (NC. 75 no. song)
 
-143. (NC. 75 no. song)
+rāga : rāmakeri (rāmakeli) tāla : mātha (NC. jaṭi)
 
-rāga : rāmakeri (rāmakeli)                    tāla : mātha (NC. jaṭi)
-
-sarojapatra nayaṇa (nayana) tribhuvananātha
-
+sarojapatra nayaṇa (nayana) tribhuvananātha  
 dahinabhūja abhayamudrā dhara||
 
-dhrū.|| namostu namostu śripaṁkara (śrīdīpaṅkara) buddha
+dhrū.|| namostu namostu śripaṁkara (śrīdīpaṅkara) buddha tribhuvana devāsura nara pūjitā||
 
-tribhuvana devāsura nara pūjitā||
-
-vāmabhūjara ruci (rucira) dharā
-
+vāmabhūjara ruci (rucira) dharā  
 jagata saṁsāra pratipālitā||
 
-sugatipada vara mokṣadātā
-
+sugatipada vara mokṣadātā  
 bhavabhaya harana (haraṇa) durgati nāśanaṁ||
 
-śrīśākyamuni caraṇa śilye dharā (śire dharā)
-
+śrīśākyamuni caraṇa śilye dharā (śire dharā)  
 bhana-ī (bhana-i) śrīratnakuliśa gīta caritā||
 
-144. (NC. not collect this song)
+144\. (NC. not collect this song)
 
-rāga : dhanāśrī                   tāla : jaṭi (NP. campati)
+rāga : dhanāśrī tāla : jaṭi (NP. campati)
 
-gajamukha trinayana tāṁdava (tāṇḍava) pada nityādhipa (nṛtyādhipa) atigaṇeśvarā
-
+gajamukha trinayana tāṁdava (tāṇḍava) pada nityādhipa (nṛtyādhipa) atigaṇeśvarā  
 maṇimukuṭa (mukuṭa) ābharaṇa taruṇi kiraṇa saṁkāsāṁ (saṁkāśā)||
 
-dhrū.|| māliyā (māriyā) vighna māliyā (māriyā) darpa māriyā duḥkha vināsanaṁ (vināśanaṁ)
+dhrū.|| māliyā (māriyā) vighna māliyā (māriyā) darpa māriyā duḥkha vināsanaṁ (vināśanaṁ) māliyā (māriyā) mālāmāla (mārāmāra) saṁtrāśā meruva (heruva) padma duḥkha nāśitā||
 
-māliyā (māriyā) mālāmāla (mārāmāra) saṁtrāśā meruva (heruva) padma duḥkha
-
-nāśitā||
-
-(113)
-
-paraśu vānāṅkuśa vajrakharḍga bhiṁditapāda (bhindipāla) dahina karā
-
+paraśu vānāṅkuśa vajrakharḍga bhiṁditapāda (bhindipāla) dahina karā  
 muśara (muṣala) dhanu khaṭvāṅga dhāri khatpara karaṭi vāme||
 
 vicitra vastrakaṁ ruruṇava śṛṅgāra viravīreśvarā bhūñja-i sakala saṁsāra acalā||
 
-145. (NC. not collect this song)
+145\. (NC. not collect this song)
 
-rāga : bhairavī                    tāla : jhāpa
+rāga : bhairavī tāla : jhāpa
 
-aṣṭakṣetrapāla digavidigaṁ bhuvane dhvaṁsila māla (māra) caturaṅge
-
+aṣṭakṣetrapāla digavidigaṁ bhuvane dhvaṁsila māla (māra) caturaṅge  
 gagaṇa sikhara (śikhara) gagaṇa ruṇaṁ jhuṇaṁkārā gagaṇa ḍamaru ghaṇṭa vājiyāre||
 
-dhrū.|| hū hū namāmi pañcaḍākini pañcajugati (pañcayuvati) jñānaḍākini saraṇa
+dhrū.|| hū hū namāmi pañcaḍākini pañcajugati (pañcayuvati) jñānaḍākini saraṇa (śaraṇa) jugetā (yuktā) pūrva-uttarapaścimadakṣiṇa ca-u bhuvane vighnamāla (vighnamāra) vighnakhaṇḍiyāre||
 
-(śaraṇa) jugetā (yuktā)
-
-pūrva-uttarapaścimadakṣiṇa ca-u bhuvane vighnamāla (vighnamāra) vighnakhaṇḍiyāre||
-
-ḍākini dvipini ca-usika vojani (bhojani) ghora vetāla saṁtrāśa vadani
-
+ḍākini dvipini ca-usika vojani (bhojani) ghora vetāla saṁtrāśa vadani  
 siṁdhini vyādhrini jamvuka ulukini khaṭvāṅga paraśu aṁkuśa hastā||
 
-varja (vajra) ḍākini ghora vetāli ḍākini cāṇḍāla (caṇḍāli) dākini
+varja (vajra) ḍākini ghora vetāli ḍākini cāṇḍāla (caṇḍāli) dākini (ḍākini) catura vadanā jinajananī devi ḍākini tujupāya śaraṇā pañcamudrā bharaṇa vibhūṣitā||
 
-(ḍākini) catura vadanā
-
-jinajananī devi ḍākini tujupāya śaraṇā pañcamudrā bharaṇa vibhūṣitā||
-
-khaḍga ṣeṭaka (kheṭaka) varja (vajra) ghaṇṭa khaṭvāṅga pātra parameśvari
-
+khaḍga ṣeṭaka (kheṭaka) varja (vajra) ghaṇṭa khaṭvāṅga pātra parameśvari  
 jñānadevi||
 
-146. (NC. not collect this song)
+146\. (NC. not collect this song)
 
-rāga : bhairavī                    tāla : jhāpa
+rāga : bhairavī tāla : jhāpa
 
-siṁhādi śmaśāne bodhivṛkṣā varuṇa nāgā karuṇābhā
-
+siṁhādi śmaśāne bodhivṛkṣā varuṇa nāgā karuṇābhā  
 ...śmaśāne silasaṁ (śiriṣa) vṛkṣā vāsuki nāgā garjita jaladā||
 
-namāmi śrīśeṣanāgarāja nāgapuri nivāsitāruṇi maṇi kiraṇā
-
+namāmi śrīśeṣanāgarāja nāgapuri nivāsitāruṇi maṇi kiraṇā  
 gaḍora (gambhīra) śmaśāne ... vṛkṣā takṣakanāgā dhurnita jaladā||
 
-...ghorā vartana meghā jvālāṁkulā kaṅkotakṣaka nāgā
-
+...ghorā vartana meghā jvālāṁkulā kaṅkotakṣaka nāgā  
 karaṁjja bhairavā vartana meghā mahāpadmanāgā cutaka vṛkṣā||
 
-(114)
+atuta (aṭuta) hāsā saṁkhapāla (śaṁkhapāla) nāgā pracaṇḍa meghā varta mahīrūhā lakṣmīvānā karaṁjja vṛkṣā padmanāgā dhurnita medhā||
 
-atuta (aṭuta) hāsā saṁkhapāla (śaṁkhapāla) nāgā pracaṇḍa meghā varta
-
-mahīrūhā
-
-lakṣmīvānā karaṁjja vṛkṣā padmanāgā dhurnita medhā||
-
-ghora śmaśāne prakṛti vṛkṣā anantanāgā puraṇamedhā
-
+ghora śmaśāne prakṛti vṛkṣā anantanāgā puraṇamedhā  
 kili kili lāvā aruṇavṛkṣā kuliśanāgā varṣana medhā||
 
-147. (NC. not collect this song)
+147\. (NC. not collect this song)
 
-rāga : nāṭa                    tāla : jaṭi
+rāga : nāṭa tāla : jaṭi
 
-kanaka varṇa ekamukha trinetrā
-
+kanaka varṇa ekamukha trinetrā  
 vividhi ratnālaṅkṛta dehā||
 
-dhrū.|| namāmi namāmi śrīdhvāskāmini devi
+dhrū.|| namāmi namāmi śrīdhvāskāmini devi tribhuvana vyāpita devi mātā||
 
-tribhuvana vyāpita devi mātā||
-
-dahina bhūja śara dalpana (darpana) dhāri
-
+dahina bhūja śara dalpana (darpana) dhāri  
 vāma bhūjo ratna bhājana dharā||
 
-siṁha dvipo tāruṇi lalitā saṁsthitā
-
+siṁha dvipo tāruṇi lalitā saṁsthitā  
 suranara ripubhaya nāśani devi||
 
-jogini (yogini) maṇḍala mājhe pramodita hṛdayā
-
+jogini (yogini) maṇḍala mājhe pramodita hṛdayā  
 bhavabhaya haraṇi śrīvasudhārā devi||
 
-śataguru (sataguru) caraṇe moru prasāde
-
+śataguru (sataguru) caraṇe moru prasāde  
 tvaṁ devi caraṇe vaṁdita (vandita) pādaṁ||
 
-148. (NC. not collect this song)
+148\. (NC. not collect this song)
 
-rāga : mālava                   tāla : mātha
+rāga : mālava tāla : mātha
 
-hūkāra saṁbhava (sambhava) viśvavajra suvajre
-
+hūkāra saṁbhava (sambhava) viśvavajra suvajre  
 savāsana (śavāsana) lamvodara sāṁndrare||
 
-(115)
+dhrū. || namāmi śrīmahākāla mahākāli āliṅgaṇā nilavarṇa (nīlavarṇa) ekāsyā trinetra mauli akṣobhye||
 
-dhrū. || namāmi śrīmahākāla mahākāli āliṅgaṇā
-
-nilavarṇa (nīlavarṇa) ekāsyā trinetra mauli akṣobhye||
-
-karani kapāla khaṭvāṅga kara dharā
-
+karani kapāla khaṭvāṅga kara dharā  
 prajvalita urddhapiṅgala keśā||
 
-uragābharaṇa vyāghracarmma nivāsanaṁ
-
+uragābharaṇa vyāghracarmma nivāsanaṁ  
 pañcamudrābharaṇa muṇḍamālā pralamvitā||
 
-sataguru caraṇa silyagataṁ (śiragataṁ) dharā
-
+sataguru caraṇa silyagataṁ (śiragataṁ) dharā  
 bhana-i śrīmahāsukha caritā||
 
-149. (NC. not collect this song)
+149\. (NC. not collect this song)
 
-rāga : pañcama                    tāla : jhāpa
+rāga : pañcama tāla : jhāpa
 
-dvibhūja ekamukha dvibhūja lohita vaktrā
-
+dvibhūja ekamukha dvibhūja lohita vaktrā  
 khaṭvāṅga pāśa triloka tāraṇi||
 
-dhrū.|| tvaṁ vaja (vajra) devi cakrikuṇḍala kaṇṭhi
+dhrū.|| tvaṁ vaja (vajra) devi cakrikuṇḍala kaṇṭhi locaka (rocaka) mekhala rūnaṁ dhāri||
 
-locaka (rocaka) mekhala rūnaṁ dhāri||
-
-māla (māra) naraśila (naraśira) kaṇṭha dhāritā
-
+māla (māra) naraśila (naraśira) kaṇṭha dhāritā  
 trini bhuvaneśvari vaja (vajra) yogiṇi (yogini)||
 
-dahina karati vāma kapāla
-
+dahina karati vāma kapāla  
 digamvara mukuṭa keśī||
 
-tridala kamalopari śava
-
+tridala kamalopari śava  
 upari pādamekena sthitā||
 
-praṇamāmi śrīvairocaniya (śrīvairocanīya)
-
+praṇamāmi śrīvairocaniya (śrīvairocanīya)  
 trini nayanā kukṣi khaṭvāṅge||
 
-(116)
+150\. (NC. not collect this song)
 
-150. (NC. not collect this song)
+rāga : bhāṣa (vibhāsa) tāla : mātha
 
-rāga : bhāṣa (vibhāsa)               tāla : mātha
-
-viśvābhojo candropari mṛtyaṁ (madhya) sthitā vajraparyāṅkasana caturvaktā
-
+viśvābhojo candropari mṛtyaṁ (madhya) sthitā vajraparyāṅkasana caturvaktā  
 pīta nīla raktavarṇā pañcabuddhamaṇimukuṭa dharā||
 
-dhrū.|| namāmi vāgiśvara (vāgīśvara) tribhuvana vyāpitā dharmadhātu maṇḍala maṇiṇḍitā
+dhrū.|| namāmi vāgiśvara (vāgīśvara) tribhuvana vyāpitā dharmadhātu maṇḍala maṇiṇḍitā deva devādi devena saṁpujitā anega (aneka) ṛddhisiddhi prasādāṁ||
 
-deva devādi devena saṁpujitā anega (aneka) ṛddhisiddhi prasādāṁ||
-
-prathama bhūjamūla dharmacakramudrā dvitīya karadhara kṛpāna pustakā
-
+prathama bhūjamūla dharmacakramudrā dvitīya karadhara kṛpāna pustakā  
 tṛtīya bhūja saktivānaṁ (śaktivānaṁ) cāpadharā caturthahasta vajraghaṇṭa dhāritā||
 
-nānāratnābharaṇa vastrādi bhūṣitā sarvatathāgata maṇikṛta mekharā (mekhalā)
-
+nānāratnābharaṇa vastrādi bhūṣitā sarvatathāgata maṇikṛta mekharā (mekhalā)  
 sarvajña jñānaguṇasāgarā anega (aneka) murkhasatva (sukhasatva) udhāranāṁ||
 
-praṇamāmi dharmadhātu mañjuśrīyaṁ bhava praśādena (prasādena) saṁbodhi (sambodhi)
+praṇamāmi dharmadhātu mañjuśrīyaṁ bhava praśādena (prasādena) saṁbodhi (sambodhi) saṁbhāvā (sambhāvā) gāvanti ratnakuliśa gīta caritā janma janma morutuju śaraṇā||
 
-saṁbhāvā (sambhāvā)
+151\. (NC. not collect this song)
 
-gāvanti ratnakuliśa gīta caritā janma janma morutuju śaraṇā||
+rāga : karṇāṭi tāla : jhāpa
 
-151. (NC. not collect this song)
+nilagayana (nīlagagaṇa) śvabhitā (śobhitā) agaye (aṅge) trimukha trilocaṇa (trilocana) samarasa bhāvye dhrū.|| bhāva-i le (re) śrīyogāmvara virā (vīrā) yogini jñāneśvari karuṇa nāca-i
 
-rāga : karṇāṭi                   tāla : jhāpa
+ḍākini devi ca-usika vojani (bhojani) maṇḍala kone vidiga sthitā vaji (vajrī) ghori vetāli candrāli (caṇḍāli) siṁdhini vyāghrini jamvuka ulukini ḍākini dvipini ca-usika bhojani janma janma bhaya dukha vināsani (vināśani)
 
-nilagayana (nīlagagaṇa) śvabhitā (śobhitā) agaye (aṅge)
+152\. (NC. not collect this song)
 
-trimukha trilocaṇa (trilocana) samarasa bhāvye
+rāga : lalita tāla : jhāpa
 
-dhrū.|| bhāva-i le (re) śrīyogāmvara virā (vīrā)
-
-yogini jñāneśvari karuṇa nāca-i
-
-(117)
-
-ḍākini devi ca-usika vojani (bhojani)
-
-maṇḍala kone vidiga sthitā
-
-vaji (vajrī) ghori vetāli candrāli (caṇḍāli)
-
-siṁdhini vyāghrini jamvuka ulukini
-
-ḍākini dvipini ca-usika bhojani
-
-janma janma bhaya dukha vināsani (vināśani)
-
-152. (NC. not collect this song)
-
-rāga : lalita                   tāla : jhāpa
-
-ula (ura) pañcana śrīmañjukumārā
-
+ula (ura) pañcana śrīmañjukumārā  
 śaśadharakiraṇa saṁkāsana (saṁkāśana) dehā||
 
-dhrū .|| deva śrīmañjughoṣana (ghoṣena) tribhuvana vyāpitā
+dhrū .|| deva śrīmañjughoṣana (ghoṣena) tribhuvana vyāpitā triṣṭā (tīkṣṇa) khaḍga vara (vala) dahina karadhāri||
 
-triṣṭā (tīkṣṇa) khaḍga vara (vala) dahina karadhāri||
-
-vāma pustaka dhara gurulāyā (gururāyā)
-
+vāma pustaka dhara gurulāyā (gururāyā)  
 padma patrā saṁkāsana (saṁkāśana) dehā||
 
-dahina vāmakara dhanusara (dhanuśara) dhāri
-
+dahina vāmakara dhanusara (dhanuśara) dhāri  
 ca-umāra (caturamāra) darppana prahārā||
 
-(118)
-
-jagata nepāla nātha pramudita hṛdayā
-
+jagata nepāla nātha pramudita hṛdayā  
 abhimata sukhaphala varaprasādā||
 
-153. (NC. not collect this song)
+153\. (NC. not collect this song)
 
-rāga : bhairavī                   tāla : jhāpa (NC. omit)
+rāga : bhairavī tāla : jhāpa (NC. omit)
 
-purva vrahmāyanī haṁsamāruḍhā kanakavarṇa akṣasūtra dhāri
-
+purva vrahmāyanī haṁsamāruḍhā kanakavarṇa akṣasūtra dhāri  
 uttara māheśvari vṛṣa vāhane candradhavara (candradhavala) triśula hastaṁ||
 
-dhrū.|| hū hū hū aṣṭaśmaśāne nilavāra sahitā aṣṭabhairava gaṇapati sahitā
+dhrū.|| hū hū hū aṣṭaśmaśāne nilavāra sahitā aṣṭabhairava gaṇapati sahitā aṣṭaṛddhi amaraṇa mokṣapradātā sumarante pāpabhayaharaṇaṁ||
 
-aṣṭaṛddhi amaraṇa mokṣapradātā sumarante pāpabhayaharaṇaṁ||
-
-paścime indrāyani harita vāhanaṁ kuṅkumavarṇa varja (vajra) hastaṁ
-
+paścime indrāyani harita vāhanaṁ kuṅkumavarṇa varja (vajra) hastaṁ  
 dakṣine vārāhi ghanaghorarūpaṁ aṅkuśa sahitaṁ mahiṣā śobhitaṁ||
 
-īśāne candrikā (caṇḍīkā) devi dhumavarṇa karti daṇḍa vetāla ḍamaru sahitā
-
+īśāne candrikā (caṇḍīkā) devi dhumavarṇa karti daṇḍa vetāla ḍamaru sahitā  
 agni digastha kaumāri mayuravāhana rakta rākṣasa varṇa śaktihastaṁ||
 
-naiṛtye viṣṇuvi (vaiṣṇavi) devi garuḍavāhane śyāmavarṇā gadācakradhāri
-
+naiṛtye viṣṇuvi (vaiṣṇavi) devi garuḍavāhane śyāmavarṇā gadācakradhāri  
 vāyavye cāmuṇḍā devi kaṁkāla sahiṁtā siṁhavāhana khaḍgahastaṁ||
 
-(119)
+aṣṭakulanāgā medhyā du-i kṣānti kṣetrapāla navodurgā devi praṇamāmi devi śrī-ārādhiyāre bhugati (bhakati) muguti (mukati) jasye siddhikariyaṁ||
 
-aṣṭakulanāgā medhyā du-i kṣānti kṣetrapāla navodurgā devi
+154\. (NC. not collect this song)
 
-praṇamāmi devi śrī-ārādhiyāre bhugati (bhakati) muguti (mukati) jasye
+rāga : nāṭa tāla : jaṭi
 
-siddhikariyaṁ||
-
-154. (NC. not collect this song)
-
-rāga : nāṭa                   tāla : jaṭi
-
-cali caraṇa (puraṇa) cāpa-i  ca-umārā
-
+cali caraṇa (puraṇa) cāpa-i ca-umārā  
 avadanu pratimukha trinayaṇi (trinayani)||
 
-dhrū.|| nāca-i heruva nairātmā devi
+dhrū.|| nāca-i heruva nairātmā devi aṣṭayogini laiyā parama mātari||
 
-aṣṭayogini laiyā parama mātari||
-
-kṛṣṇavarṇā ṣoḍaśa bhūja pharaṇe
-
+kṛṣṇavarṇā ṣoḍaśa bhūja pharaṇe  
 vyāghracarmmadhara piṅgalakeśā||
 
-cakrī kuṇḍala kaṇṭhi locaka (rocaka) mekhalā
-
+cakrī kuṇḍala kaṇṭhi locaka (rocaka) mekhalā  
 vibhūṣita bhūṣaṇa sarirālaṁkṛtā (śarīrālaṅkṛtā)||
 
-gādha pṛyārasa (piyārasa) sahaja ānande
-
+gādha pṛyārasa (piyārasa) sahaja ānande  
 tribhuvana carācara ekamurti||
 
-155. (NC. 74 no. song)
+155\. (NC. 74 no. song)
 
-rāga : bhāsa (vibhāsa)                  tāla : mātha (NC. omit)
+rāga : bhāsa (vibhāsa) tāla : mātha (NC. omit)
 
-kuliśa padmabhava jinadhātu vijaṁ (vījaṁ)
-
+kuliśa padmabhava jinadhātu vijaṁ (vījaṁ)  
 nipame (nirupame) dharmadhāturūpaṁ||
 
-pañcajñāna pañcajinadhātuskandhā sarvabuddhālayaṁ bhūpaṁ
+pañcajñāna pañcajinadhātuskandhā sarvabuddhālayaṁ bhūpaṁ dhrū.|| namāmi śrīśāntighaṭa vajadhātu (vajradhātu) vyāpitā anega (aneka) devāśura (devāsura) syevitā (sevitā)||
 
-(120)
-
-dhrū.|| namāmi śrīśāntighaṭa vajadhātu (vajradhātu) vyāpitā anega (aneka) devāśura
-
-(devāsura) syevitā (sevitā)||
-
-jata (jagata) vyāpita tribhuvaneka rūpaṁ pharayi pañcatathāgatarūpaṁ caturaṁ
-
+jata (jagata) vyāpita tribhuvaneka rūpaṁ pharayi pañcatathāgatarūpaṁ caturaṁ  
 parimaṇḍita maṇḍalā vidiga tārādevi saṁsthitā||
 
-ramvodara (lamvodara) bodhisatvacaturatnaṁ sahaśri (sahasra) śva (sva) sva
+ramvodara (lamvodara) bodhisatvacaturatnaṁ sahaśri (sahasra) śva (sva) sva tathāgatarūpaṁ dharā
 
-tathāgatarūpaṁ dharā
-
-praṇamāmi vajasatva (vajrasatva) tribhuvana namitā meru sikhī (śikhī)
-
+praṇamāmi vajasatva (vajrasatva) tribhuvana namitā meru sikhī (śikhī)  
 parimaṇḍitā||
 
-śrīyogāmvara pañcaḍākini devi pañcakumbheśvari āliṅgaṇā (āliṅganā)
+śrīyogāmvara pañcaḍākini devi pañcakumbheśvari āliṅgaṇā (āliṅganā) namāmi jñāneśvarī tribhuvana jananī anega (aneka) ṛddhisiddhi praśādā (prasādā)||
 
-namāmi jñāneśvarī tribhuvana jananī anega (aneka) ṛddhisiddhi praśādā
+156\. (NC. not collect this song)
 
-(prasādā)||
+rāga : dhanāśrī tāla : jaṭi
 
-(121)
+pratyālidhapada (pratyāliṇapada) sarvākrāntā kharva lamvora (lamvodara) kṛṣṇarūpā ekavadana triya trilocanā catubhūja (caturbhūja) dvipi carma kaṭivasini (vāsini)|| dhrū.|| devi ekajaṭi trijagata janani bhāvābhāva rūpini khaḍga karaṭi kapāla nirātpara (nilotpala) vāma dahina bhūjadhāri||
 
-156. (NC. not collect this song)
-
-rāga : dhanāśrī                  tāla : jaṭi
-
-pratyālidhapada (pratyāliṇapada) sarvākrāntā kharva lamvora (lamvodara) kṛṣṇarūpā
-
-ekavadana triya trilocanā catubhūja (caturbhūja) dvipi carma kaṭivasini
-
-(vāsini)||
-
-dhrū.|| devi ekajaṭi trijagata janani bhāvābhāva rūpini
-
-khaḍga karaṭi kapāla nirātpara (nilotpala) vāma dahina bhūjadhāri||
-
-aṣṭanāgābharaṇa vibhūṣita grivye rudra naraśila (naraśira) mālā
-
+aṣṭanāgābharaṇa vibhūṣita grivye rudra naraśila (naraśira) mālā  
 cakri akṣobhyo miya maṇi kuṇḍala kaṇṭhi ratnasambhava||
 
-bhūja locaka (rocaka) vailocana (vairocana) kaṭiya amoghasiddhi pañcamudrā
+bhūja locaka (rocaka) vailocana (vairocana) kaṭiya amoghasiddhi pañcamudrā vibhūṣini
 
-vibhūṣini
-
-śataguru (sataguru) praśāde (prasāde) gāvanti bhayaṁkara (abhayaṁkara) māyā yama
-
+śataguru (sataguru) praśāde (prasāde) gāvanti bhayaṁkara (abhayaṁkara) māyā yama  
 soprayamā||
 
-śri-urgatāraṇi (śrī-ugratāraṇi) silyaṁgata (śiraṁgata) dhariyā raktavimoha
-
+śri-urgatāraṇi (śrī-ugratāraṇi) silyaṁgata (śiraṁgata) dhariyā raktavimoha  
 vidyāṁviya (vidhvāṁsita)||
 
-157. (NC. not collect this song)
+157\. (NC. not collect this song)
 
-rāga : trāvali (tārāvali)                  tāla : mātha
+rāga : trāvali (tārāvali) tāla : mātha
 
-dinamaṇi maṇḍala vajātrā (vajrāgrā)
-
+dinamaṇi maṇḍala vajātrā (vajrāgrā)  
 raktavarṇa trinetra digamvarā||
 
-dhrū.|| namāmi śrīvidyādhari
+dhrū.|| namāmi śrīvidyādhari anega (aneka) ṛddhi siddhi vala praśādā (prasādā)||
 
-anega (aneka) ṛddhi siddhi vala praśādā (prasādā)||
-
-dahine vindura vāme vami (vāmā) sakti (śakti)
-
+dahine vindura vāme vami (vāmā) sakti (śakti)  
 vicitra puṣpamālā hastāñjali||
 
-muktakeśā re digākrāntā
-
+muktakeśā re digākrāntā  
 tuhmadevi jagata janani||
 
-(122)
-
-śrīvajraḍākini yogini maṁḍīta (maṇḍita) śiṁlyadhitā (śiradhṛtā)
-
+śrīvajraḍākini yogini maṁḍīta (maṇḍita) śiṁlyadhitā (śiradhṛtā)  
 gāvani (gāvanti) suratavajra maṅgala gītā||
 
-158. (NC. not collect this song)
+158\. (NC. not collect this song)
 
-rāga : bhairavī                   tāla : jhāpa
+rāga : bhairavī tāla : jhāpa
 
-namāmi namāmi śrīpurṇacaṇḍaśvari (pūrṇacaṇḍeśvarī) ṛddhi siddhi valadāyane
-
+namāmi namāmi śrīpurṇacaṇḍaśvari (pūrṇacaṇḍeśvarī) ṛddhi siddhi valadāyane  
 khaḍga vānāṅkuśa vajrakara varuṇa vāma carma dhanu pāśa dharā||
 
 dhrū. || tenā hū hū hū tenā hū hū hū||
 
-ghaṇṭa khaṭvāṅgaka vindu pātreśvaśvari muṇḍamālā ratnabhūṣitā
-
+ghaṇṭa khaṭvāṅgaka vindu pātreśvaśvari muṇḍamālā ratnabhūṣitā  
 gauravarṇaruṇa (varṇāruṇa) trini trininetra tribhuvana vyāpitāṁ||
 
-savye vināyaka bhairava bhāvita sarvabhaya bhajitāṁ (bhañjitāṁ)
-
+savye vināyaka bhairava bhāvita sarvabhaya bhajitāṁ (bhañjitāṁ)  
 vāmamahāpāla kṛṣṇā vireśvaraṁ aṣṭamahābhaya mantrahantā||
 
-aṣṭakṣetreśvari matri (mātṛ) mānāya kiruruṁ vādani śrīcaṇḍikā
-
+aṣṭakṣetreśvari matri (mātṛ) mānāya kiruruṁ vādani śrīcaṇḍikā  
 siṁha pṛṣṭhopari padmacaṇḍāsana bhaktajana pratipālitā||
 
-159. (NC. 27 no. song)
+159\. (NC. 27 no. song)
 
-rāga : mallāra                   tāla : mātha
+rāga : mallāra tāla : mātha
 
-ahvata (ayuta) hāthe caurāśi siddhā kāyākāya vihālā (vihārā)
+ahvata (ayuta) hāthe caurāśi siddhā kāyākāya vihālā (vihārā) kāyāgni vāyu bhedani kāyā sarva tirthī
 
-kāyāgni vāyu bhedani kāyā sarva tirthī
+dhrū.|| vola gire lāvu tuhma yogini vandhava sayara (sakala) vihārā kāyā chadi re (chāḍi re) ānamāne te moru hastakapālā kāyā caṇḍa (candra) kāyā sūryakāyā nakṣatra mālā paṇḍita sayāra vihāra pati yau jhujhuhu (vujhahva) bhikṣu bharāḍvā kāyā gayā kṛta kāyā mahāvoddhi (mahāvodhi) kāyā sarva tirtho aṣṭa samudra viśva kāruṇā (karuṇā) kāyā merumaṇḍala aṣṭa saṁbha (saṁbhava) prakṛti toraṇa śobhita nava davāre (duyāre) ciya vajāsani (vajrāsani) devi thāvire śrīsaṁgha bharāṇḍā
 
-(123)
+160\. (NC. 86 no. song)
 
-dhrū.|| vola gire lāvu tuhma yogini vandhava sayara (sakala) vihārā
+rāga : karṇāṭi tāla : jhāpa
 
-kāyā chadi re (chāḍi re) ānamāne te moru hastakapālā
-
-kāyā caṇḍa (candra) kāyā sūryakāyā nakṣatra mālā
-
-paṇḍita sayāra vihāra pati yau jhujhuhu (vujhahva) bhikṣu bharāḍvā
-
-kāyā gayā kṛta kāyā mahāvoddhi (mahāvodhi) kāyā sarva tirtho
-
-aṣṭa samudra viśva kāruṇā (karuṇā) kāyā merumaṇḍala
-
-aṣṭa saṁbha (saṁbhava) prakṛti toraṇa śobhita nava davāre (duyāre)
-
-ciya vajāsani (vajrāsani) devi thāvire śrīsaṁgha bharāṇḍā
-
-160. (NC. 86 no. song)
-
-rāga : karṇāṭi                   tāla : jhāpa
-
-raktapaśu dehā dvibhūja ekāsyā
-
+raktapaśu dehā dvibhūja ekāsyā  
 nagara (nagna) makuṭa keśa triniṇayanaṁ (nayanaṁ)||
 
-(124)
+dhrū.|| namo devi vidyādhari devi tridaśāyani vyāpini ṛddhi siddhi dāyani jaga (jagata) janani||
 
-dhrū.|| namo devi vidyādhari devi tridaśāyani vyāpini
-
-ṛddhi siddhi dāyani jaga (jagata) janani||
-
-jhahinai (dahine) hidini (hnādini) vāme pātradhāri
-
+jhahinai (dahine) hidini (hnādini) vāme pātradhāri  
 vicitrapuṣpamālā kalajo (kalaśo) dhāri||
 
-bhānumaṇḍalabhājha potara (potala) rudhi
-
+bhānumaṇḍalabhājha potara (potala) rudhi  
 nānāratnākāra preveśita||
 
-bhana-ī (bhana-i) ratnāvarja (ratnavajra) tritāṁ (gītā)
-
+bhana-ī (bhana-i) ratnāvarja (ratnavajra) tritāṁ (gītā)  
 śivarjadevi (śrīvajradevī) lana (caraṇa) soru (moru) śaraṇā||
 
-161. (NC. 65 no. song)
+161\. (NC. 65 no. song)
 
-rāga : lalita                  tāla : jhāpa
+rāga : lalita tāla : jhāpa
 
-pañcatathāgata mayātrari (meliyā re) śamayācāri (samayācārya ) puva-i syaga
+pañcatathāgata mayātrari (meliyā re) śamayācāri (samayācārya ) puva-i syaga daśadiga daśavari (daśavali) ārādhiyāre samayā ānanda bharati ho-i dhrū. || viravireśvarā va-ithā cāre maṇḍala mohana viśvaphaliyā ekārā validāna devi dānapatiya vighna niravāṇā (nirvāṇā) purvavailocana (vairocana ) dakṣina (dakṣiṇa) ratnasambhava amitābha paścima viyāpitā utara (uttara) amoghasiddhi mājhe akṣobhye samayānanda bhati (bhāti) ho-i samādhi śrīcakrasamvara mājhe śrīkālacakra hevajra (hevajra) kāyaviyāpitā jogajoniṇi (yogayogini) meri vindujānaṁ devi samayānanda bharatina ho-i siṁhanāda vājiyā re ḍamaru hide (hṛde) aṣṭayogini bhari dānapuṇya jālaṁdhari (jālandhari) pūjā avadhuva la-iyā karṇapācaraṇa bhanati ho-i
 
-daśadiga daśavari (daśavali) ārādhiyāre samayā ānanda bharati ho-i
+162\. (NC. not collect this song)
 
-dhrū. || viravireśvarā va-ithā cāre maṇḍala mohana viśvaphaliyā
+rāga : varāṭi tāla : mātha
 
-ekārā validāna devi dānapatiya vighna niravāṇā (nirvāṇā)
-
-(125)
-
-purvavailocana (vairocana ) dakṣina (dakṣiṇa) ratnasambhava amitābha paścima
-
-viyāpitā
-
-utara (uttara) amoghasiddhi mājhe akṣobhye samayānanda bhati (bhāti) ho-i
-
-samādhi śrīcakrasamvara mājhe śrīkālacakra hevajra (hevajra) kāyaviyāpitā
-
-jogajoniṇi (yogayogini) meri vindujānaṁ devi samayānanda bharatina ho-i
-
-siṁhanāda vājiyā re ḍamaru hide (hṛde) aṣṭayogini bhari dānapuṇya
-
-jālaṁdhari (jālandhari) pūjā avadhuva la-iyā karṇapācaraṇa bhanati ho-i
-
-162. (NC. not collect this song)
-
-rāga : varāṭi                  tāla : mātha
-
-udita bhuvana kamalāśa (kamalāsana ) kiraṇa lalita pracaṇḍa śobhā
-
+udita bhuvana kamalāśa (kamalāsana ) kiraṇa lalita pracaṇḍa śobhā  
 nirmala hṛdayā karuṇāmayanātha dehi abhaya vala pradātā||
 
-dhrū.|| tuhma devi yūgyetā tribhuvana vyāpita
+dhrū.|| tuhma devi yūgyetā tribhuvana vyāpita jagata udhāri praṇamāmi vuga lokyeśvara||
 
-jagata udhāri praṇamāmi vuga lokyeśvara||
-
-kanaka ratnamanihāra (maṇihāra)
-
+kanaka ratnamanihāra (maṇihāra)  
 bhūṣita kanakasūtra dhāritā||
 
-vāma kamaladhara varada āmaṇa (ābharaṇa) sahajānanda muruti
-
+vāma kamaladhara varada āmaṇa (ābharaṇa) sahajānanda muruti  
 suranara yakṣagaṇa pūjiyāre||
 
-lalācaraṇa (lalitacaraṇa?) śilyegata (śiragata) dhariyā
-
+lalācaraṇa (lalitacaraṇa?) śilyegata (śiragata) dhariyā  
 nimila (timira) gora khala khalu mokṣa||
 
-pradātā darśana pāpa dukha haraṇā
-
+pradātā darśana pāpa dukha haraṇā  
 raktavarṇa mukha nayana sulocanā||
 
-sarvalakṣaṇa subha (śubha) saṁpurṇa
-
+sarvalakṣaṇa subha (śubha) saṁpurṇa  
 ratna khacita cchatra dhāriyā (dhariyā) re||
 
 lokośvara (lokeśara) maṇḍala bhuvana vijayā||
 
-(126)
+163\. (NC. 43 no. song)
 
-163. (NC. 43 no. song)
+rāga : mallāra (NC. reads mallāda) tāla : mātha (NC. omit)
 
-rāga : mallāra (NC. reads mallāda)              tāla : mātha (NC. omit)
-
-bhānumaṇḍala mājhe jvalita hūkārā
-
+bhānumaṇḍala mājhe jvalita hūkārā  
 āli kāli du-i cāpa-i herukā||
 
-namāmi nilālamva (nirālamva) tribhuvana nāthā
-
+namāmi nilālamva (nirālamva) tribhuvana nāthā  
 vajavārāhi (vajravārāhi) āligaṇa (āliṅgaṇa) advaye||
 
-kṛṣṇavarṇa cartuvada (cartuvadana) trinetrā
-
+kṛṣṇavarṇa cartuvada (cartuvadana) trinetrā  
 viśvakuliśa arddhacandra juta (yukta)||
 
-ḍākini rāmā (lāmā) khaṇḍārohā
-
+ḍākini rāmā (lāmā) khaṇḍārohā  
 rūpini ca-u devi kridanti vilāśā||
 
-bhūṣiya (bhūṣita) ṣaḍamudrā cchatriṁśa vireśvara
-
+bhūṣiya (bhūṣita) ṣaḍamudrā cchatriṁśa vireśvara  
 bhana-i anupamavaja (anupamavajra) herukadāsā||
 
-164. (NC. not collect this song)
+164\. (NC. not collect this song)
 
-rāga : madhumata (madhumanta)                  tāla : durjamāna
+rāga : madhumata (madhumanta) tāla : durjamāna
 
-aganita rukaṁ (lokaṁ) khavīdāraṇa (khaṁvicaraṇa) devi vighnātaka mahākrodha
+aganita rukaṁ (lokaṁ) khavīdāraṇa (khaṁvicaraṇa) devi vighnātaka mahākrodha lāyā (rāyā) suranara yakṣagaṇa vaṁdita (vandita) devagaṇeśvara bhuvana vyāpitā|| dhrū.|| namāmi namāmi śrīgaṇapati caraṇe ṛddhisiddhibaladāyakaṁ durita haraṇa śubhamaṅgala dāka (dāyaka) sarvalakṣaṇa pūjitā||
 
-lāyā (rāyā)
-
-suranara yakṣagaṇa vaṁdita (vandita) devagaṇeśvara bhuvana vyāpitā||
-
-dhrū.|| namāmi namāmi śrīgaṇapati caraṇe ṛddhisiddhibaladāyakaṁ
-
-durita haraṇa śubhamaṅgala dāka (dāyaka) sarvalakṣaṇa pūjitā||
-
-(127)
-
-gajamukha triṇanaya (trinaya) lamvakarṇa laṁdara (lamvodara) nṛtyādhipā
-
+gajamukha triṇanaya (trinaya) lamvakarṇa laṁdara (lamvodara) nṛtyādhipā  
 tādrava (tāṇḍava) padavara (padavala) ativarṇa dehā raktavarṇa mahojvalā||
 
-ratnābharaṇa vibhūṣita dehā ghāgharanāda manārathā (manorathā)
-
+ratnābharaṇa vibhūṣita dehā ghāgharanāda manārathā (manorathā)  
 kacchapā girini nivāsita gaṇapati vividhī (vividhi) puritā||
 
-janma janma moru gaṇapati saraṇe (śaraṇe) abhisyekṣa (abhiṣeka) sukha
+janma janma moru gaṇapati saraṇe (śaraṇe) abhisyekṣa (abhiṣeka) sukha phaladāyakaṁ
 
-phaladāyakaṁ
-
-śataguru (sataguru) caraṇe (caraṇa) śilyegata (śiragata) dhariyā gāvanti
-
+śataguru (sataguru) caraṇe (caraṇa) śilyegata (śiragata) dhariyā gāvanti  
 sahajānanda gītā||
 
-165. (NC. not collect this song)
+165\. (NC. not collect this song)
 
-rāga : mālava                   tāla : mātha
+rāga : mālava tāla : mātha
 
-pañcaḍāka ḍākini viravireśvarī
-
+pañcaḍāka ḍākini viravireśvarī  
 pañcacala śrīcandra mahāroṣana(ṇa)||
 
-dhrū.|| praṇamāmi śrīcakrasamvala (śrīcakrasamvara) śrīheruva lāyā (rāyā)
+dhrū.|| praṇamāmi śrīcakrasamvala (śrīcakrasamvara) śrīheruva lāyā (rāyā) ḍākini lāmā khaṇḍārohā rūpini||
 
-ḍākini lāmā khaṇḍārohā rūpini||
-
-hevaja (hevajra) virācala jñānaḍākini saṁgye (saṅge)
-
+hevaja (hevajra) virācala jñānaḍākini saṁgye (saṅge)  
 śrī-ugratāruṇi syebaka (sevaka) bhaye varjīgatā (vajragītā)||
 
-janma morutuṁju caraṇa śaraṇāgatāṁ
-
+janma morutuṁju caraṇa śaraṇāgatāṁ  
 jogāmvara (yogāmvara) guhye jñānaḍākini nairātmā||
 
 buddhaḍākini vidyādhari bhavabhayaharaṇaṁ||
-
-(128)

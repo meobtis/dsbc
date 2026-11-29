@@ -1,10 +1,13 @@
 ---
 title: Marmakālikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 348
 source_url: https://www.dsbcproject.org/canon-text/book/348
+source_edition: 'Marmakālikā. ed. Janardan Shastri. Sarnath, Varanasi, India: Tattvajnanasiddhi including Marmakalikapanjika Sahita, 2000.'
 chapters_count: 9
 bibliography:
   Title: Marmakālikā
@@ -13,6 +16,23 @@ bibliography:
   Place of Publication: Sarnath, Varanasi, India
   Year: '2000'
   Book in Other version: N/A
+technical_details:
+  Text Version: ''
+  Input Personnel: ''
+  Input Date: ''
+  Proof Reader: ''
+  Supplier: ''
+  Sponsor: ''
+  Parallel version:
+  - 1 आशीर्वादाभिधानम्
+  - 2 बाह्यार्चनविधिः
+  - 3 भावनाविधिः
+  - 4 शिष्यानुग्रहविधिः
+  - 5  मन्त्रोद्धारविधिः
+  - 6 पूजाविधिः
+  - 7 बलिविधिः
+  - 8 जपविधिः
+  - 9 समयपरिपालनविधिः
 ---
 
 # Marmakālikā
@@ -23,23 +43,19 @@ tattvajñānasaṃsiddhiḥ
 
 [āśīrvādābhidhānam]
 
-namo bhagavatyai vajravārāhyai |  
-udyātā talacakrato'niladhutā vidyucchaṭābhāsvarā
+namo bhagavatyai vajravārāhyai |
 
+udyātā talacakrato'niladhutā vidyucchaṭābhāsvarā  
 dagdhāritritayā trilokamahitā pīyūṣadhārāplutā|  
-buddhajñānarasāvilā vikaluṣā sānandasandohadā
-
+buddhajñānarasāvilā vikaluṣā sānandasandohadā  
 bhāvābhāvavicāraṇāvirahitā vārāhikā pātu vaḥ ||1||
 
-marmakalikāpañjikā
-
+marmakalikāpañjikā  
 om namaḥ śrīvajravilāsinyaī |  
-caṇḍālīkaralīlayā nijapadādullāsito viśvabhū-
-
+caṇḍālīkaralīlayā nijapadādullāsito viśvabhū-  
 rviśvagbhūri mahāsukhaṃ viracayaṃllīnaḥ svabodhodaye|  
-ambhojāgra[ga]to'pi nirvṛtipadaṃ prāpto'pi dhatte yayā
-
-drāgadrāvudayadvayaṃ   ca   sahajānandāya  vandāmahe ||
+ambhojāgra[ga]to'pi nirvṛtipadaṃ prāpto'pi dhatte yayā  
+drāgadrāvudayadvayaṃ ca sahajānandāya vandāmahe ||
 
 jaladhiriva navo navopamaśrīḥ prabhurayamambaramātralabdhasaṅgaiḥ|  
 jagadavatu taḍidvatīva sandhyā vilasati vajravilāsinī yadaṅge ||
@@ -53,79 +69,72 @@ andhakāre padārthānāṃ mitra eva prakāśakaḥ||
 paramārtho gabhīro'yaṃ vyākhyātāro na tādṛśāḥ|  
 iti cet kriyatāmatra saṃvṛtyaṃśe'pi gauravam||
 
-antarhite bhagavati saṃvarārṇave ācāryaḥ samādhivajro vajravilāsinīkṛtānugrahaḥ sadgurucaraṇāravindādupadeśamākṛṣya hetuphalasvarūpacāṇḍālīdvayarūpiṇyāḥ sahajarūpiṇyāśca śrīmadvajravārāhyāḥ sādhanamatipraṇītaguṇagaṇābharaṇaramaṇīyaṃ praṇītavān| ataḥ prathamaślokadvayenāpi pratiślokaṃ parasparapratibaddhabhinnabhinnārthadaśadaśaviśeṣaṇaviśeṣitasvarūpiṇīṃ
+antarhite bhagavati saṃvarārṇave ācāryaḥ samādhivajro vajravilāsinīkṛtānugrahaḥ sadgurucaraṇāravindādupadeśamākṛṣya hetuphalasvarūpacāṇḍālīdvayarūpiṇyāḥ sahajarūpiṇyāśca śrīmadvajravārāhyāḥ sādhanamatipraṇītaguṇagaṇābharaṇaramaṇīyaṃ praṇītavān| ataḥ prathamaślokadvayenāpi pratiślokaṃ parasparapratibaddhabhinnabhinnārthadaśadaśaviśeṣaṇaviśeṣitasvarūpiṇīṃ tadrūpiṇīmeva sakṛjjagadavidyāndhakāraśamanīṃ śamanītisamupanītacaturthakṣaṇalakṣaṇānandasandohasaṃjananīmiva tanayajanapratipālanapratiyoginīṃ yoginīṃ vajravārāhīmāśīrvādadvāreṇābhidadhe-
 
-tadrūpiṇīmeva sakṛjjagadavidyāndhakāraśamanīṃ śamanītisamupanītacaturthakṣaṇalakṣaṇānandasandohasaṃjananīmiva tanayajanapratipālanapratiyoginīṃ yoginīṃ
+udyātetyādi| vārāhikā vo yuṣmān pātviti sambandhaḥ| varayati  
+icchati viśveṣāṃ kṣemamiti varaṃ bodhicittam,varameva vāraḥ,"vara  
+īpsāyām" curādāvadantaḥ,prajñāditvātsvārthiko'ṇvidhiḥ,pṛṣodarāditvād
 
-vajravārāhīmāśīrvādadvāreṇābhidadhe-
+vā''tvam| yadvā āvṛṇoti pratiromakūpaṃ śarīramiti vāraḥ śukram,"vṛṇu āvaraṇe",ā pṛṣādiḥ| taṃ mahāsukhacakrasthaṃ bindurūpaṃ herukaṃ nirmāṇacakrādāhinoti anugacchatīti vārāhikā| saṃjñāyāṃ kan| athavā varaṃ svāminaṃ sukhacakragataṃ māninīva kareṇa hatavatīti niruktyā svārthikādaṇṇantācca ḍābvidhervārāhī| atropadeśakramo'pi likhyatevā-śabdo vāyuvācīha vā-dhātorgamanārthake|
 
-udyātetyādi| vārāhikā vo yuṣmān pātviti sambandhaḥ| varayati
+tasyaiva preraṇādyasmāddevīyaṃ samudevyati||
 
-icchati viśveṣāṃ kṣemamiti varaṃ bodhicittam,varameva vāraḥ,"vara
-
-īpsāyām"  curādāvadantaḥ,prajñāditvātsvārthiko'ṇvidhiḥ,pṛṣodarāditvād
-
-vā''tvam| yadvā āvṛṇoti pratiromakūpaṃ śarīramiti vāraḥ śukram,"vṛṇu āvaraṇe",ā pṛṣādiḥ| taṃ mahāsukhacakrasthaṃ bindurūpaṃ herukaṃ nirmāṇacakrādāhinoti anugacchatīti vārāhikā| saṃjñāyāṃ kan| athavā varaṃ svāminaṃ sukhacakragataṃ māninīva kareṇa hatavatīti niruktyā svārthikādaṇṇantācca ḍābvidhervārāhī| atropadeśakramo'pi likhyate-
-
-vā-śabdo vāyuvācīha vā-dhātorgamanārthake|  
-tasyaiva    preraṇādyasmāddevīyaṃ  samudevyati||
-
-tathā ca śabarapādīyasādhane prakāśitam-
-
+tathā ca śabarapādīyasādhane prakāśitam-  
 rākṣasāsyaṃ samākuñcya samujjvālya prabhāsvaram|  
 ākāla(ra)stalacakrastho vārāhī so'bhidhīyate||
 
-rephastataḥ  samudbhūto yā rekhā vahnirūpiṇī|  
-akāro  vā'vadhūtīti  sarvadharmasukhaṃ  hi  sā||
+rephastataḥ samudbhūto yā rekhā vahnirūpiṇī|  
+akāro vā'vadhūtīti sarvadharmasukhaṃ hi sā||
 
 repho vahnimayī rekhā tadvarttamānā(rtmanā)calitā satī|  
-atrāpyakāro  draṣṭavyaḥ  prabhāsvarasukhākṛtiḥ||
+atrāpyakāro draṣṭavyaḥ prabhāsvarasukhākṛtiḥ||
 
-dvayoḥ  saṃyogato veti  madhyavarṇāyato bhavet|  
-hakāraḥ sukhacakrastho  rekhayā''liṅgitastayā||
+dvayoḥ saṃyogato veti madhyavarṇāyato bhavet|  
+hakāraḥ sukhacakrastho rekhayā''liṅgitastayā||
 
-tataḥ  saṃplāvayan  devīmikāro bindurucyate|  
-tasmāllokottarā   kācillokottarasukhapradā||
+tataḥ saṃplāvayan devīmikāro bindurucyate|  
+tasmāllokottarā kācillokottarasukhapradā||
 
-lakṣmīrakṣīṇavibhavā   seyamīkārarūpiṇī|  
-enāṃ  saptākṣarīṃ  devīṃ  trailokyajñānaśuddhitaḥ||
+lakṣmīrakṣīṇavibhavā seyamīkārarūpiṇī|  
+enāṃ saptākṣarīṃ devīṃ trailokyajñānaśuddhitaḥ||
 
-vārāhīmavadadvīro      heruko herukīmimām|  
-caṇḍamālamalīkaṃ hi viśvamasyāḥ  prakāśyate||
+vārāhīmavadadvīro heruko herukīmimām|  
+caṇḍamālamalīkaṃ hi viśvamasyāḥ prakāśyate||
 
 ata evāha bhagavān caṇḍālīmapi herukīm||
 
-ata eva mūlatantrasyādikārikāyām-"athāto  rahasyaṃ vakṣye"ityasmin "tata iti nirmāṇacakrasthitavajravārāhīsvarūpādakārād repheṇa sūryarūpaśikhayā sukhacakrasthitasaṃvararūpasya hakārasya sparśanādvindoḥ
+ata eva mūlatantrasyādikārikāyām-"athāto rahasyaṃ vakṣye"ityasmin "tata iti nirmāṇacakrasthitavajravārāhīsvarūpādakārād repheṇa sūryarūpaśikhayā sukhacakrasthitasaṃvararūpasya hakārasya sparśanādvindoḥ spandanam"iti caṇḍālīyogaṃ vyākhyātavān bhagavānasmadguruḥ| etattu sadgurucaraṇaīrdāsapādaīrnandipādāt karṇākarṇikayā'dhigatya prakāśitam| ata eva mahatā[mā]mnāyatvādavadhānamapi vidheyaṃ sadbhiḥ| saīva kiṃbhūtetyāha-
 
-spandanam"iti caṇḍālīyogaṃ vyākhyātavān bhagavānasmadguruḥ| etattu sadgurucaraṇaīrdāsapādaīrnandipādāt karṇākarṇikayā'dhigatya prakāśitam| ata eva mahatā[mā]mnāyatvādavadhānamapi vidheyaṃ sadbhiḥ| saīva kiṃbhūtetyāha-
+udyātetyādi ūrdhvaṃ gatā| talacakrata iti dharmasambhogamahāsukhacakraṇāttalasthitatvāt talacakraṃ nirmāṇacakram| tato'niladhuteti apānavāyunā preritetyarthaḥ| vidyucchaṭābhāsvareti taḍillekheva dedīpyamānā,jñānāgnirūpatvāttasyāḥ prakāśamayitvāt sarāgatvād vā| ata eva skandhadhātvāyatanadārudāhikeyaṃ bhagavatī| darśitaṃ ca vasantatilakaṭīkāyāmkālameghapaṭalāntarocchaladvidyudugrapaṭalādhikatviṣam|
 
-udyātetyādi ūrdhvaṃ gatā| talacakrata iti dharmasambhogamahāsukhacakraṇāttalasthitatvāt talacakraṃ nirmāṇacakram| tato'niladhuteti apānavāyunā preritetyarthaḥ| vidyucchaṭābhāsvareti taḍillekheva dedīpyamānā,jñānāgnirūpatvāttasyāḥ prakāśamayitvāt sarāgatvād vā| ata eva skandhadhātvāyatanadārudāhikeyaṃ bhagavatī| darśitaṃ ca vasantatilakaṭīkāyām-
-
-kālameghapaṭalāntarocchaladvidyudugrapaṭalādhikatviṣam|  
 sattvabhājanayugapradāhikāṃ tvāṃ namāmi jagadambaherukīm||
 
 nābhicakrakuharāmburāśito vajravārijasamājasaṃbhavām|  
 saudhasārarasapānalampaṭāṃ tvāṃ namāmi vaḍavānalatviṣam||
 
-dagdhāritritayeti| araśabdena ārā bhaṇyante,tadasyāstīti ari cakram| dagdhaṃ niḥsvabhāvīkṛtamekarasīkṛtaṃ cakratrayaṃ dharmasambhogamahāsukhākhyaṃ yayā sā tathā| trilokamahiteti| trayo lokāḥ svargamartyapātālāni tairmahitā| kāyavākcittairvā,tadākāreṇātmaniṣpatteḥ| pīyūṣadhārāpluteti| pīyūṣadhārābhiḥ sukhacakrasthitahaṃkārasantāpānantaragalatsudhādīdhitisudhādhārābhiḥ plutā āpyāyitā,sakalavikalpakalākalāpasamūlonmūlanasaṃjātā'vicchinnasahajasukhaikalolībhūtatvāt sthitībhūteti yāvat| ata eva tasmin samaye saiva jñānamayī bhagavatī vyapagatajñānajñeyakaluṣā acintyarūpeṇa niṣpādanīyā yogadharaiḥ| etadeva spaṣṭayatibuddhajñānarasāvileti| buddho'kṣobhyo vajravārijasamājasaṃyamasamāsāditamaṇimūlamadhyāgro viramaprāgdeśīyaḥ parameśvaro binduḥ,tasmādyadudbhūtaṃ jñānaṃ prathamopabhuktakumārīsuratavat,asamarasaviśeṣāsvādavat,mūkadṛṣṭaviśiṣṭasvapnavat ,svasaṃvedanamaprakāśyaṃ tattvaṃ tasya rasāsvādanam,tenāvilā tadekaniṣṭhā anavasareti yāvat| ata eva vikaluṣā| kaluṣaṃ kleśā rāgādayastairvirahitā vihīnā,teṣāmapi mahāsukha evāntarbhāvāt| uktaṃ ca-
+dagdhāritritayeti| araśabdena ārā bhaṇyante,tadasyāstīti ari cakram| dagdhaṃ niḥsvabhāvīkṛtamekarasīkṛtaṃ cakratrayaṃ dharmasambhogamahāsukhākhyaṃ yayā sā tathā| trilokamahiteti| trayo lokāḥ svargamartyapātālāni tairmahitā| kāyavākcittairvā,tadākāreṇātmaniṣpatteḥ| pīyūṣadhārāpluteti| pīyūṣadhārābhiḥ sukhacakrasthitahaṃkārasantāpānantaragalatsudhādīdhitisudhādhārābhiḥ plutā āpyāyitā,sakalavikalpakalākalāpasamūlonmūlanasaṃjātā'vicchinnasahajasukhaikalolībhūtatvāt sthitībhūteti yāvat| ata eva tasmin samaye saiva jñānamayī bhagavatī vyapagatajñānajñeyakaluṣā acintyarūpeṇa niṣpādanīyā yogadharaiḥ| etadeva spaṣṭayatibuddhajñānarasāvileti|
 
-yatra yatra mano yāti jñeyaṃ tatra niyojayet|  
+buddho'kṣobhyo vajravārijasamājasaṃyamasamāsāditamaṇimūlamadhyāgro viramaprāgdeśīyaḥ parameśvaro binduḥ,tasmādyadudbhūtaṃ jñānaṃ prathamopabhuktakumārīsuratavat,asamarasaviśeṣāsvādavat,mūkadṛṣṭaviśiṣṭasvapnavat ,svasaṃvedanamaprakāśyaṃ tattvaṃ tasya rasāsvādanam,tenāvilā tadekaniṣṭhā anavasareti yāvat| ata eva vikaluṣā| kaluṣaṃ kleśā rāgādayastairvirahitā vihīnā,teṣāmapi mahāsukha evāntarbhāvāt| uktaṃ cayatra yatra mano yāti jñeyaṃ tatra niyojayet|
+
 calitvā yāsyate kutra sarvameva hi tanmayam||
 
-tathā ca-
-
+tathā ca-  
 yena yena hi bhāvena manaḥ saṃyujyate nṛṇām|  
 tena tanmayatāṃ yāti viśvarūpo maṇiryathā||
 
-athavā ke sukhe ruṣā roṣo yasmāttat kaluṣaṃ virāgaḥ,kapirekā (kapīlikā)ditvānniruktatvādvā rephasya latvam,tena rahitā|kaluṣaṃ pāpaṃ vā virāgavilakṣaṇasya pāpasyābhāvāt| pāpamapi virāga eva| tathā cāryadevapādāḥ-
+athavā ke sukhe ruṣā roṣo yasmāttat kaluṣaṃ virāgaḥ,kapirekā (kapīlikā)ditvānniruktatvādvā rephasya latvam,tena rahitā|kaluṣaṃ pāpaṃ vā virāgavilakṣaṇasya pāpasyābhāvāt| pāpamapi virāga eva| tathā cāryadevapādāḥna virāgātparaṃ pāpaṃ puṇyaṃ na sukhataḥ param |iti|
 
-na virāgātparaṃ pāpaṃ puṇyaṃ na sukhataḥ param |iti|  
 cyutirvirāgasaṃbhūtirvirāgād duḥkhasambhavaḥ|  
 duḥkhād dhātukṣayaḥ puṃsāṃ kṣayānmṛtyuḥ prajāyate||iti||
 
-sānandasandohadeti| ānandā viramāntāstaireva saha viśveṣāṃ samyagdoha ākarṣaṇaṃ nirābhāsīkaraṇaṃ yatra sa ānandasandohaḥ,taṃ dadātīti tathā| athavā samyagdṛśyante nirābhāsīkriyante indriyaviṣayavijñānānyaneneti sandohaḥ sahajānandaḥ| ānandā viramāntāstaiḥ sahita ekarasatāmāpannaścāsau sandohaśceti sānandasandohaḥ,taṃ dadātīti tathā| athavā seti vārāhikāviśeṣaṇam| ānandasandohaḥ srakcandanavanitādyupabhogaīrlaukikī sukhasampattiḥ lokottarā vā tatpradātrītyarthaḥ| enāṃ bhagavatīmārādhayatāmāstāṃ laukiko'bhyudayo lokottaramapi sukhamiti bhāvaḥ| uktaṃ cātraiva sādhane "ayantu saukhyasādhanaṃ dadātīti"| svānandasandohadetipāṭhe dvandvamaṇimūlamaṇimadhyamaṇyagrāvagatavipākavicitrādicatuḥ kṣaṇalakṣaṇacaturānandāmandāvabodhāt śobhanamānandānāṃ sandohaṃ samūhaṃ dadātīti tathā| etenaivaitaduktaṃ bhavati-etasyā eva bhagavatyāḥ prasādād durlabhadhyānakṣaṇalakṣaṇamutpadyate| anyathā kathaṃ na susthasya talādadhasthasya bindoravasthānamṛte kamalakiñjalkaṃ svakīyamiva ānandasandohamarpayatīti vā| bhāvābhāvavicāraṇāvirahiteti bhāvābhāvau śāśvatocchedau saṃvṛtivivṛtyaṃśau,tayorvicāraṇā svarūpanirūpaṇaṃ tena virahitā viyuktā| tatkṣaṇādekarasatāpattau śūnyatākaruṇā'bhinnameva rūpaṃ siddhamantra iva śāśvatocchede piśācadampatīkasya sāmyātkāraṇamutpadyate| yadāsmāttadvicāraṇāt dattajalāñjaliryominīreva śeṣaṃ sukhamanubhavatīti|  
-vyākhyānāntaramapi-utpannakramayogamadhikṛtya vigrahavatīmapi sahajarūpiṇīmapi devīmāha-udyātetyādi|  
-sā vārāhikā pātviti sambandhaḥ| āvṛṇoti viśvamiti vāraḥ kleśajñeyasvarūpamāvaraṇadvayaṃ tamāhatavatī vārāhī| etatpakṣe'pyupadeśāyāto vārāhīśabdaḥ pratipādyate |  
+sānandasandohadeti| ānandā viramāntāstaireva saha viśveṣāṃ samyagdoha ākarṣaṇaṃ nirābhāsīkaraṇaṃ yatra sa ānandasandohaḥ,taṃ dadātīti tathā| athavā samyagdṛśyante nirābhāsīkriyante indriyaviṣayavijñānānyaneneti sandohaḥ sahajānandaḥ| ānandā viramāntāstaiḥ sahita ekarasatāmāpannaścāsau sandohaśceti sānandasandohaḥ,taṃ dadātīti tathā| athavā seti vārāhikāviśeṣaṇam| ānandasandohaḥ srakcandanavanitādyupabhogaīrlaukikī sukhasampattiḥ lokottarā vā tatpradātrītyarthaḥ| enāṃ bhagavatīmārādhayatāmāstāṃ laukiko'bhyudayo lokottaramapi sukhamiti bhāvaḥ| uktaṃ cātraiva sādhane "ayantu saukhyasādhanaṃ dadātīti"|
+
+svānandasandohadetipāṭhe dvandvamaṇimūlamaṇimadhyamaṇyagrāvagatavipākavicitrādicatuḥ kṣaṇalakṣaṇacaturānandāmandāvabodhāt śobhanamānandānāṃ sandohaṃ samūhaṃ dadātīti tathā| etenaivaitaduktaṃ bhavati-etasyā eva bhagavatyāḥ prasādād durlabhadhyānakṣaṇalakṣaṇamutpadyate| anyathā kathaṃ na susthasya talādadhasthasya bindoravasthānamṛte kamalakiñjalkaṃ svakīyamiva ānandasandohamarpayatīti vā| bhāvābhāvavicāraṇāvirahiteti bhāvābhāvau śāśvatocchedau saṃvṛtivivṛtyaṃśau,tayorvicāraṇā svarūpanirūpaṇaṃ tena virahitā viyuktā| tatkṣaṇādekarasatāpattau śūnyatākaruṇā'bhinnameva rūpaṃ siddhamantra iva śāśvatocchede piśācadampatīkasya sāmyātkāraṇamutpadyate| yadāsmāttadvicāraṇāt dattajalāñjaliryominīreva śeṣaṃ sukhamanubhavatīti|
+
+vyākhyānāntaramapi-utpannakramayogamadhikṛtya vigrahavatīmapi sahajarūpiṇīmapi devīmāha-udyātetyādi|
+
+sā vārāhikā pātviti sambandhaḥ| āvṛṇoti viśvamiti vāraḥ kleśajñeyasvarūpamāvaraṇadvayaṃ tamāhatavatī vārāhī| etatpakṣe'pyupadeśāyāto vārāhīśabdaḥ pratipādyate |
+
 vāśabdo vāgatītārthe rephaḥ sarvarasaikatā|  
 nityasvānubhavo'kāro hakāro'nāhataṃ sukham||
 
@@ -134,46 +143,53 @@ evaṃ piṇḍīkṛtārtheyaṃ(na)vārāhītattvamucyate||
 
 uktaṃ ca saṃvarākhye siddhācāryakṛṣṇapādaiḥ-
 
-vākpathātītavāśabdo  rākārākāravarjitaḥ|  
+vākpathātītavāśabdo rākārākāravarjitaḥ|  
 hetvanupalabdhihīkāraṃ vārāhīśabdakīrtitam||iti||
 
-udyātā talacakrata iti| talaśabdo'dhaḥsvabhāvārthe'pi prayujyate| talaṃ svarūpaṃ prabhāsvaraṃ śūnyateti yāvat,tadeva cakram,sakalavikalpocchedakatvāt| tasmāttaraṅgalekheva jaladhestadabhinnaīvodyātā samutthitā
+udyātā talacakrata iti| talaśabdo'dhaḥsvabhāvārthe'pi prayujyate| talaṃ svarūpaṃ prabhāsvaraṃ śūnyateti yāvat,tadeva cakram,sakalavikalpocchedakatvāt| tasmāttaraṅgalekheva jaladhestadabhinnaīvodyātā samutthitā praṇidhānādeva sāmarthyāditi bhāvaḥ | akāraḥ praśleṣo vātra śūnyatāpratipādako draṣṭavyaḥ | tenātra talacakrata iti boddhavyam| aniladhuteti| anilaśabdena tadyogādanilasamārūḍhaṃ vijñānamabhidhīyate,yathā mañcāḥ krośantīti mañce sthitā eva puruṣā abhidhīyante,tena prāṇavāyuvāhanena vijñānena dhutā niṣpīḍitā nirāsaṅgarūpeṇa nartata ityarthaḥ| yadidaṃ sapavanaṃ vijñānaṃ līnaṃ bhaved viśvamapi na racayet|
 
-praṇidhānādeva sāmarthyāditi bhāvaḥ | akāraḥ praśleṣo vātra śūnyatāpratipādako draṣṭavyaḥ | tenātra talacakrata iti boddhavyam| aniladhuteti| anilaśabdena tadyogādanilasamārūḍhaṃ vijñānamabhidhīyate,yathā mañcāḥ krośantīti mañce sthitā eva puruṣā abhidhīyante,tena prāṇavāyuvāhanena vijñānena dhutā niṣpīḍitā nirāsaṅgarūpeṇa nartata ityarthaḥ| yadidaṃ sapavanaṃ vijñānaṃ līnaṃ bhaved viśvamapi na racayet| ata evātra prayatnaḥ kartavyaḥ| etadarthameva sahajarūpiṇīyaṃ devī varṇacihnādirahitā sakalavāgviṣayātītāpi śakradhanuriva gandharvanagaramiva vicitramākāśacitraṃ pañcavarṇapañcaratnavinirgatapañcaraśmisamūhamiva sitakapālapītaśavakṛṣṇakartiharitaikapatākikādinānāvicitrayogiyoginīmadhye militameva bandhūkakusumasamapañcatathāgatātmakabhāvakapraṇidhānacittaratnavaśādātmani nirmalāntargaganadeśe nirmitavatī bhagavatī| ata evākārarūpiṇī ca devī,ukāreṇāmoghasiddhirūpapavanena saha samarasatāmāpannā vaṃkārarūpiṇī ca nirmitavatī nirmāṇacakram,etadabhimukhīkaraṇānavasaracittasyaiva pavanayornirodhādakṛtrimapadaprāpteḥ|  
+ata evātra prayatnaḥ kartavyaḥ| etadarthameva sahajarūpiṇīyaṃ devī varṇacihnādirahitā sakalavāgviṣayātītāpi śakradhanuriva gandharvanagaramiva vicitramākāśacitraṃ pañcavarṇapañcaratnavinirgatapañcaraśmisamūhamiva sitakapālapītaśavakṛṣṇakartiharitaikapatākikādinānāvicitrayogiyoginīmadhye militameva bandhūkakusumasamapañcatathāgatātmakabhāvakapraṇidhānacittaratnavaśādātmani nirmalāntargaganadeśe nirmitavatī bhagavatī| ata evākārarūpiṇī ca devī,ukāreṇāmoghasiddhirūpapavanena saha samarasatāmāpannā vaṃkārarūpiṇī ca nirmitavatī nirmāṇacakram,etadabhimukhīkaraṇānavasaracittasyaiva pavanayornirodhādakṛtrimapadaprāpteḥ|
+
 uktañca śrīhevajre-
 
 bhāvenaiva vimucyante vajragarbha mahākṛpā|  
-badhyante bhāvabandhena mucyante tatparijñayā||iti|  
-tathā ca-
+badhyante bhāvabandhena mucyante tatparijñayā||iti|
 
+tathā ca-  
 bhāva eva paraṃ mitraṃ bhāva eva paraṃ ripuḥ|  
 śuddhaḥ pīyūṣatāṃ gacchedaśuddho viṣato'dhikaḥ||
 
-vidyucchaṭābhāsvareti| sakaladuḥkhaharakiraṇabharadedīpyamānetyarthaḥ| dagdhāritritayeti| dagdhamanupalambhīkṛtamindriyaviṣayavijñānasvarūpamaritrayaṃ śatrutrayaṃ yayā| athavā dagdhā bhasmasātkṛtā moharāgadveṣā yayā| trilokamahiteti| trayo lokāḥ kāyavākcittaṃ taīstadākāreṇātmaniṣpatteḥ| mahitā satkṛtā| devīrūpeṇātmaniṣpādanameva devī pūjeti bhāvaḥ| pīyūṣadhārāpluteti| pīyūṣamiva pīyūṣaṃ sukham,anupamasukhadhārāsnātetyarthaḥ| buddhajñānarasāvileti| buddho yathāsvarūpavastubodhaḥ| tathā śrīhevajre-"buddho'haṃ vastubodhanād"iti| tadeva jñānaṃ tattvaṃ tatra rasa āsvādastenānābhogenā''vilā militā| vikaluṣeti| kaluṣaṃ kleśādi rāgādayo vikalpā vā,tena rahitā| ānandasandohadeti| ānandasandohapariśodhayitrī| 'daīp'śodhane,ānandatrayāṇāaṃ tadrūpeṇāgrahaṇāt,sahaje vā'ntarbhāvāt| svānandasandohadeti pakṣe sva ātmā satkāyadṛṣṭirvā tadviṣaya ānando abhiniveśaḥ,tasya sandoho'vicchinnā pravṛttiḥ,tasya khaṇḍayitrī|'do'khaṇḍane| ata eva bhāvābhāvavicāraṇāvirahiteti| bhāvaḥ trayopalambhaḥ,abhāva ucchedaḥ,tayorvicāraṇā grāhakacittaṃ tena virahitā|  
+vidyucchaṭābhāsvareti| sakaladuḥkhaharakiraṇabharadedīpyamānetyarthaḥ| dagdhāritritayeti| dagdhamanupalambhīkṛtamindriyaviṣayavijñānasvarūpamaritrayaṃ śatrutrayaṃ yayā| athavā dagdhā bhasmasātkṛtā moharāgadveṣā yayā| trilokamahiteti| trayo lokāḥ kāyavākcittaṃ taīstadākāreṇātmaniṣpatteḥ| mahitā satkṛtā| devīrūpeṇātmaniṣpādanameva devī pūjeti bhāvaḥ| pīyūṣadhārāpluteti| pīyūṣamiva pīyūṣaṃ sukham,anupamasukhadhārāsnātetyarthaḥ| buddhajñānarasāvileti| buddho yathāsvarūpavastubodhaḥ| tathā śrīhevajre-"buddho'haṃ vastubodhanād"iti| tadeva jñānaṃ tattvaṃ tatra rasa āsvādastenānābhogenā''vilā militā| vikaluṣeti|
+
+kaluṣaṃ kleśādi rāgādayo vikalpā vā,tena rahitā| ānandasandohadeti| ānandasandohapariśodhayitrī| 'daīp'śodhane,ānandatrayāṇāaṃ tadrūpeṇāgrahaṇāt,sahaje vā'ntarbhāvāt| svānandasandohadeti pakṣe sva ātmā satkāyadṛṣṭirvā tadviṣaya ānando abhiniveśaḥ,tasya sandoho'vicchinnā pravṛttiḥ,tasya khaṇḍayitrī|'do'khaṇḍane| ata eva bhāvābhāvavicāraṇāvirahiteti| bhāvaḥ trayopalambhaḥ,abhāva ucchedaḥ,tayorvicāraṇā grāhakacittaṃ tena virahitā|
+
 uktaṃ ca bhagavatyā-"asti taccittaṃ yaccittamacittamiti"
 
-nirmāṇāridineśamaṇḍalagatā kādyādivarṇāvṛtā
-
+nirmāṇāridineśamaṇḍalagatā kādyādivarṇāvṛtā  
 projjvālajvalanojjvalā'mṛtasavā sūkṣmābjasūtropamā |  
-vidyā buddhakadambakaṃ dahati yā cakratrayodbhedinī
-
+vidyā buddhakadambakaṃ dahati yā cakratrayodbhedinī  
 sānandā lalitordhvagā sphuratu vo vārāhikā cetasi ||2||
 
-viśeṣārthapratipādanārthamaparaślokamāha-nirmāṇetyādi| vo yuṣmākaṃ vārāhikā pūrvavat kṛtānvayā,sphuratu āvirbhavatu| kiṃbhūtetyāhanirmāṇāridineśamaṇḍalagatā iti| prathamato nirmāṇacakrasthitasūryamaṇḍalagatā sthitā| tatastalacakrata udyātā| bhāvakaprauḍhacittādhipatyāditi bhāvaḥ| kādyādivarṇāvṛteti| kakāra ādiryasyāsau kādiḥ kāliḥ| akāra ādiryasyāsau ādirāliḥ| "ako'ki"dīrghaḥ| kakāraṣakārābhyāṃ kṣakārasya niṣpāditatvāt kṣakāraṃ parityajya ūnapañcāśadvarṇāḥ pavanasyonapañcāśattvāt pavanapratipādakā boddhavyāḥ| ata ālikāliśabdena vāmadakṣiṇabāhu (vāyu)dvayameva grahītavyam| etenaitaduktaṃ bhavati-prathamataḥ pavanadvayenāvṛtā saṃvṛtā,tayorubhayorvāhvo(yvoḥ)parityāgāt,tata eva madhyamāpraveśāt paścādaniladhutā apānavāyunā preritetyarthaḥ| saṃvṛtyā tu ālikālipaṅktidvayena vāmadakṣiṇāvartamilitena ūrdhvaśirastadavasthena dineśamaṇḍalamevāvṛtaṃ boddhavyam| projjvālajvalanojjvaleti | prāk nirmāṇacakre saiva vaṃkārarūpiṇī bhagavatī jvalanarāśiriva samujjvalā''sīt| tato vidyucchaṭābhāsu (sva)rā taḍillekhevā' bhavadityarthaḥ| amṛtasaveti| amṛtasya pīyūṣasya savaḥ prasava utpattiryasyāḥ sā tathā| sukhacakragatabhagavatyādhipatyāditi bhāvaḥ |ata eva dagdhāritritayā| upamarditacakratritayā| sūkṣmābjasūtropameti| sūkṣmamatisūkṣmaṃ ca tadabjasūtraṃ mṛṇālasūtraṃ ceti sūkṣmābjasūtram,saivopamā sādṛśyaṃ yasyāḥ sā tathā| anupalambhasvabhāvatvādavadhūtī svarūpatvācca| ata eva trilokamahitā,'maha'pūjāyām|  
-kāyavākcittānāṃ devīrūpeṇātmaniṣpādanameva devīpūjā sakalavikalpātītātisūkṣmā| nādamātrāvaśiṣṭāyāmasyāmevāntarbhāvo yukta ityabhiprāyaḥ | vidyeti| yā devī vid jñānarūpiṇī| vettīti vit|'vid'jñāne,kvip| ata eva pīyūṣadhārāplutā jñānajyotirūpiṇī hi sā devī sudhāsnāteti śuddhā| yadvā pīyūṣamiva pīyūṣaṃ mahāsukhaṃ tanmayītyarthaḥ| buddhakadambakaṃ dahati yeti| buddhakadambaḥ pañcatathāgatāsteṣāṃ kamātmānaṃ pṛthak pṛthag bodhaṃ yā dahati niḥsvabhāvīkaroti,pañcabuddhānāmevopalambhasvarūpatvāt| uktaṃ ca bhagavatā śrīguhyendau- 'pañcabuddhātmaku sarvajago'yam'iti| saṃdhyāvyākaraṇe'pi-'skandhā eva hi saṃbuddhāḥ'iti| eṣāmupalambhādviśvasyaivopalambha ityarthaḥ|  
-bhagavadbhagavatyorabhedāddevīnāmapi grahaṇam | buddha śabdenaiva vā tadgrahaṇam| 'abuddho nāsti sattvakaḥ'itivacanāt| ata eva buddhajñānarasāvilā yathāvad bodhamayī| vidyābuddhakadambakaṃ dahati yeti samāsapāṭhe vitaṃ jñānaṃ yānti prāpnuvantīti vidyā locanādayaḥ| tatpakṣe sūkṣmeti bhinnayogo'nupalambhajñānapratipādakaḥ kartavyaḥ| cakratrayodbhedinīti| cakratrayamudbhettuṃ śīlaṃ yasyāḥ sā tathā| bhiduraśikharagatamapi sarasijodarapatitamapi bhagavantaṃ bhagavatīmapi rajorūpiṇīmādāya cakratrayamudbhidya gacchantī veti bhāvaḥ|ata eva vikaluṣā kleśarahitā,mahāsukhasaṃvalitatvāt| tathā cāha- sānandeti| ānando binduḥ so'śeṣānandāvāptistena yuktaṃ kāryakāraṇam,athavā kāryakāraṇayorabhedāt sukhaṃ vā,tena mahitā ata eva svānandasandohadā śobhanānandavṛndapradātrī,svayaṃ samarthasyaiva parānugrahopapatteḥ| lalitordhvageti|lalitena mahārāgānubandhena madhyamānupraveśena,ūrdhvagāminītyarthaḥ| athavālalitā advayamahārāgānubaddhā cāsau ūrdhvagā| mahāsukhacakragā ceti vā| ata eva bhāvābhāvavicāraṇāvi rahitā mahārāgānubaddhasvarūpāyā vicāraṇā'nupapatteḥ| vicāro'pi vikṣepaḥ| sa ca mahārāgānubandhaśceti vyāhatametat| uktañca bhagavatā-
+viśeṣārthapratipādanārthamaparaślokamāha-nirmāṇetyādi| vo yuṣmākaṃ vārāhikā pūrvavat kṛtānvayā,sphuratu āvirbhavatu| kiṃbhūtetyāhanirmāṇāridineśamaṇḍalagatā iti| prathamato nirmāṇacakrasthitasūryamaṇḍalagatā sthitā| tatastalacakrata udyātā| bhāvakaprauḍhacittādhipatyāditi bhāvaḥ| kādyādivarṇāvṛteti| kakāra ādiryasyāsau kādiḥ kāliḥ| akāra ādiryasyāsau ādirāliḥ| "ako'ki"dīrghaḥ| kakāraṣakārābhyāṃ kṣakārasya niṣpāditatvāt kṣakāraṃ parityajya ūnapañcāśadvarṇāḥ pavanasyonapañcāśattvāt pavanapratipādakā boddhavyāḥ| ata ālikāliśabdena vāmadakṣiṇabāhu (vāyu)dvayameva grahītavyam| etenaitaduktaṃ bhavati-prathamataḥ pavanadvayenāvṛtā saṃvṛtā,tayorubhayorvāhvo(yvoḥ)parityāgāt,tata eva madhyamāpraveśāt paścādaniladhutā apānavāyunā preritetyarthaḥ|
 
-bodhāmbhodhāvanulloke kataraḥ kalpabudbudaḥ| iti|  
-vyākhyānāntaramapi-nirmāṇārītyādi| nirmāṇasyotpādasyāriḥ vairī śavarūpapratipāditaṃ viśuddhanairātmyam| tatra sthitadineśamaṇḍale jñānālokamaṇḍale gatā jñātā gamiratra jñānārthaḥ,sarve gatyarthā jñānārthā iti nyāyāt|  
-kādyādivarṇāvṛteti| ālikālimayī| prajñārūpiṇyā asyāḥ sakalavāṅmayasvabhāvatvāt| athavā kaśca aśca ādī yeṣāṃ te kādayaḥ svaravyañjanāni,teṣāmādivarṇo'kārastena rūpeṇāvṛtā saṃvṛtā,athavā kādayaḥ ka ca ṭa ta pa ya śa svarūpāḥ sapta vargāḥ| teṣāmādiḥ ṣoḍaśakalāsvarūpo'kāraḥ| tena rūpeṇa saṃvṛtā,akārasyaiva sarvadharmasaṃvaraṇarūpatvāt| śrīhevajre ca-
+saṃvṛtyā tu ālikālipaṅktidvayena vāmadakṣiṇāvartamilitena ūrdhvaśirastadavasthena dineśamaṇḍalamevāvṛtaṃ boddhavyam| projjvālajvalanojjvaleti | prāk nirmāṇacakre saiva vaṃkārarūpiṇī bhagavatī jvalanarāśiriva samujjvalā''sīt| tato vidyucchaṭābhāsu (sva)rā taḍillekhevā' bhavadityarthaḥ| amṛtasaveti| amṛtasya pīyūṣasya savaḥ prasava utpattiryasyāḥ sā tathā| sukhacakragatabhagavatyādhipatyāditi bhāvaḥ |ata eva dagdhāritritayā| upamarditacakratritayā| sūkṣmābjasūtropameti| sūkṣmamatisūkṣmaṃ ca tadabjasūtraṃ mṛṇālasūtraṃ ceti sūkṣmābjasūtram,saivopamā sādṛśyaṃ yasyāḥ sā tathā| anupalambhasvabhāvatvādavadhūtī svarūpatvācca| ata eva trilokamahitā,'maha'pūjāyām|
 
-yoginyā  dehamadhyastham akārasaṃvarasthitam|  
-yathā bāhyaṃ tathā'dhyātmaṃ saṃvaraṃ tat prakāśitam||iti||
+kāyavākcittānāṃ devīrūpeṇātmaniṣpādanameva devīpūjā sakalavikalpātītātisūkṣmā| nādamātrāvaśiṣṭāyāmasyāmevāntarbhāvo yukta ityabhiprāyaḥ | vidyeti| yā devī vid jñānarūpiṇī| vettīti vit|'vid'jñāne,kvip| ata eva pīyūṣadhārāplutā jñānajyotirūpiṇī hi sā devī sudhāsnāteti śuddhā| yadvā pīyūṣamiva pīyūṣaṃ mahāsukhaṃ tanmayītyarthaḥ| buddhakadambakaṃ dahati yeti| buddhakadambaḥ pañcatathāgatāsteṣāṃ kamātmānaṃ pṛthak pṛthag bodhaṃ yā dahati niḥsvabhāvīkaroti,pañcabuddhānāmevopalambhasvarūpatvāt| uktaṃ ca bhagavatā śrīguhyendau- 'pañcabuddhātmaku sarvajago'yam'iti| saṃdhyāvyākaraṇe'pi-'skandhā eva hi saṃbuddhāḥ'iti| eṣāmupalambhādviśvasyaivopalambha ityarthaḥ|
 
-ekākṣarāyāmapi  prajñāpāramitāyāmasyaiva suviśuddhadharmadhātusvarūpeṇa pratipāditatvāt| projjvālajvalanojjvaleti| viśvavisarpāṅgagabhastibharabhāsvaraśarīrā|amṛtasaveti| amṛtaṃ mokṣaḥ sa eva savaḥ prasavo yasyāḥ sā tathā | sūkṣmābjasūtropameti| atisūkṣmābjaprabhavarūpatvāt| vidyeti| sahajaprajñārūpiṇī| athavā yā devī vit akṛtrimajñānamayītyarthaḥ| buddhakadambakaṃ dahati yeti| buddhāḥ śrāvakapratyekāsteṣāṃ kadambakaṃ kutsitamambakaṃ kudṛṣṭirevaikamātmānaṃ damayiṣyāmītyādyadhimokṣaḥ,taddahati yā tasya nāśamayītyarthaḥ| sattvārthaniṣṭhatvāt tasyāḥ| tathā ca vaibhāṣikasya vaiśeṣikamatānupraveśe bhagavadvacanamapi-
+bhagavadbhagavatyorabhedāddevīnāmapi grahaṇam | buddha śabdenaiva vā tadgrahaṇam| 'abuddho nāsti sattvakaḥ'itivacanāt| ata eva buddhajñānarasāvilā yathāvad bodhamayī| vidyābuddhakadambakaṃ dahati yeti samāsapāṭhe vitaṃ jñānaṃ yānti prāpnuvantīti vidyā locanādayaḥ| tatpakṣe sūkṣmeti bhinnayogo'nupalambhajñānapratipādakaḥ kartavyaḥ| cakratrayodbhedinīti| cakratrayamudbhettuṃ śīlaṃ yasyāḥ sā tathā| bhiduraśikharagatamapi sarasijodarapatitamapi bhagavantaṃ bhagavatīmapi rajorūpiṇīmādāya cakratrayamudbhidya gacchantī veti bhāvaḥ|ata eva vikaluṣā kleśarahitā,mahāsukhasaṃvalitatvāt| tathā cāha- sānandeti|
 
-varaṃ jetavane ramye śṛgālatvaṃ vrajāmyaham|  
-na tu vaibhā(śe)ṣikaṃ mokṣaṃ gautamo gantumarhati||iti|  
+ānando binduḥ so'śeṣānandāvāptistena yuktaṃ kāryakāraṇam,athavā kāryakāraṇayorabhedāt sukhaṃ vā,tena mahitā ata eva svānandasandohadā śobhanānandavṛndapradātrī,svayaṃ samarthasyaiva parānugrahopapatteḥ| lalitordhvageti|lalitena mahārāgānubandhena madhyamānupraveśena,ūrdhvagāminītyarthaḥ| athavālalitā advayamahārāgānubaddhā cāsau ūrdhvagā| mahāsukhacakragā ceti vā| ata eva bhāvābhāvavicāraṇāvi rahitā mahārāgānubaddhasvarūpāyā vicāraṇā'nupapatteḥ| vicāro'pi vikṣepaḥ| sa ca mahārāgānubandhaśceti vyāhatametat| uktañca bhagavatābodhāmbhodhāvanulloke kataraḥ kalpabudbudaḥ| iti|
+
+vyākhyānāntaramapi-nirmāṇārītyādi| nirmāṇasyotpādasyāriḥ vairī śavarūpapratipāditaṃ viśuddhanairātmyam| tatra sthitadineśamaṇḍale jñānālokamaṇḍale gatā jñātā gamiratra jñānārthaḥ,sarve gatyarthā jñānārthā iti nyāyāt|
+
+kādyādivarṇāvṛteti| ālikālimayī| prajñārūpiṇyā asyāḥ sakalavāṅmayasvabhāvatvāt| athavā kaśca aśca ādī yeṣāṃ te kādayaḥ svaravyañjanāni,teṣāmādivarṇo'kārastena rūpeṇāvṛtā saṃvṛtā,athavā kādayaḥ ka ca ṭa ta pa ya śa svarūpāḥ sapta vargāḥ| teṣāmādiḥ ṣoḍaśakalāsvarūpo'kāraḥ| tena rūpeṇa saṃvṛtā,akārasyaiva sarvadharmasaṃvaraṇarūpatvāt| śrīhevajre cayoginyā dehamadhyastham akārasaṃvarasthitam|
+
+yathā bāhyaṃ tathā'dhyātmaṃ saṃvaraṃ tat prakāśitam|| iti||
+
+ekākṣarāyāmapi prajñāpāramitāyāmasyaiva suviśuddhadharmadhātusvarūpeṇa pratipāditatvāt| projjvālajvalanojjvaleti| viśvavisarpāṅgagabhastibharabhāsvaraśarīrā|amṛtasaveti| amṛtaṃ mokṣaḥ sa eva savaḥ prasavo yasyāḥ sā tathā | sūkṣmābjasūtropameti| atisūkṣmābjaprabhavarūpatvāt| vidyeti| sahajaprajñārūpiṇī| athavā yā devī vit akṛtrimajñānamayītyarthaḥ| buddhakadambakaṃ dahati yeti| buddhāḥ śrāvakapratyekāsteṣāṃ kadambakaṃ kutsitamambakaṃ kudṛṣṭirevaikamātmānaṃ damayiṣyāmītyādyadhimokṣaḥ,taddahati yā tasya nāśamayītyarthaḥ| sattvārthaniṣṭhatvāt tasyāḥ| tathā ca vaibhāṣikasya vaiśeṣikamatānupraveśe bhagavadvacanamapivaraṃ jetavane ramye śṛgālatvaṃ vrajāmyaham|
+
+na tu vaibhā(śe)ṣikaṃ mokṣaṃ gautamo gantumarhati|| iti|
+
 yadvā buddhakadambā viṣayaviṣayiṇastān dahati anupalambhe niyojayatītyarthaḥ| cakratrayodbhedinīti| cakratrayaṃ kāyavākcittasvarūpam,tebhya eva viśakalitebhyo viśiṣṭadṛṣṭicchedaprasaṅgāt,tad bhettuṃ vidārayituṃ śīlaṃ yasyāḥ sā tathā| sānandeti sahajānandasvabhāvā| lalitordhvageti| lalitena mahārāgeṇa ūrdhvamatiśayitamavāggocaramarthaṃ gacchantī prāpnuvatītyarthaḥ||2||
 
 praṇipatya vajrapūrvāṃ vārāhīṃ vajrayoginīṃ śirasā |  
@@ -190,25 +206,21 @@ namaskāradvāreṇābhidheyaṃ pratipādayannāha-praṇipatyetyādi| ahaṃ t
 vijanaṃ mano'nukūlasthānaṃ nāthāṅkakaḥ praviśya sudhīḥ |  
 tatra sukumāramāsanamupaviśya vibhāvayecchuddhim ||1||
 
-bhāvanāsthānamāha-vijanamityādi| śuddhiṃ viśuddhiṃ śūnyatāṃ vibhāvayediti sambandhaḥ,tadbhāvanāyaiva prākṛtāhaṅkāravyudāsāt| athavā adhimātrasattvānāṃ śūnyataiva paraṃ rakṣeti prathamataḥ śūnyataiva bhāvyā| uktañca-
+bhāvanāsthānamāha-vijanamityādi| śuddhiṃ viśuddhiṃ śūnyatāṃ vibhāvayediti sambandhaḥ,tadbhāvanāyaiva prākṛtāhaṅkāravyudāsāt| athavā adhimātrasattvānāṃ śūnyataiva paraṃ rakṣeti prathamataḥ śūnyataiva bhāvyā| uktañcatathataiva paraṃ rakṣā vighnāccittavinirmitāt|
 
-tathataiva paraṃ rakṣā vighnāccittavinirmitāt|  
 sarvatra sarvadharmāṇāṃ viśuddhistathataiva hi||
 
 kiṃkṛtvetyāha-vijanaṃ janarahitaṃ sthānaṃ praviśya| manonukūlamiti| manasaḥ prasādajanakam| tatreti tasmin vijane| āsanamupaviśyeti| āsanamāśritya| sukumāramiti| sukhasparśam| nāthāṅkaka iti| nāthaḥ śrīgurustadaṅkaṃ taccihnaṃ kaṃ śiro yasya sa nāthāṅkakaḥ| sudhīḥ niṣkala (luṣa)matiḥ| yoginī mayā'dhikṛteyaṃ bhagavatī,atra ca mahatāmevādhikāra iti guruṇā pratipāditaviśeṣo'pi likhyate| sudhīḥ śuddhiṃ cetaso nairmalyaṃ vibhāvayedutpādayediti sambandhaḥ| śobhanā dhīrbāhyaprajñā adhyātmaprajñā vā yasya sa sudhīḥ,saprajña ityarthaḥ|"saiva bhagavatī prajñā dhīti buddhaiḥ prakalpitā"iti hevajravacanāt| kutra sthitvetyāha - āsanamupaviśyeti| āsyate vajreṇotsargamaṇḍalena vā asyāmiti āsanaṃ dharmodayā| yaduktaṃ śrīhevajre-
 
 ekārākṛti yaddivyaṃ madhye vaṃkārabhūṣitam|  
-ālayaḥ sarvasaukhyānāṃ buddharatnakaraṇḍakam||iti|  
-tadāśritya| sukumāramiti| manoharamaśithilaṃ sukhasparśamiti yāvat| tatreti dharmodayāyām| kathaṃ viśuddhirbhāvyetyāha-sthānaṃ praviśyeti sthīyate'smin sarvadharmairiti sthānaṃ mahāsukhaṃ tadālambyetyarthaḥ| vijanamiti| sarvadā jāyate iti jano vikalpaḥ,tena rahitam| uktañca vajraḍāke-
+ālayaḥ sarvasaukhyānāṃ buddharatnakaraṇḍakam||iti|
 
-vijane'dhyātmasattvādivikalparahiteṣu ca |  
-athavā vajrakulādikanyāsamudbhavatvād vijanam| yaduktaṃ tatraiva tadeva sarvatathāgatapraśastavajrakulādiviśiṣṭa kanyājanodbhavatvād vijanam| ata eva manonukūlamiti| idaṃ kṛtamidaṃ na kṛtamityādivikalpamalakalaṅkitamanasaḥ sarvadaiva duḥkhaprasaṅgād viśvameva pratikūlamiti bhāvaḥ| nirvikalpakacittasya sarvadā sukhaprasaṅgāt| ata evoktaṃ bhagavatā - "sukhitasya manaḥ samādhīyate samāhitaśca yathābhūtaṃ prajānāti"iti| kiṃbhūtaḥ sannityāha- nāthāṅkaka iti| nātho bindustadaṅkaṃ taccihnaṃ kaṃ sukhaṃ yasya sa nāthāṅkakaḥ,bindurahitasya sukhasya duḥkharūpatvāt| athavā nātho gurustadaṅkaṃ cihnaṃ kaṃ sukhaṃ yatra sa tathā,prajñādyabhiṣeke guruṇā tatsukhasya pratipāditatvāt| tataśca kuliśasaroruhaśabdādeva mahārāgamutpādya viśuddhiḥ śūnyatākaruṇāmadhye kartavyeti sthitam| tathā ca śrīhevajre-
+tadāśritya| sukumāramiti| manoharamaśithilaṃ sukhasparśamiti yāvat| tatreti dharmodayāyām| kathaṃ viśuddhirbhāvyetyāha-sthānaṃ praviśyeti sthīyate'smin sarvadharmairiti sthānaṃ mahāsukhaṃ tadālambyetyarthaḥ| vijanamiti| sarvadā jāyate iti jano vikalpaḥ,tena rahitam| uktañca vajraḍākevijane'dhyātmasattvādivikalparahiteṣu ca |
 
-paramartau na ca bhāvya na bhāvaka
+athavā vajrakulādikanyāsamudbhavatvād vijanam| yaduktaṃ tatraiva tadeva sarvatathāgatapraśastavajrakulādiviśiṣṭa kanyājanodbhavatvād vijanam| ata eva manonukūlamiti| idaṃ kṛtamidaṃ na kṛtamityādivikalpamalakalaṅkitamanasaḥ sarvadaiva duḥkhaprasaṅgād viśvameva pratikūlamiti bhāvaḥ| nirvikalpakacittasya sarvadā sukhaprasaṅgāt| ata evoktaṃ bhagavatā - "sukhitasya manaḥ samādhīyate samāhitaśca yathābhūtaṃ prajānāti"iti| kiṃbhūtaḥ sannityāha- nāthāṅkaka iti| nātho bindustadaṅkaṃ taccihnaṃ kaṃ sukhaṃ yasya sa nāthāṅkakaḥ,bindurahitasya sukhasya duḥkharūpatvāt| athavā nātho gurustadaṅkaṃ cihnaṃ kaṃ sukhaṃ yatra sa tathā,prajñādyabhiṣeke guruṇā tatsukhasya pratipāditatvāt| tataśca kuliśasaroruhaśabdādeva mahārāgamutpādya viśuddhiḥ śūnyatākaruṇāmadhye kartavyeti sthitam| tathā ca śrīhevajreparamartau na ca bhāvya na bhāvaka
 
 na ca vigraha na ca grāhya na grāhaka|  
-māṃsa na śoṇita viṣṭa na mūtraṃ
-
+māṃsa na śoṇita viṣṭa na mūtraṃ  
 na ca ghṛṇa moha na śauca pavitram||
 
 vajradharmasādhane'pyuktam- 'visphurad guhyavajraṃ padme praveśayet| tatra cittaṃ sthirīkṛtya nirvikalparūpaṃ mahāsukhaṃ bhāvayet| om śūnyatājñānavajrasvabhāvātmako'hamiti paṭhet| tadatra mahārāganaye vastutaiva śūnyatā bhāvanīyetyāmnāyaḥ'||1||
@@ -216,14 +228,14 @@ vajradharmasādhane'pyuktam- 'visphurad guhyavajraṃ padme praveśayet| tatra c
 tadanu ca ṣaṣṭhajinena tryakṣarajaptena vajradharahṛdayam |  
 saṃllikhyānāmikayā lohitakusumārcitaṃ kuryāt ||2||
 
-vidheyāntaramāha-tadanu cetyādi| tadanantaraṃ vajradharahṛdayaṃ  lohitakusumārcitaṃ kuryāditi sambandhaḥ| vajramabhedyatvāt sahajasukhaṃ tad dhārayatīti vajradharo binduḥ,sukhasaṃvalitasyaiva bindordarśanāt|  
-uktañca śrīhevajre-
+vidheyāntaramāha-tadanu cetyādi| tadanantaraṃ vajradharahṛdayaṃ lohitakusumārcitaṃ kuryāditi sambandhaḥ| vajramabhedyatvāt sahajasukhaṃ tad dhārayatīti vajradharo binduḥ,sukhasaṃvalitasyaiva bindordarśanāt|
 
-śukrākāro bhaved bhagavān tatsukhaṃ kāminī smṛtam |iti|  
-tasya vajradharasya hṛdayaṃ tadekaniṣṭhatvād dharmodayāṃ lohitakusumairamlānakaravīrabandhūkaprabhṛtibhirarcitaṃ kuryāt| cakāro'bhidheyāntarasūcanārthaḥ|  vakṣyamāṇaślokadvayapratipāditasyā[śayā]ṅganyāsān vidhāya paścād dharmodayāmarcayedityarthaḥ| athavā upadeśādeva tadanantarametadvidhānamiti boddhavyam| tatpakṣe cakāro'pyartha eva| kiṃkṛtvetyāha-saṃllikhyeti| samyak likhitvā pravyaktatryaṅgulaṃ cetyarthaḥ| kenetyāha- ṣaṣṭhajineneti| akṣobhyeṇa| akṣobhyasya dravatvāt kṛṣṇatvācca kṛṣṇavarṇamadanenetyarthaḥ| śrīcakrasaṃvare akṣobhyasya ṣaṣṭhatathāgatatvena vyavasthitatvāt| tathā ca lūyīpādīyābhisamaye "vijñānaskandhe vajrasattvaḥ sarvatathāgatatve śrīherukavajram"iti| tryakṣarajapteneti| om āḥ hū ityanena vāratrayaṃ  śodhitena| kayā'bhilikhyetyāha-anāmikayeti| vāmakarānāmikayā,saṃvarāṇāṃ vāmācāratvāt| tathā coktaṃ śrīsaṃvare-"vāmācāraḥ sadā yogī vāmapādaṃ puraḥ kramet"iti|  
-vyākhyānāntaramapi-vajradharahṛdayaṃ dharmodayā| lohitakusumena rajasā arcitamullāsitaṃ kuryāt| mahārāgamayatvāt tadasyānenaiva mahārthasiddheḥ| tataśca viśvameva laukikarāgapatitamutpadyate kṣīyate ceti paramapadaprāptaye suviśuddharāgāvalambanamevocitamiti| karmamudrāmapi cittasthirīkaraṇahetutvena pratipāditavānācāryaḥ| tathā ca śrīhevajre-
+uktañca śrīhevajreśukrākāro bhaved bhagavān tatsukhaṃ kāminī smṛtam |iti|
 
-yathā pāvakadagdhāśca svidyante vahninā punaḥ|  
+tasya vajradharasya hṛdayaṃ tadekaniṣṭhatvād dharmodayāṃ lohitakusumairamlānakaravīrabandhūkaprabhṛtibhirarcitaṃ kuryāt| cakāro'bhidheyāntarasūcanārthaḥ| vakṣyamāṇaślokadvayapratipāditasyā[śayā]ṅganyāsān vidhāya paścād dharmodayāmarcayedityarthaḥ| athavā upadeśādeva tadanantarametadvidhānamiti boddhavyam| tatpakṣe cakāro'pyartha eva| kiṃkṛtvetyāha-saṃllikhyeti| samyak likhitvā pravyaktatryaṅgulaṃ cetyarthaḥ| kenetyāha- ṣaṣṭhajineneti| akṣobhyeṇa| akṣobhyasya dravatvāt kṛṣṇatvācca kṛṣṇavarṇamadanenetyarthaḥ| śrīcakrasaṃvare akṣobhyasya ṣaṣṭhatathāgatatvena vyavasthitatvāt| tathā ca lūyīpādīyābhisamaye "vijñānaskandhe vajrasattvaḥ sarvatathāgatatve śrīherukavajram"iti| tryakṣarajapteneti| om āḥ hū ityanena vāratrayaṃ śodhitena| kayā'bhilikhyetyāha-anāmikayeti| vāmakarānāmikayā,saṃvarāṇāṃ vāmācāratvāt| tathā coktaṃ śrīsaṃvare-"vāmācāraḥ sadā yogī vāmapādaṃ puraḥ kramet"iti|
+
+vyākhyānāntaramapi-vajradharahṛdayaṃ dharmodayā| lohitakusumena rajasā arcitamullāsitaṃ kuryāt| mahārāgamayatvāt tadasyānenaiva mahārthasiddheḥ| tataśca viśvameva laukikarāgapatitamutpadyate kṣīyate ceti paramapadaprāptaye suviśuddharāgāvalambanamevocitamiti| karmamudrāmapi cittasthirīkaraṇahetutvena pratipāditavānācāryaḥ| tathā ca śrīhevajreyathā pāvakadagdhāśca svidyante vahninā punaḥ|
+
 tathā rāgāgnidagdhāśca svidyante rāgavahninā||
 
 yenaiva viṣakhaṇḍena mriyante sarvajantavaḥ |  
@@ -232,13 +244,10 @@ tenaiva viṣatattvajño viṣeṇa sphoṭayedviṣam||
 yathā vātagṛhītasya māṣabhakṣyaṃ pradīyate|  
 vātena hanyate vāto viparītauṣadhikalpanā||
 
-yadvā vajradharahṛdayamadhyātma dharmodayāṃ lohitakusumena sarāgamānandacittenārcitamullasitaṃ kuryāt| vināpi prajñāyogasadgurucaraṇaprasādādeva tādṛgviśiṣṭacittotpatteḥ| tathā ca  dauḍīpādāḥ-
-
-vinā prajñāyogājjhaṭiti kurute vajrapadavīṃ
+yadvā vajradharahṛdayamadhyātma dharmodayāṃ lohitakusumena sarāgamānandacittenārcitamullasitaṃ kuryāt| vināpi prajñāyogasadgurucaraṇaprasādādeva tādṛgviśiṣṭacittotpatteḥ| tathā ca dauḍīpādāḥvinā prajñāyogājjhaṭiti kurute vajrapadavīṃ
 
 satāṃ tadyogād vā śiśirakarasaṃbodhakaraṇāt|  
-adhiṣṭhānajño yaḥ sa gururiha naivāpara iti
-
+adhiṣṭhānajño yaḥ sa gururiha naivāpara iti  
 prabhāvo yasya drāk praharati mano durjanamiva||
 
 tasmāt sukhacittāyattaiva susiddhiriti sthitam| vajraḍāke ca-
@@ -249,10 +258,10 @@ duḥkhādvikṣipyate cittaṃ vikṣepāt siddhiranyathā||
 yadvā mahārasāyanatvādavaśyamevāsya nasyārthamabhāvabhāvārthañcotpādaḥ kartavya uktañca tatraiva-
 
 mahāraktaṃ sakarpūraṃ sarvotkṛṣṭarasāyanam|  
-mahāraktaṃ bhavet puṣpaṃ ṛtukālasamudbhavam||iti|  
-saṃllikhyeti| 'likha'akṣaravinyāse| akṣaraṇarūpeṇa vinyāsaṃ kṛtvetyarthaḥ| kayetyāha- anāmikayeti| na namatītyanāmikā,tacca bolaḥ| kena lakṣita ityāha- ṣaṣṭhajineneti| kṛṣṇamadanena lakṣitaḥ| tatsevayeti bhāvaḥ| lakṣaṇe tṛtīyā| yathā kamaṇḍalunā cchātramadrākṣīt| tryakṣarajapteneti| trayāṇāṃ kāyavākcittānāmakṣaraṇena acāñcalyena japtaṃ jalpanaṃ layo yasmāt tat tathā| bhāve ktaḥ| tathā ca-
+mahāraktaṃ bhavet puṣpaṃ ṛtukālasamudbhavam||iti|
 
-modakānāmapi vane vane vartmani vartmani|  
+saṃllikhyeti| 'likha'akṣaravinyāse| akṣaraṇarūpeṇa vinyāsaṃ kṛtvetyarthaḥ| kayetyāha- anāmikayeti| na namatītyanāmikā,tacca bolaḥ| kena lakṣita ityāha- ṣaṣṭhajineneti| kṛṣṇamadanena lakṣitaḥ| tatsevayeti bhāvaḥ| lakṣaṇe tṛtīyā| yathā kamaṇḍalunā cchātramadrākṣīt| tryakṣarajapteneti| trayāṇāṃ kāyavākcittānāmakṣaraṇena acāñcalyena japtaṃ jalpanaṃ layo yasmāt tat tathā| bhāve ktaḥ| tathā camodakānāmapi vane vane vartmani vartmani|
+
 vinyāsena yathā vārivihārī kriyate gajaḥ||
 
 tathā cittagajaṃ netumicchuḥ sahajavārikām|  
@@ -269,24 +278,23 @@ guhyavajravilāsinīsādhane'pi-
 kṛṣṭaṃ (ṣṇaṃ)madanamāsādya sukhādyaṃ vidyayā saha|  
 tāvanmātraṃ tu kartavyaṃ na mano vikalaṃ yathā||
 
-yathā mahauṣadhaṃ  kiñcitsusvādaṃ vyādhighātakam|  
+yathā mahauṣadhaṃ kiñcitsusvādaṃ vyādhighātakam|  
 prajñopāyasukhaṃ tadvad helayā kleśanāśanam||
 
 sarvaśya ramaṇī rāmā rāginī śuddharāgiṇām|  
 ekasya galapāśaḥ syādaparasya bandhakarttikā||
 
-yadvā kiṃbhūtayā anāmikayetyāha- ṣaṣṭhajineneti| sahārthe tṛtīyā| ṣaṣṭhajinena bodhicittena sahitayā| samyaksaṃpūrṇabodhicittamilitayetyarthaḥ,tadadhīnatvādutthānasya| tryakṣarajapteneti| tryakṣaraiḥ kāyavākcittairjaptena layaṃ nītena| teṣāmavikṣepācca tadaskhalanāt| tathā ca śrīhevajre-
-
-jalpanaṃ japamākhyātam ālikālyoḥ prajalpanāt||2||
+yadvā kiṃbhūtayā anāmikayetyāha- ṣaṣṭhajineneti| sahārthe tṛtīyā| ṣaṣṭhajinena bodhicittena sahitayā| samyaksaṃpūrṇabodhicittamilitayetyarthaḥ,tadadhīnatvādutthānasya| tryakṣarajapteneti| tryakṣaraiḥ kāyavākcittairjaptena layaṃ nītena| teṣāmavikṣepācca tadaskhalanāt| tathā ca śrīhevajrejalpanaṃ japamākhyātam ālikālyoḥ prajalpanāt||2||
 
 tadanu paramādyapātre karakamalaṃ dakṣiṇetaraṃ kṣiptvā |  
-vidadhīta vajrasavanaṃ  yathopadeśaṃ śayasparśāt ||3||
+vidadhīta vajrasavanaṃ yathopadeśaṃ śayasparśāt ||3||
 
-kṛtyāntaramāha- tadanvityādi| vajrasavanaṃ vidadhīteti sambandhaḥ| vajraṃ śūnyatā tadabhimukhīkaraṇahetutvāt| vajraśabdena kṛṣṇayogi dravyamabhidhīyate,kāraṇe kāryopacārāt| savanaṃ snānam| 'ṣuñ'abhiṣave| kiṃ kṛtyami (kṛtve)tyāha-karakamalaṃ kṣiptveti| karapadmavinyāsaḥ| dakṣiṇetaramiti vāmam| kutretyāha-paramādyapātra iti| paramaḥ paramānandaḥ,tadarthamādyaṃ madanaṃ mādhvīprabhṛti,tasya pātre| yathopadeśamiti| upadeśānatikrameṇa| śayasparśāditi pāṇibhyāṃ gātrasparśāt|  
-atropadeśaḥ-prathamamalibindumātraṃ gṛhītvā devīmantreṇa tryakṣareṇa vā snānaṃ kuryāt| tato vāmadakṣiṇahastābhyāmāliṅganābhinayena śiraḥprabhṛti pādāṅguṣṭhaparyantaṃ tatkara talalagna draveṇa gātraṃ sparśayediti| yadvā vāmakaratalabhāvitaraktapañcadalakamalasthitaṣaḍayoginīmantrāṇāṃ ṣaḍayoginīsvarūpāṇāṃ dakṣiṇakaravṛddhānāmikayā dravadravyeṇa sparśanaṃ śayasparśanam ,śayasparśa iti cāmnāyaḥ|  
-vyākhyānāntaramapi- vajraṃ mahāsukhaṃ tena savanaṃ snānaṃ sudhīḥ kurvīta mahāsukhamayamātmānaṃ vidadhītetyarthaḥ| vajrasya bolasya bodhicittena savanaṃ vā| abhyāsadhṛt kiñcit patiteneti bhāvaḥ| kutretyāha-paramādyapātra iti| paramamanirvacanīyaṃ rūpaṃ tadarthamādyaṃ pātraṃ mahāsukhadhāraṇāt sarvatathāgatānāmādhārabhūtatvācca dharmodayā,tatrādhārasthitetyarthaḥ| tatraiva sahajasukhotpatteḥ| upāyaprajñānāṃ ca tasminneva bandhacchedāt| tathā ca śrīhevajre-
+kṛtyāntaramāha- tadanvityādi| vajrasavanaṃ vidadhīteti sambandhaḥ| vajraṃ śūnyatā tadabhimukhīkaraṇahetutvāt| vajraśabdena kṛṣṇayogi dravyamabhidhīyate,kāraṇe kāryopacārāt| savanaṃ snānam| 'ṣuñ'abhiṣave| kiṃ kṛtyami (kṛtve)tyāha-karakamalaṃ kṣiptveti| karapadmavinyāsaḥ| dakṣiṇetaramiti vāmam| kutretyāha-paramādyapātra iti| paramaḥ paramānandaḥ,tadarthamādyaṃ madanaṃ mādhvīprabhṛti,tasya pātre| yathopadeśamiti| upadeśānatikrameṇa| śayasparśāditi pāṇibhyāṃ gātrasparśāt|
 
-yena tu yena tu badhyate lokastena tu tena tu bandhanamuñcet|  
+atropadeśaḥ-prathamamalibindumātraṃ gṛhītvā devīmantreṇa tryakṣareṇa vā snānaṃ kuryāt| tato vāmadakṣiṇahastābhyāmāliṅganābhinayena śiraḥprabhṛti pādāṅguṣṭhaparyantaṃ tatkara talalagna draveṇa gātraṃ sparśayediti| yadvā vāmakaratalabhāvitaraktapañcadalakamalasthitaṣaḍayoginīmantrāṇāṃ ṣaḍayoginīsvarūpāṇāṃ dakṣiṇakaravṛddhānāmikayā dravadravyeṇa sparśanaṃ śayasparśanam ,śayasparśa iti cāmnāyaḥ|
+
+vyākhyānāntaramapi- vajraṃ mahāsukhaṃ tena savanaṃ snānaṃ sudhīḥ kurvīta mahāsukhamayamātmānaṃ vidadhītetyarthaḥ| vajrasya bolasya bodhicittena savanaṃ vā| abhyāsadhṛt kiñcit patiteneti bhāvaḥ| kutretyāha-paramādyapātra iti| paramamanirvacanīyaṃ rūpaṃ tadarthamādyaṃ pātraṃ mahāsukhadhāraṇāt sarvatathāgatānāmādhārabhūtatvācca dharmodayā,tatrādhārasthitetyarthaḥ| tatraiva sahajasukhotpatteḥ| upāyaprajñānāṃ ca tasminneva bandhacchedāt| tathā ca śrīhevajreyena tu yena tu badhyate lokastena tu tena tu bandhanamuñcet|
+
 loko muhyati vetti na tattvaṃ tattvavivarjita siddhi na lapsyet||
 
 yena yena hi badhyante jantavo raudrakarmaṇā|  
@@ -308,15 +316,15 @@ yathoktam āryadevapādāḥ (daiḥ)-
 nānyayā bhāṣayā mlecchaḥ śakyo grāhayituṃ yathā|  
 na laukikamṛte lokaḥ śakyo grāhayituṃ tathā||
 
-kiñca ,yathā svapnaputrasyotpattisthitināśādayaḥ sukhaduḥkhahetavo'nubhūyante prabhāte sarvameva mṛṣā,tathaiva sarvamabhyāsakāle vidyata eva,ādijñāne tu sahaje nāstyeveti sarvameva sustham| tataśca jāte pakṣapuṭe pakṣivadākāśagamanamabhīṣṭaṃ bhūmipatanamapi samanubhavannekalagnasujātapakṣapuṭaḥ kramaśo gaganābhogamapyātmādhīnamanubhavati| yogīndre[ṇa]tataścātra prapāte'vahitena bhavitavyamiti| uktañca śrīhevajre-
+kiñca ,yathā svapnaputrasyotpattisthitināśādayaḥ sukhaduḥkhahetavo'nubhūyante prabhāte sarvameva mṛṣā,tathaiva sarvamabhyāsakāle vidyata eva,ādijñāne tu sahaje nāstyeveti sarvameva sustham| tataśca jāte pakṣapuṭe pakṣivadākāśagamanamabhīṣṭaṃ bhūmipatanamapi samanubhavannekalagnasujātapakṣapuṭaḥ kramaśo gaganābhogamapyātmādhīnamanubhavati| yogīndre[ṇa]tataścātra prapāte'vahitena bhavitavyamiti| uktañca śrīhevajresevitavyaḥ prayatnena yathā bhedo na jāyate |
 
-sevitavyaḥ prayatnena yathā bhedo na jāyate |  
-bhedaḥ kāyavākcittānāṃ pṛthagbhāvo bindorapi skhalanamiti| kiṃ kṛtvetyāha- karakamalaṃ dakṣiṇetaraṃ kṣiptveti| vāmakaravṛddhāṅguṣṭhāṅgulibhyāṃ kamalapakṣadvayasya ghaṭitoddhāṭitavidhānāt| uktañca guhyavajravilāsinīsādhane'pi-
+bhedaḥ kāyavākcittānāṃ pṛthagbhāvo bindorapi skhalanamiti| kiṃ kṛtvetyāha- karakamalaṃ dakṣiṇetaraṃ kṣiptveti| vāmakaravṛddhāṅguṣṭhāṅgulibhyāṃ kamalapakṣadvayasya ghaṭitoddhāṭitavidhānāt| uktañca guhyavajravilāsinīsādhane'pikaravṛddhāṅgulībhyāṃ tu padmapakṣadvayaṃ śanaiḥ|
 
-karavṛddhāṅgulībhyāṃ tu padmapakṣadvayaṃ śanaiḥ|  
-ghaṭitodghāṭitaṃ kuryāt sphuradañcāmbujānanam||iti|  
-athavā paramarthaṃ māti paricchinattīti paraṃ saṃvillakṣaṇakṣaṇaṃ bodhicittaṃ tasyādyaṃ pātraṃ bhiduraṃ tatra karakamalaṃ kṣiptvā karavannirlomatādiguṇasampannaṃ kamalaṃ prajñāpadmaṃ tadvinyasyetyarthaḥ| uktañca śrīcakrasaṃvare-''padmaṃ pāṇitalaṃ kuryāt''iti| guhyavajravilāsinīsādhane'pi- padmaṃ pāṇitalaṃ kuryād bāhumūladvayaṃ tathā | iti|  
-svayaṃ padmāsanāsīno nāyikāmaṅge niveśyeti bhāvaḥ| yadvā bāhyamudrāyā abhāvāt kara eva kamalaṃ  karakamalaṃ kareṇaivollāsayedityarthaḥ| na kevalaṃ karakamalaṃ dakṣiṇetaraṃ vāmadakṣiṇabāhu (yu)dvayañca kṣiptvā antarlīnīkṛtya| mahāsukha iti śeṣaḥ| kiṃ ca,cyavanamahāsukhamahauṣadhādinā bindustambhanamidaṃ dvayamaśuddharāgiṇāmapi sambhāvyate| kathaṃ vā anavacchinnarūpo mahāsukhamayaḥ karmāṅganāyāmutpadyatām ?yathoktam-
+ghaṭitodghāṭitaṃ kuryāt sphuradañcāmbujānanam|| iti|
+
+athavā paramarthaṃ māti paricchinattīti paraṃ saṃvillakṣaṇakṣaṇaṃ bodhicittaṃ tasyādyaṃ pātraṃ bhiduraṃ tatra karakamalaṃ kṣiptvā karavannirlomatādiguṇasampannaṃ kamalaṃ prajñāpadmaṃ tadvinyasyetyarthaḥ| uktañca śrīcakrasaṃvare-''padmaṃ pāṇitalaṃ kuryāt''iti| guhyavajravilāsinīsādhane'pi- padmaṃ pāṇitalaṃ kuryād bāhumūladvayaṃ tathā | iti|
+
+svayaṃ padmāsanāsīno nāyikāmaṅge niveśyeti bhāvaḥ| yadvā bāhyamudrāyā abhāvāt kara eva kamalaṃ karakamalaṃ kareṇaivollāsayedityarthaḥ| na kevalaṃ karakamalaṃ dakṣiṇetaraṃ vāmadakṣiṇabāhu (yu)dvayañca kṣiptvā antarlīnīkṛtya| mahāsukha iti śeṣaḥ| kiṃ ca,cyavanamahāsukhamahauṣadhādinā bindustambhanamidaṃ dvayamaśuddharāgiṇāmapi sambhāvyate| kathaṃ vā anavacchinnarūpo mahāsukhamayaḥ karmāṅganāyāmutpadyatām ?yathoktam-
 
 yairyaistribhuvanamadhye kṣarasukhamanubhūtamekadā taccet|  
 ekatra bhavati labhate na sahajasukhakoṭimāṃśamapi||
@@ -324,12 +332,12 @@ ekatra bhavati labhate na sahajasukhakoṭimāṃśamapi||
 laghutākāraṇajatvaṃ kṣaṇakṣayitvaṃ ca duḥkhakāritvam|  
 yatrāsti tena sādhyaḥ satsukhanāthaḥ kathaṃ bhavitā||
 
-iti śaṅkāyāmāha- yathopadeśaṃ śayasparśāt| śayanaṃ śayo nidrā vijñānendriyayā (yoḥ)nirodhaḥ,ananyagāmitvamekaniṣṭhateti yāvat| tasya sparśāttadabhimukhīkaraṇāt| yadvā śayo nidrā tatsāmyānmaraṇamabhidhīyate| maraṇaṃ ca vāyuvijñānendriyayornirodhasvarūpaṃ dhyānam tasya sparśāt tadabhimukhīkaraṇāt| yathoktaṃ śrīhevajre-
+iti śaṅkāyāmāha- yathopadeśaṃ śayasparśāt| śayanaṃ śayo nidrā vijñānendriyayā (yoḥ)nirodhaḥ,ananyagāmitvamekaniṣṭhateti yāvat| tasya sparśāttadabhimukhīkaraṇāt| yadvā śayo nidrā tatsāmyānmaraṇamabhidhīyate| maraṇaṃ ca vāyuvijñānendriyayornirodhasvarūpaṃ dhyānam tasya sparśāt tadabhimukhīkaraṇāt| yathoktaṃ śrīhevajremaraṇaṃ yena sukheneha tatsukhaṃ dhyānamucyate|
 
-maraṇaṃ yena sukheneha tatsukhaṃ dhyānamucyate|  
 alpasya maraṇasya mithyārūpatvāt| yathoktaṃ śrīcakrasaṃvare-
 
-mṛtyurnāma vikalpo'yaṃ nīyate khecarīpadam| iti|  
+mṛtyurnāma vikalpo'yaṃ nīyate khecarīpadam| iti|
+
 atropadeśo'pyabhidhīyate-
 
 calaścet pavano daṣṭaṃ mahāsukhamanuttaram|  
@@ -351,7 +359,7 @@ tathā ca-
 bhuñjan mahāsukhaṃ supto vijñānaviṣayendriyaiḥ|  
 stutinindāyaśolābhavikalpān kuṭivat kuru||
 
-iyaṃ bhusukacaryāpi  kriyate yadi cetasi|  
+iyaṃ bhusukacaryāpi kriyate yadi cetasi|  
 tadā śāntamanovāhān sukhena prahariṣyati||
 
 iyaṃ bhusukapādena kṛpayā pratipāditā|  
@@ -360,7 +368,8 @@ suptvāpi nivasanaṃ (n)kvāpi sidhyatyeva pratīkṣyatām||3||
 pravidhāya karanyāsaṃ vṛddhāṅguṣṭhāṅgulisamāyogāt |  
 kurvītāṅganyāsaṃ ṣaḍbhirvīreśvarīmantraiḥ ||4||
 
-kṛtyāntaramāha- pravidhāyetyādi| aṅganyāsaṃ kurvīteti sambandhaḥ| kairityāha- ṣaḍbhirvīreśvarīmantrairiti| vīre śvaryo vajravārāhī-yāminī-mohinī-sañcālanī- santrāsanī-caṇḍikā'bhidheyāḥ ṣaḍayoginyastāsāṃ ṣaḍbhirmantraiḥ| tatrāyaṃ mantranyāsaḥ-om vaṃ nābhau | hoṃ yoṃ hṛdaye| hrīṃ moṃ kaṇṭhe | hreṃ hrīṃ mukhe| hū hū śirasi| phaṭ phaṭ sarvāṅgeṣvastram| pravidhāya karanyāsamiti| ādau karanyāsaṃ kṛtvā | vṛddhāṅguṣṭhāṅgulisamāyogāditi vāmahastavṛddhāṅguṣṭhamārabhyāṅgulīṣu samāyogāt kaniṣṭhāṃ yāvadityarthaḥ | tatrāyaṃ kramaḥ-om va aṅguṣṭhe| hoṃ yoṃ tarjjanyām| hrīṃ moṃ madhyamāyām| hreṃ hrīṃ anāmikāyām| hū hū kaniṣṭhāyām| phaṭ phaṭ sarvāṅgulyagre| sarvāsāmeva mūleṣvityāmnāyaḥ|  
+kṛtyāntaramāha- pravidhāyetyādi| aṅganyāsaṃ kurvīteti sambandhaḥ| kairityāha- ṣaḍbhirvīreśvarīmantrairiti| vīre śvaryo vajravārāhī-yāminī-mohinī-sañcālanī- santrāsanī-caṇḍikā'bhidheyāḥ ṣaḍayoginyastāsāṃ ṣaḍbhirmantraiḥ| tatrāyaṃ mantranyāsaḥ-om vaṃ nābhau | hoṃ yoṃ hṛdaye| hrīṃ moṃ kaṇṭhe | hreṃ hrīṃ mukhe| hū hū śirasi| phaṭ phaṭ sarvāṅgeṣvastram| pravidhāya karanyāsamiti| ādau karanyāsaṃ kṛtvā | vṛddhāṅguṣṭhāṅgulisamāyogāditi vāmahastavṛddhāṅguṣṭhamārabhyāṅgulīṣu samāyogāt kaniṣṭhāṃ yāvadityarthaḥ | tatrāyaṃ kramaḥ-om va aṅguṣṭhe| hoṃ yoṃ tarjjanyām| hrīṃ moṃ madhyamāyām| hreṃ hrīṃ anāmikāyām| hū hū kaniṣṭhāyām| phaṭ phaṭ sarvāṅgulyagre| sarvāsāmeva mūleṣvityāmnāyaḥ|
+
 vyākhyānāntaramapi-aṅganyāsaṃ kurvīteti sambandhaḥ| aṅgaḥ apānavāyuḥ| kairityāha-vīreśvarīmantrairiti| vīro mahāsukhacakrasthitaḥ śrīherukarūpo hakāraḥ,tasyeśvarī nirmāṇacakrasthitacaṇḍālīrūpiṇī bhagavatī,tasyā mantrairiti| mananāttrāṇāt,mantrairupāyaiḥ| ṣaḍbhiriti| prāṇāyāmādiṣaṭprakāraiḥ| athavā ṣaḍbhiriti sahārthe tṛtīyā| ṣaḍbhiḥ sahitamaṅganyāsaṃ kurvītetyarthaḥ| tathā coktam-
 
 pratyāhārastathā dhyānaṃ prāṇāyāmaśca dhāraṇā|  
@@ -368,83 +377,68 @@ anusmṛtiḥ samādhiśca ṣaḍaṅgo yoga iṣyate||
 
 tathā ca śrīkālacakre-
 
-pratyāhāro jinendro bhavati daśavidho dhyānamakṣobhya eva
-
+pratyāhāro jinendro bhavati daśavidho dhyānamakṣobhya eva  
 prāṇāyāmaśca khaḍgī punarapi daśadhā dhāraṇā ratnapāṇiḥ|  
-ḍombyāṃ cānusmṛtiḥ syādapi kamaladharaḥ śrīsamādhiśca cakrī
-
+ḍombyāṃ cānusmṛtiḥ syādapi kamaladharaḥ śrīsamādhiśca cakrī  
 ekaikaḥ pañcabhedaiḥ punarapi ca yato bhidyate hyādikādyaiḥ||
 
-pratyāhāro daśānāṃ viṣayaviṣayiṇāmapravṛttiḥ śarīre
-
+pratyāhāro daśānāṃ viṣayaviṣayiṇāmapravṛttiḥ śarīre  
 prajñā tarko vicāro ratiracalasukhaṃ dhyānamapyekacittam|  
-prāṇāyāmo dvimārgaḥ skhalanamapi bhavenmadhyame prāṇaveśo
-
+prāṇāyāmo dvimārgaḥ skhalanamapi bhavenmadhyame prāṇaveśo  
 bindau prāṇapraveśo hyubhayagatihato dhāraṇā caikacittam ||
 
-caṇḍālyālokanaṃ yadbhavati khalu tanau cāmbare'nusmṛtiḥ syāt
-
-prajñopāyātmakenākṣaraṇasukhavaśājjñānabimbe  samādhiḥ|  
-etanmṛdvādibhedaistrividhamapi bhavet sādhanaṃ viśvabhartu-
-
+caṇḍālyālokanaṃ yadbhavati khalu tanau cāmbare'nusmṛtiḥ syāt  
+prajñopāyātmakenākṣaraṇasukhavaśājjñānabimbe samādhiḥ|  
+etanmṛdvādibhedaistrividhamapi bhavet sādhanaṃ viśvabhartu-  
 stistro mudrāstrimātrāstrividhagativaśāt karmasaṅkalpadivyāḥ||
 
-kiṃ kṛtvetyāha-pravidhāya karanyāsamiti| kaṃ mahāsukhacakraṃ rāti guhṇātīti karaḥ prāṇavāyuḥ,tasya nyāsaṃ haṭhena madhyamāmārgapraveśanaṃ kṛtvetyarthaḥ| tathā ca tatraiva-
-
-yā śaktirnābhimadhyād vrajati parapadaṃ dvādaśāntaṃ kalāntaṃ
+kiṃ kṛtvetyāha-pravidhāya karanyāsamiti| kaṃ mahāsukhacakraṃ rāti guhṇātīti karaḥ prāṇavāyuḥ,tasya nyāsaṃ haṭhena madhyamāmārgapraveśanaṃ kṛtvetyarthaḥ| tathā ca tatraivayā śaktirnābhimadhyād vrajati parapadaṃ dvādaśāntaṃ kalāntaṃ
 
 sā nābhau sanniruddhā taḍidanalanibhā daṇḍarūpotthitā ca |  
-cakrāccakrāntaraṃ vai mṛdulalitagatiścālitā madhyanāḍayāṃ
-
+cakrāccakrāntaraṃ vai mṛdulalitagatiścālitā madhyanāḍayāṃ  
 yāvaccoṣṇīṣarandhraṃ spṛśati haṭhatayā sūcivadbāhyacarma||
 
-āpānaṃ tatra kāle paramahaṭhatayā prerayedūrdhvamārga
-
+āpānaṃ tatra kāle paramahaṭhatayā prerayedūrdhvamārga  
 uṣṇīṣaṃ bhedayitvā vrajati parapuraṃ vāyuyugme niruddhe|  
-evaṃ vajraprabodhānmanasi saviṣayāt khecaratvaṃ prayāti
-
+evaṃ vajraprabodhānmanasi saviṣayāt khecaratvaṃ prayāti  
 pañcābhijñāsvabhāvā bhavati punariyaṃ yogināṃ viśvamātā||
 
-kasmāt kartavyamityāha- vṛddhāṅguṣṭhāṅgulisamāyogāditi| aṅguṣṭho vajraṃ vṛddhaścāsāvaṅguṣṭhaśceti vṛddhāṅguṣṭhaḥ tacca bolaḥ| aṅge līyate ityaṅgulī śukraṃ nairukto varṇaviparyayaḥ| tābhyāṃ samāyogo'skhalanaṃ tasmādityarthaḥ|  
+kasmāt kartavyamityāha- vṛddhāṅguṣṭhāṅgulisamāyogāditi| aṅguṣṭho vajraṃ vṛddhaścāsāvaṅguṣṭhaśceti vṛddhāṅguṣṭhaḥ tacca bolaḥ| aṅge līyate ityaṅgulī śukraṃ nairukto varṇaviparyayaḥ| tābhyāṃ samāyogo'skhalanaṃ tasmādityarthaḥ|
+
 vīreśvarīśabdasyopadeśā'rtho likhyate-
 
-ūkārādūrdhvagāmitvaṃ   īkārātpavaneraṇā|  
+ūkārādūrdhvagāmitvaṃ īkārātpavaneraṇā|  
 repho vahnimayī rekhā īśvarī sarvasaukhyataḥ||
 
-iyaṃ tvālambanarūpā hetucaṇḍālī jñānarūpiṇītvād mudrotpannaspandasukhadāyinī| bindorutthāpanārthamevotthāpitetyasmadguravaḥ| ta de va dṛṣṭāntarasikānāṃ pratipādyate-
+iyaṃ tvālambanarūpā hetucaṇḍālī jñānarūpiṇītvād mudrotpannaspandasukhadāyinī| bindorutthāpanārthamevotthāpitetyasmadguravaḥ| ta de va dṛṣṭāntarasikānāṃ pratipādyatekamalaṃ samapātrasthaṃ pradīpoddīpitāntaram|
 
-kamalaṃ samapātrasthaṃ pradīpoddīpitāntaram|  
 pidhānādhomukhī(kha)ghaṭīmūlaṃ mūrdhani tiṣṭhati||
 
-vastutastu svarasavāhiniḥ spandasukhadāyinyāṃ sahajarūpiṇyāmeva yogibhiḥ patitavyam| yadāha-''ṣaḍaṅge bodhicittasya rakṣaṇamiti mṛdumātrā,spandagatirmadhyamātrā,niḥspandagatiradhimātramātreti| evaṃ karmamudrā kṣarasukhadāyinī,jñānamudrā spandanasukhadāyikā,mahāmudrā niḥspandanasukhadāyikā"iti| uktañca-
+vastutastu svarasavāhiniḥ spandasukhadāyinyāṃ sahajarūpiṇyāmeva yogibhiḥ patitavyam| yadāha-''ṣaḍaṅge bodhicittasya rakṣaṇamiti mṛdumātrā,spandagatirmadhyamātrā,niḥspandagatiradhimātramātreti| evaṃ karmamudrā kṣarasukhadāyinī,jñānamudrā spandanasukhadāyikā,mahāmudrā niḥspandanasukhadāyikā"iti| uktañcakulīraśiśuvat pakvakadalīphalavad dṛḍham|
 
-kulīraśiśuvat pakvakadalīphalavad dṛḍham|  
 niṣpratīhetusadbhāvānu(da)deti phalarūpiṇī||
 
 caṇḍālyevopadeśena mahāsukhavilāsinī|  
 saiva nairātmikā devī vajravairocanī ca sā||
 
-tataścaṇḍālīparihāreṇa vyākhyāyate-aṅganyāsaṃ kurvīteti sambandhaḥ| aṃ-akārarūpiṇīṃ nirmāṇacakrasthitāṃ devīṃ gaṃ-gacchatītyaṅgo'pānavāyuḥ| tasya nyāsamākuñcanamuttolanaṃ vidadhīta| kiṃ kṛtvetyāha-pravidhāya karanyāsamiti| karasya dvidhātvāt karaśabdena  bāhu(vāyu)dvayamabhidhīyate,tasya nyāsaṃ nirodhaṃ kṛtvetyarthaḥ| tathā ca śrīhevajre-
+tataścaṇḍālīparihāreṇa vyākhyāyate-aṅganyāsaṃ kurvīteti sambandhaḥ| aṃ-akārarūpiṇīṃ nirmāṇacakrasthitāṃ devīṃ gaṃ-gacchatītyaṅgo'pānavāyuḥ| tasya nyāsamākuñcanamuttolanaṃ vidadhīta| kiṃ kṛtvetyāha-pravidhāya karanyāsamiti| karasya dvidhātvāt karaśabdena bāhu(vāyu)dvayamabhidhīyate,tasya nyāsaṃ nirodhaṃ kṛtvetyarthaḥ| tathā ca śrīhevajremaṇḍalaṃ pādalekhaḥ syād malanād maṇḍalamucyate||
 
-maṇḍalaṃ pādalekhaḥ syād malanād maṇḍalamucyate||
+karasphoṭo bhavenmudrā'ṅgulyā moṭanaṃ tathā|
 
-karasphoṭo bhavenmudrā'ṅgulyā moṭanaṃ tathā|  
-anyathā apānavātasya śaithilyotpatteḥ| anena pūrvoktameva bāhu(vāyu)dvayamākṛṣya mahāsukhe praveśanīyamiti sūcitam|vāyusthairyeṇaiva kāryasiddhiḥ|yathoktaṃ śrīkālacakre-
+anyathā apānavātasya śaithilyotpatteḥ| anena pūrvoktameva bāhu(vāyu)dvayamākṛṣya mahāsukhe praveśanīyamiti sūcitam|vāyusthairyeṇaiva kāryasiddhiḥ|yathoktaṃ śrīkālacakremadhye prāṇapraveśaḥ saraviśaśigaterbandhanaṃ savyavāme
 
-madhye prāṇapraveśaḥ saraviśaśigaterbandhanaṃ savyavāme
+cittaṃ mudrāprasaṅge paramasukhagataṃ vajrasambodhanaṃ ca|
 
-cittaṃ mudrāprasaṅge paramasukhagataṃ vajrasambodhanaṃ ca|  
-abje vajradhvanirvā svakarasalilajollālanaṃ saukhyaheto-
+abje vajradhvanirvā svakarasalilajollālanaṃ saukhyaheto-  
+rbījātyāgaḥ sasaukhyo maraṇabhayaharaḥ śrīgurorvaktrametat|
 
-rbījātyāgaḥ sasaukhyo maraṇabhayaharaḥ śrīgurorvaktrametat|  
 tathā ca-
 
 vāyorāyurvapurbindormuktiścittāt suniścalāt|  
 trayāṇāmekasaṃyogāt tripuṭī sā prakīrtitā||
 
-kasmāt kartavyamityāha- vṛddhāṅguṣṭhāṅgulisamāyogāditi| aṅge tiṣṭhatītyaṅguṣṭho vajram| nairukto varṇaviparyayaḥ| vṛddhāṅguṣṭhastīvrabolaḥ,aṅgulī śukraṃ tābhyāṃ samāyogātskhalanam tasmāt| uktañca-
+kasmāt kartavyamityāha- vṛddhāṅguṣṭhāṅgulisamāyogāditi| aṅge tiṣṭhatītyaṅguṣṭho vajram| nairukto varṇaviparyayaḥ| vṛddhāṅguṣṭhastīvrabolaḥ,aṅgulī śukraṃ tābhyāṃ samāyogātskhalanam tasmāt| uktañcayasya prajñāsaṅge patati śitāṃśuḥ kutaḥ sukhaṃ tasya |
 
-yasya prajñāsaṅge patati śitāṃśuḥ kutaḥ sukhaṃ tasya |  
 mukulaṃ vasantasaṅge patati phalaṃ kena cūtasya||
 
 tathā ca-
@@ -456,16 +450,20 @@ guhyavajravilāsinīsādhane'pi-
 
 manthayet kamalāmbhodhiṃ sahajāmṛtakāṅkṣayā||
 
-vairāgyakālakūṭaṃ ca nottiṣṭhati yathā tathā|  
-ṣaḍbhiriti| cakṣurādiṣaḍvijñānena lakṣitaḥ sahito vā| kiṃbhūtairityāha-vīreśvarīmantrairiti| vīro bhagavān tasya īśvarī śūnyatā saiva mananāttrāṇān mantra upāyo yeṣāṃ taiḥ| athavā vīreśvaryāḥ śūnyatāyā mantrairupāyaistāneva lakṣyīkṛtya tasyā udayāt||4||
+vairāgyakālakūṭaṃ ca nottiṣṭhati yathā tathā|
+
+ṣaḍbhiriti| cakṣurādiṣaḍvijñānena lakṣitaḥ sahito vā| kiṃbhūtairityāha-vīreśvarīmantrairiti|
+
+vīro bhagavān tasya īśvarī śūnyatā saiva mananāttrāṇān mantra upāyo yeṣāṃ taiḥ|  
+athavā vīreśvaryāḥ śūnyatāyā mantrairupāyaistāneva lakṣyīkṛtya tasyā udayāt||4||
 
 tadanu ca vajradharopari raṅgāruṇayogajaṃ samamamatram |  
 bhujagabhavaiḥ suviśuddhaiḥ sicayagatairavakirecchanakaiḥ ||5||
 
-vidheyāntaramāha-tadanu cetyādi| ca-śabdaḥ punararthe| amatraṃ pātram avakiret churayediti sambandhaḥ| raṅgāruṇayogajamiti| raṅgo vaṅgaḥ,aruṇaṃ tāmraṃ tayoryogo melakam tasmājjātaṃ  kāṃsyamityarthaḥ| samamiti tulyaṃ kalaṅkakharadardurādirahitam| darpaṇamiti bhāvaḥ| kaiśchurayedityāha-bhujagabhavairiti| bhujago nāgaḥ śīśakastadbhavaiḥ| suviśuddhairiti dalarahitaiḥ| sicayagatairiti| sicayaṃ ślakṣṇaṃ vastraṃ tadgataiḥ| śanakairiti| laghukramāṅgulanyāsena raktavastreṇa dolikāṃ kṛtvā tatra sindūraṃ dattvā aṅgulyā kiñcit krameṇa cālayet ityāśayaḥ| kutretyāha-vajradharoparīti | vajraṃ madanaṃ tad dhārayatīti vajradharaṃ madanasahitaṃ pātram tasyopari|  
-vyākhyānāntaramapi-amatraṃ pātramavakirediti sambandhaḥ| amo rogaścaturuttaracatuḥ śatavyādhyātmakaṃ duḥkham tasmāt trāyata ityamatraṃ mahāsukhaṃ viśveṣāmādhārabhūtatvād vā amatraṃ mahāsukhasvarūpaṃ pātram| tadavakiret saṃyojayet| samamiti sarvatraikarūpatvāt| raṅgāruṇayogajamiti| raṅgaḥ śubhratvāt sarāgatvād vā bodhicittam aruṇamamitābho rajaḥ,tayoryoga-stasmājjātam| kutra tadvidheyamityāha-vajradharoparīti| vajraṃ  kuliśaṃ tadeva dharaḥ sarvato'gamyatvāt prapātatvājjātasyopari tasya śikhare| kaiḥ sahāvakiredityāha-bhujagabhavairiti| bhujago nāgastadudbhavairviṣairviṣayā eva viṣam anarthahetutvāt| tathā ca śrīhevajre-
+vidheyāntaramāha-tadanu cetyādi| ca-śabdaḥ punararthe| amatraṃ pātram avakiret churayediti sambandhaḥ| raṅgāruṇayogajamiti| raṅgo vaṅgaḥ,aruṇaṃ tāmraṃ tayoryogo melakam tasmājjātaṃ kāṃsyamityarthaḥ| samamiti tulyaṃ kalaṅkakharadardurādirahitam| darpaṇamiti bhāvaḥ| kaiśchurayedityāha-bhujagabhavairiti| bhujago nāgaḥ śīśakastadbhavaiḥ| suviśuddhairiti dalarahitaiḥ| sicayagatairiti| sicayaṃ ślakṣṇaṃ vastraṃ tadgataiḥ| śanakairiti| laghukramāṅgulanyāsena raktavastreṇa dolikāṃ kṛtvā tatra sindūraṃ dattvā aṅgulyā kiñcit krameṇa cālayet ityāśayaḥ| kutretyāha-vajradharoparīti | vajraṃ madanaṃ tad dhārayatīti vajradharaṃ madanasahitaṃ pātram tasyopari|
 
-sevitavyā ime sevyā nirviṣīkṛtya śuddhitaḥ|iti|  
+vyākhyānāntaramapi-amatraṃ pātramavakirediti sambandhaḥ| amo rogaścaturuttaracatuḥ śatavyādhyātmakaṃ duḥkham tasmāt trāyata ityamatraṃ mahāsukhaṃ viśveṣāmādhārabhūtatvād vā amatraṃ mahāsukhasvarūpaṃ pātram| tadavakiret saṃyojayet| samamiti sarvatraikarūpatvāt| raṅgāruṇayogajamiti| raṅgaḥ śubhratvāt sarāgatvād vā bodhicittam aruṇamamitābho rajaḥ,tayoryoga-stasmājjātam| kutra tadvidheyamityāha-vajradharoparīti| vajraṃ kuliśaṃ tadeva dharaḥ sarvato'gamyatvāt prapātatvājjātasyopari tasya śikhare| kaiḥ sahāvakiredityāha-bhujagabhavairiti| bhujago nāgastadudbhavairviṣairviṣayā eva viṣam anarthahetutvāt| tathā ca śrīhevajresevitavyā ime sevyā nirviṣīkṛtya śuddhitaḥ|iti|
+
 tathā ca tatraiva-
 
 tadvat saṃsārakaṃ ratnaṃ pañcakāmaguṇairyutam|  
@@ -476,44 +474,55 @@ kiṃbhūtaiḥ?suviśuddhaiḥ| ete'pi viṣayāḥ svarūpato mahāsukharūpi�
 tatra jinahṛdayahṛdayaṃ cakraṃ śikhikoṭikaṃ samabhilikhya |  
 tadgarbhe mantrālīṃ gāṅgeyaśalākayā vilikhet ||6||
 
-kartavyāntaramāha-tatretyādi| mantrālīṃ bhagavatīṃ mantrapaṅktiṃ vilikhediti sambandhaḥ| kiṃkṛtvetyāha- cakraṃ samabhilikhyeti| jinahṛdayahṛdayamiti| jinā vairocanādayaścatvārastathāgatāḥ,tasya (teṣāṃ)hṛdayamakṣobhyasvarūpo bhagavān śrīherukaḥ,tasyāpi hṛdayaṃ dharmodayā,tatsvarūpam| śikhikoṭikamiti| śikhiḥ agniḥ,tasya trayatvāt traya eva koṭayo'strāṇi yasya| svārthe kan| cakrasya trikoṇamityarthaḥ| tatreti sindūrakṣodadhūsaramukure| mantrālyeva kutra likhitavyetyāha-tadgarbha iti| darpaṇatalalikhitadharmodayāgarbhe| kayā tallikhanīyamityāha- gāṅgeyaśalākayeti| gāṅgeyaṃ suvarṇaṃ tacchalākayā vāmahastena likhitavyamityanantaraślokād boddhavyamupadeśād vā|  
-atrāmnāyaḥ- ādau indubindunādasahitā vakārarūpiṇī bhagavatī dharmodayā kiñjalke likhanīyā| paścād dharmodayāmadhye kāyavākcittaviśuddhayā smaraśaṅkaradiksaṃkhyāmilitapaṅktitrayeṇa mantroddhārotthitabhagavatīmantrarājo likhanīyaḥ| ubhayacakrapratipādakabhagavadbhagavatīsvarūpahakārākārābhyāṃ hākārarūpaniṣpannaśeṣākṣara (rai)ścādvaitaviśuddhayā adhasi vakāropari likhanīyamiti| athavā kiñjalke omkāraṃ dattvā dharmodayārekhayaiva pārśve trayo likhanīyāḥ| madhye vakāra ityapi kasyacidāmnāyaḥ|  
-vyākhyānāntaramapi- tatreti dharmodayāyāṃ mantrālīm avadhūtīṃ vilikhet| akṣararūpeṇa sthāpayedityarthaḥ| manasastrāṇānmantrāḥ pavanasahāyā bindavasteṣāṃ sukhacakragamanād ālī setuḥ paddhatiriti mantrālīśabdenāvadhūtyevābhidhīyate| kayā vilikhyai (khe)dityāha-gāṅgeyaśalākayeti| gāṃ pṛthivīṃ dharmodayāṃ gacchatīti gaṅgā sumeruśikharānnipatantī amṛtadhārā tasyāḥ saṃjātā iti gāṅgeyā bindavaḥ,tatpravāhādeva teṣāṃ maṇiśikharotpatteḥ,ta eva bindavastadvartmanā gacchantaḥ| śalākeva śalākā avadhūtīśuṣiramevāvāpya tadgamanāt| kiṃkṛtvetyāha-cakramityādi| jinaḥ śrīherukastasyāpi hṛdayaṃ mahāsukhākhyaṃ cakraṃ tatra sarvadaivodayāt| tadabhilikhya tadākāryetyarthaḥ| śikhikoṭikamiti| śikhī caṇḍālī jvālā tasyā koṭiragrabhāgaḥ,sa eva ke mastake yasya ,adhomukhatvād vakārasyeti bhāvaḥ| tadgarbhamiti| mahāsukhamadhya evetyarthaḥ| athavā mantrālīṃ vilikhed bindudhārāmarpayet| kayetyāha- gāṅgeyaśalākayeti| gāṅgeyo binduḥ,tadgamanārthaṃ śalākeva śalākā avadhūtī,tayā| kiṃkṛtvetyāha- jinahṛdayahṛdayaṃ samabhilikhyeti| jinaḥ śrīherukastasya hṛdayamakṣaro bodhicittaṃ tasya hṛdayaṃ mahāsukhaṃ tat samyak cetasi nidhāyetyarthaḥ| cakramiti| sakalavikalpocchedakatvāt| śikhikoṭikamiti śikhī vahnistasya koṭiragramatiśayarūpaṃ yasya tathā,ajñānendhanadahanādatitīkṣṇatvācca||6||
+kartavyāntaramāha-tatretyādi| mantrālīṃ bhagavatīṃ mantrapaṅktiṃ vilikhediti sambandhaḥ| kiṃkṛtvetyāha- cakraṃ samabhilikhyeti| jinahṛdayahṛdayamiti| jinā vairocanādayaścatvārastathāgatāḥ,tasya (teṣāṃ)hṛdayamakṣobhyasvarūpo bhagavān śrīherukaḥ,tasyāpi hṛdayaṃ dharmodayā,tatsvarūpam| śikhikoṭikamiti| śikhiḥ agniḥ,tasya trayatvāt traya eva koṭayo'strāṇi yasya| svārthe kan| cakrasya trikoṇamityarthaḥ| tatreti sindūrakṣodadhūsaramukure| mantrālyeva kutra likhitavyetyāha-tadgarbha iti| darpaṇatalalikhitadharmodayāgarbhe| kayā tallikhanīyamityāha- gāṅgeyaśalākayeti| gāṅgeyaṃ suvarṇaṃ tacchalākayā vāmahastena likhitavyamityanantaraślokād boddhavyamupadeśād vā|
+
+atrāmnāyaḥ- ādau indubindunādasahitā vakārarūpiṇī bhagavatī dharmodayā kiñjalke likhanīyā| paścād dharmodayāmadhye kāyavākcittaviśuddhayā smaraśaṅkaradiksaṃkhyāmilitapaṅktitrayeṇa mantroddhārotthitabhagavatīmantrarājo likhanīyaḥ| ubhayacakrapratipādakabhagavadbhagavatīsvarūpahakārākārābhyāṃ hākārarūpaniṣpannaśeṣākṣara (rai)ścādvaitaviśuddhayā adhasi vakāropari likhanīyamiti| athavā kiñjalke omkāraṃ dattvā dharmodayārekhayaiva pārśve trayo likhanīyāḥ| madhye vakāra ityapi kasyacidāmnāyaḥ|
+
+vyākhyānāntaramapi- tatreti dharmodayāyāṃ mantrālīm avadhūtīṃ vilikhet| akṣararūpeṇa sthāpayedityarthaḥ| manasastrāṇānmantrāḥ pavanasahāyā bindavasteṣāṃ sukhacakragamanād ālī setuḥ paddhatiriti mantrālīśabdenāvadhūtyevābhidhīyate| kayā vilikhyai (khe)dityāha-gāṅgeyaśalākayeti| gāṃ pṛthivīṃ dharmodayāṃ gacchatīti gaṅgā sumeruśikharānnipatantī amṛtadhārā tasyāḥ saṃjātā iti gāṅgeyā bindavaḥ,tatpravāhādeva teṣāṃ maṇiśikharotpatteḥ,ta eva bindavastadvartmanā gacchantaḥ| śalākeva śalākā avadhūtīśuṣiramevāvāpya tadgamanāt| kiṃkṛtvetyāha-cakramityādi| jinaḥ śrīherukastasyāpi hṛdayaṃ mahāsukhākhyaṃ cakraṃ tatra sarvadaivodayāt|
+
+tadabhilikhya tadākāryetyarthaḥ| śikhikoṭikamiti| śikhī caṇḍālī jvālā tasyā koṭiragrabhāgaḥ,sa eva ke mastake yasya ,adhomukhatvād vakārasyeti bhāvaḥ| tadgarbhamiti| mahāsukhamadhya evetyarthaḥ| athavā mantrālīṃ vilikhed bindudhārāmarpayet| kayetyāha- gāṅgeyaśalākayeti| gāṅgeyo binduḥ,tadgamanārthaṃ śalākeva śalākā avadhūtī,tayā| kiṃkṛtvetyāha- jinahṛdayahṛdayaṃ samabhilikhyeti| jinaḥ śrīherukastasya hṛdayamakṣaro bodhicittaṃ tasya hṛdayaṃ mahāsukhaṃ tat samyak cetasi nidhāyetyarthaḥ| cakramiti| sakalavikalpocchedakatvāt| śikhikoṭikamiti śikhī vahnistasya koṭiragramatiśayarūpaṃ yasya tathā,ajñānendhanadahanādatitīkṣṇatvācca||6||
 
 cakrasya bāhyabhāge pūrvottarapaścimārkidigdeśe |  
 satsvastikānabhilikhet krameṇa vāmena hastena ||7||
 
-viśeṣamāha- cakrasyetyādi| satsvastikānaviśiṣṭānāvartānabhilikhet| kutrābhilikhedityāha- cakrasya bāhyabhāga iti| dharmodayābahirbhāge| tatrāpyanekasthānasaṃbhavānniścayamāha-pūrvottarapaścimārkidigdeśa iti| arkasyāpatyamārkiryamaḥ| krameṇeti| pūrvottarādikrameṇa vāmahasteneti subodham|  
+viśeṣamāha- cakrasyetyādi| satsvastikānaviśiṣṭānāvartānabhilikhet| kutrābhilikhedityāha- cakrasya bāhyabhāga iti| dharmodayābahirbhāge| tatrāpyanekasthānasaṃbhavānniścayamāha-pūrvottarapaścimārkidigdeśa iti| arkasyāpatyamārkiryamaḥ| krameṇeti| pūrvottarādikrameṇa vāmahasteneti subodham|
+
 vyākhyānāntaramapi- sad vidyamānaṃ suṣṭhu svastikaṃ sukhaṃ yeṣāṃ te svastikā bindavaḥ| tānabhilikhed vinyasediti sambandhaḥ| kutra nyasedityāha- cakrasya bāhyabhāga iti| mahāsukhacakrasya bahirbhāge| kiṃbhūte?pūrvottarapaścimārkidiśa eva deśo yasya tasmin| pratiparamāṇu pratiromakūpamityarthaḥ| kena likhitā ityāha- hasteneti pavanena| pañcāṅgulīpratipāditapañcatvāt śarīrasthitānāṃ pavanānāṃ grahaṇam| kiṃbhūtena?vāmena manohareṇa,avikṣiptenetyarthaḥ| kathaṃ vilikhedityāha-krameṇātidhairyeṇa,acyutatvāt| pratiromakūpakrameṇa vā||7||
 
 ākṛṣya vajradevīṃ praveśya mantrākṣareṣu baddhvā ca |  
 paritoṣayed vidhānāj jaḥ hū va horiti paṭhitvā ||8||
 
-vidhānāntaramāha- ākṛṣyetyādi| vajradevīṃ paritoṣayediti sambandhaḥ| kiṃkṛtvetyāha- ākṛṣyeti| mukuratalalikhitadevīmantramālāmayūkhairaṅkuśākārairakaniṣṭhabhuvanasthitāṃ devīṃ jaḥkāreṇākṛṣya | praveśyeti | mantrākṣareṣu darpaṇatalalikhiteṣu  hūṃkāreṇa praveśya| baddhveti| tatraiva mantrākṣareṣu vaṃkāreṇa baddhavā supratibaddhāṃ kṛtvā|kathamākarṣaṇaṃ kartavyamityāha- jaḥ hū va horiti paṭhitvā| etānākarṣaṇapraveśanabandhanato ma(mū)lamantrān pratyekaṃ pratikṛtya bhāvanāpūrvakaṃ paṭhitvetyarthaḥ| vidhānāditi| jā (jvā)lāmudrādikaṃ kurvan| "ākrāntapādordhvadṛṣṭistu mūrdhnā pheṃkāranādataḥ"iti cāmnāyaḥ|  
+vidhānāntaramāha- ākṛṣyetyādi| vajradevīṃ paritoṣayediti sambandhaḥ| kiṃkṛtvetyāha- ākṛṣyeti| mukuratalalikhitadevīmantramālāmayūkhairaṅkuśākārairakaniṣṭhabhuvanasthitāṃ devīṃ jaḥkāreṇākṛṣya | praveśyeti | mantrākṣareṣu darpaṇatalalikhiteṣu hūṃkāreṇa praveśya| baddhveti| tatraiva mantrākṣareṣu vaṃkāreṇa baddhavā supratibaddhāṃ kṛtvā|kathamākarṣaṇaṃ kartavyamityāha- jaḥ hū va horiti paṭhitvā| etānākarṣaṇapraveśanabandhanato ma(mū)lamantrān pratyekaṃ pratikṛtya bhāvanāpūrvakaṃ paṭhitvetyarthaḥ| vidhānāditi| jā (jvā)lāmudrādikaṃ kurvan| "ākrāntapādordhvadṛṣṭistu mūrdhnā pheṃkāranādataḥ"iti cāmnāyaḥ|
+
 vyākhyānāntaramapi-vajradevīṃ caṇḍālīṃ paritoṣayedāpyāyitāṃ kuryāt| ākṛṣyeti| ūrdhvaṃ gatāmapi patitāmṛtadhārā(ra)yā'vanatāṃ kṛtvetyarthaḥ| praveśya mantrākṣareṣviti| mantro bodhicittaṃ tasyākṣareṣu mahāsukhajñāneṣvantarbhāvya tadrūpe niṣpādyetyarthaḥ| niṣpāditakalāyāstu tasyā heturūpeṇa sthātumayuktatvāt sahajacaṇḍālītvameva yuktamityabhiprāyaḥ| baddhavā ceti| mahāsukhe supratibaddhāṃ kṛtvā| vidhānāditi| yathā'bhidhānena| tadeva spaṣṭayati-jaḥ hū va horiti paṭhitvā| etadakṣaracatuṣṭayārthayuktakrameṇāmukhīkṛtve (tye)tyarthaḥ||8||
 
 tadanu saparyāṃ vividhāṃ tasyā vidadhīta mantrarūpāyāḥ |  
 bhakṣyairbhojyairlehyaiḥ peyaiścoṣyaiḥ sakāmaguṇaiḥ ||9||
 
-pūjāmāha- tadanvityādi| tadanantaraṃ tasyāḥ saparyāṃ pūjāṃ vidadhīta kurvīteti sambandhaḥ| mantrarūpāyā iti| kṣīranīravadekīkṛtamantrarūpāyāḥ| vividhāmiti| nānāprakārām| bhakṣyairiti piṣṭakādibhiḥ| bhojyairiti annaiḥ| lehyairiti madhuprabhṛtibhiḥ| peyairiti pānakādibhiḥ| coṣyairiti āmrādibhiḥ| sakāmaguṇairiti pañcakāmopabhogaiḥ|  
-vyākhyānāntaramapi-tasyā devyāḥ saparyāmanavaratābhyāsādekaniṣṭhatāṃ  kurvīta| mantrarūpāyā iti| mahāsukharūpāyāḥ| kairhetubhūtairityāha- teṣāmeva secanādbalavṛddhaiḥ,balācca sukhotpattiriti| sakāmaguṇairiti| pañcakāmaguṇopabhogamapi niḥsaṃgena vidadhītetyarthaḥ| yadvā kāmasya trayodaśatvād guṇānāṃ ca tritvāt kāmaguṇaśabdena ṣoḍaśa saṃkrāntayaḥ pavanānāmabhidhīyante| pratidinamanayā bhāvanayā śvāsalābhāt kramaśo mahāsukha evāntarbhāvāditi bhāvaḥ||9||
+pūjāmāha- tadanvityādi| tadanantaraṃ tasyāḥ saparyāṃ pūjāṃ vidadhīta kurvīteti sambandhaḥ| mantrarūpāyā iti| kṣīranīravadekīkṛtamantrarūpāyāḥ| vividhāmiti| nānāprakārām| bhakṣyairiti piṣṭakādibhiḥ| bhojyairiti annaiḥ| lehyairiti madhuprabhṛtibhiḥ| peyairiti pānakādibhiḥ| coṣyairiti āmrādibhiḥ| sakāmaguṇairiti pañcakāmopabhogaiḥ|
+
+vyākhyānāntaramapi-tasyā devyāḥ saparyāmanavaratābhyāsādekaniṣṭhatāṃ kurvīta| mantrarūpāyā iti| mahāsukharūpāyāḥ| kairhetubhūtairityāha- teṣāmeva secanādbalavṛddhaiḥ,balācca sukhotpattiriti| sakāmaguṇairiti| pañcakāmaguṇopabhogamapi niḥsaṃgena vidadhītetyarthaḥ| yadvā kāmasya trayodaśatvād guṇānāṃ ca tritvāt kāmaguṇaśabdena ṣoḍaśa saṃkrāntayaḥ pavanānāmabhidhīyante| pratidinamanayā bhāvanayā śvāsalābhāt kramaśo mahāsukha evāntarbhāvāditi bhāvaḥ||9||
 
 vividhairbalaiḥ samadanairupahāraiḥ pañcabhiratiparārdhyaiḥ |  
 gītairvādyairnṛtyaiḥ pradakṣiṇāpraṇatinutibhiśca || 10||
 
-na kevalametairityāha-vividhairityādi| balairmāṃsaiḥ| vividhairnānāprakārairgokudahanairityarthaḥ| samadanairiti dravyasahitaiḥ| upahāraiḥ pañcabhiriti| pañcopahāraiḥ| atiparārdhyaiḥ śreṣṭhaiḥ| gītairvajragītaiḥ| anyairiti sulalitaiḥ | vādyairvīṇāveṇuprabhṛtinirgataiḥ | nṛtyairvajrapadopanītaiḥ | pradakṣiṇāpraṇatinutibhiśceti| pradakṣiṇapraṇāmastavaiḥ|  
-vyākhyānāntaramapi-balairiti| gokudahanasvarūpaiḥ pañcaskandhātmakavairocanaratnasaṃbhavāmitābhāmoghākṣobhyākhyebhyasteṣāmapi mahāsukhe'ntarbhāvāt| samadanairiti| madayatīti madano'ṅkārastatsahitaiḥ| upakriyate ādriyate viśvamebhiriti upahārā viṣayāstaiḥ| pañcabhiriti cakṣurādipañcavijñānaiḥ| atiparārdhyairdveṣādibhiḥ| gītairiti| mahāsukhotthitanādarūpadhvanibhirlakṣitaiḥ| vādyairiti kuliśaśabdaiḥ| nṛtyairiti suratāṅgabhaṅgaiḥ| pradakṣiṇeti vajrapadmasya  dakṣiṇāvartacālanaiḥ| praṇatiriti dhyānāvanatadṛṣṭitā| nutiriti hākārasītkārādiḥ| athavā etaiḥ sarvaireva sahetyarthaḥ| tatkārye sarveṣāṃ tulyarūpatvāt||10||
+na kevalametairityāha-vividhairityādi| balairmāṃsaiḥ| vividhairnānāprakārairgokudahanairityarthaḥ| samadanairiti dravyasahitaiḥ| upahāraiḥ pañcabhiriti| pañcopahāraiḥ| atiparārdhyaiḥ śreṣṭhaiḥ| gītairvajragītaiḥ| anyairiti sulalitaiḥ | vādyairvīṇāveṇuprabhṛtinirgataiḥ | nṛtyairvajrapadopanītaiḥ | pradakṣiṇāpraṇatinutibhiśceti| pradakṣiṇapraṇāmastavaiḥ|
+
+vyākhyānāntaramapi-balairiti| gokudahanasvarūpaiḥ pañcaskandhātmakavairocanaratnasaṃbhavāmitābhāmoghākṣobhyākhyebhyasteṣāmapi mahāsukhe'ntarbhāvāt| samadanairiti| madayatīti madano'ṅkārastatsahitaiḥ| upakriyate ādriyate viśvamebhiriti upahārā viṣayāstaiḥ| pañcabhiriti cakṣurādipañcavijñānaiḥ| atiparārdhyairdveṣādibhiḥ| gītairiti| mahāsukhotthitanādarūpadhvanibhirlakṣitaiḥ| vādyairiti kuliśaśabdaiḥ| nṛtyairiti suratāṅgabhaṅgaiḥ| pradakṣiṇeti vajrapadmasya dakṣiṇāvartacālanaiḥ| praṇatiriti dhyānāvanatadṛṣṭitā| nutiriti hākārasītkārādiḥ| athavā etaiḥ sarvaireva sahetyarthaḥ| tatkārye sarveṣāṃ tulyarūpatvāt||10||
 
 pratidivasaṃ pratipakṣaṃ pratimāsaṃ vā tithau daśamyāṃ sat |  
 kuryād yathoktapūjāvidhimasyāḥ siddhimākāṅkṣan ||11||
 
 iti tattvajñānasaṃsiddhau bāhyapūjāvidhiḥ ||
 
-kadā kartavyamityāha- pratidivasamityādi| yathoktapūjāvidhiṃ kuryāditi sambandhaḥ| asyā iti| mantrarūpāyā devyāḥ| pratidivasaṃ nityaṃ pratipakṣaṃ sitāsitadaśamyām| pratimāsamiti kṛṣṇadaśamyām| yoginyāḥ kṛṣṇapakṣa evādhikārāt| tithau daśamyāmiti| daśamyeva devītithirityarthaḥ| sa tu paṇḍitaḥ siddhimākāṅkṣan iti| laukikalokottarasiddhimabhivāñchan|  
-vyākhyānāntaramapi- asyā mahāsukharūpāyā yathoktapūjāvidhiṃ kuryāt| pratidivasamiti,dinasyopalambharūpatvāt pratyupalambham| yadyadupalabhyate tattanmahāsukhe praveśayedityarthaḥ| pratipakṣamiti| bhāvapakṣamabhāvapakṣaṃ  vā| pratimāsamiti| māsasya pakṣadvayamilitatvāt| ubhayapakṣamapi mahāsukhe niyojayediti bhāvaḥ| uktañca bhagavatā-
+kadā kartavyamityāha- pratidivasamityādi| yathoktapūjāvidhiṃ kuryāditi sambandhaḥ| asyā iti| mantrarūpāyā devyāḥ| pratidivasaṃ nityaṃ pratipakṣaṃ sitāsitadaśamyām| pratimāsamiti kṛṣṇadaśamyām| yoginyāḥ kṛṣṇapakṣa evādhikārāt| tithau daśamyāmiti| daśamyeva devītithirityarthaḥ| sa tu paṇḍitaḥ siddhimākāṅkṣan iti| laukikalokottarasiddhimabhivāñchan|
 
-arthapratiśaraṇena bodhisattvena bhavitavyaṃ na śabdapratiśaraṇena| iti|  
-siddhimākāṅkṣanniti siddhimicchan| kutretyāśaṅkāyāmāha-daśamyāmiti| daśamyāṃ bhūmau daśabhūmīśvaratvamicchannityarthaḥ| tithāviti |  
+vyākhyānāntaramapi- asyā mahāsukharūpāyā yathoktapūjāvidhiṃ kuryāt| pratidivasamiti,dinasyopalambharūpatvāt pratyupalambham| yadyadupalabhyate tattanmahāsukhe praveśayedityarthaḥ| pratipakṣamiti| bhāvapakṣamabhāvapakṣaṃ vā| pratimāsamiti| māsasya pakṣadvayamilitatvāt| ubhayapakṣamapi mahāsukhe niyojayediti bhāvaḥ| uktañca bhagavatā-
+
+arthapratiśaraṇena bodhisattvena bhavitavyaṃ na śabdapratiśaraṇena| iti|
+
+siddhimākāṅkṣanniti siddhimicchan| kutretyāśaṅkāyāmāha-daśamyāmiti| daśamyāṃ bhūmau daśabhūmīśvaratvamicchannityarthaḥ| tithāviti |
+
 daśamībhūmireva devītithistatra sarvadā sannihitatvāt||11||
 
 śrīmadvikramaśīladevamahāvihārīyamahāpaṇḍitabhikṣuvīryaśrīmitraviracitāyāṃ tattvajñānasaṃsiddhipañjikāyāṃ bāhyapūjāvidhiḥ ||
@@ -525,40 +534,37 @@ daśamībhūmireva devītithistatra sarvadā sannihitatvāt||11||
 atha kṛtabāhyārcanavidhirurukaruṇo nirmitāriramadhyābje |  
 vyasuhṛdayoṣṇagubimbe dhyāyāt pūrvoditāṃ devīm ||1||
 
-athetyādi| athānantaraṃ devīṃ dhyāyāditi sambandhaḥ| pūrvoditāmiti| vigrahavatīṃ sahajarūpiṇīṃ pūrvapratipāditāṃ pūrvatantre śrīsaṃvarārṇavādau bhagavatpratipāditāṃ vā| kṛtabāhyārcanavidhiriti| kṛta eva bāhye darpaṇatale arcanavidhiryena sa tathā| urukaruṇa iti| ururmahatī karuṇā kṛpā yasya| kutra dhyāyādityāha-nirmitāri(ra)madhyābja iti| nirmāṇacakramadhyapadme| vyasuhṛdayoṣṇagubimba iti| vigatā asavaḥ prāṇā yasya sa vyasurmṛtakaḥ,tasya hṛdayaṃ  vyasuhṛdayaṃ tasmin ,uṣṇā gauryasya sa uṣṇaguḥ sūryastasya bimbe maṇḍale mṛtakahṛdayagatasūryamaṇḍala ityarthaḥ|  
-vyākhyānāntaramapi- devīṃ dhyāyāt| mahārāgarasena dīvyatīti devī| pūrvoditāmiti vyākhyātameva| kiṃbhūtaḥ sannityāha-kṛtabāhyārcanavidhiriti| uhyata iti vāhyā avadhūtī| bāhyāṅganātvāt karmamudrā vā| kṛta eva bāhyāyāmarcanavidhiḥ sukhodayo yena sa tathā| urukaruṇa iti| kaṃ sukhaṃ ruṇaddhīti karuṇā bodhicittam ,ururmahatī karuṇā yasya sa urukaruṇaḥ| kutra dhyāyādityāha- nirmāṇāri (ra)madhyābja iti| prabhāsvarānmanonirmitaṃ ca tadari tridalacakraṃ ceti nirmitāri dharmodayā ,tanmadhyapadme| vyasuhṛdayoṣṇagubimba iti | śavahṛdayasūryabimbe| suviśuddhadharmadhātusamupajātajñānāloka ityarthaḥ| tathā ca-
+athetyādi| athānantaraṃ devīṃ dhyāyāditi sambandhaḥ| pūrvoditāmiti| vigrahavatīṃ sahajarūpiṇīṃ pūrvapratipāditāṃ pūrvatantre śrīsaṃvarārṇavādau bhagavatpratipāditāṃ vā| kṛtabāhyārcanavidhiriti| kṛta eva bāhye darpaṇatale arcanavidhiryena sa tathā| urukaruṇa iti| ururmahatī karuṇā kṛpā yasya| kutra dhyāyādityāha-nirmitāri(ra)madhyābja iti| nirmāṇacakramadhyapadme| vyasuhṛdayoṣṇagubimba iti| vigatā asavaḥ prāṇā yasya sa vyasurmṛtakaḥ,tasya hṛdayaṃ vyasuhṛdayaṃ tasmin ,uṣṇā gauryasya sa uṣṇaguḥ sūryastasya bimbe maṇḍale mṛtakahṛdayagatasūryamaṇḍala ityarthaḥ|
 
-nirātmakatvāt khalu dharmadhātorviśuddhitaḥ suptaśavo vimānaḥ|  
+vyākhyānāntaramapi- devīṃ dhyāyāt| mahārāgarasena dīvyatīti devī| pūrvoditāmiti vyākhyātameva| kiṃbhūtaḥ sannityāha-kṛtabāhyārcanavidhiriti| uhyata iti vāhyā avadhūtī| bāhyāṅganātvāt karmamudrā vā| kṛta eva bāhyāyāmarcanavidhiḥ sukhodayo yena sa tathā| urukaruṇa iti| kaṃ sukhaṃ ruṇaddhīti karuṇā bodhicittam ,ururmahatī karuṇā yasya sa urukaruṇaḥ| kutra dhyāyādityāha- nirmāṇāri (ra)madhyābja iti| prabhāsvarānmanonirmitaṃ ca tadari tridalacakraṃ ceti nirmitāri dharmodayā ,tanmadhyapadme| vyasuhṛdayoṣṇagubimba iti | śavahṛdayasūryabimbe| suviśuddhadharmadhātusamupajātajñānāloka ityarthaḥ| tathā canirātmakatvāt khalu dharmadhātorviśuddhitaḥ suptaśavo vimānaḥ|
+
 anālayaṃ tat suviśuddharūpaṃ pratītaye (yate)tadhṛdaye śavasya||
 
 prajñoṣṇagurjñānamayaṃ viśuddhaṃ vibhāvasormaṇḍalamugratejaḥ|  
 tatroditeyaṃ suviśuddhadharmadhātusvarūpā jagadekarūpā||1||
 
-sandhyāsindūravarṇāṃ kharakaranikarāpāstasaptārkakānti
-
+sandhyāsindūravarṇāṃ kharakaranikarāpāstasaptārkakānti  
 kartrīṃ sarvārtihantrīṃ sphuradamitaghṛṇiṃ bibhratīṃ savyadoṣṇā |  
-bibhrāṇāṃ vāmadoṣṇā kamalamatisitaṃ raktapūrṇadhvajāḍhayāṃ
-
+bibhrāṇāṃ vāmadoṣṇā kamalamatisitaṃ raktapūrṇadhvajāḍhayāṃ  
 kālyā dambholikālyā parigataśirasaṃ muktamūrdhvotthahastām ||2||
 
-bhāvanāmāha-sandhyetyādi| sandhyāsindūrayoriva varṇo yasyāḥ suviśuddharāgamayītvāt ,tāṃ dhyāyādityanuvartanīyam| kharakaretyādi| kharastīkṣṇaḥ karanikaro raśmisamūhastena apāstā nirākṛtā saptārkasya saptasūryasya kāntiryayā sā tathā| punaḥ kiṃbhūtāṃ kartrīṃ vidhātrīṃ sarvārtihantrīmiti| sarvaduḥkhacchedikām| sphuradamitaghṛṇimiti| sphuradamito'paryanto ghṛṇirdīdhitiryasyāḥ| savyadoṣṇeti dakṣiṇabāhunā| punaḥ kiṃbhūtāṃ kamalaṃ biṃbhrāṇāṃ kapālaṃ dhārayantīm| atisitamiti nirmalam| raktapūrṇamiti| caturmārāṇāṃ raktena pūritatvāt| vāmadoṣṇeti vāmabāhunā| dhvajāḍhayāmiti vāmapārśvadhṛtakhaṭvāṅgām| parigataśirasamiti| anugatamastakām| kayetyāha- dambholikālyeti| dambholireva dambholikā| svārthe kan kuliśapaṅktirityarthaḥ| kiṃbhūtayā kālyeti kṛṣṇayā ,upadeśāt kapālāvalīmaṇḍitamastake (kaye)ti boddhavyam| kaṃ śiraḥ ,tadālyā tat paṅktyā parigataśirasamiti vā| etatpakṣe vajrāvalī kṛṣṇetyupadeśaḥ| muktamūrdhvotthahastāmiti| muktaṃ yathā bhavati tathordhvotthahastām| muktamūrdhvotthāḥ keśakalāpā muktāstatparyantamīṣallagno hasto dakṣiṇakaro yasyā   iti vā||2||
+bhāvanāmāha-sandhyetyādi| sandhyāsindūrayoriva varṇo yasyāḥ suviśuddharāgamayītvāt ,tāṃ dhyāyādityanuvartanīyam| kharakaretyādi| kharastīkṣṇaḥ karanikaro raśmisamūhastena apāstā nirākṛtā saptārkasya saptasūryasya kāntiryayā sā tathā| punaḥ kiṃbhūtāṃ kartrīṃ vidhātrīṃ sarvārtihantrīmiti| sarvaduḥkhacchedikām| sphuradamitaghṛṇimiti| sphuradamito'paryanto ghṛṇirdīdhitiryasyāḥ| savyadoṣṇeti dakṣiṇabāhunā| punaḥ kiṃbhūtāṃ kamalaṃ biṃbhrāṇāṃ kapālaṃ dhārayantīm| atisitamiti nirmalam| raktapūrṇamiti| caturmārāṇāṃ raktena pūritatvāt| vāmadoṣṇeti vāmabāhunā| dhvajāḍhayāmiti vāmapārśvadhṛtakhaṭvāṅgām| parigataśirasamiti|
 
-muṇḍālīmaṇḍitāṅgīṃ mukhagaladasṛjaṃ svādaguṃ muktanādāṃ
+anugatamastakām| kayetyāha- dambholikālyeti| dambholireva dambholikā| svārthe kan kuliśapaṅktirityarthaḥ| kiṃbhūtayā kālyeti kṛṣṇayā ,upadeśāt kapālāvalīmaṇḍitamastake (kaye)ti boddhavyam| kaṃ śiraḥ ,tadālyā tat paṅktyā parigataśirasamiti vā| etatpakṣe vajrāvalī kṛṣṇetyupadeśaḥ| muktamūrdhvotthahastāmiti| muktaṃ yathā bhavati tathordhvotthahastām| muktamūrdhvotthāḥ keśakalāpā muktāstatparyantamīṣallagno hasto dakṣiṇakaro yasyā iti vā||2||
 
+muṇḍālīmaṇḍitāṅgīṃ mukhagaladasṛjaṃ svādaguṃ muktanādāṃ  
 savye cordhvaṃ kirāsyāṃ varasubhagamanākkrodhamūlānanāntām |  
-sānandāṃ sānurāgāṃ vividharasayutāmardhaparyaṅkanṛtyāṃ
-
+sānandāṃ sānurāgāṃ vividharasayutāmardhaparyaṅkanṛtyāṃ  
 mudrābhirmudritāṅgīṃ vyapagatavasanāṃ ṣoḍaśābdāṃ varāṅgīm ||3||
 
-aparaṃ viśeṣaṇamāha- muṇḍālītyādi| naraśiromālāmaṇḍitaśarīrām| mukhagaladasṛjamiti| mukhātpadmamukhād galadasṛg raktaṃ yasyāḥ sā tathā| mahārajoyogāccaturmāraraktapānādvā vadanagaladasṛjam| svādagumiti| svādo rasaḥ ,sa ca ṣaṭprakāraḥ| svāda eva ṣaḍeva gāvaścakṣūṃṣi yasyāḥ sā tathā| pratimukhaṃ nayanatrayatvāt| muktanādāmiti muktamahāsukhajanitanādām| kirāsyāmiti śūkaravaktrām| kutretyāha- savya iti dakṣiṇapārśve|  ūrdhvamiti kriyāviśeṣaṇam| varasubhagetyādi| varaṃ viśiṣṭaṃ subhagaṃ manoharaṃ manāk īṣat krodhameva mūlaṃ pradhānamānanaṃ mukham,anyanmukhaṃ śūkaramukhaṃ ca yasyāḥ sā tathā| tāmiti dvitīyaikavacanaṃ vā| sānandāmiti| sahajānandamagnām| sānurāgāmiti mahārāgamayīm| vividharasayutāmiti| śṛṅgārādinavanāṭyarasasahitām ,sakalakleśopakleśaśamanāt| ardhaparyaṅkanṛtyāmiti|  ardhaparyaṅkena nṛtyantīṃ| kṛtakṛtyatvāt| mudrāabhirmudritāṅgīmiti| mudrābhiḥ kaṇṭhikā-rucaka-kuṇḍala-śiromaṇi-yajñopavītasvarūpapañcamudrābhiḥ sāṃvarībhiḥ samyag mudritamaṅgaṃ yasyāḥ sā tathā| tathā ca śrīcakrasaṃvare-
+aparaṃ viśeṣaṇamāha- muṇḍālītyādi| naraśiromālāmaṇḍitaśarīrām| mukhagaladasṛjamiti| mukhātpadmamukhād galadasṛg raktaṃ yasyāḥ sā tathā| mahārajoyogāccaturmāraraktapānādvā vadanagaladasṛjam| svādagumiti| svādo rasaḥ ,sa ca ṣaṭprakāraḥ| svāda eva ṣaḍeva gāvaścakṣūṃṣi yasyāḥ sā tathā| pratimukhaṃ nayanatrayatvāt| muktanādāmiti muktamahāsukhajanitanādām| kirāsyāmiti śūkaravaktrām| kutretyāha- savya iti dakṣiṇapārśve| ūrdhvamiti kriyāviśeṣaṇam| varasubhagetyādi| varaṃ viśiṣṭaṃ subhagaṃ manoharaṃ manāk īṣat krodhameva mūlaṃ pradhānamānanaṃ mukham,anyanmukhaṃ śūkaramukhaṃ ca yasyāḥ sā tathā| tāmiti dvitīyaikavacanaṃ vā|
 
-kaṇṭhikārucakakuṇḍalaśiromaṇivibhūṣitam|  
-yajñopavītaṃ bhasmeti mudrāṣaṭkaṃ prakīrtitam||iti|  
-etā eva bhasmaparihāreṇa devyāḥ pañcamudrā boddhavyā ityāmnāyaḥ| tathā ca śabarapādīyasādhane'pi "pañcamudrāvibhūṣitām"iti| cakrikā mekhalā copamudrā boddhavyā| ṣaṇmudrāmudritāṅgīmiti pāṭhe etatpratipāditapañcamudrāmadhya eva mekhalāyā antarbhāvāt ṣaṇmudrā boddhavyāḥ| mudrayoḥ (drāyāḥ)ṣaṭ mudrāṣaḍiti ṣaṣṭhīsamāsaśca svīkartavyaḥ| ubhayapakṣe'pi ṣaṣṭhatathāgataviṣaye guruparamparaivāśrayaṇīyeti| vyapagatavasanāmiti| nagnām ,āvaraṇadvayarahitatvāt| ṣoḍaśābdāmiti| ṣoḍaśakalāsampūrṇacandratvāt ,ṣoḍaśānandamayītvād vā| yaduktaṃ śrīkālacakre-
+sānandāmiti| sahajānandamagnām| sānurāgāmiti mahārāgamayīm| vividharasayutāmiti| śṛṅgārādinavanāṭyarasasahitām ,sakalakleśopakleśaśamanāt| ardhaparyaṅkanṛtyāmiti| ardhaparyaṅkena nṛtyantīṃ| kṛtakṛtyatvāt| mudrāabhirmudritāṅgīmiti| mudrābhiḥ kaṇṭhikā-rucaka-kuṇḍala-śiromaṇi-yajñopavītasvarūpapañcamudrābhiḥ sāṃvarībhiḥ samyag mudritamaṅgaṃ yasyāḥ sā tathā| tathā ca śrīcakrasaṃvarekaṇṭhikārucakakuṇḍalaśiromaṇivibhūṣitam|
 
-prajñādhṛg yena cakre śirasi dhṛtamidaṃ śukravairāgyasaukhya-
+yajñopavītaṃ bhasmeti mudrāṣaṭkaṃ prakīrtitam|| iti|
 
-muṣṇīṣe brahmarandhre'kṣaraparamasukhaṃ ṣoḍaśānandapūrṇam| iti|  
+etā eva bhasmaparihāreṇa devyāḥ pañcamudrā boddhavyā ityāmnāyaḥ| tathā ca śabarapādīyasādhane'pi "pañcamudrāvibhūṣitām"iti| cakrikā mekhalā copamudrā boddhavyā| ṣaṇmudrāmudritāṅgīmiti pāṭhe etatpratipāditapañcamudrāmadhya eva mekhalāyā antarbhāvāt ṣaṇmudrā boddhavyāḥ| mudrayoḥ (drāyāḥ)ṣaṭ mudrāṣaḍiti ṣaṣṭhīsamāsaśca svīkartavyaḥ| ubhayapakṣe'pi ṣaṣṭhatathāgataviṣaye guruparamparaivāśrayaṇīyeti| vyapagatavasanāmiti| nagnām ,āvaraṇadvayarahitatvāt| ṣoḍaśābdāmiti| ṣoḍaśakalāsampūrṇacandratvāt ,ṣoḍaśānandamayītvād vā| yaduktaṃ śrīkālacakreprajñādhṛg yena cakre śirasi dhṛtamidaṃ śukravairāgyasaukhyamuṣṇīṣe brahmarandhre'kṣaraparamasukhaṃ ṣoḍaśānandapūrṇam| iti|
+
 varāṅgīmiti sakalasukumārādiślādhyayauvanaguṇopetatvāt||3||
 
 jñānākarṣādividhiṃ prāgiva kṛtvā vidhānavinmantrī |  
@@ -569,31 +575,33 @@ kṛtyāntaramāha- jñānākarṣādītyādi| mantrī bhāvakaḥ| svastikaṃ 
 tadanu viyadvati dhātau trikūṭagirigahvare bhramaccakram |  
 prāguktamiva dhyāyādraktaṃ jājvalyamānaṃ sat ||5||
 
-viśeṣakartavyamāha-tadanvityādi| tadanantaraṃ cakraṃ dhyāyāt| kutra  taddhayātavyamityāha- viyadvati dhātāviti| viyad gaganaṃ śūnyaṃ śuṣiramiti yāvat ,tena yukto viyadvān devīkamalam| dadhātīti dhātuḥ ,pṛthivīdhātusādharmyāt tatra devīkamalodara iti vākyārthaḥ| trikūṭagirigahvara iti| trikoṇatvāt trikūṭaṃ durārohatvāt prapātabhūtatvācca giristasya gahvare'bhyantare devīkamalodaragataparadharmodayāyāmiti bhāvaḥ| kiṃbhūtaṃ cakram ?bhramat prāguktamiveti| yathā sindūrapātasamaye śikhikoṭikaṃ likhitaṃ tathaivetyarthaḥ| raktamiti lohitam| jājvalyamānamiti prakāśamayatvāt| saditi śobhanamanupamasukhayogāt ||5||
+viśeṣakartavyamāha-tadanvityādi| tadanantaraṃ cakraṃ dhyāyāt| kutra taddhayātavyamityāha- viyadvati dhātāviti| viyad gaganaṃ śūnyaṃ śuṣiramiti yāvat ,tena yukto viyadvān devīkamalam| dadhātīti dhātuḥ ,pṛthivīdhātusādharmyāt tatra devīkamalodara iti vākyārthaḥ| trikūṭagirigahvara iti| trikoṇatvāt trikūṭaṃ durārohatvāt prapātabhūtatvācca giristasya gahvare'bhyantare devīkamalodaragataparadharmodayāyāmiti bhāvaḥ| kiṃbhūtaṃ cakram ?bhramat prāguktamiveti| yathā sindūrapātasamaye śikhikoṭikaṃ likhitaṃ tathaivetyarthaḥ| raktamiti lohitam| jājvalyamānamiti prakāśamayatvāt| saditi śobhanamanupamasukhayogāt ||5||
 
 tat sthiramivātivegānnirvātaniṣkampadīpamiva dīptam |  
 drāvayaduru sukhacakraṃ sravadamṛtāsārakṛtasavanam ||6||
 
-viśeṣamāha- tat sthiramityādi| tadeva cakra mativegādatiśayitacalanāt sthiramiva niścalamiva dhyāyāt| atropadeśaḥ- anantaraślokasthitapaścācchabdotthapaścādityaparakriyāpadāccakrabhāvanānantaraṃ caṇḍālīrūpaṃ nirvātaniṣkampadīpamiva dīptaṃ niścalapradīpavad dedīpyamānaṃ paśyediti boddhavyam| etannirvātaniṣkampadīpamivetyādyavyabhicāraviśeṣaṇadīptaśabdasya punaruktasyopādānācca bhagavatyāścaṇḍālyā evaṃrūpasya sakalamavikalaṃ napuṃsakaśabdena viśeṣaṇamityāmnāyavidaḥ| anyathā saṃvṛtipakṣe caṇḍālīdarśanameva na syāt ,anuktatvāt| etadeva vā cakraṃ caṇḍālīrūpaṃ syāt| dvayamapyasaṃpradāyamiti tad vyākhyānaṃ parihṛtyocyate kiṃbhūtaṃ caṇḍālīrūpaṃ drāvayat uru mahat sukhacakraṃ drāvayat drutāpannaṃ kurvat| sravadamṛtāsārakṛtasavanamiti| mahāsukhacakrādamṛtasravaṇakṛtasnānam||6||
+viśeṣamāha- tat sthiramityādi| tadeva cakra mativegādatiśayitacalanāt sthiramiva niścalamiva dhyāyāt| atropadeśaḥ- anantaraślokasthitapaścācchabdotthapaścādityaparakriyāpadāccakrabhāvanānantaraṃ caṇḍālīrūpaṃ nirvātaniṣkampadīpamiva dīptaṃ niścalapradīpavad dedīpyamānaṃ paśyediti boddhavyam| etannirvātaniṣkampadīpamivetyādyavyabhicāraviśeṣaṇadīptaśabdasya punaruktasyopādānācca bhagavatyāścaṇḍālyā evaṃrūpasya sakalamavikalaṃ napuṃsakaśabdena viśeṣaṇamityāmnāyavidaḥ| anyathā saṃvṛtipakṣe caṇḍālīdarśanameva na syāt ,anuktatvāt| etadeva vā cakraṃ caṇḍālīrūpaṃ syāt| dvayamapyasaṃpradāyamiti tad vyākhyānaṃ parihṛtyocyate kiṃbhūtaṃ caṇḍālīrūpaṃ drāvayat uru mahat sukhacakraṃ drāvayat drutāpannaṃ kurvat|
+
+sravadamṛtāsārakṛtasavanamiti|  
+mahāsukhacakrādamṛtasravaṇakṛtasnānam||6||
 
 kāyatrayasvabhāvaṃ paramaṃ sahajātmakaṃ jagadvyāpi |  
 sphuradamitaśātasantatiṃ paśyet paścānmukhaḥ paścāt ||7||
 
-kāyatrayasvabhāvamiti| dharmasaṃbhoganirmāṇasvarūpamekalolībhūtatvāt| paramamiti| asādhāraṇarūpatvāt| paramatiśayitaṃ sahajakṣaṇaṃ māti paricchinattīti vā paramam| sahajātmakamiti| mahāsukharūpatvāt| jagadvayāpīti| tadvilakṣaṇasyānyasyābhāvāt| yadvā jagadvayāpi ceti jagadvayāpi jagato'pi tatsvarūpatvāt| sphuradityādi| sphuranti (ntī)amitā anavacchinnā śātasya sukhasya santatiryasmāt tat tathā| paścānmukha iti| paścimābhimukha eva devīṃ bhāvayediti niyamaḥ| paścānnirmāṇacakrād vakārarūpiṇīṃ devīmindubindusthitanādarūparekhayā ūrdhvaṃ gacchantīṃ yāvadevoktaviśeṣaṇasahitāṃ bhāvayedityāmnāyaḥ| sā ca rekhārūpiṇī bhagavatī cakratrayasamudbhede mahāsukharūpamāsādya mahāsukhamayaṃ svastikaṃ praveśya mahāsukhacakraṃ gatvā mahājvālāvalīvilīnasacchidraghaṭaghṛtenevānavaratasravadamṛtadraveṇātmānaṃ snāpayan sphuṭamevācintyapade viśramediti viśeṣaḥ|  
-vyākhyānāntare tu caṇḍālyāḥ prathamamevoktatvāt cakrasyaiva viśeṣaṇametad boddhavyam| prathamataścakramuktaviśeṣaṇaviśiṣṭaṃ dhyāyāt| paścād mahā sukhacakraṃ bhāvayet drutāpannaṃ kārayet paśyet| na tu mahāsukhacakramatra boddhavyaṃ sphuradamitāsārakṛtasavanamiti ,caṇḍālījvalanāt| tasya cādhaḥ sthitatvāt| tatra ca śrīmati caṇḍālīyoge sakalaśaktinidhāne guruvākyādiṣu saṃyogaśaktisamutpāditaviśiṣṭarāgavat ,ikṣvādiṣu pīḍanaśaktisamupajāta divyarasavat ,kāṣṭhādiṣu śayanīyaśaktisamutpāditamahālokavat ,maithuneṣu dampatīprītiśaktisamutpāditasatprasavavat ,kṣīrādiṣu dhārāpātaśaktisamutpāditasāravat ,navanīteṣu jvālāśaktisamutpāditaviśiṣṭasāravat ,mṛttikādiṣu  āvartaśaktisamutpāditataijasavat ,drākṣādiṣu bhaiṣajyaśaktisamutpādita balaviśeṣavat ,mantrādiṣvākarṣaṇaśaktisamutpāditasakalavāñchitavat anuṣṭhānāt sakalamavikalamevotpadyate| ananuṣṭhānāttu śrāvakāṇāmiva mahāyānayāyināmapi samūlameva sarvamālūnaṃ viśīrṇam| tathā ca-
+kāyatrayasvabhāvamiti| dharmasaṃbhoganirmāṇasvarūpamekalolībhūtatvāt| paramamiti| asādhāraṇarūpatvāt| paramatiśayitaṃ sahajakṣaṇaṃ māti paricchinattīti vā paramam| sahajātmakamiti| mahāsukharūpatvāt| jagadvayāpīti| tadvilakṣaṇasyānyasyābhāvāt| yadvā jagadvayāpi ceti jagadvayāpi jagato'pi tatsvarūpatvāt| sphuradityādi| sphuranti (ntī)amitā anavacchinnā śātasya sukhasya santatiryasmāt tat tathā| paścānmukha iti| paścimābhimukha eva devīṃ bhāvayediti niyamaḥ| paścānnirmāṇacakrād vakārarūpiṇīṃ devīmindubindusthitanādarūparekhayā ūrdhvaṃ gacchantīṃ yāvadevoktaviśeṣaṇasahitāṃ bhāvayedityāmnāyaḥ| sā ca rekhārūpiṇī bhagavatī cakratrayasamudbhede mahāsukharūpamāsādya mahāsukhamayaṃ svastikaṃ praveśya mahāsukhacakraṃ gatvā mahājvālāvalīvilīnasacchidraghaṭaghṛtenevānavaratasravadamṛtadraveṇātmānaṃ snāpayan sphuṭamevācintyapade viśramediti viśeṣaḥ|
 
-saṃyogāt cakrapadmābhyāṃ pīḍanīyaṃ saroruham|  
+vyākhyānāntare tu caṇḍālyāḥ prathamamevoktatvāt cakrasyaiva viśeṣaṇametad boddhavyam| prathamataścakramuktaviśeṣaṇaviśiṣṭaṃ dhyāyāt| paścād mahā sukhacakraṃ bhāvayet drutāpannaṃ kārayet paśyet| na tu mahāsukhacakramatra boddhavyaṃ sphuradamitāsārakṛtasavanamiti ,caṇḍālījvalanāt| tasya cādhaḥ sthitatvāt| tatra ca śrīmati caṇḍālīyoge sakalaśaktinidhāne guruvākyādiṣu saṃyogaśaktisamutpāditaviśiṣṭarāgavat ,ikṣvādiṣu pīḍanaśaktisamupajāta divyarasavat ,kāṣṭhādiṣu śayanīyaśaktisamutpāditamahālokavat ,maithuneṣu dampatīprītiśaktisamutpāditasatprasavavat ,kṣīrādiṣu dhārāpātaśaktisamutpāditasāravat ,navanīteṣu jvālāśaktisamutpāditaviśiṣṭasāravat ,mṛttikādiṣu āvartaśaktisamutpāditataijasavat ,drākṣādiṣu bhaiṣajyaśaktisamutpādita balaviśeṣavat ,mantrādiṣvākarṣaṇaśaktisamutpāditasakalavāñchitavat anuṣṭhānāt sakalamavikalamevotpadyate| ananuṣṭhānāttu śrāvakāṇāmiva mahāyānayāyināmapi samūlameva sarvamālūnaṃ viśīrṇam| tathā casaṃyogāt cakrapadmābhyāṃ pīḍanīyaṃ saroruham|
+
 kramaśo mathanīyañca prītimutpādya tāttvikīm||
 
 dhārāpāte'pi ca girerjvālāśaktiśca vaṃ-bhavā|  
-āvartaśaktirjvālāyā  mahārāgauṣadhīvadhūḥ||
+āvartaśaktirjvālāyā mahārāgauṣadhīvadhūḥ||
 
 ākarṣaṇaśaktiḥ pavanāt kathaṃ na syānmahodayaḥ|  
 ananuṣṭhānadoṣeṇa kāraṇaiḥ saha naśyati||
 
-atha bhagavatyevātmānaṃ sakalasattvanistāraṇārthameva pratipāditavatīti viśuddhirabhidhīyate| tathā ca sādhanavibhaṅge sindūrapātaviśuddhāvasmadguravaḥ-
+atha bhagavatyevātmānaṃ sakalasattvanistāraṇārthameva pratipāditavatīti viśuddhirabhidhīyate| tathā ca sādhanavibhaṅge sindūrapātaviśuddhāvasmadguravaḥprīteyaṃ kiravaktrā yadyapi sindūrapātato mukure|
 
-prīteyaṃ kiravaktrā yadyapi sindūrapātato mukure|  
 adhyātmarūpadevīpūjā śreṣṭhā tathāpīha||
 
 vajramabhedyajñānadhāraṇāt tasyāmbujaṃ ca madanaṃ ca|  
@@ -602,8 +610,7 @@ vajradharaśabdavācyaṃ tadupari śabdāttadāvalambya||
 mukuramiva nirmalatare cetasi rāgaṃ viśuddhamiva bhujagabhavam|  
 vinyasya vikira bāhyābhyantaradharmodayāmathavā||
 
-mantrālīmiva mananāttrāṇānmantrākṣaraṃ vilikha bījam
-
+mantrālīmiva mananāttrāṇānmantrākṣaraṃ vilikha bījam  
 kāñcanaśalākayaiva sphuṭamavadhūtyā suśobhanayā||
 
 tatroditā vikaluṣā suviśuddhajñānarūpiṇī yā''sīt|  
@@ -659,54 +666,47 @@ yāvatsiddhinimittaṃ tāvadidaṃ tūcyate vyaktam ||8||
 
 kadā bhāvayedityāha-pratidivasamityādi| pratidivasaṃ pratyahaṃ bhāvayediti sambandhaḥ| evaṃ pratisandhyaṃ sandhyācatuṣṭaye| yathākṣaṇaṃ vā yathāvasaram| yāvat siddhinimittamiti| yāvat siddhinimittaṃ nopajāyate tāvadityarthaḥ| idaṃ tūcyate vyaktamiti| idaṃ punarvyaktameva nimittamucyate ,yena yogī utpannanimitto'bhidhīyate iti||8||
 
-ayatnajaṃ prītirayānubandhād
-
+ayatnajaṃ prītirayānubandhād  
 yadā bhaved vyaktamidaṃ vibhāvitam |  
-kaśācapeṭādihate na vedanā
-
+kaśācapeṭādihate na vedanā  
 tadā bhavetsiddhiradūravartinī ||9||
 
-nimittamāha- ayatnajamityādi| tadā siddhirbhavediti sambandhaḥ| adūravartinī sannihitā| kadetyāśaṅkāyāmāha-yadā vibhāvitaṃ vyaktaṃ bhavet| ayatnajamiti| yatnanirapekṣyaṃ svarasavāhitayā ityarthaḥ|  
+nimittamāha- ayatnajamityādi| tadā siddhirbhavediti sambandhaḥ| adūravartinī sannihitā| kadetyāśaṅkāyāmāha-yadā vibhāvitaṃ vyaktaṃ bhavet| ayatnajamiti| yatnanirapekṣyaṃ svarasavāhitayā ityarthaḥ|
+
 kutastadbhavedityāha-prītirmahāsukhaṃ tasya rayo vegaḥ ,tasyānubandhanamaparityāgaḥ,tasmāt| kadā kiṃ na bhavedityāha- kaśetyādi| kaśā carmaṭhī| capeṭaścavaṭuḥ| ādiśabdāt pādaprahārādiḥ| etairapi hate vedanā notpadyate| tadeva siddhirityarthaḥ||9||
 
-pratāḍitānāṃ paṇavādikānāṃ
-
+pratāḍitānāṃ paṇavādikānāṃ  
 paṭudhvanirna śrutigocaraścet |  
-tadāpyate bodhiranuttarāgyrā
-
+tadāpyate bodhiranuttarāgyrā  
 svapne'cirād dhyānavato'grasiddhiḥ ||10||
 
-dvitīyaṃ nimittamāha-pratāḍitānāmityādi| tadā bodhenā(dhirā)pyate prāpyate iti sambandhaḥ| anuttareti| na vidyate uttaraṃ śreṣṭhaṃ yasyāḥ| agryeti| sahajānandarūpā sarvopari vidyamānatvāt| kadetyāśaṅkāyāmāha - pratāḍitānāmityādi| prakarṣaṃ tāḍitānāmapi mṛdaṅgādīnāṃ paṭuḥ prakṛṣṭo  dhvaniḥ śrutigocare śravaṇaviṣayendriye nānubhavatīti śeṣaḥ| svapna iti| apiśabdo'tra boddhavyaḥ| svapne'pi nidrāyāmapi dhyānavato yogadharasyācirādevānuttarā siddhiḥ syāt| nidrāṇo'pi yogī mahāsukhasamādhilīna eva vajravilāsinīmanohārikārī bhavatīti bhāvaḥ| yadvā svapne'pi yadyevaṃ nimittamālokate tadāpi siddhirbhavatyevetyarthaḥ||10||
+dvitīyaṃ nimittamāha-pratāḍitānāmityādi| tadā bodhenā(dhirā)pyate prāpyate iti sambandhaḥ| anuttareti| na vidyate uttaraṃ śreṣṭhaṃ yasyāḥ| agryeti| sahajānandarūpā sarvopari vidyamānatvāt| kadetyāśaṅkāyāmāha - pratāḍitānāmityādi| prakarṣaṃ tāḍitānāmapi mṛdaṅgādīnāṃ paṭuḥ prakṛṣṭo dhvaniḥ śrutigocare śravaṇaviṣayendriye nānubhavatīti śeṣaḥ| svapna iti| apiśabdo'tra boddhavyaḥ| svapne'pi nidrāyāmapi dhyānavato yogadharasyācirādevānuttarā siddhiḥ syāt| nidrāṇo'pi yogī mahāsukhasamādhilīna eva vajravilāsinīmanohārikārī bhavatīti bhāvaḥ| yadvā svapne'pi yadyevaṃ nimittamālokate tadāpi siddhirbhavatyevetyarthaḥ||10||
 
 dṛṣṭvā siddhinimittaṃ pitṛvanagirikuñje vṛkṣamūlādau |  
 nivasannutpannakramayogamajasraṃ sudhīḥ kuryāt ||11||
 
-sthānaviśeṣamāha-dṛṣṭvetyādi| sudhīḥ paṇḍitaḥ saprajño vā| utpannakramayogamadhyātmayogaṃ kuryādabhyasediti sambandhaḥ| kiṃkṛtvetyāhadṛṣṭvā siddhinimittamiti| siddheretaduktanimittaṃ jñātvā| nivasanniti|  samāhitastiṣṭhan| kutretyāha-pitṛvanetyādi| pitṛvanaṃ śmaśānam| anyatsubodhameva| pakṣāntare tu piturvajradharasya vanaṃ vijanatvāt ,rāgāṭavītvācca mahāsukham| pitṛvanaśabdasya śmaśānaparyāyatvāt| aṣṭavijñānopaśamanalakṣaṇaṃ vā| tatra sthita ityarthaḥ| giriḥ prapātasthānatvāt kamalakiñjalkaṃ tasya kuñje koṣacarmapihitatvāt tadgarbhe| vṛkṣamūlādau| "kṛṣū vṛṣū secane "sicyate bodhicittaṃ dhārayatīti vṛkṣaḥ kuliśamavadhūtī vā ,tasya mūle nivasan cittamarpayanniti bhāvaḥ| ādiśabdānmaṇimadhyamaṇyagrayorapi grahaṇam| ajastramityanavarataṃ yathā bhavati ||11||
+sthānaviśeṣamāha-dṛṣṭvetyādi| sudhīḥ paṇḍitaḥ saprajño vā| utpannakramayogamadhyātmayogaṃ kuryādabhyasediti sambandhaḥ| kiṃkṛtvetyāhadṛṣṭvā siddhinimittamiti| siddheretaduktanimittaṃ jñātvā| nivasanniti| samāhitastiṣṭhan| kutretyāha-pitṛvanetyādi| pitṛvanaṃ śmaśānam| anyatsubodhameva| pakṣāntare tu piturvajradharasya vanaṃ vijanatvāt ,rāgāṭavītvācca mahāsukham| pitṛvanaśabdasya śmaśānaparyāyatvāt| aṣṭavijñānopaśamanalakṣaṇaṃ vā| tatra sthita ityarthaḥ| giriḥ prapātasthānatvāt kamalakiñjalkaṃ tasya kuñje koṣacarmapihitatvāt tadgarbhe| vṛkṣamūlādau| "kṛṣū vṛṣū secane "sicyate bodhicittaṃ dhārayatīti vṛkṣaḥ kuliśamavadhūtī vā ,tasya mūle nivasan cittamarpayanniti bhāvaḥ| ādiśabdānmaṇimadhyamaṇyagrayorapi grahaṇam| ajastramityanavarataṃ yathā bhavati ||11||
 
 siddhau vasudhādīnāṃ bhavati layo hyuttarottare kramaśaḥ |  
 khyāti tadā gaganābhaṃ prabhāsvaraṃ jñānamātraṃ sat ||12||
 
-tatkṣaṇasya māhātmyamāha -siddhāvityādi| asya yogasya siddhau vasudhādīnāṃ pṛthivyādimahābhūtānāṃ layo bhavati|uttarottare kramaśa iti| uttaramuttarakrameṇa līyate ityarthaḥ| tathā ca-
+tatkṣaṇasya māhātmyamāha -siddhāvityādi| asya yogasya siddhau vasudhādīnāṃ pṛthivyādimahābhūtānāṃ layo bhavati|uttarottare kramaśa iti| uttaramuttarakrameṇa līyate ityarthaḥ| tathā cabhūdhāturlīyate toye toyaṃ tejasi līyate |iti|
 
-bhūdhāturlīyate toye toyaṃ tejasi līyate |iti|  
-āśayastu-
-
+āśayastu-  
 pṛthvī kāṭhinyamabdhātuḥ snehatāṃ teja uṣṇatām|  
 pavanaṃ preraṇāṃ muñcan bodhāmbhodhau nimajjati||
 
-tathā ca hevajre-
-
+tathā ca hevajre-  
 pṛthivyāpaśca vāyuśca teja ākāśameva ca|  
 kṣaṇāt sarve na bādhyante svaparasaṃvittivedanam||
 
-yadvā vāmadakṣiṇanāḍīvāhagatāni pṛthivyādīni maṇḍalasvabhāvāni pṛthivīmaṇḍalamabmaṇḍalaṃ yātītyevaṃ kramato yāvadakṣayasukhasvarūpaṃ jñānamaṇḍalaṃ praviśantīti| yaduktaṃ kālacakre-
+yadvā vāmadakṣiṇanāḍīvāhagatāni pṛthivyādīni maṇḍalasvabhāvāni pṛthivīmaṇḍalamabmaṇḍalaṃ yātītyevaṃ kramato yāvadakṣayasukhasvarūpaṃ jñānamaṇḍalaṃ praviśantīti| yaduktaṃ kālacakrepṛthvī toyaṃ prayāti jvalanamapi jalaṃ pāvako mārutaṃ ca
 
-pṛthvī toyaṃ prayāti jvalanamapi jalaṃ pāvako mārutaṃ ca
+vāyuḥ śūnyaṃ ca śūnyaṃ vrajati daśavidhaṃ vai nimittaṃ nimittam|
 
-vāyuḥ śūnyaṃ ca śūnyaṃ vrajati daśavidhaṃ vai nimittaṃ nimittam|  
-sarvākāraṃ prayātyakṣaraparamasukhānāhataṃ jñānakāyaṃ
+sarvākāraṃ prayātyakṣaraparamasukhānāhataṃ jñānakāyaṃ  
+jñānādṛddhiśca siddhirbhavati narapate janmanīhaiva puṃsām|
 
-jñānādṛddhiśca siddhirbhavati narapate janmanīhaiva puṃsām|  
 tadā yoginaḥ kathamiva prakāśata ityāha- khyāti tadā gaganābhamiti| gaganasadṛśaṃ prakāśate| prabhāsvaramiti| niṣkaluṣaṃ talavilīnabāṣpakramavyapagamasaṃprāptanijarūpaṃ darpaṇavannirmalaṃ tādṛśi jñānadarpaṇa iva bāṣpaṃ viśvameva layamāpadyata ityarthaḥ| jñānamātramiti| svapnajñānavajjñeyanirapekṣaṃ svaprakāśamātram| saditi anavacchinnarūpam||12||
 
 jānīyāttaccihnaiścihnāni tu pañcadhā vidustajjñāḥ |  
@@ -717,37 +717,34 @@ jñānakāraṇamāha- jānīyādityādi| tajjñānaṃ cihnairvakṣyamāṇair
 prathamaṃ mṛgatṛṣṇābhaṃ dhūmākāraṃ dvitīyakaṃ cihnam |  
 khadyotavattṛtīyaṃ turyaṃ dīpojjvalaṃ spaṣṭam ||14||
 
-kāni tāni cihnānītyāha- prathamamityādi| mṛgatṛṣṇābhaṃ marīcikāsamaṃ prathamaṃ cihnamutpadyate| yadyapyevaṃ tathāpyupadeśāddhūmākārameva prathamaṃ cihnamiti boddhavyam| marīcikā tu dvitīyā| prathamamākāśāsaktacitto yogī dhūmaṃ paśyati paścānmarīcikādikamiti|  
+kāni tāni cihnānītyāha- prathamamityādi| mṛgatṛṣṇābhaṃ marīcikāsamaṃ prathamaṃ cihnamutpadyate| yadyapyevaṃ tathāpyupadeśāddhūmākārameva prathamaṃ cihnamiti boddhavyam| marīcikā tu dvitīyā| prathamamākāśāsaktacitto yogī dhūmaṃ paśyati paścānmarīcikādikamiti|
+
 yaduktaṃ kālacakre-
 
-ākāśāsaktacittairanimiṣanayanairvajramārgaṃ praviṣṭaiḥ
-
+ākāśāsaktacittairanimiṣanayanairvajramārgaṃ praviṣṭaiḥ  
 śūnyād dhūmo marīciḥ prakaṭavimalakhadyota eva pradīpaḥ|  
-jvālā candrārkavajrāṇyapi paramakalā dṛśyate bindukaśca
-
+jvālā candrārkavajrāṇyapi paramakalā dṛśyate bindukaśca  
 tanmadhye jñānabimbaṃ viṣayavirahitānekasaṃbhogakāyam||
 
-ṣaḍaṅge ca tatra gurūpadeśenākāśe prathamaṃ yogī dhūmaṃ paśyati na  marīcikāmiti svānubhavato jñeyaṃ tato marīcikāḥ| paścādeva dhūmādikaṃ kalpanārahitaṃ pratisenāvaditi| uktañca ḍākinīvajrapañjare-
+ṣaḍaṅge ca tatra gurūpadeśenākāśe prathamaṃ yogī dhūmaṃ paśyati na marīcikāmiti svānubhavato jñeyaṃ tato marīcikāḥ| paścādeva dhūmādikaṃ kalpanārahitaṃ pratisenāvaditi| uktañca ḍākinīvajrapañjaresarvajñahetukaṃ taddhi siddhinikaṭe pravartakam|
 
-sarvajñahetukaṃ taddhi siddhinikaṭe pravartakam|  
-paścānmāyopamākāraṃ svapnākāraṃ kṣaṇātkṣaṇam||iti|  
-yadvā mṛgatṛṣṇābhamiti| viśvameva yogino marīcikeva mithyā| pratibhāsa ityarthaḥ| atasmiṃstadgrahaṇena pratibhāsamānatvāt| dhūmākāramiti| dhūmākāramevākāśajñānamutpadyate| māyāgajādi ca| māyāgajaḥ pratītyasamutpanno niḥsvabhāva iti viśvameva pratītyajaṃ pratibhāsamātraṃ rūpaṃ  dhūmavat paśyatītyarthaḥ| khadyotavaditi| yathā khadyotaḥ khe ākāśe kṣaṇaṃ  kṣaṇaṃ dyotate ,tathaiva sphuṭāsphuṭabhāvena śūnyatāyāṃ jñānajyotirālambana iti tṛtīyaṃ cihnam| turyamiti| dīpavadujjvalaṃ caturthaṃ cihnam| yadvā dīpavadujjvalaṃ spaṣṭaṃ vyaktam| prakāśarūpaṃ ciramapi sthitvā bodhivirahitāt punarvinaśvaramiti| akalyāṇamitrasamparkāditi bhāvaḥ||14||
+paścānmāyopamākāraṃ svapnākāraṃ kṣaṇātkṣaṇam|| iti|
+
+yadvā mṛgatṛṣṇābhamiti| viśvameva yogino marīcikeva mithyā| pratibhāsa ityarthaḥ| atasmiṃstadgrahaṇena pratibhāsamānatvāt| dhūmākāramiti| dhūmākāramevākāśajñānamutpadyate| māyāgajādi ca| māyāgajaḥ pratītyasamutpanno niḥsvabhāva iti viśvameva pratītyajaṃ pratibhāsamātraṃ rūpaṃ dhūmavat paśyatītyarthaḥ| khadyotavaditi| yathā khadyotaḥ khe ākāśe kṣaṇaṃ kṣaṇaṃ dyotate ,tathaiva sphuṭāsphuṭabhāvena śūnyatāyāṃ jñānajyotirālambana iti tṛtīyaṃ cihnam| turyamiti| dīpavadujjvalaṃ caturthaṃ cihnam| yadvā dīpavadujjvalaṃ spaṣṭaṃ vyaktam| prakāśarūpaṃ ciramapi sthitvā bodhivirahitāt punarvinaśvaramiti| akalyāṇamitrasamparkāditi bhāvaḥ||14||
 
 vigatābhragaganasadṛśaṃ pañcamaṃ cihnaṃ prakāśamavikalpam |  
 evaṃ labdhanimitto mudrāṃ mahatīmavāpnoti ||15||
 
 pañcamacihnamāha-vigatābhretyādi| śaradamalamadhyāhnanabhonibham| prakāśamiti| jñānasvarūpatvāt| avikalpamiti vigatadvaitātpañcamaṃ cihnamutpadyate| evamiti| evaṃ krameṇotpannajñānanimitto yogī mudamānandaṃ rāti gṛhṇātīti mudrā ,mahatīmiti mahāmudrāmavāpnoti pratipadyate,mahāmudrālābhī bhavatītyarthaḥ||15||
 
-utthātukāmaḥ praṇipatya yoginīṃ
-
+utthātukāmaḥ praṇipatya yoginīṃ  
 nāthaṃ ca kasthaṃ samudīrya mūḥkṛtim |  
-utthāya kṛtyaṃ vidadhīta tattvadhī -
-
+utthāya kṛtyaṃ vidadhīta tattvadhī -  
 stiṣṭhet sadā yogayugena yogavit ||16||
 
 iti tattvajñānasaṃsiddhau bhāvanāvidhiḥ ||
 
-kartavyāntaramāha- utthātukāma ityādi| utthātukāmo yogī utthāya kṛtyaṃ vidadhīteti sambandhaḥ| kiṃkṛtvetyāha-praṇipatya yoginīmiti| devīṃ namaskṛtya| nāthaṃ ceti| nāthamapi gurumapi| kasthamiti| śiraḥ sthitam| mūḥkṛtiṃ samudīryeti| mūḥkāraṃ visarjanamantraṃ samuccārya visarjanānantarameva kṛtyaṃ kurvītetyarthaḥ| kṛtyamapi kurvan bhāvakaḥ kathaṃ  tiṣṭhatītyāha- tiṣṭhedityādi| yogayugena mudrādvayayogena sadaiva tiṣṭhannivaset ,  sacakrāṃ devīṃ caṇḍālīṃ ca bhāvayannityarthaḥ| yadvā hetuphalavyavasthayā  caṇḍālīdvayameva yogadvayamiti boddhavyam| ye tu bhagavatīdharmodayāntargatāparadharmodayācakre vaṃkāraṃ kādyādivarṇāvṛtaṃ jvaladrūpaṃ prathamato dṛṣṭvā paścād vaṃkārakiraṇarekhayā mṛṇālītantusūkṣmayā nirmāṇacakradharmasambhogasvarūpacakratrayamudbhidya mahāsukhacakramanugacchantyāplāvitaśītāṃśudvāreṇa mahāsukhamāmukhīkṛtya yogālambanaṃ vidheyamiti vyācakṣate vyākhyātāraḥ ,tanmate yogayugaśabdasya yogāsaṅgenetyapavyākhyānatvād eka eva yogaḥ  pratipāditaḥ| sa cāsmadgurubhiranāmnāyatvāt śabarapādīyasādhanavirodhācca na svīkṛtaḥ| dṛśyante'pi kecit tanmate'pi bhāvakā iti| yogaviditi yogajñaḥ| tattvadhīriti| tattvārthā dhīḥ prajñā yasyetyarthaḥ||16||
+kartavyāntaramāha- utthātukāma ityādi| utthātukāmo yogī utthāya kṛtyaṃ vidadhīteti sambandhaḥ| kiṃkṛtvetyāha-praṇipatya yoginīmiti| devīṃ namaskṛtya| nāthaṃ ceti| nāthamapi gurumapi| kasthamiti| śiraḥ sthitam| mūḥkṛtiṃ samudīryeti| mūḥkāraṃ visarjanamantraṃ samuccārya visarjanānantarameva kṛtyaṃ kurvītetyarthaḥ| kṛtyamapi kurvan bhāvakaḥ kathaṃ tiṣṭhatītyāha- tiṣṭhedityādi| yogayugena mudrādvayayogena sadaiva tiṣṭhannivaset , sacakrāṃ devīṃ caṇḍālīṃ ca bhāvayannityarthaḥ| yadvā hetuphalavyavasthayā caṇḍālīdvayameva yogadvayamiti boddhavyam| ye tu bhagavatīdharmodayāntargatāparadharmodayācakre vaṃkāraṃ kādyādivarṇāvṛtaṃ jvaladrūpaṃ prathamato dṛṣṭvā paścād vaṃkārakiraṇarekhayā mṛṇālītantusūkṣmayā nirmāṇacakradharmasambhogasvarūpacakratrayamudbhidya mahāsukhacakramanugacchantyāplāvitaśītāṃśudvāreṇa mahāsukhamāmukhīkṛtya yogālambanaṃ vidheyamiti vyācakṣate vyākhyātāraḥ ,tanmate yogayugaśabdasya yogāsaṅgenetyapavyākhyānatvād eka eva yogaḥ pratipāditaḥ| sa cāsmadgurubhiranāmnāyatvāt śabarapādīyasādhanavirodhācca na svīkṛtaḥ| dṛśyante'pi kecit tanmate'pi bhāvakā iti| yogaviditi yogajñaḥ| tattvadhīriti| tattvārthā dhīḥ prajñā yasyetyarthaḥ||16||
 
 iti marmakalikāyāṃ tattvajñānasaṃsiddhipañjikāyāṃ bhāvanāvidhiḥ ||
 
@@ -758,17 +755,16 @@ iti marmakalikāyāṃ tattvajñānasaṃsiddhipañjikāyāṃ bhāvanāvidhiḥ
 adhyeṣitaśca bahuśaḥ śiṣyaiḥ kṛtamaṇḍalaiḥ padābjanataiḥ |  
 mantrī tithau daśamyāṃ vidadhītānugrahaṃ teṣām ||1||
 
-śiṣyānugrahavidhimāha- adhyeṣita ityādi| mantrī gurusteṣāṃ  śiṣyāṇāmanugrahaṃ vidadhīteti sambandhaḥ| adhyeṣitaśceti| śiṣyairbahuśo yācitaḥ| cakāra evārthaḥ| kṛtamaṇḍalairiti| kṛtagurumaṇḍalaiḥ| padābjanatairiti pādapadmapatitaiḥ| tithau daśamyāmiti| kṛṣṇāyāmanyāsāṃ samayatithitvenāsvīkārāt| yoginīnāmanupalambhasvarūpatvāt kṛṣṇapakṣa evādhikārāt||1||
+śiṣyānugrahavidhimāha- adhyeṣita ityādi| mantrī gurusteṣāṃ śiṣyāṇāmanugrahaṃ vidadhīteti sambandhaḥ| adhyeṣitaśceti| śiṣyairbahuśo yācitaḥ| cakāra evārthaḥ| kṛtamaṇḍalairiti| kṛtagurumaṇḍalaiḥ| padābjanatairiti pādapadmapatitaiḥ| tithau daśamyāmiti| kṛṣṇāyāmanyāsāṃ samayatithitvenāsvīkārāt| yoginīnāmanupalambhasvarūpatvāt kṛṣṇapakṣa evādhikārāt||1||
 
 saṃpūjya mantrarūpāṃ devīṃ cakrasthitāṃ vihitayogaḥ |  
 ādāya mantrajaptaṃ paramādyaṃ niṣkramet tasmāt ||2||
 
-guroḥ kṛtyāntaramāha- saṃpūjyetyādi| mantrī niṣkramediti sambandhaḥ| tasmāditi devīpūjāsthānāt| kiṃkṛtvetyāha-saṃpūjyeti| devīmabhyarcya| mantrarūpāmiti mantroddhārasthitamantrarūpām| cakrasthitāmiti| sasindūramukuratalalikhitatrikoṇacakrasthitām| tathā ca-
+guroḥ kṛtyāntaramāha- saṃpūjyetyādi| mantrī niṣkramediti sambandhaḥ| tasmāditi devīpūjāsthānāt| kiṃkṛtvetyāha-saṃpūjyeti| devīmabhyarcya| mantrarūpāmiti mantroddhārasthitamantrarūpām| cakrasthitāmiti| sasindūramukuratalalikhitatrikoṇacakrasthitām| tathā catridalasaroruhamadhye sindūrakṣodadhūsare mukure|
 
-tridalasaroruhamadhye sindūrakṣodadhūsare mukure|  
 mantramayīmabhilikhitāṃ gururapi saṃpūjya nirgacchet||
 
-iti sādhanavibhaṅge'smadguravaḥ| vihitayoga iti| kṛtabāhyādhyātmaprajñāsaṅgaḥ| prathamaṃ kiñcinmadanapānasamuttejitacittavīraḥ ,dūrotsāritavikalpagaṇaḥ samullāsitaśūnyatā ca| tataḥ prajñāsaṅgena samupajātaparamānando vihitayoga ityāmnāyaḥ| ādāyeti gṛhītvā| paramādyaṃ madanasahitapātram| mantrajaptamiti| pre (trya)kṣarādhiṣṭhitam| śiṣyatoṣaṇārthaṃ svayameva pātraṃ  gṛhītvā nirgacchedityarthaḥ||2||
+iti sādhanavibhaṅge'smadguravaḥ| vihitayoga iti| kṛtabāhyādhyātmaprajñāsaṅgaḥ| prathamaṃ kiñcinmadanapānasamuttejitacittavīraḥ ,dūrotsāritavikalpagaṇaḥ samullāsitaśūnyatā ca| tataḥ prajñāsaṅgena samupajātaparamānando vihitayoga ityāmnāyaḥ| ādāyeti gṛhītvā| paramādyaṃ madanasahitapātram| mantrajaptamiti| pre (trya)kṣarādhiṣṭhitam| śiṣyatoṣaṇārthaṃ svayameva pātraṃ gṛhītvā nirgacchedityarthaḥ||2||
 
 atha vihitapañcamaṇḍalamūrdhvasthaṃ dattadakṣiṇaṃ śiṣyam |  
 kusumasrajaṃ dadhānaṃ dhyātakekanāthaṃ guruḥ paśyet ||3||
@@ -778,8 +774,10 @@ guroḥ kṛtyāntaramāha-athetyādi| athānantaraṃ guruḥ śiṣyaṃ paśy
 tadanu ca yathoktaṃ devīcakraṃ prodyanmarīcikaṃ rayavat |  
 dhyātvā'ntavāsigātre vajrabhṛt tasya sandadyāt ||4||
 
-aparakṛtyamāha-tadanu cetyādi| tadanu darśanānantaraṃ vajraṃ bibhartīti vajrabhṛnmadanapātraṃ tasya śiṣyasya gururdadyādarpayediti sambandhaḥ| dhyātveti| cintayitvā| yathoktaṃ devīcakraṃ sindūrapātasamayoktatrikoṇacakram|  
-prodyanmarīcikamiti sphuratkiraṇaṃ ca| rayavaditi vegena bhramat| antavāsigātra iti| śiṣyasya śarīre| nābheradhobhāge dharmodayāyāmityupadeśād boddhavyam| antevāsīti pāṭhe trayodaśamātratvāt chandobhaṅga ityanuktasamāso na svīkartavyaḥ| etadgāthārtha upadeśād boddhavya iti kecidenāṃ na likhya(kha)ntyapīti cakropadeśo likhyate|  
+aparakṛtyamāha-tadanu cetyādi| tadanu darśanānantaraṃ vajraṃ bibhartīti vajrabhṛnmadanapātraṃ tasya śiṣyasya gururdadyādarpayediti sambandhaḥ| dhyātveti| cintayitvā| yathoktaṃ devīcakraṃ sindūrapātasamayoktatrikoṇacakram|
+
+prodyanmarīcikamiti sphuratkiraṇaṃ ca| rayavaditi vegena bhramat| antavāsigātra iti| śiṣyasya śarīre| nābheradhobhāge dharmodayāyāmityupadeśād boddhavyam| antevāsīti pāṭhe trayodaśamātratvāt chandobhaṅga ityanuktasamāso na svīkartavyaḥ| etadgāthārtha upadeśād boddhavya iti kecidenāṃ na likhya(kha)ntyapīti cakropadeśo likhyate|
+
 ādau ca yallohitapuṣpapūrvamanāmikālekhyamavādicakram|  
 trikoṇakaṃ tadvidadhīta dhīmān sū va kṣamiti tryaṅgulamujjvalañca||
 
@@ -806,9 +804,10 @@ pāto jñānotpādaḥ svāsārūpyaṃ cāpi paripāṭayāḥ ||5||
 tadanu kathayet samādhiṃ pūjāmantraṃ ca vajrayoginyāḥ |  
 śraddhānvitasya guṇino gurubuddhābhinnasadbhakteḥ ||6||
 
-anuttarakṛtyamāha- tadanvityādi| śiṣyajijñāsanānantaram| guruḥ samādhiṃ kathayediti sambandhaḥ| pūjāmantraṃ ca vajrayoginyā iti| kiravaktrāyāḥ pūjārthaṃ vihitaṃ mantramapi kathayet| śraddhānvitasyeti| satyaratnatrayakarmaphalādisaṃjātasampratyayasya| buddho'sti,dharmo'sti,  saṃgho'sti,pāpamasti,puṇyamastītyādiviśiṣṭavāsanāvāsitāntaḥ karaṇasyeti bhāvaḥ| guṇina iti| aśeṣaguṇaśālinaḥ| gurubuddhābhinnasadbhakteriti| guruśca buddhaśca gurubuddhau,tayorabhinnā samyag bhaktiryasya sa tathā| tathā coktam-
+anuttarakṛtyamāha- tadanvityādi| śiṣyajijñāsanānantaram| guruḥ samādhiṃ kathayediti sambandhaḥ| pūjāmantraṃ ca vajrayoginyā iti| kiravaktrāyāḥ pūjārthaṃ vihitaṃ mantramapi kathayet| śraddhānvitasyeti| satyaratnatrayakarmaphalādisaṃjātasampratyayasya| buddho'sti,dharmo'sti, saṃgho'sti,pāpamasti,puṇyamastītyādiviśiṣṭavāsanāvāsitāntaḥ karaṇasyeti bhāvaḥ| guṇina iti| aśeṣaguṇaśālinaḥ| gurubuddhābhinnasadbhakteriti| guruśca buddhaśca gurubuddhau,tayorabhinnā samyag bhaktiryasya sa tathā| tathā coktam-
 
-gururbuddho gururdharmo guruḥ saṃghastathaiva ca| iti|  
+gururbuddho gururdharmo guruḥ saṃghastathaiva ca| iti|
+
 ata eva nāthāṅkaka ityuktam| vairocanasthāne gurorevopādānāt||6||
 
 kathayenna yogamenaṃ sadyaḥ pratyayakaraṃ susiddhaṃ vā |  
@@ -819,7 +818,10 @@ niṣedhamāha- enaṃ yogaṃ śiṣyasya na kathayenna prakāśayet| kiṃbhū
 vidadhāti yastu pūjāṃ devīcakrasya mantrayuktasya |  
 tasyāpayānti bhayānyaṣṭau pāpāni ca mahānti ||8||
 
-anuśaṃsāmāha- vidadhātītyādi| tasya yogino bhayānyapayānti naśyantīti sambandhaḥ| aṣṭāviti harikaridahanaprabhṛtijanitāni| pāpānīti pañcānantaryaprabhṛtīni| mahāntīti samucchritāni bhayāni| upaśamakāraṇamāha- vidadhātītyādi| yo yogī devīcakrasya bhagavatyāḥ ṣaḍā(ḍa)racakrasya pūjāṃ karoti tasyetyarthaḥ| mantrayuktasyeti| devīmantraṣaḍayoginīmantrakṛtārcanasya| athavā pūrvoktasindūramantrasaṃpūrṇatrikoṇasya||8||
+anuśaṃsāmāha- vidadhātītyādi| tasya yogino bhayānyapayānti naśyantīti sambandhaḥ| aṣṭāviti harikaridahanaprabhṛtijanitāni| pāpānīti pañcānantaryaprabhṛtīni| mahāntīti samucchritāni bhayāni| upaśamakāraṇamāha- vidadhātītyādi| yo yogī devīcakrasya bhagavatyāḥ ṣaḍā(ḍa)racakrasya pūjāṃ karoti tasyetyarthaḥ| mantrayuktasyeti|
+
+devīmantraṣaḍayoginīmantrakṛtārcanasya|  
+athavā pūrvoktasindūramantrasaṃpūrṇatrikoṇasya||8||
 
 durbhagatā dāridrayaṃ vyādhijarāduḥkhadaurmanasyāni |  
 bhramakalikaluṣakleśāḥ pīḍā nānāvidhāścāpi ||9||
@@ -829,18 +831,16 @@ aparānuśaṃsāmāha- durbhagatetyādi| durbhagatā lokeṣvasaubhāgyam| dār
 yo japati cakramantraṃ dhyātvā hṛdaye nirodhavācā'sau |  
 prāpnotyaṣṭau siddhīḥ pañcābhijñāstathāṣṭaguṇān ||10||
 
-aparānuśaṃsāmāha-yo japatītyādi| asau aṣṭau siddhirañjanaguṭikādīni prāpnotīti sambandhaḥ pañcābhijñā iti| divyacakṣuḥ,divyaśrotram ,paracittajñānam ,ākāśagamanam,pūrvanivāsānusmṛtiśca| tathā'ṣṭaguṇāniti| daśabalavaiśāradyādīn,aṇimādīn vā| ya ityādi| yaścakrasahitaṃ mantraṃ dhyātvā hṛdaye manasi nidhāya| japati,tasya syādevetyarthaḥ|  nirodhavāceti vāksaṃyamena||10||
+aparānuśaṃsāmāha-yo japatītyādi| asau aṣṭau siddhirañjanaguṭikādīni prāpnotīti sambandhaḥ pañcābhijñā iti| divyacakṣuḥ,divyaśrotram ,paracittajñānam ,ākāśagamanam,pūrvanivāsānusmṛtiśca| tathā'ṣṭaguṇāniti| daśabalavaiśāradyādīn,aṇimādīn vā| ya ityādi| yaścakrasahitaṃ mantraṃ dhyātvā hṛdaye manasi nidhāya| japati,tasya syādevetyarthaḥ| nirodhavāceti vāksaṃyamena||10||
 
 dhyāyati yaḥ kiravaktrāṃ pratidivasaṃ yatnataścatuḥsandhyam |  
 hariharahiraṇyagarbhairjetumaśakyāṃ mṛtiṃ jayati ||11||
 
 aparānuśaṃsāmāha- dhyāyatītyādi| yaḥ kiravaktrāṃ kolamukhīṃ dhyāyati atiyogena manasyāropayati| sa mṛtiṃ jayatīti sambandhaḥ| kiṃbhūtāṃ mṛtimityāha-hariharetyādi| keśavādibhirapi jetumaśakyāmaparājitāmityarthaḥ| pratidivasamiti nityameva| yatnata iti pūjādipuraḥsaram| catuḥsandhyamiti prabhātamadhyāhnasāyāhnārdharātreṣu||11||
 
-vastrānnapānadhanadhānyaviśālabhūmi-
-
+vastrānnapānadhanadhānyaviśālabhūmi-  
 prāsādadivyaśayanāsanasādhanāni |  
-tasyodbhavanti dayitā vividhāśca vidyā
-
+tasyodbhavanti dayitā vividhāśca vidyā  
 yo bhāvayatyaśanikolamukhīṃ sacakrām ||12||
 
 iti tattvajñānasaṃsiddhau sānuśaṃsāśiṣyānugrahavidhiḥ ||
@@ -851,8 +851,7 @@ iti marmakalikāyāṃ tattvajñānasaṃsiddhipañjikāyāṃ śiṣyānugrahav
 
 ## 5 mantroddhāravidhiḥ
 
-[atha mantroddhāravidhiḥ]
-
+[atha mantroddhāravidhiḥ]  
 mantroddhāramataḥ paramabhidhāsye vajrayoginīhṛdayam |  
 karṇātkarṇamupāgatamāsyādāsyaṃ tathā kramataḥ ||1||
 
@@ -861,32 +860,36 @@ mantroddhāramityādi| mantroddhāramabhidhāsya iti sambandhaḥ|ataḥ paramit
 pūrvoditamiva cakraṃ saṃlikhya marudgaṇālayopetam |  
 tatra likhet paripāṭita āliṃ kāliṃ tathaivaikonām ||2||
 
-cakramāha- pūrvoditamivetyādi| ālimakārādiṣoḍaśasvarān| tathā tenaiva krameṇa kāliṃ kakārādihakāraparyantaṃ trayastriṃśadakṣarāṇi| likhediti sambandhaḥ| ekonāmiti| kṣakārarahitāṃ ṣakārakakārābhyāmeva tasyoktatvāt| kiṃkṛtvetyāha-pūrvoditamiva cakraṃ saṃlikhyeti| pūrvoditamiva cakraṃ dharmodayākāraṃ likhitvā tatra madhye likhedityarthaḥ| ivaśabdastu  dharmodayākāramātrasūcanārthaḥ,pūrvoktacakrasya devīmantralikhitatvāt| marudgaṇālayopetamiti| marudgaṇā ūnapañcāśavāyavastatsaṃkhyenālayena sthānenopetamupagatam| ūnapañcāśadapi koṣṭhakāni dharmodayākārāṇīti bhāvaḥ| uktañca śrīcakrasaṃvare- "sarva(rvaṃ)dharmodayaṃ viśvam"iti| paripāṭita iti kramataḥ| upadeśāgataścakrakramo likhyate-
+cakramāha- pūrvoditamivetyādi| ālimakārādiṣoḍaśasvarān| tathā tenaiva krameṇa kāliṃ kakārādihakāraparyantaṃ trayastriṃśadakṣarāṇi| likhediti sambandhaḥ| ekonāmiti| kṣakārarahitāṃ ṣakārakakārābhyāmeva tasyoktatvāt| kiṃkṛtvetyāha-pūrvoditamiva cakraṃ saṃlikhyeti| pūrvoditamiva cakraṃ dharmodayākāraṃ likhitvā tatra madhye likhedityarthaḥ| ivaśabdastu dharmodayākāramātrasūcanārthaḥ,pūrvoktacakrasya devīmantralikhitatvāt| marudgaṇālayopetamiti| marudgaṇā ūnapañcāśavāyavastatsaṃkhyenālayena sthānenopetamupagatam| ūnapañcāśadapi koṣṭhakāni dharmodayākārāṇīti bhāvaḥ| uktañca śrīcakrasaṃvare- "sarva(rvaṃ)dharmodayaṃ viśvam"iti| paripāṭita iti kramataḥ| upadeśāgataścakrakramo likhyatevidhu dahana bāṇa muni nava śaṃkara madana krameṇa koṣṭhānām| dharmodayākṛtīnāṃ kuryādupadeśato nyāsaḥ (sam)|
 
-vidhu dahana bāṇa muni nava śaṃkara madana krameṇa koṣṭhānām| dharmodayākṛtīnāṃ kuryādupadeśato nyāsaḥ (sam)|  
 dharmodayāṃ likhitvā rekhātritayasvarūpiṇīṃ purataḥ|  
 yā yā yathā trirekhā ṣaṭ ṣaṭ pradeśā tathā tathā madhye||
 
 iti sapta saptaguṇitavyāni saṃlikhya gṛhāṇi dakṣiṇāvartaiḥ|  
-varaṭake prathamamakāro nipatati madhye sa ca hakāraḥ|  
-triguṇaviśuddhayā tridalaṃ kamalaṃ tasmin varṇāśca pavanaviśuddhayaiva dharmodayāsu līnāḥ| pavana ityeva sarvaṃ saṃkalitam|  
+varaṭake prathamamakāro nipatati madhye sa ca hakāraḥ|
+
+triguṇaviśuddhayā tridalaṃ kamalaṃ tasmin varṇāśca pavanaviśuddhayaiva dharmodayāsu līnāḥ| pavana ityeva sarvaṃ saṃkalitam|
+
 akārarūpiṇī devī kiñjalke saṃvyavasthitā|  
 hakārarūpī bhagavān heruko madhyadeśagaḥ||2||
 
 jhādharagaṃ ḍādharasthaṃ hādharagavibhūṣitaṃ samāyuktam |  
 trikamādito vilikhya sadakṣaraṃ tattvaparidīpi ||3||
 
-mantroddhāramāha-jhādharagetyādi| trikamādito vilikhyamiti sambandhaḥ| avyaktaguṇasaṃdohe napuṃsakaliṅgam| kiṃ tadityāha-jhādharagaṃ jhādharasthamiti  jhakārasyādharago'dhasi sthitaḥ,akāra ityarthaḥ| ḍādharasthamukāraḥ| hādharagavibhūṣitamiti hakārādharageṇa makāreṇa śirasyaṅkitam| samāyuktamiti| akārokārābhyāmokāraḥ,makārasya sthāne binduḥ| sendurityupadeśato boddhavyaḥ| prathamametadeva trikam omkārasvarūpaṃ likhanīyamityarthaḥ| om om om| sadakṣaramiti viśiṣṭārthapratipādakatvāt| indubindusamāyogādeva pavanarūpasyokārasya śūnyatāyāmakārarūpiṇyāṃ laya iti omkāraśabdasyāmnāyārthaḥ| tritvaṃ tu kāyavākcittarūpeṇaikaṃ (kya)pratipādanārtham| ata eva tattvaparidīpi tattvaprakāśakamityarthaḥ||3||
+mantroddhāramāha-jhādharagetyādi| trikamādito vilikhyamiti sambandhaḥ| avyaktaguṇasaṃdohe napuṃsakaliṅgam| kiṃ tadityāha-jhādharagaṃ jhādharasthamiti jhakārasyādharago'dhasi sthitaḥ,akāra ityarthaḥ| ḍādharasthamukāraḥ| hādharagavibhūṣitamiti hakārādharageṇa makāreṇa śirasyaṅkitam| samāyuktamiti| akārokārābhyāmokāraḥ,makārasya sthāne binduḥ| sendurityupadeśato boddhavyaḥ| prathamametadeva trikam omkārasvarūpaṃ likhanīyamityarthaḥ| om om om| sadakṣaramiti viśiṣṭārthapratipādakatvāt| indubindusamāyogādeva pavanarūpasyokārasya śūnyatāyāmakārarūpiṇyāṃ laya iti omkāraśabdasyāmnāyārthaḥ|
+
+tritvaṃ tu kāyavākcittarūpeṇaikaṃ (kya)pratipādanārtham|  
+ata eva tattvaparidīpi tattvaprakāśakamityarthaḥ||3||
 
 bhordhvagataṃ chordhvasthitasametaṃ ṭordhvasthitaṃ tadanu lekhyam |  
 ḍādharayutaṃ ṣādharagaṃ ṣordhvasthitayuktaśordhvagatam ||4||
 
-aparamāha-bhordhvagatamityādi| bhakārasyordhvagataṃ sakāraḥ| sa|  chordhvasthitasametaṃ ṭordhvasthitamiti| chordhvasthitena ba (va)kāreṇa sametaṃ saṃyuktam| ṭordhvasthitaṃ rephaḥ| tadanu lekhyaṃ tadanantara (raṃ)likhanīyamityarthaḥ| rva| ḍādharayutaṃ ṣādharagamiti| ḍakārasyādharam ukāraḥ,tena yutaṃ ṣādharagamiti bakāraḥ| bu| ṣordhvasthitayuktaśordhvagatamiti| ṣakārasyordhvasthitaṃ dhakārastena yuktaṃ  saṃyuktaṃ śakārasyordhvagataṃ dakāraḥ| ddha| likhyamiti sarvatra yojyam||4||
+aparamāha-bhordhvagatamityādi| bhakārasyordhvagataṃ sakāraḥ| sa| chordhvasthitasametaṃ ṭordhvasthitamiti| chordhvasthitena ba (va)kāreṇa sametaṃ saṃyuktam| ṭordhvasthitaṃ rephaḥ| tadanu lekhyaṃ tadanantara (raṃ)likhanīyamityarthaḥ| rva| ḍādharayutaṃ ṣādharagamiti| ḍakārasyādharam ukāraḥ,tena yutaṃ ṣādharagamiti bakāraḥ| bu| ṣordhvasthitayuktaśordhvagatamiti| ṣakārasyordhvasthitaṃ dhakārastena yuktaṃ saṃyuktaṃ śakārasyordhvagataṃ dakāraḥ| ddha| likhyamiti sarvatra yojyam||4||
 
 ñādharayutalṛtalasthaṃ ṭādharayutapordhvasaṃsthitaṃ tadanu |  
 ṭhādharagānvitaphordhvagamaivāmayutaṃ haṭāntaḥstham ||5||
 
-aparamāha- ñādharayutalṛtalasthamityādi| ñakārasyādharagam ākāraḥ,tena yutaṃ lṛkārasya talasthaṃ ḍakāraḥ| ḍā| ṭādharayutapordhvasaṃsthitaṃ  tadanviti| ṭakārasyādharam ikārastena yutaṃ pakārasyordhvasaṃsthitaṃ kakāraḥ| tadanu tadanantaraṃ lekhyam| ki| ṭhādharagānvitaphordhvagamiti|ṭhasyādharagam ī,tenānvitaṃ phakārasyordhvagaṃ nakāraḥ| nī| aivāmayutaṃ haṭāntaḥ sthamiti| aikārasya vāma ekāraḥ| tena yutaṃ hakāraṭakārayorantaḥsthaṃ yakāraḥ| ye||5||
+aparamāha- ñādharayutalṛtalasthamityādi| ñakārasyādharagam ākāraḥ,tena yutaṃ lṛkārasya talasthaṃ ḍakāraḥ| ḍā| ṭādharayutapordhvasaṃsthitaṃ tadanviti| ṭakārasyādharam ikārastena yutaṃ pakārasyordhvasaṃsthitaṃ kakāraḥ| tadanu tadanantaraṃ lekhyam| ki| ṭhādharagānvitaphordhvagamiti|ṭhasyādharagam ī,tenānvitaṃ phakārasyordhvagaṃ nakāraḥ| nī| aivāmayutaṃ haṭāntaḥ sthamiti| aikārasya vāma ekāraḥ| tena yutaṃ hakāraṭakārayorantaḥsthaṃ yakāraḥ| ye||5||
 
 casamadhyagataṃ ṭhasavyagasametaṃ bhādharasusaṃsthitam |  
 tadanu hathamadhyagataṃ tavāmagasaṃyuktaṃ ṭhalamadhyagaṃ paścāt ||6||
@@ -911,13 +914,11 @@ punarapyāha-ḍādharaśūnyasametaṃ trivatalagamityādi| ḍakārasyādhara 
 sayamadhyagaṃ jhavāmagasametamuktākṣarakṛto rahasyaḥ |  
 mantro'yamaśanidevyā lekhyo japyo vibhāvyaśca ||10||
 
-punarapyāha-sayamadhyagaṃ jhavāmagasametamiti sakārayakārayormadhyagaṃ  hakāraḥ| jhakārasya vāmagena ākāreṇa sametaṃ saṃyuktam | hā| uktākṣarakṛto rahasyamiti| uktākṣarebhya ālikālibhyaḥ kṛta āhṛta ākṛṣṭo'yaṃ rahasyo'prakāśyaḥ| paramapadaprāptihetutvāt| ko'sāvityāha- mantro'yamaśanidevyā iti| aśanidevī vajradevī kolāsyā,tasyā ayaṃ mantraḥ| kiṃbhūtaḥ?lekhyo japyo vibhāvyaśceti| lekhyaḥ sindūrapātavidyāvidhānādau| japyo bhāvanājanitakhedānandanam| vibhāvyo devīkamalodare| cakārastu lakṣaṇasūcanārthaḥ||10||
+punarapyāha-sayamadhyagaṃ jhavāmagasametamiti sakārayakārayormadhyagaṃ hakāraḥ| jhakārasya vāmagena ākāreṇa sametaṃ saṃyuktam | hā| uktākṣarakṛto rahasyamiti| uktākṣarebhya ālikālibhyaḥ kṛta āhṛta ākṛṣṭo'yaṃ rahasyo'prakāśyaḥ| paramapadaprāptihetutvāt| ko'sāvityāha- mantro'yamaśanidevyā iti| aśanidevī vajradevī kolāsyā,tasyā ayaṃ mantraḥ| kiṃbhūtaḥ?lekhyo japyo vibhāvyaśceti| lekhyaḥ sindūrapātavidyāvidhānādau| japyo bhāvanājanitakhedānandanam| vibhāvyo devīkamalodare| cakārastu lakṣaṇasūcanārthaḥ||10||
 
-cintāmaṇiḥ kalpakuṭhāgrakumbhaḥ
-
+cintāmaṇiḥ kalpakuṭhāgrakumbhaḥ  
 śrīkāmadhugdhenurapi praśastāḥ |  
-te sādhyamānā dadatīha vittā -
-
+te sādhyamānā dadatīha vittā -  
 nyayaṃ tu saukhyaṃ sadhanaṃ dadāti ||11||
 
 iti tattvajñānasaṃsiddhau mantroddhāravidhiḥ ||
@@ -926,11 +927,15 @@ anuśaṃsāmāha-cintāmaṇirityādi| ayaṃ tu mantrarājaḥ sadhanaṃ sauk
 
 iti śrīmarmakalikānāmatattvajñānasaṃsiddhipañjikāyāṃ mantroddhāravidhiḥ ||
 
-## 6  pūjāvidhiḥ
+## 6 pūjāvidhiḥ
 
 pūjāvidhiḥ
 
-paramparāyātapūjāvidhirlikhyate| ādau ca bhagavatyahaṅkāramavalambya om sumbha nisumbha hū hū phaṭ| om gṛhṇa gṛhṇa hū hū phaṭ| om gṛhṇāpaya gṛhṇāpaya hū hū phaṭ| om ānaya ho bhagavan vajra hū hū phaḍiti caturmukhamantrairdigbandhaṃ kṛtvā śucau pradeśe tryakṣareṇa bhūmimadhiṣṭhāya kuṅkumaraktacandanādisarāgasugandhidravyaiḥ om ā gā rā ḍe mā kā pre tri kā ka ra ka hi pra gu so lu ma ku | pūrvoktacaturmukhamantrāṇāmekaikamantroccāraṇapūrvakaṃ pūrvādiṣu vāmāvartena vāmahastena caturasraṃ maṇḍalaṃ kārayet| pū jā ityādi  caturviṃśatyakṣarapīṭhopapīṭhakṣetropakṣetracchandohopacchandohamelāpakopamelāpaka śmaśānopaśmaśānoccāraṇamapi kartavyamiti kecidāmnāyavidaḥ| tato vāmakarānāmikāgre ṣaṭkoṇamaṇḍalamadhyavilasitavakāraṃ bahiḥ pūrvādidikkrameṇa vinirmitacatuḥ svastikaṃ vilikhya om vajrarekhe hū svāhā iti rekhāmākṛṣya om surekhe sarvatathāgatādhitiṣṭhantu svāheti rekhāmadhitiṣṭhet| tata ākrāntapādordhvadṛṣṭistu mūrdhnā pheṃkāranādato jvālāmudrāṃ baddhavā vāmāvartena bhrāmayet| jaḥ hū va hoḥ ityādi karṣaṇādimantrapuraḥ saramakaniṣṭhabhuvanavartinīṃ devīmākṛṣya praveśya baddhāṃ kṛtvā paritoṣayet| tatastāmeva devīṃ ṣaḍyoginīparivṛtāṃ raktāṃ śṛṅgārādinavanāṭyarasopetāmaṣṭadikpatisahitāṃ nānāyogayoginībhūtapretapiśācaḍākaḍākinīsamābaddhasuviśuddhasamayamaṇḍala(ma?)sya śmaśānasya madhye nṛtyantīṃ bhāvanayā abhimukhīkṛtya mantroddhārotthitahṛdayamantreṇaiva devīṃ raktavarṇakusumairarcayet| tataḥ om va ho yo hrī mo he hrī hra hra  phaṭ iti mantraistryakṣaramantramilitaiḥ ṣaḍdevīsambodhanapādavidarbhitaiḥ ṣaṭkoṇeṣu ṣaḍdevīrarcayet| om āḥ nandyāvarta hū phaṭ iti nandyāvartānapi caturdikṣu pūjayet| ḍākinyādicaturdevīrapi madhyeṣu pūrvādiṣu pūjayedityāmnāyāntaram| tataḥ stutipūjādikaṃ kṛtvā muriti visarjayet| yathāśaktito  vastrānnapānapiṣṭakādibhiḥ kumārīpūjā'vaśyaṃ vidheyā||
+paramparāyātapūjāvidhirlikhyate| ādau ca bhagavatyahaṅkāramavalambya om sumbha nisumbha hū hū phaṭ| om gṛhṇa gṛhṇa hū hū phaṭ| om gṛhṇāpaya gṛhṇāpaya hū hū phaṭ| om ānaya ho bhagavan vajra hū hū phaḍiti caturmukhamantrairdigbandhaṃ kṛtvā śucau pradeśe tryakṣareṇa bhūmimadhiṣṭhāya kuṅkumaraktacandanādisarāgasugandhidravyaiḥ om ā gā rā ḍe mā kā pre tri kā ka ra ka hi pra gu so lu ma ku | pūrvoktacaturmukhamantrāṇāmekaikamantroccāraṇapūrvakaṃ pūrvādiṣu vāmāvartena vāmahastena caturasraṃ maṇḍalaṃ kārayet| pū jā ityādi caturviṃśatyakṣarapīṭhopapīṭhakṣetropakṣetracchandohopacchandohamelāpakopamelāpaka śmaśānopaśmaśānoccāraṇamapi kartavyamiti kecidāmnāyavidaḥ|
+
+tato vāmakarānāmikāgre ṣaṭkoṇamaṇḍalamadhyavilasitavakāraṃ bahiḥ pūrvādidikkrameṇa vinirmitacatuḥ svastikaṃ vilikhya om vajrarekhe hū svāhā iti rekhāmākṛṣya om surekhe sarvatathāgatādhitiṣṭhantu svāheti rekhāmadhitiṣṭhet| tata ākrāntapādordhvadṛṣṭistu mūrdhnā pheṃkāranādato jvālāmudrāṃ baddhavā vāmāvartena bhrāmayet| jaḥ hū va hoḥ ityādi karṣaṇādimantrapuraḥ saramakaniṣṭhabhuvanavartinīṃ devīmākṛṣya praveśya baddhāṃ kṛtvā paritoṣayet| tatastāmeva devīṃ ṣaḍyoginīparivṛtāṃ raktāṃ śṛṅgārādinavanāṭyarasopetāmaṣṭadikpatisahitāṃ nānāyogayoginībhūtapretapiśācaḍākaḍākinīsamābaddhasuviśuddhasamayamaṇḍala(ma?)sya śmaśānasya madhye nṛtyantīṃ bhāvanayā abhimukhīkṛtya mantroddhārotthitahṛdayamantreṇaiva devīṃ raktavarṇakusumairarcayet|
+
+tataḥ om va ho yo hrī mo he hrī hra hra phaṭ iti mantraistryakṣaramantramilitaiḥ ṣaḍdevīsambodhanapādavidarbhitaiḥ ṣaṭkoṇeṣu ṣaḍdevīrarcayet| om āḥ nandyāvarta hū phaṭ iti nandyāvartānapi caturdikṣu pūjayet| ḍākinyādicaturdevīrapi madhyeṣu pūrvādiṣu pūjayedityāmnāyāntaram| tataḥ stutipūjādikaṃ kṛtvā muriti visarjayet| yathāśaktito vastrānnapānapiṣṭakādibhiḥ kumārīpūjā'vaśyaṃ vidheyā||
 
 iti pūjāvidhiḥ||
 
@@ -938,34 +943,37 @@ iti pūjāvidhiḥ||
 
 balividhiḥ
 
-balividhirabhidhīyate| prathamataḥ padmabhājanādikaṃ viśiṣṭānnapānakhādyādipūritaṃ purataḥ saṃsthāpya ya- kāreṇa vāyumaṇḍalaṃ  tadupari ra-kāreṇāgnimaṇḍalaṃ tataḥ śukla-āḥkārapariniṣpannaṃ muṇḍatrayaṃ kṛtacullikopari saṃsthitaṃ padmabhājanaṃ vicintya tatra sthitayāvadekabhaktādikaṃ om trā ā kha hū lā mā pā tā vakārajātapañcāmṛtapañcapradīparūpeṇa niṣpādya pavanamaṇḍalabalapreritaprajvalitāgninā pravilīnadaśabījādhiṣṭhitadaśasamayadravyamabhinavoditadivākaravarṇamālokya pāradavarṇahūkārajanitavitastimātrāntaropasthitā'dhomukhāmṛtamayaṃ khaṭvāṅgaṃ vibhāvayet| tatastadapi bāṣpavilīnaṃ miśrībhūya pāradasadṛśaṃ śītībhūtaṃ cintayet| tadupari ālikālipariṇataṃ om āḥ hū ityakṣaratrayaṃ dṛṣṭvā tadraśmayaśca daśadigvartivīravīreśvarīṇāṃ jñānāmṛtamākṛṣya tatraivākṣareṣu praviṣṭāścintanīyāḥ| tataḥ omkārādikamapi kramaśo vilīnamavalokya tryakṣareṇaiva yatheṣṭamadhitiṣṭhet| tato jvālā (jāla)mudrāṃ baddhavā pheṃkārapāṭhapūrvakaṃ bhagavatīmākṛṣya purataḥ saṃsthāpyārghapādyādikapuraḥsaraṃ saṃpūjya ūrdhvavikacavajrāñjalikṛtakaradvaye tatpātramavasthāpya dhyātvā vā balisvīkārārthamidaṃ paṭhet-
+balividhirabhidhīyate| prathamataḥ padmabhājanādikaṃ viśiṣṭānnapānakhādyādipūritaṃ purataḥ saṃsthāpya ya- kāreṇa vāyumaṇḍalaṃ tadupari ra-kāreṇāgnimaṇḍalaṃ tataḥ śukla-āḥkārapariniṣpannaṃ muṇḍatrayaṃ kṛtacullikopari saṃsthitaṃ padmabhājanaṃ vicintya tatra sthitayāvadekabhaktādikaṃ om trā ā kha hū lā mā pā tā vakārajātapañcāmṛtapañcapradīparūpeṇa niṣpādya pavanamaṇḍalabalapreritaprajvalitāgninā pravilīnadaśabījādhiṣṭhitadaśasamayadravyamabhinavoditadivākaravarṇamālokya pāradavarṇahūkārajanitavitastimātrāntaropasthitā'dhomukhāmṛtamayaṃ khaṭvāṅgaṃ vibhāvayet| tatastadapi bāṣpavilīnaṃ miśrībhūya pāradasadṛśaṃ śītībhūtaṃ cintayet|
 
-devyaḥ pramāṇaṃ samayaḥ pramāṇaṃ taduktavācaśca paraṃ pramāṇam|  
+tadupari ālikālipariṇataṃ om āḥ hū ityakṣaratrayaṃ dṛṣṭvā tadraśmayaśca daśadigvartivīravīreśvarīṇāṃ jñānāmṛtamākṛṣya tatraivākṣareṣu praviṣṭāścintanīyāḥ| tataḥ omkārādikamapi kramaśo vilīnamavalokya tryakṣareṇaiva yatheṣṭamadhitiṣṭhet| tato jvālā (jāla)mudrāṃ baddhavā pheṃkārapāṭhapūrvakaṃ bhagavatīmākṛṣya purataḥ saṃsthāpyārghapādyādikapuraḥsaraṃ saṃpūjya ūrdhvavikacavajrāñjalikṛtakaradvaye tatpātramavasthāpya dhyātvā vā balisvīkārārthamidaṃ paṭhetdevyaḥ pramāṇaṃ samayaḥ pramāṇaṃ taduktavācaśca paraṃ pramāṇam|
+
 etena satyena bhaveyuretā devyo mamānugrahahetubhūtāḥ||
 
-tatastadamṛtabhāṇḍaṃ vāmāvartena bhrāmayet| om vajrāralli hoḥ hū jaḥ hū va hoḥ vajravārāhīsamayastvaṃ dṛśya hoḥ ityanena vāratrayoccāritena upaḍhaukayet| bhagavatī ca sūkṣmahūkārodbhavaśuklaikaśūkavajrajihvāraśminā''tmānaṃ prīṇayantī cintanīyā| tatastāmbūlādikaṃ dattvā sampūjya saṃstutyābhimatasiddhiṃ prārthayet|  
-bhavaśamasamasaṃgā bhagnasaṃkalpasaṅgāḥ
+tatastadamṛtabhāṇḍaṃ vāmāvartena bhrāmayet| om vajrāralli hoḥ hū jaḥ hū va hoḥ vajravārāhīsamayastvaṃ dṛśya hoḥ ityanena vāratrayoccāritena upaḍhaukayet| bhagavatī ca sūkṣmahūkārodbhavaśuklaikaśūkavajrajihvāraśminā''tmānaṃ prīṇayantī cintanīyā| tatastāmbūlādikaṃ dattvā sampūjya saṃstutyābhimatasiddhiṃ prārthayet|
 
+bhavaśamasamasaṃgā bhagnasaṃkalpasaṅgāḥ  
 khamiva sakalabhāvaṃ bhāvato vīkṣamāṇāḥ|  
-gurutarakaruṇāmbhaḥ sphītacittāmbunāthāḥ
-
+gurutarakaruṇāmbhaḥ sphītacittāmbunāthāḥ  
 kuruta kuruta devyo mayyatīvānukampām||
 
-tato'ṣṭaśmaśānasthānāṃ (nā)om kha kha khāhi khāhi sarvayakṣarākṣasabhūtapretapiśāconmādāpasmāraḍākaḍākinyādaya imaṃ baliṃ gṛhṇantu samayaṃ rakṣantu mama sarvasiddhiṃ prayacchantu yathaivaṃ yatheṣṭaṃ bhuñjatha pibatha jighratha mātikramatha mama sarvākāratayātmasukhavivṛddhaye sahāyakā bhavantu hū hū phaṭ phaṭ svāhā| anena vāra trayoccāritena ḍhaukayet| tadamṛtabhakṣaṇāt sphītāścintanīyāḥ| samudāyena tāmbūlādikaṃ dattvā sampūjya saṃstutyācchomakahastena saṃcchobhya nyūnādhikavidhiparipūraṇārthaṃ śatākṣaraṃ paṭhet |  
+tato'ṣṭaśmaśānasthānāṃ (nā)om kha kha khāhi khāhi sarvayakṣarākṣasabhūtapretapiśāconmādāpasmāraḍākaḍākinyādaya imaṃ baliṃ gṛhṇantu samayaṃ rakṣantu mama sarvasiddhiṃ prayacchantu yathaivaṃ yatheṣṭaṃ bhuñjatha pibatha jighratha mātikramatha mama sarvākāratayātmasukhavivṛddhaye sahāyakā bhavantu hū hū phaṭ phaṭ svāhā| anena vāra trayoccāritena ḍhaukayet| tadamṛtabhakṣaṇāt sphītāścintanīyāḥ| samudāyena tāmbūlādikaṃ dattvā sampūjya saṃstutyācchomakahastena saṃcchobhya nyūnādhikavidhiparipūraṇārthaṃ śatākṣaraṃ paṭhet |
+
 tataḥ kamalāvartamudrayā paritoṣya mudropasaṃhāreṇāliṅganābhinayapūrvakaṃ vāmānāmikayāṅguṣṭhacchoṭikādānapūrvakaṃ vajramuriti paṭhan taccakramātmanyantarbhāvayet| tataḥ praṇidhānaṃ kṛtvā devīrūpeṇa viharet| bhagavatīmantreṇaiva balirdeya ityāmnāyaḥ | suprasiddha eva (ṣa)balividhiḥ||
 
 ## 8 japavidhiḥ
 
 japavidhiḥ
 
-yathāvidhiniṣpāditākṣasūtreṇa niṣpāditā mantrāḥ susiddhidā bhavantīti tadvidhānaṃ kiñciducyate| akṣaṃ jñānamadhimuktadevatārūpamucyate| tatsūcanādakṣasūtraṃ tantreṣu parigīyate|  
+yathāvidhiniṣpāditākṣasūtreṇa niṣpāditā mantrāḥ susiddhidā bhavantīti tadvidhānaṃ kiñciducyate| akṣaṃ jñānamadhimuktadevatārūpamucyate| tatsūcanādakṣasūtraṃ tantreṣu parigīyate|
+
 akṣarāṇāṃ ca mantrāṇāṃ sūcanādakṣasūtrakam|  
 pṛṣodarādipāṭhena rephalopaṃ ca darśitam||
 
 sakalakleśajālānāṃ vidveṣāya niraṃśukaiḥ|  
 mahārthasādhakaḥ kuryāt mālikāṃ sukhapālikām||
 
-uktañca vikalparāje-niraṃśuke vidveṣaṇamiti|  
+uktañca vikalparāje-niraṃśuke vidveṣaṇamiti|
+
 putrajīvaṃ ca kathitaṃ saṃpuṭe sārvakarmikam|  
 śatena śāntikaṃ khyātamaṣṭādhikena pauṣṭikam||
 
@@ -988,25 +996,30 @@ iti vajraḍākakārikāyāmaṅgulīniyamaḥ| iti japavidhiḥ||
 
 ## 9 samayaparipālanavidhiḥ
 
-samayaparipālanavidhiḥ
-
+samayaparipālanavidhiḥ  
 samayaparipālakānāmeva śīghraṃ siddhirbhavatīti samayāḥ katiciducyante| tathā ca śabarapādīyasādhane-
 
 varaṃ prāṇaparityāgo varaṃ mṛtyusamāgamaḥ|  
 yadi siddhiṃ parāmicchan rakṣayetsamayaṃ sadā||
 
-piśuneṣu ca dayācittaṃ na tyājyam| suśīlānāmaparādhināṃ nābhicāro vidheyaḥ| lābhasatkārādyarthamātmaguṇodbhedaḥ pariharaṇīyaḥ| bhayamānamadakrodhalobhamohādayo nivāraṇīyāḥ| vāmācāra eva sadā bhavet| mantradevatayorna bhedaḥ kāryaḥ| prakṛtipariśuddhimadhimucya lokāvadhyānamanurakṣya bhakṣyābhakṣyavicāraḥ pariharaṇīyaḥ| duṣkaracaryayā nātyantamātmā khedayitavyaḥ| yoṣito nāvamantavyā viśeṣato mudrādhāriṇyaḥ|  
-styānamiddhamauddhatyādikaṃ ca pariharaṇīyam| mūlāpattayaścāṣṭau pariharaṇīyāḥ| sarvadā sattvakāryeṣu dakṣo bhavet| snānādiparicaryā yatnato  vidheyāḥ|  
+piśuneṣu ca dayācittaṃ na tyājyam| suśīlānāmaparādhināṃ nābhicāro vidheyaḥ| lābhasatkārādyarthamātmaguṇodbhedaḥ pariharaṇīyaḥ| bhayamānamadakrodhalobhamohādayo nivāraṇīyāḥ| vāmācāra eva sadā bhavet| mantradevatayorna bhedaḥ kāryaḥ| prakṛtipariśuddhimadhimucya lokāvadhyānamanurakṣya bhakṣyābhakṣyavicāraḥ pariharaṇīyaḥ| duṣkaracaryayā nātyantamātmā khedayitavyaḥ| yoṣito nāvamantavyā viśeṣato mudrādhāriṇyaḥ|
+
+styānamiddhamauddhatyādikaṃ ca pariharaṇīyam| mūlāpattayaścāṣṭau pariharaṇīyāḥ| sarvadā sattvakāryeṣu dakṣo bhavet| snānādiparicaryā yatnato vidheyāḥ|
+
 evameva parān svakārye niyojayet|  
 sarvaśaṅkāvinirmuktaḥ sarvadvandvavivarjitaḥ||
 
-siṃhavadviharet yogī| ete cānye ca samayāstatroktāḥ paripālanīyāḥ| śabarapādīyasādhanoktāśca samayāścintanīyāḥ|  
-iti samayaparipālanavidhiḥ|  
-śrīmadvikramaśīladevamahāvihārīyamahāpaṇḍitabhikṣuvīryaśrīmitraviracitā marmakalikānāma tattvajñānasaṃsiddhipañjikā samāptā|  
+siṃhavadviharet yogī| ete cānye ca samayāstatroktāḥ paripālanīyāḥ| śabarapādīyasādhanoktāśca samayāścintanīyāḥ|
+
+iti samayaparipālanavidhiḥ|
+
+śrīmadvikramaśīladevamahāvihārīyamahāpaṇḍitabhikṣuvīryaśrīmitraviracitā marmakalikānāma tattvajñānasaṃsiddhipañjikā samāptā|
+
 anena yatkṛtaṃ puṇyaṃ likhatā tattvapañjikām|  
 tenāstu nikhilo loko jñānasaṃsiddhibhājanam||
 
-vyalekhi pustakarājaṃ cchāttravijayarakṣitena dinapañcakena niṣpattīyaṃ (nnedaṃ)pustakam|  
+vyalekhi pustakarājaṃ cchāttravijayarakṣitena dinapañcakena niṣpattīyaṃ (nnedaṃ)pustakam|
+
 śaśāṅkabinduviṣayagatābdamāghe'śite bhūmisute daśamyām|  
 āṣāḍhapūrvavariyānayoge śrutaṃ tadā śrīraṇameghapālaiḥ||
 

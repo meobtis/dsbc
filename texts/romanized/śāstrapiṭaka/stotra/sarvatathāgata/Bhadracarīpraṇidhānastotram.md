@@ -1,10 +1,13 @@
 ---
 title: Bhadracarīpraṇidhānastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/sarvatathāgata
 category_path: Romanized»śāstrapiṭaka»stotra»sarvatathāgata
 book_id: 191
 source_url: https://www.dsbcproject.org/canon-text/book/191
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -60,7 +63,7 @@ ye ca daśaddiśi lokapradīpā bodhivibuddha asaṃgataprāptāḥ |
 tānahu sarvi adhyeṣami nāthān cakru anuttaru vartanatāyai || 10 ||
 
 ye'pi ca nirvṛti darśitukāmāstānabhiyācami prāñjalibhūtaḥ |  
-kṣetrarajopamakalpa  nihantu sarvajagasya hitāya sukhāya || 11 ||
+kṣetrarajopamakalpa nihantu sarvajagasya hitāya sukhāya || 11 ||
 
 vandanapūjanadeśanatāya modanadhyeṣaṇayācanatāya |  
 yacca śubhaṃ mayi saṃcitu kiṃcidbodhayi nāmayamī ahu sarvam || 12 ||
@@ -128,7 +131,7 @@ ye'pi ca kalpa triyadhvapramāṇāstān kṣaṇakoṭipraviṣṭa careyam || 
 ye ca triyadhvagatā narasiṃhāstānahu paśyiya ekakṣaṇena |  
 teṣu ca gocarimotari nityaṃ māyagatena vimokṣabalena || 33 ||
 
-ye ca triyadhvasukṣetraviyūhāstānabhinirhari  ekarajāgre |  
+ye ca triyadhvasukṣetraviyūhāstānabhinirhari ekarajāgre |  
 evamaśeṣata sarvadiśāsu otari kṣetraviyūha jinānām || 34 ||
 
 ye ca anāgata lokapradīpāsteṣu vibudhyana cakrapravṛttim |  
@@ -141,7 +144,7 @@ puṇyabalena samantaśubhena jñānabalena asaṅgagatena |
 prajñaupāyasamādhibalena bodhibalaṃ samudānayamānaḥ || 37 ||
 
 karmabalaṃ pariśodhayamānaḥ kleśabalaṃ parimardayamānaḥ |  
-mārabalaṃ  abalaṃ karamāṇaḥ pūrayi bhadracarībala sarvān || 38 ||
+mārabalaṃ abalaṃ karamāṇaḥ pūrayi bhadracarībala sarvān || 38 ||
 
 kṣetrasamudra viśodhayamānaḥ sattvasamudra vimocayamānaḥ |  
 dharmasamudra vipaśyayamāno jñānasamudra vigāhayamānaḥ || 39 ||
@@ -173,7 +176,7 @@ divya ca mānuṣa saukhyaviśiṣṭāṃ kṣetrarajopama kalpa dadeyam || 47 
 yaśca imaṃ pariṇāmanarājaṃ śrutva sakṛjjanayedadhimuktim |  
 bodhivarāmanuprārthayamāno agru viśiṣṭa bhavedimu puṇyam || 48 ||
 
-varjita tena bhavanti apāyā varjita tena  bhavanti kumitrāḥ |  
+varjita tena bhavanti apāyā varjita tena bhavanti kumitrāḥ |  
 kṣipru sa paśyati taṃ amitābhaṃ yasyimu bhadracari praṇidhānam || 49 ||
 
 lābha sulabdha sajīvitu teṣāṃ svāgata te imu mānuṣajanma |  
@@ -197,7 +200,7 @@ teṣu ahaṃ anuśikṣayamāṇo nāmayamī kuśalaṃ imu sarvam || 55 ||
 sarvatriyadhvagatebhi jinebhiryā pariṇāmana varṇita agrā |  
 tāya ahaṃ kuśalaṃ imu sarvaṃ nāmayamī vara bhadracarīye || 56 ||
 
-kālakriyāṃ ca ahaṃ karamāṇo āvaraṇān vinivartiya  sarvān |  
+kālakriyāṃ ca ahaṃ karamāṇo āvaraṇān vinivartiya sarvān |  
 saṃmukha paśyiya taṃ amitābhaṃ taṃ ca sukhāvatikṣetra vrajeyam || 57 ||
 
 tatra gatasya imi praṇidhānā āmukhi sarvi bhaveyyu samagrā |  

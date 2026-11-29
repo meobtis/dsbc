@@ -1,10 +1,13 @@
 ---
 title: Tattvaratnāvalokaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yogottaratantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 358
 source_url: https://www.dsbcproject.org/canon-text/book/358
+source_edition: 'Tattvaratnāvalokaḥ. ed. Pandey, Janardan. Sarnath: Central Institute of Higher Tibetan Studies, 1997.'
 chapters_count: 1
 bibliography:
   Title: Tattvaratnāvalokaḥ
@@ -25,149 +28,109 @@ technical_details:
 
 # Tattvaratnāvalokaḥ
 
-tattvaratnāvalokaḥ
+tattvaratnāvalokaḥ  
+om namaḥ śrīsadgurupādebhyaḥ|
 
-om namaḥ śrīsadgurupādebhyaḥ|  
-anupamasukharūpī śrīnivāso'nivāso
-
+anupamasukharūpī śrīnivāso'nivāso  
 nirupamadaśadevīrūpavidyaḥ savidyaḥ|  
-tribhuvanahitasaukhyaprāptikāro'vikāro
-
+tribhuvanahitasaukhyaprāptikāro'vikāro  
 jayati kamalapāṇiryāvadāśāvikāsāḥ||1||
 
-śrīmantranītigatacārucaturthaseka-
-
+śrīmantranītigatacārucaturthaseka-  
 rūpaṃ vidanti nahi ye sphuṭaśabdaśūnyam|  
-nānopadeśagaṇasaṃkulasaptabhedai-
-
+nānopadeśagaṇasaṃkulasaptabhedai-  
 steṣāṃ sphuṭāvagataye kriyate prayatnaḥ||2||
 
-saṃbhrāntabodhā nikhilā hi tīrthyā-
-
+saṃbhrāntabodhā nikhilā hi tīrthyā-  
 stattvasya sādhyasya ca rūpavittau|  
-tebhyaḥ prakṛṣṭaḥ kila tattvavettā
-
+tebhyaḥ prakṛṣṭaḥ kila tattvavettā  
 vedāntavādīti [jana] pravādaḥ||3||
 
-ānandarūpaṃ svavidaprakampyaṃ
-
+ānandarūpaṃ svavidaprakampyaṃ  
 vedāntinaḥ sādhyamuṣanti sāntam|  
-saśrāvakākhaḍgajināśca sādhya-
-
+saśrāvakākhaḍgajināśca sādhya-  
 micchanti rūpādyupadhervirāmam||4||
 
-ākāraśūnyaṃ gaganendurūpaṃ
-
+ākāraśūnyaṃ gaganendurūpaṃ  
 pratyātmavedyaṃ karuṇārasaṃ ca|  
-sallakṣaṇairbhūṣitamarthakāri
-
+sallakṣaṇairbhūṣitamarthakāri  
 dānādiniṣyandamapetasaukhyam||5||
 
-sānandasallakṣaṇamaṇḍitāṅgaṃ
-
+sānandasallakṣaṇamaṇḍitāṅgaṃ  
 saṃbhujyamānaṃ daśabhūmisaṃsthaiḥ|  
-sattvārthakāri pravadanti sādhyaṃ
-
+sattvārthakāri pravadanti sādhyaṃ  
 dānadiṣaṭpāramitānayasthā||6||
 
-saṃpūrya dānādiguṇānaśeṣān
-
+saṃpūrya dānādiguṇānaśeṣān  
 saṃbuddhya kṛtyaṃ sakalaṃ ca kṛtvā|  
-yabhdūtakoṭeḥ karaṇaṃ ca sākṣāt
-
+yabhdūtakoṭeḥ karaṇaṃ ca sākṣāt  
 sādhyaṃ tadapyasti nirodharūpam||7||
 
-svābhāṅgaṇā(nā)śleṣi tadarthakāri
-
+svābhāṅgaṇā(nā)śleṣi tadarthakāri  
 duḥkhaiḥ sukhaiścaiva vimuktirūpam|  
-aśītyanuvyañjanabhūṣitāṅga-
-
+aśītyanuvyañjanabhūṣitāṅga-  
 mapetakalpaṃ pravadanti sādhyam||8||
 
-svadevatākāraviśeṣaśūnyaṃ
-
+svadevatākāraviśeṣaśūnyaṃ  
 prāgeva saṃbhāvya sukhaṃ sphuṭaṃ sat|  
-mahāsukhākhyaṃ jagadarthakāri
-
+mahāsukhākhyaṃ jagadarthakāri  
 cintāmaṇiprakhyamuvāca kaścit||9||
 
-kṛtvā sākṣāt svādhipaṃ sātarūpaṃ
-
+kṛtvā sākṣāt svādhipaṃ sātarūpaṃ  
 paścāt tyaktvā sātamātraṃ phalaṃ syāt|  
-śuddhaṃ sākṣācchakyate naiva kartuṃ
-
+śuddhaṃ sākṣācchakyate naiva kartuṃ  
 tenākāro bhāvitaḥ svādhipasya||10||
 
-gagaṇasamaśarīraṃ lakṣaṇairbhūṣitāṅgaṃ
-
+gagaṇasamaśarīraṃ lakṣaṇairbhūṣitāṅgaṃ  
 nirupamasukhapūrṇaṃ svābhayā saṃgataṃ ca|  
-sphuradamitamunīndraḥ sarvasattvārthakāri
-
+sphuradamitamunīndraḥ sarvasattvārthakāri  
 pravadati punaranyaḥ sādhyamucchedaśūnyam||11||
 
-kṛtvā sākṣāt svādhipaṃ sātarūpaṃ
-
+kṛtvā sākṣāt svādhipaṃ sātarūpaṃ  
 bhāvopekṣājñānamātraṃ phalaṃ syāt|  
-āsaṃsārasthāyi sattvārthakāri
-
+āsaṃsārasthāyi sattvārthakāri  
 cintāratnaprakhyamekāntaśāntam||12||
 
-kṛtvā sākṣānmaṇḍalaṃ sātarūpaṃ
-
+kṛtvā sākṣānmaṇḍalaṃ sātarūpaṃ  
 paścāttasya svecchayā nirvṛtiṃ ca|  
-sattvārthasyāpyastyabhāvo na vāsmin
-
+sattvārthasyāpyastyabhāvo na vāsmin  
 prādurbhāvo nirvṛtādasti yasmāt||13||
 
-kṛtvā sphuṭaṃ rūpamabhīṣṭameṣāṃ
-
+kṛtvā sphuṭaṃ rūpamabhīṣṭameṣāṃ  
 paścānnirodhaṃ phalamāha kaścit|  
-abhinnarūpaśca yato nirodho
-
+abhinnarūpaśca yato nirodho  
 na pakṣabhede'pi tato'sti bhedaḥ||14||
 
-prajñājñānāduttaraṃ bodhicittā-
-
+prajñājñānāduttaraṃ bodhicittā-  
 svādasturyaṃ seṣa(ka)māhāvaraṃ tat|  
-yasmāt sarvo bhāvanāsu prayāso
-
+yasmāt sarvo bhāvanāsu prayāso  
 vyarthaḥ prāptastatphalasya prasiddheḥ||15||
 
-prajñājñānāduttaraṃ prāptarāmā-
-
+prajñājñānāduttaraṃ prāptarāmā-  
 svādasturyaṃ sekamāhādhamaṃ tat|  
-yasmāt sarvo bhāvanādau prayatno
-
+yasmāt sarvo bhāvanādau prayatno  
 buddhoddiṣṭo niṣphalaḥ saṃprasaktaḥ||16||
 
-dambholibījaśrutidhautaśuddha-
-
+dambholibījaśrutidhautaśuddha-  
 pāthojña(ja)bhūtāṅkurabhūtapuṣṭi|  
-turīyaśasyaṃ paripākameta(ti)
-
+turīyaśasyaṃ paripākameta(ti)  
 sphuṭaṃ caturthaṃ viduṣo'pi gūḍham||17||
 
-pañcapradīpāmṛtabinducandra-
-
+pañcapradīpāmṛtabinducandra-  
 bhrūmadhyabindudbhavamaṇḍalāni|  
-vāyoḥ svarūpaṃ galaśuṇḍikādya-
-
+vāyoḥ svarūpaṃ galaśuṇḍikādya-  
 matattvarūpaṃ svayamūhanīyam||18||
 
-svapnendrajālapratibimbamāyā-
-
+svapnendrajālapratibimbamāyā-  
 marīcigandharvapurāmbucandraiḥ|  
-anyaiśca sarvairupamābhidheyai-
-
+anyaiśca sarvairupamābhidheyai-  
 rnaivā'sti sādhyaṃ kathitādihānyat||19||
 
-gambhīraśūnyapratibhāsamātra-
-
+gambhīraśūnyapratibhāsamātra-  
 śāntātisūkṣmānabhilāpyaśabdaiḥ|  
-nirlepanī[rū]panirañjanādyai-
-
+nirlepanī[rū]panirañjanādyai-  
 rbhrāntirna kāryā'parasādhyasattve||20||
 
-||tattvaratnāvalokaḥ samāptaḥ||
+|| tattvaratnāvalokaḥ samāptaḥ||
 
 kṛtiriyaṃ paṇḍitavāgīśvarakīrtipādānām||

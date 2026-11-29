@@ -1,10 +1,13 @@
 ---
 title: Catuḥṣaṣṭisaṃvarastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/cakrasaṁvara
 category_path: Romanized»śāstrapiṭaka»stotra»cakrasaṁvara
 book_id: 143
 source_url: https://www.dsbcproject.org/canon-text/book/143
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -252,6 +255,5 @@ kalahe ca vivāde ca paṭhate stotramuttamam|| 74||
 bhikṣukebhyaḥ sahasrebhyaḥ tulyaṃ dānakṛtaṃ phalam|  
 bahunātra kimuktena brahmāṇḍadānajaṃ phalam|| 75||
 
-śrīsaṃvarāgame mahātantre amitābhavairocanasaṃvāde
-
+śrīsaṃvarāgame mahātantre amitābhavairocanasaṃvāde  
 śrīcakrasaṃvarādicatuḥṣaṣṭisaṃvarastotraṃ samāptam|

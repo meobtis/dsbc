@@ -1,16 +1,18 @@
 ---
 title: Śikṣāsamuccaya kārikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka-yogācāra
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 268
 source_url: https://www.dsbcproject.org/canon-text/book/268
+source_edition: 'Śikṣāsamuccayaḥ. ed. Vaidya, P. L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1960.'
 chapters_count: 1
 bibliography:
   Title: Śikṣāsamuccayaḥ
   Editor: Vaidya, P. L.
-  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit
-    Learning
+  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
   Year: '1960'
   Book in Other version: N/A

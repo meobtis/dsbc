@@ -1,6 +1,8 @@
 ---
 title: Jambhalastotra
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vasudhārā
 category_path: Romanized»śāstrapiṭaka»stotra»vasudhārā
 book_id: 948
@@ -27,70 +29,54 @@ technical_details:
 
 jambhalastotra
 
-oṁ namo jambhālāya|  
-śatamakhadahanacaturmukha-
+oṁ namo jambhālāya|
 
+śatamakhadahanacaturmukha-  
 hariharadivasakaranamitacaraṇayuga|  
-bhagavan mayi viniveśaya
-
+bhagavan mayi viniveśaya  
 duḥkhini kamalāyatāṁ dṛṣṭim||1||
 
-udakacalukena tuṣyasi
-
+udakacalukena tuṣyasi  
 vada bhavataḥ ko'paro dayālur ataḥ|  
-agaṇitapūjāvidhayas
-
+agaṇitapūjāvidhayas  
 tvatsadṛśā durlabhāḥ prāyaḥ||2||
 
-sukhayasi durgatipatitān
-
+sukhayasi durgatipatitān  
 anviṣyānviṣya yatnataḥ kṛpayā|  
 purataḥ katham api paśyasi|  
 kim iti na mām aśrumalinamukham||3||
 
-pravitatakaruṇādhanuṣi
-
+pravitatakaruṇādhanuṣi  
 tvayy api tiṣṭhaty aho kathaṁ janatā||
 
-durvāraduḥkhataskara-
-
+durvāraduḥkhataskara-  
 sainyena vilupyate bhagavan||4||
 
-vividhamaṇiratnavarṣaṁ
-
+vividhamaṇiratnavarṣaṁ  
 varṣasi kila nātha sattvahitahetoḥ|  
-mayi tava guṇaikaniṣṭhe
-
+mayi tava guṇaikaniṣṭhe  
 prasaranti na bindavo'pi kutaḥ||5||
 
-tvayi sati dahanti sutarāṁ
-
+tvayi sati dahanti sutarāṁ  
 jvālā iva pāvakasya māṁ vipadaḥ|  
-tribhuvanagṛhītabhārā
-
+tribhuvanagṛhītabhārā  
 karuṇādhenuḥ kuto yātā||6||
 
 (1)
 
-bhadraghaṭakalpapādapa-
-
+bhadraghaṭakalpapādapa-  
 cintāmaṇayo 'py acetanāvantaḥ|  
-te 'pi sukhayanti sattvān
-
+te 'pi sukhayanti sattvān  
 kim u bhagavān svīkṛtaḥ kṛpayā||7||
 
-jambhalajalendra iti yaḥ
-
+jambhalajalendra iti yaḥ  
 kṣaṇam api gṛhṇāti nāmadheyaṁ te|  
-kamalākara iva tasmin
-
+kamalākara iva tasmin  
 nivasati lakṣmīḥ sphuratkamalā||8||
 
-iti tava hatabhava purataḥ
-
+iti tava hatabhava purataḥ  
 kṛtvākrandaṁ visarpi yat puṇyam|  
-tena samīhitaphaladas
-
+tena samīhitaphaladas  
 tvam iva jano jāyatāṁ bhagavan||9||
 
 iti candragomiviracitaṁ jambhalastotraṁ samāptam||

@@ -1,10 +1,13 @@
 ---
 title: Vajrayoginīpraṇāmaikaviśikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vajrayoginī
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 215
 source_url: https://www.dsbcproject.org/canon-text/book/215
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -36,7 +39,7 @@ vicitrādipramo(bhe)dena caturānandadehade |
 rāgapāramitāprāpte namaste vajrayogini || 2 ||
 
 śaratpūrṇendusaṃkāśe sattvajāṣṭakayogaje |  
-varṇāgrabījasaṃbhūte namaste vajrayogini  || 3 ||
+varṇāgrabījasaṃbhūte namaste vajrayogini || 3 ||
 
 bhāvābhāvadvayātīte ādyantamadhyavarjite |  
 svaparatvavinirmukte namaste vajrayogini || 4 ||
@@ -62,8 +65,8 @@ buddhanāṭarasairyukte namaste vajrayogini || 10 ||
 sattvāśayavaśenaiva nirmitānekarūpiṇo (ṇi) |  
 śyāmapītasitābhāse namaste vajrayogini || 11 ||
 
-pañcabuddhajanotpanne  pañcayoginitāṃ gate |  
-tathā paramāṇusaṃkhyāte namaste vajrayogini  || 12 ||
+pañcabuddhajanotpanne pañcayoginitāṃ gate |  
+tathā paramāṇusaṃkhyāte namaste vajrayogini || 12 ||
 
 śaive śaktiriti khyāte tīrthe caṇḍīti kalpite |  
 vede vedeti prakhyāte namaste vajrayogini || 13 ||
@@ -84,7 +87,7 @@ nirvikalpe nirālambe niṣprapañce nirālaye |
 viyadvayāpi(ni) nairātmye namaste vajrayogini || 18 ||
 
 sarvaratnavidāṃ pātre janani vajrayogini |  
-namaste vajravārāhi namaste vajrayogini  || 19 ||
+namaste vajravārāhi namaste vajrayogini || 19 ||
 
 tvaṃ sadgurumukhakamalānnirgatā kāmarūpiṇī |  
 mahā'jñānavināśāya namaste vajrayogini || 20 ||

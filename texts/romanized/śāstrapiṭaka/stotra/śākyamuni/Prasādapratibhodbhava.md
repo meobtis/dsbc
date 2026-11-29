@@ -1,6 +1,8 @@
 ---
 title: Prasādapratibhodbhava
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 942
@@ -27,42 +29,31 @@ technical_details:
 
 prasādapratibhodbhava
 
-........
-
-bhṛtaṁ corjitaṁ cedaṁ
-
+........  
+bhṛtaṁ corjitaṁ cedaṁ  
 rūpaṁ kam iva nākṣipet||52||
 
-yenāpi śataśodṛṣṭaṁ
-
+yenāpi śataśodṛṣṭaṁ  
 yo 'pi tatpūrvam īkṣate|  
-rūpaṁ prīṇāti te cakṣuḥ
-
+rūpaṁ prīṇāti te cakṣuḥ  
 samaṁ tad ubhayor api||53||
 
-asecanakabhāvād dhi
-
+asecanakabhāvād dhi  
 saumyabhāvāc ca te vapuḥ|  
-darśane darśane prītiṁ
-
+darśane darśane prītiṁ  
 vidadhāti navāṁ navāṁ||54||
 
-adhiṣṭhānaguṇair gātram
-
+adhiṣṭhānaguṇair gātram  
 adhiṣṭhātṛguṇair gunāḥ|  
-parayā saṁpadopetās
-
+parayā saṁpadopetās  
 tavānyonyānurūpayā||55||
 
-kvānyatra suniviṣṭāḥ syur
-
+kvānyatra suniviṣṭāḥ syur  
 ime tāthāgatā guṇāḥ|  
-ṛte rūpāt tavaivāsmāl
-
+ṛte rūpāt tavaivāsmāl  
 lakṣaṇavyañjanojjvalāt||56||
 
-dhanyam asmīti te rūpaṁ
-
+dhanyam asmīti te rūpaṁ  
 vadatīvāśritān gunān|  
 sunikṣiptā vayam iti
 

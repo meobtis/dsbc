@@ -1,10 +1,13 @@
 ---
 title: Śākyasiṃhastotram (brahmaṇā kṛtam)
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 179
 source_url: https://www.dsbcproject.org/canon-text/book/179
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,11 +28,11 @@ technical_details:
 
 # Śākyasiṃhastotram (brahmaṇā kṛtam)
 
-śākyasiṃhastotram
-
+śākyasiṃhastotram  
 brahmaṇā kṛtam
 
-namaḥ śākyendrāya |  
+namaḥ śākyendrāya |
+
 namo'stu lokādhipa śākyarāja saddharmapaṅkeruhabhāskarāya |  
 kleśārivargābhihatāya tubhyaṃ saṃbodhidīpairhatamohajāla || 1 ||
 
@@ -46,7 +49,7 @@ ananyajeyo namucirvariṣṭhaiḥ sainyairvṛtaḥ koṭiśatapramāṇaiḥ |
 jitaṃ tvayaikena nirāyudhena namo'stu tubhyaṃ balavartanāya || 5 ||
 
 yena trilokīṃ pratipālituṃ tanmāyāsukajjājvalayan(?) prajātam |  
-svabhāvato janmajarāntakāriṇe  namo'stu tubhyaṃ jagadekanātha || 6 ||
+svabhāvato janmajarāntakāriṇe namo'stu tubhyaṃ jagadekanātha || 6 ||
 
 traidhātulokeṣu vikāsituṃ tāṃ saṃbodhicaryāmapavargasetum |  
 tuṣitāyuto janma cakāra martye namo'stu tubhyaṃ varabodhirāja || 7 ||

@@ -1,10 +1,13 @@
 ---
 title: Śūnyatāsaptatiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 252
 source_url: https://www.dsbcproject.org/canon-text/book/252
+source_edition: 'Śūnyatāsaptatiḥ. ed. Dorje, Acarya Sempa. Sarnath: Central Institute of Higher Tibetan Studies, 1985.'
 chapters_count: 1
 bibliography:
   Title: Śūnyatāsaptatiḥ
@@ -25,8 +28,7 @@ technical_details:
 
 # Śūnyatāsaptatiḥ
 
-śūnyatāsaptatiḥ
-
+śūnyatāsaptatiḥ  
 svopajñavṛttyā samanvitā
 
 utpādasthitibhaṅgāstināstihīnasamottamam|  
@@ -248,6 +250,5 @@ prāpya yuktyā nayaṃ śāntaḥ bhāvābhāvaprahāṇataḥ||72||
 idampratyayatājñānāt dṛṣṭijālavinirgataḥ|  
 aspṛṣṭaṃ yāti nirvāṇaṃ rāgapratighamohahaḥ||73||
 
-śūnyatāsaptatervṛttiḥ
-
+śūnyatāsaptatervṛttiḥ  
 ācāryanāgārjunapādakṛtā samāptā||

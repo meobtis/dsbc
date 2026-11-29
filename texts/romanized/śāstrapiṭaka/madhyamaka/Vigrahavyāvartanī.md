@@ -1,16 +1,18 @@
 ---
 title: Vigrahavyāvartanī
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 254
 source_url: https://www.dsbcproject.org/canon-text/book/254
+source_edition: 'Madhyamakaśāstra of Nāgārjuna. ed. Vaidya, P. L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1960.'
 chapters_count: 1
 bibliography:
   Title: Madhyamakaśāstra of Nāgārjuna
   Editor: Vaidya, P. L.
-  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit
-    Learning
+  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
   Year: '1960'
   Book in Other version: N/A
@@ -26,8 +28,7 @@ technical_details:
 
 # Vigrahavyāvartanī
 
-vigrahavyāvartanī
-
+vigrahavyāvartanī  
 sarveṣāṃ bhāvānāṃ sarvatra na vidyate svabhāvaścet|  
 tvadvacanamasvabhāvaṃ na nivartayituṃ svabhāvamalam||1||
 
@@ -163,8 +164,7 @@ kiṃ te pramāṇasiddhyā tāni yadarthaṃ prasiddhaṃ tat||45||
 atha tu pramāṇasiddhirbhavatyapekṣyaiva te prameyāṇi|  
 vyatyaya evaṃ sati te dhruvaṃ pramāṇaprameyāṇām||46||
 
-atha tai pramāṇasiddhyā prameyasiddhiḥ prameyasiddhyā cā
-
+atha tai pramāṇasiddhyā prameyasiddhiḥ prameyasiddhyā cā  
 bhavati pramāṇasiddhirnāstyubhayasyāpi te siddhiḥ||47||
 
 sidhyanti hi pramāṇairyadi prameyāṇi tāni taireva|  
@@ -240,4 +240,6 @@ prabhavati ca śūnyateyaṃ yasya prabhavanti tasya sarvārthāḥ|
 prabhavati na tasya kiṃ na bhavati śūnyatā yasyeti||71||
 
 yaḥ śūnyatāṃ pratītyasamutpādaṃ madhyamāṃ pratipadamanekārthām|  
-nijagāda praṇamāmi tamapratimasaṃbuddham||72|| iti||
+nijagāda praṇamāmi tamapratimasaṃbuddham||72||
+
+iti||

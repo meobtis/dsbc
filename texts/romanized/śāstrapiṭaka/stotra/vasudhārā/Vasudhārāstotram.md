@@ -1,10 +1,13 @@
 ---
 title: Vasudhārāstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vasudhārā
 category_path: Romanized»śāstrapiṭaka»stotra»vasudhārā
 book_id: 219
 source_url: https://www.dsbcproject.org/canon-text/book/219
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,32 +30,24 @@ technical_details:
 
 vasudhārāstotram
 
-yā samyaguktavidhibhiḥ paripathyamānā
-
+yā samyaguktavidhibhiḥ paripathyamānā  
 lakṣmīṃ dadāti vipulāṃ sugatopabhogān |  
-tāṃ dhāraṇīṃ sakalasattvahitaikacittāṃ
-
+tāṃ dhāraṇīṃ sakalasattvahitaikacittāṃ  
 bhaktyā namāmi satataṃ vasudhārasaṃjñām || 1 ||
 
-yā saṃsmṛtā sucirasusthataraṃ pravṛddhaṃ
-
+yā saṃsmṛtā sucirasusthataraṃ pravṛddhaṃ  
 dāridrayaduḥkhaduritaṃ śamate narāṇām |  
-tāṃ kalpavṛkṣasadṛśīṃ vasudhārasaṃjñāṃ
-
+tāṃ kalpavṛkṣasadṛśīṃ vasudhārasaṃjñāṃ  
 nityaṃ namāmi śirasā jagatāṃ hitāya || 2 ||
 
-ratnākarīṃ ratnanidhānakoṣāṃ
-
+ratnākarīṃ ratnanidhānakoṣāṃ  
 vicitraratnāṃ pratibhāsavarṣām |  
-ratnāvalīṃ ratnamayīṃ vicitrāṃ
-
+ratnāvalīṃ ratnamayīṃ vicitrāṃ  
 namāmi cāryāṃ vasudhāradhārām || 3 ||
 
-tāṃ ratnapāṇisaphalāmavabhāsayā te
-
+tāṃ ratnapāṇisaphalāmavabhāsayā te  
 tyāgāvataṃsadayaśekharamudvahantīm |  
-hārārdhahāracalakuṇḍalabhūṣitāṅgī-
-
+hārārdhahāracalakuṇḍalabhūṣitāṅgī-  
 māryāṃ namāmi vasuvṛṣṭikarīṃ śaraṇyām || 4 ||
 
 śrīvasudhārākalpoddhṛtaṃ vasudhārāstotraṃ samāptam |

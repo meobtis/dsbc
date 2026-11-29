@@ -1,10 +1,13 @@
 ---
 title: Vāgīśvaravarṇanāstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vāgīśvara
 category_path: Romanized»śāstrapiṭaka»stotra»vāgīśvara
 book_id: 204
 source_url: https://www.dsbcproject.org/canon-text/book/204
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,46 +30,34 @@ technical_details:
 
 vāgīśvaravarṇanāstotram
 
-brahmādidevamanujāsurapūjitāṅgaṃ
-
+brahmādidevamanujāsurapūjitāṅgaṃ  
 jñānādisarvanilayaṃ guṇarājavantam |  
-jñānādhipaṃ guṇamayaṃ guṇavṛddhimantaṃ
-
+jñānādhipaṃ guṇamayaṃ guṇavṛddhimantaṃ  
 vāgīśvaraṃ suraguruṃ satataṃ namāmi || 1 ||
 
-vedādiśāstraracanākhilamantravijñaṃ
-
+vedādiśāstraracanākhilamantravijñaṃ  
 stotraiḥ kathādibhiraśeṣasugītaśabdam |  
-yaṃ kīryayanti munayo naravāṇyabhijñaṃ
-
+yaṃ kīryayanti munayo naravāṇyabhijñaṃ  
 vāgīśvaraṃ suraguruṃ satataṃ namāmi || 2 ||
 
-jñānapradhānakaśarīramacintyabuddhiṃ
-
+jñānapradhānakaśarīramacintyabuddhiṃ  
 vācaspatiṃ divi bhuvi stutakīrtidaṃ tam |  
-jñāneśvaraṃ tribhuvaneśacarācaraṃ taṃ
-
+jñāneśvaraṃ tribhuvaneśacarācaraṃ taṃ  
 vāgīśvaraṃ suraguruṃ satataṃ namāmi || 3 ||
 
-ratnādiśilpaparikalpanapūrṇajñeyaṃ
-
+ratnādiśilpaparikalpanapūrṇajñeyaṃ  
 citraṃ vicitritaguṇaṃ janamānanīyam |  
-sarvajñakārakadharād hṛdi brahmapuñjaṃ
-
+sarvajñakārakadharād hṛdi brahmapuñjaṃ  
 vāgīśvaraṃ suraguruṃ satataṃ namāmi || 4 ||
 
-caryāvidhau ratipatiṃ sthiradhairyabodhiṃ
-
+caryāvidhau ratipatiṃ sthiradhairyabodhiṃ  
 dhyānādhipaṃ vividhinā sukharañjanīyam |  
-vidyāpratiṣṭhitaguruṃ bhuvanetipūrṇaṃ
-
+vidyāpratiṣṭhitaguruṃ bhuvanetipūrṇaṃ  
 vāgīśvaraṃ suraguruṃ satataṃ namāmi || 5 ||
 
-vāṇīpatiṃ bhujacatuṣṭayabāṇacāpaṃ
-
+vāṇīpatiṃ bhujacatuṣṭayabāṇacāpaṃ  
 pustaṃ kṛpāṇamaniśaṃ kramaśo dadhānam |  
-sarveṣṭadaṃ jagati yaccaṇāravindaṃ
-
+sarveṣṭadaṃ jagati yaccaṇāravindaṃ  
 vāgīśvaraṃ suraguruṃ satataṃ namāmi || 6 ||
 
 śrīvāgīśvaravarṇanāstotraṃ samāptam |

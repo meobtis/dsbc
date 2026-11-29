@@ -1,10 +1,13 @@
 ---
 title: Svayambhūstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/svayambhū
 category_path: Romanized»śāstrapiṭaka»stotra»svayambhū
 book_id: 198
 source_url: https://www.dsbcproject.org/canon-text/book/198
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -45,6 +48,5 @@ praghāsamātramīkṣitaḥ svayaṃbhuvaṃ namāmyaham || 5 ||
 paṭhanti ye narā mudā svayaṃbhuvaḥ stutiṃ sadā |  
 trivargasiddhimāpya te labhanti muktimeva tām || 6 ||
 
-śrībṛhatsvayaṃbhūpurāṇoddhṛtaṃ śikhinirmitaṃ
-
+śrībṛhatsvayaṃbhūpurāṇoddhṛtaṃ śikhinirmitaṃ  
 svayambhūstotraṃ samāptam |

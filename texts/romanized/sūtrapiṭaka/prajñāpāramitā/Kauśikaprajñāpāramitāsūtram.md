@@ -1,16 +1,18 @@
 ---
 title: Kauśikaprajñāpāramitāsūtram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/prajñāpāramitā
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 69
 source_url: https://www.dsbcproject.org/canon-text/book/69
+source_edition: 'Mahāyāna-sūtra-saṃgrahaḥ ( part 1). ed. Vaidya, P.L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1961.'
 chapters_count: 1
 bibliography:
   Title: Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
   Editor: Vaidya, P.L
-  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit
-    Learning
+  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
   Year: '1961'
   Book in Other version: N/A
@@ -26,17 +28,22 @@ technical_details:
 
 # Kauśikaprajñāpāramitāsūtram
 
-kauśikaprajñāpāramitāsūtram|  
+kauśikaprajñāpāramitāsūtram|
+
 namo sarvabuddhabodhisattvebhyaḥ||
 
 evaṃ mayā śrutam| ekasmin samaye bhagavān rājagṛhe viharati sma gṛdhrakūṭe parvate mahatā bhikṣusaṃghena sārdhamanekaiśca bodhisattvaśatasahasraiḥ sarvaiḥ kumārabhūtaiḥ| tatra khalu bhagavān śakraṃ devānāmindramāmantrayate sma||
 
 ayaṃ kauśika prajñāpāramitāyāḥ arthaḥ-prajñāpāramitā na dvayena draṣṭavyā na advayena| na nimittato na animittataḥ| na āyūhato na nirāyūhataḥ| notkṣepato na prakṣepataḥ| na saṃkleśato na asaṃkleśataḥ| na vyavadānato na avyavadānataḥ| notsargato na anutsargataḥ| na sthānato na asthānataḥ| na yogato na ayogataḥ| na saṃbandhato na asaṃbandhataḥ| na pratyayato na apratyayataḥ| na dharmato na adharmataḥ| na tathata(yā) na atathata(yā) na bhūtakoṭyā na abhūtakoṭyā (vedi)tavyā||
 
-evamevāyaṃ sa kauśika prajñāpāramitāyāḥ arthaḥ| tadyathā sarvadharmasamatvāt prajñāpāramitā samā| sarvadharmaviviktatvāt prajñāpāramitā viviktā| sarvadharmācalatvāt prajñāpāramitā acalā| sarvadharmāmanyatvāt prajñāpāramitā amanyatā| sarvadharmābhīrutvāt prajñāpāramitā abhīru| sarvadharmācchambhitatayā prajñāpāramitā acchambhī | sarvadharmaikarasatvāt prajñāpāramitā ekarasā| sarvadharmānutpādatvāt prajñāpāramitā anutpādā| sarvadharmānirodhatvāt prajñāpāramitā anirodhā| gaganakalpatvāt sarvadharmāṇāṃ prajñāpāramitā gaganakalpā| rūpāparyantatvāt prajñāpāramitā aparyantā| evaṃ vedanāsaṃjñāsaṃskāravijñānāparyantatvāt prajñāpāramitā aparyantā| pṛthivīdhātvaparyantatvāt prajñāpāramitā aparyantā| evamabdhātu-tejodhātu-vāyudhātu-ākāśadhātu-vijñānadhātvaparyantatvāt prajñāpāramitā aparyantā| sumervaparyantatvāt prajñāpāramitā aparyantā| samudrāparyantatvāt prajñāpāramitā aparyantā| vajrasamatvāt prajñāpāramitā samā| sarvadharmābhedatvāt prajñāpāramitā abhedā| sarvadharma(svabhāvā)nupalabdhitvāt prajñāpāramitā anupalabdhiḥ| sarvadharmavibhāva(nā)-samatvāt prajñāpāramitā(a)vibhāva(nā)-samā| sarvadharmaniśceṣṭatvāt prajñāpāramitā niśceṣṭā| sarvadharmācintyatvāt prajñāpāramitā acintyeti||
+evamevāyaṃ sa kauśika prajñāpāramitāyāḥ arthaḥ| tadyathā sarvadharmasamatvāt prajñāpāramitā samā| sarvadharmaviviktatvāt prajñāpāramitā viviktā| sarvadharmācalatvāt prajñāpāramitā acalā| sarvadharmāmanyatvāt prajñāpāramitā amanyatā| sarvadharmābhīrutvāt prajñāpāramitā abhīru| sarvadharmācchambhitatayā prajñāpāramitā acchambhī | sarvadharmaikarasatvāt prajñāpāramitā ekarasā| sarvadharmānutpādatvāt prajñāpāramitā anutpādā| sarvadharmānirodhatvāt prajñāpāramitā anirodhā| gaganakalpatvāt sarvadharmāṇāṃ prajñāpāramitā gaganakalpā| rūpāparyantatvāt prajñāpāramitā aparyantā| evaṃ vedanāsaṃjñāsaṃskāravijñānāparyantatvāt prajñāpāramitā aparyantā|
 
-evaṃ dānapāramitā-śīlapāramitā-kṣāntipāramitā-vīryapāramitā-
+pṛthivīdhātvaparyantatvāt prajñāpāramitā aparyantā| evamabdhātu-tejodhātu-vāyudhātu-ākāśadhātu-vijñānadhātvaparyantatvāt prajñāpāramitā aparyantā| sumervaparyantatvāt prajñāpāramitā aparyantā| samudrāparyantatvāt prajñāpāramitā aparyantā| vajrasamatvāt prajñāpāramitā samā| sarvadharmābhedatvāt prajñāpāramitā abhedā| sarvadharma(svabhāvā)nupalabdhitvāt prajñāpāramitā anupalabdhiḥ| sarvadharmavibhāva(nā)-samatvāt prajñāpāramitā(a)vibhāva(nā)-samā|
 
+sarvadharmaniśceṣṭatvāt prajñāpāramitā niśceṣṭā|  
+sarvadharmācintyatvāt prajñāpāramitā acintyeti||
+
+evaṃ dānapāramitā-śīlapāramitā-kṣāntipāramitā-vīryapāramitā-  
 dhyānapāramitā-prajñāpāramitātrimaṇḍalapariśuddhyaparyantatvāt prajñāpāramitā aparyantā iti||
 
 prajñāpāramitā ucyate yaduta aṣṭādaśaśūnyatā| tadyathā- ādhyātmaśūnyatā bahirdhāśūnyatā ādhyātmābahirdhāśūnyatā śūnyatāśūnyatā mahāśūnyatā paramā(rtha)śūnyatā saṃskṛtaśūnyatā asaṃskṛtaśūnyatā atyantaśūnyatā anādyagraśūnyatā (ana)pakāraśūnyatā prakṛtiśūnyatā svalakṣaṇaśūnyatā sarvadharmaśūnyatā anupalambhaśūnyatā abhāvaśūnyatā svabhāvaśūnyatā abhāvasvabhāvaśūnyatā iti| ayamucyate saṃkṣiptena prajñāpāramiteti||

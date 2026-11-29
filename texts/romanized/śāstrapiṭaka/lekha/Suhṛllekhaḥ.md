@@ -1,10 +1,13 @@
 ---
 title: Suhṛllekhaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/lekha
 category_path: Romanized»śāstrapiṭaka»lekha
 book_id: 235
 source_url: https://www.dsbcproject.org/canon-text/book/235
+source_edition: 'Suhṛllekhaḥ. ed. Tendzin, Padma. India: Central Institute of Higher Tibetan Studies, 2002.'
 chapters_count: 1
 bibliography:
   Title: Suhṛllekhaḥ
@@ -25,8 +28,7 @@ technical_details:
 
 # Suhṛllekhaḥ
 
-ācāryanāgārjunaviracitaḥ
-
+ācāryanāgārjunaviracitaḥ  
 suhṛllekhaḥ
 
 prakṛtisukṛtārhaguṇāḍhya sugatavacobhyaḥ samudānītāśca mayā|  
@@ -401,4 +403,4 @@ loke prasārya śamayan narān yuvatisukharatadevāṃśca bhūmau||122||
 kleśopahatasattvasya jātibhayamaraṇanāśakaṃ jinendrākhyam|  
 lokottaramakliṣṭaṃ śāntābhayākṣayanāmaiva padamāpnuhi||123||
 
-iti  suhṛllekha samāptā||
+iti suhṛllekha samāptā||

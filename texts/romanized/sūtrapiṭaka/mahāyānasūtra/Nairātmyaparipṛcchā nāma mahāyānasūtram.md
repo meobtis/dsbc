@@ -1,16 +1,18 @@
 ---
 title: Nairātmyaparipṛcchā nāma mahāyānasūtram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/mahāyānasūtra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 51
 source_url: https://www.dsbcproject.org/canon-text/book/51
+source_edition: 'Mahāyāna-sūtra-saṃgrahaḥ ( part 1). ed. Vaidya, P.L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1961.'
 chapters_count: 1
 bibliography:
   Title: Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
   Editor: Vaidya, P.L
-  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit
-    Learning
+  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
   Year: '1961'
   Book in Other version: N/A
@@ -26,23 +28,23 @@ technical_details:
 
 # Nairātmyaparipṛcchā nāma mahāyānasūtram
 
-nairātmyaparipṛcchā nāma mahāyānasūtram |  
+nairātmyaparipṛcchā nāma mahāyānasūtram |
+
 atha te tīrthikā upalambhadṛṣṭayaḥ savikalpāḥ savitarkā mahāyānikamupasṛtya sādarakṛtāñjalipuṭā nairātmyapraśnaṃ paripṛcchanti sma-nairātmakaṃ śarīramiti kulaputra sarvajñena nirdiśyate | yadi śarīraṃ nairātmakam, paramātmā na vidyate | tat kasmātsakāśādete hasitaruditakrīḍitakrodhamānerṣyāṃpaiśunyādayaḥ samutpadyante ? tadasmākaṃ saṃdehaṃ mocayitumarhati bhagavān-kimasti śarīre paramātmā, kiṃ vā nāsti ?
 
 mahāyānikāḥ prāhuḥ-mārṣāḥ, śarīre paramātmā astītyucyate, na hi nāstīti | dvayamatra nocyate | asti paramātmetyucyamāne mārṣā mithyāpralāpaḥ | yadyasti, tatkathaṃ mārṣāḥ keśanakhadantacarmaromasirāmāṃsāsthimedamajjāsnāyuplīhāntranālaśiraḥkaracaraṇāṅgasakalaśarīre sa bāhyābhyantare vicāryamāṇe na dṛśyate paramātmā ?
 
-tīrthikāḥ prāhuḥ-na dṛśyate kulaputra paramātmā | māṃsacakṣuṣā vayaṃ na paśyāmaḥ | kadāciddivyacakṣuṣaḥ paśyanti |  
+tīrthikāḥ prāhuḥ-na dṛśyate kulaputra paramātmā | māṃsacakṣuṣā vayaṃ na paśyāmaḥ | kadāciddivyacakṣuṣaḥ paśyanti |
+
 mahāyānikāḥ prāhuḥ-na mārṣā divyacakṣuṣo'pi paśyanti | yasya na varṇo na rūpaṃ na saṃskāraḥ, tatkathaṃ dṛśyate ?
 
-tīrthikāḥ prāhuḥ-kiṃ nāsti ? mahāyānikāḥ prāhuḥ-nāstītyucyamāne mārṣā mithyāpralāpaḥ | yadi nāsti, tatkathamasya ete hasitaruditakrīḍitakrodhamānerṣyāpaiśunyādayaḥ saṃbhavanti ? tena nāstīti vaktuṃ na pāryate | ubhāvetau dvau nocyete |  
-tīrthikāḥ prāhuḥ-yadi kulaputra nocyate astīti vā nāstīti vā, tatkimatrālambanaṃ bhavatu ?
+tīrthikāḥ prāhuḥ-kiṃ nāsti ? mahāyānikāḥ prāhuḥ-nāstītyucyamāne mārṣā mithyāpralāpaḥ | yadi nāsti, tatkathamasya ete hasitaruditakrīḍitakrodhamānerṣyāpaiśunyādayaḥ saṃbhavanti ? tena nāstīti vaktuṃ na pāryate | ubhāvetau dvau nocyete |
 
+tīrthikāḥ prāhuḥ-yadi kulaputra nocyate astīti vā nāstīti vā, tatkimatrālambanaṃ bhavatu ?  
 mahāyānikāḥ prāhuḥ-na mārṣāḥ kiṃcidālambanaṃ bhavati |  
-tīrthikāḥ prāhuḥ- kiṃ śūnyamākāśamiva ?
-
+tīrthikāḥ prāhuḥ- kiṃ śūnyamākāśamiva ?  
 mahāyānikāḥ prāhuḥ-evametanmārṣāḥ, evametat | śūnyamākāśamiva |  
-tīrthikāḥ prāhuḥ-yadyevaṃ kulaputra, tadete hasitaruditakrīḍitakrodhamānerṣyāpaiśunyādayaḥ kathaṃ draṣṭavyāḥ ?
-
+tīrthikāḥ prāhuḥ-yadyevaṃ kulaputra, tadete hasitaruditakrīḍitakrodhamānerṣyāpaiśunyādayaḥ kathaṃ draṣṭavyāḥ ?  
 mahāyānikāḥ prāhuḥ-svapnamāyendrajālasadṛśā draṣṭavyāḥ |  
 tīrthikāḥ prāhuḥ-kīdṛśī maya, kīdṛśaḥ svapnaḥ, kidṛśa indrajāla iti ?
 
@@ -88,7 +90,7 @@ prapañcasamatikrāntaṃ bodhicittasya lakṣaṇam || 12 ||
 na kāṭhinyaṃ na ca mṛdutvaṃ na coṣṇaṃ naiva śītalam |  
 na saṃsparśaṃ na ca grāhyaṃ bodhicittasya lakṣaṇam || 13 ||
 
-na dīrghaṃ nāpi vā hrasvaṃ na piṇḍaṃ  na trikoṇakam |  
+na dīrghaṃ nāpi vā hrasvaṃ na piṇḍaṃ na trikoṇakam |  
 na kṛśaṃ nāpi na sthūlaṃ bodhicittasya lakṣaṇam || 14 ||
 
 na śveta nāpi raktaṃ ca na kṛṣṇaṃ na ca pītakam |  

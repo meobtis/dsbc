@@ -1,10 +1,13 @@
 ---
 title: Śiṣyalekha
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/lekha
 category_path: Romanized»śāstrapiṭaka»lekha
 book_id: 234
 source_url: https://www.dsbcproject.org/canon-text/book/234
+source_edition: 'Śiṣyalekha. ed. I. Minaev. St. Petersburg: Oriental Institute, 1889.'
 chapters_count: 1
 bibliography:
   Title: Śiṣyalekha
@@ -38,20 +41,20 @@ saṃpāditābhimatalokamanorathasya cintāmaṇeriva parārtharasaikavṛttiḥ
 yaḥ sarvadāparasukhaikaraso babhūva duḥkhena duḥkhamagamatparamaṃ pareṣām |  
 atyarthamāhitamahākaruṇāguṇasya yasyātmaduḥkhasukhamantaritaṃ tadeva ||3||
 
-bicchi sāvayasi yasya śiraḥ parārtha   sannayanapaṅkajatāmabāpa |  
-svārtha puna  sitātapatrā pṛthvī babhūva niśiteva kṛpāṇadhārā ||4||
+bicchi sāvayasi yasya śiraḥ parārtha sannayanapaṅkajatāmabāpa |  
+svārtha puna sitātapatrā pṛthvī babhūva niśiteva kṛpāṇadhārā ||4||
 
 lokopakāranirataprakaṭodayena śulka guṇo''balena |  
 doṣāndhakārabhidureṇa manorameṇa yenoditena śaśineva jagatprakāśam ||5||
 
-cūḍāvibhūṣaṇamibottamaratnakalpamūḍhaṃ śirobhirurubhiḥ phaṇināṃ  |  
+cūḍāvibhūṣaṇamibottamaratnakalpamūḍhaṃ śirobhirurubhiḥ phaṇināṃ |  
 yacchāsanaṃ śubhamakhaṇḍabiśuddhabṛttaṃ pātālamūrdhani layatimiraṃ pramārṣṭi ||6||
 
 dharmāmbuvāha iva yo 'bhyudito hitāya dharmāmṛtaṃ jalamibaikarasaṃ babarṣa |  
-tāpāpa  yadanekarasa  ||7||
+tāpāpa yadanekarasa ||7||
 
 vistīrṇanimnabimalaprakaṭāśrayeṣu pātreṣu sarvaparimardasaheṣu yeṣu |  
-tatsaṃsthitaṃ bhavati sarvajanopakāraṃ  ||8||
+tatsaṃsthitaṃ bhavati sarvajanopakāraṃ ||8||
 
 tajjāgaraṃ maraṇajanmajarāpahāri ye nāpnuvanti na pibanti na dhārayanti |  
 te māhitā baḍulamohamahāmadena dhamādriyante ||9||
@@ -147,7 +150,7 @@ tāpārditasya dahanaṃ tu hitānilo'pi śotārditasya dahano 'pi karoti śīta
 atyugrakarmapariṇāmavimohitasya viśvaṃ tadāsya viparītamidaṃ vibhāti ||39||
 
 śūcīmukhasya baḍuyojanabhīmakukṣerārtasya vāripibato 'pi mahāsamudre |  
-aprāpta eva pṛthukaṇṭhadarīpra  taśleṣmoṣmaṇā jalalavaḥ pariśoṣameti ||40
+aprāpta eva pṛthukaṇṭhadarīpra taśleṣmoṣmaṇā jalalavaḥ pariśoṣameti ||40
 
 cañcacchaṭānika pīvarasārameyadaṃṣṭrāṅkurāgrakuliśakṣatacūrṇitāṅgaḥ |  
 kṣārāmbupūrṇataravaitaraṇītaṭeṣu niṣkṛṣyate viṣamakoṭiśitopaleṣū ||41||
@@ -248,7 +251,8 @@ mohāndhakāragahanā biṣayā biṣaśca durvāravegacapalā viṣayā biṣa�
 kāmā viṣaśca biṣayāśca nitrupyamānāḥ śreyo viṣaṃ na viṣayā viṣamasvabhāvāḥ |  
 ekatra janmati viṣaṃ viṣatāṃ janmāntare'pi viṣayā viṣatāṃ prayānti ||73||
 
-biṣasya biṣayāṇāṃ ca duramatyantagocaram | upayuktaṃ viṣaṃ hanti biṣayāḥ smaraṇādapi ||74||
+biṣasya biṣayāṇāṃ ca duramatyantagocaram |  
+upayuktaṃ viṣaṃ hanti biṣayāḥ smaraṇādapi ||74||
 
 saṃsṛṣṭaṃ vrajati viṣaṃ biṣeṇa śantiṃ sanmantrairagadadharaiśca sādhyamānam |  
 yuktaṃ vā bhavati viṣaṃ hitāya nṝṇāṃ na tvevaṃ viṣayamahābiṣaṃ kadācit||75||

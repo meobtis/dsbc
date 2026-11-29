@@ -1,8 +1,10 @@
 import re
-from typing import Any, Dict, List, Optional
+from html import unescape
+from typing import Any, Dict, List, Tuple
+
 from bs4 import BeautifulSoup
 
-from .utils import clean_sanskrit_text
+from .readable import clean_spaces
 
 
 def parse_master_list(html: str, script_name: str) -> List[Dict[str, Any]]:
@@ -99,7 +101,7 @@ def parse_content_page(html: str) -> Dict[str, Any]:
         return {
             "title": "",
             "technical_details": {},
-            "text": "",
+            "lines": [],
         }
 
     # Chapter / section title
@@ -121,23 +123,71 @@ def parse_content_page(html: str) -> Dict[str, Any]:
                 if k:
                     tech_details[k] = v
 
-    # Extract text:
-    # First remove header chrome: breadcrumbs, title, technical details header, title-info
-    for el in ns.find_all(["ul", "h3", "h5", "div"]):
-        el.extract()
-
-    raw_html = str(ns)
-    # Replace <br/> and closing </p> with newlines to ensure proper spacing
-    normalized_html = re.sub(r"<\s*br\s*/?>", "\n", raw_html, flags=re.I)
-    normalized_html = re.sub(r"</p>", "\n\n", normalized_html, flags=re.I)
-
-    soup2 = BeautifulSoup(normalized_html, "html.parser")
-    raw_text = soup2.get_text()
-
-    formatted_text = clean_sanskrit_text(raw_text)
-
     return {
         "title": title,
         "technical_details": tech_details,
-        "text": formatted_text,
+        "lines": text_lines(html),
     }
+
+
+# The HTML that DSBC's pages really use inside a text. Anything else in angle brackets is the editor's own
+# (``<na>``, ``<adhivāsayet>``, ``<ii-2>``) and is part of the text.
+HTML_TAG = re.compile(
+    r"<(/?)(br|p|div|span|i|b|o:p|relin-btn|center|pre)(?=[\s/>])(?:\"[^\"]*\"|'[^']*'|[^'\">])*>", re.I
+)
+BLOCK_TAGS = {"p": ("p", "P"), "pre": ("p", "P"), "center": ("p", "P"), "div": ("d", "D")}
+TEXT_START = "<!-- end of title information -->"
+TEXT_END = '<div class="callout large secondary mycallout">'
+# Page furniture that some pages carry inside the text.
+BOILERPLATE = {"end of title information", "technical details", "book links", "no data available."}
+# One passage where an editor saved "<yathā: "tena ... kṛtaṁ</p>" as a tag with a list of attributes.
+BROKEN_TAG = re.compile(r'<(yathā:) ((?:[^\s<>]+="" )*[^\s<>]+="")></yathā:>')
+
+
+def _repair_broken_tag(m: re.Match) -> str:
+    words = re.findall(r'([^\s=]+)=""', m.group(2))
+    if words[-2:] != ["kṛtaṁ<", "p"]:
+        return m.group(0)
+    return f"&lt;{m.group(1)} " + " ".join(words[:-2] + ["kṛtaṁ"]) + "</p>"
+
+
+def text_lines(html: str) -> List[Tuple[str, str]]:
+    """The lines of a content page's text, each with the breaks that precede it in the source.
+
+    A break is "b" for ``<br>``, "p"/"P" for the start/end of a paragraph and "d"/"D" for the start/end of
+    a division. Source newlines are only spaces, as in a browser.
+    """
+    start = html.find(TEXT_START)
+    end = html.find(TEXT_END, start)
+    if start < 0 or end < 0:
+        return []
+    body = BROKEN_TAG.sub(_repair_broken_tag, html[start + len(TEXT_START) : end])
+
+    lines: List[Tuple[str, str]] = []
+    gap: List[str] = []
+    buffer: List[str] = []
+
+    def flush() -> None:
+        text = unescape("".join(buffer))
+        buffer.clear()
+        # Closing "tags" of the editor's angle brackets were added by whatever saved the page.
+        text = re.sub(r"</(?:na|ii-\d+|yathā:|adhivāsayet)>", "", text) if "</" in text else text
+        text = clean_spaces(re.sub(r"\s+", " ", text))
+        if text and text.lower() not in BOILERPLATE:
+            lines.append(("".join(gap), text))
+            gap.clear()
+
+    position = 0
+    for tag in HTML_TAG.finditer(body):
+        buffer.append(body[position : tag.start()])
+        position = tag.end()
+        closing, name = tag.group(1), tag.group(2).lower()
+        if name == "br":
+            flush()
+            gap.append("b")
+        elif name in BLOCK_TAGS:
+            flush()
+            gap.append(BLOCK_TAGS[name][bool(closing)])
+    buffer.append(body[position:])
+    flush()
+    return lines

@@ -1,10 +1,13 @@
 ---
 title: Ṣaḍgatikārikāḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/kāvya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 858
 source_url: https://www.dsbcproject.org/canon-text/book/858
+source_edition: 'South Asian classical studies No. 13 (Ṣaḍgatikārikāḥ). ed. Kiyoshi Okano. Fukuoka, Japan: Kyushu University, 2018.'
 chapters_count: 1
 bibliography:
   Title: South Asian classical studies No. 13 (Ṣaḍgatikārikāḥ)
@@ -27,951 +30,724 @@ technical_details:
 
 Ṣaḍgatikārikāḥ
 
-(guṇino jitajeyasya
-
+(guṇino jitajeyasya  
 samyagjñānāvabhāsinaḥ|  
-parārthakāriṇo nityaṁ
-
+parārthakāriṇo nityaṁ  
 trilokaguruṇo namaḥ||)
 
 (1)
 
-kāyāvāgmānasaṁ karma
-
+kāyāvāgmānasaṁ karma  
 kṛtaṁ yac ca śubhāśubham|  
-lokas tasya phalaṁ bhuṅkte
-
+lokas tasya phalaṁ bhuṅkte  
 kartā nānyo 'sti kasya cit||
 
 (2)
 
-iti sarve kṛpāviṣṭās
-
+iti sarve kṛpāviṣṭās  
 trailokyaguravo jināḥ|  
-uktavantas tathā tad dhi
-
+uktavantas tathā tad dhi  
 karmaṇo yasya yat phalam||
 
 (3)
 
-tad vakṣāmi samāsena
-
+tad vakṣāmi samāsena  
 śrotuṁ yuktaṁ bhavārthibhiḥ|  
-karma kartuṁ vihātuṁ ca
-
+karma kartuṁ vihātuṁ ca  
 sadasadgatihetukam||
 
 (4)
 
-lobhamohabhayakrodhā
-
+lobhamohabhayakrodhā  
 ye narā naraghātinaḥ|  
-saṁvadhyānyāṁś ca hiṁsanti
-
+saṁvadhyānyāṁś ca hiṁsanti  
 saṁjīvaṁ yānti te dhruvam||
 
 (5)
 
-saṁvatsarasahasrāṇi
-
+saṁvatsarasahasrāṇi  
 bahūny api hatā hatāḥ|  
-saṁjīvanti yatas tatra
-
+saṁjīvanti yatas tatra  
 tena saṁjīva ucyate||
 
 (6)
 
-mātāpitṛsuhṛdbandhu-
-
+mātāpitṛsuhṛdbandhu-  
 mitradrohakarāś ca ye|  
-paiśunyānṛtavaktāraḥ
-
+paiśunyānṛtavaktāraḥ  
 kālasūtrābhigāminaḥ||
 
 (7)
 
-kālasūtreṇa saṁsūtrya
-
+kālasūtreṇa saṁsūtrya  
 pāṭyante dāruvad yataḥ|  
-jvaladbhiḥ krakacais tatra
-
+jvaladbhiḥ krakacais tatra  
 kālasūtras tataḥ smṛtaḥ||
 
 (8)
 
-dāvādau dahanair dāhaṁ
-
+dāvādau dahanair dāhaṁ  
 dehināṁ vidadhāti yaḥ|  
-sa tīvrair jvalanair jantus
-
+sa tīvrair jvalanair jantus  
 tapyate tapane raṭan||
 
 (9)
 
-tīvraṁ tapanasaṁtāpaṁ
-
+tīvraṁ tapanasaṁtāpaṁ  
 tanoty eva nirantaram|  
-yat tato 'nvarthayā loke
-
+yat tato 'nvarthayā loke  
 khyātas tapanasaṁjñayā||
 
-dharmādharmaviparyāsaṁ
-
+dharmādharmaviparyāsaṁ  
 nāstiko yaḥ prakāśayan|  
-saṁtāpayati cānyāṁś ca
-
+saṁtāpayati cānyāṁś ca  
 tapyate sa pratāpane||
 
 (10)
 
-pratāpayati tatrasthān
-
+pratāpayati tatrasthān  
 sattvāṁs tīvreṇa vahninā|  
-tapanātiśayenāsau
-
+tapanātiśayenāsau  
 proktas tasmāt pratāpanaḥ||
 
 (11)
 
-ajaiḍakaśṛgālāṁś ca
-
-śaśākhumṛgasūkarān
-
-anyāṁś ca prāṇino ghnanti
-
-saṁghātaṁ yānti te narāḥ||
+ajaiḍakaśṛgālāṁś ca śaśākhumṛgasūkarān anyāṁś ca prāṇino ghnanti saṁghātaṁ yānti te narāḥ||
 
 (12)
 
-saṁhatās tatra ghātyante
-
+saṁhatās tatra ghātyante  
 samyag vā hananaṁ yataḥ|  
-tasmāt saṁghāta ity evaṁ
-
+tasmāt saṁghāta ity evaṁ  
 vikhyāto 'nvarthasaṁjñayā||
 
-kāyavāgmānasaṁ tāpaṁ
-
+kāyavāgmānasaṁ tāpaṁ  
 ye kurvantīha dehinām|  
-kaṭukāpaṭikā ye ca
-
+kaṭukāpaṭikā ye ca  
 rauravaṁ yānti te narāḥ||
 
 (13)
 
-tīvreṇa vahninā tatra
-
+tīvreṇa vahninā tatra  
 dahyamānā nirantaram|  
-raudraṁ ravaṁ vimuñcanti
-
+raudraṁ ravaṁ vimuñcanti  
 yatas tasmāt sa rauravaḥ||
 
 (14)
 
-devadvijaguror dravyaṁ
-
+devadvijaguror dravyaṁ  
 hṛtaṁ yair duḥkhinām iha|  
-te mahārauravaṁ yānti
-
+te mahārauravaṁ yānti  
 ye cānyasvāpahāriṇaḥ||
 
 (15)
 
-raudratvād vahnidāhasya
-
+raudratvād vahnidāhasya  
 ravasya ca mahattayā|  
-rauravo hi mahāṁs tasya
-
+rauravo hi mahāṁs tasya  
 mahattvarauravād api||
 
 (16)
 
-kṛtvā guṇādhike tīvram
-
+kṛtvā guṇādhike tīvram  
 apakāraṁ nihatya ca|  
-mātāpitṛgurūn kalpam
-
+mātāpitṛgurūn kalpam  
 avīcau pacyate dhruvam||
 
 (17)
 
-asthīny api viśīryante
-
+asthīny api viśīryante  
 raudrāgnau tatra dehinām|  
-yato na vīciḥ saukhyasya
-
+yato na vīciḥ saukhyasya  
 tenāvīcir udāhṛtaḥ||
 
 (18)
 
-mithodroharatā ye'tra
-
+mithodroharatā ye'tra  
 raṇe ghnantīva dehinaḥ|  
-pāpād asinakhās te tu
-
+pāpād asinakhās te tu  
 jāyante duḥkhabhāginaḥ||
 
 (19)
 
-nakhā evāsayas teṣām
-
+nakhā evāsayas teṣām  
 āyasā jvalitāḥ kharāḥ|  
-tair anyonyaṁ nikṛntanti
-
+tair anyonyaṁ nikṛntanti  
 yat tenāsinakhāḥ smṛtāḥ||
 
 (20)
 
-lohajvalitatīkṣṇāgrāṁ (or grāḥ)
-
+lohajvalitatīkṣṇāgrāṁ (or grāḥ)  
 ṣoḍośāṅgulakaṇṭakām (or kāḥ)|  
-balād ārohyate krandan
-
+balād ārohyate krandan  
 śālmalīṁ (or līḥ) pāradārikaḥ||
 
 (21)
 
-lohadaṁṣṭrā mahākāyā
-
+lohadaṁṣṭrā mahākāyā  
 jvalitās tīvrabhairavāḥ|  
-āśliṣya bhakṣayanty enaṁ
-
+āśliṣya bhakṣayanty enaṁ  
 paradārāpahāriṇam||
 
-āraṭanto 'pi khādyante
-
+āraṭanto 'pi khādyante  
 śvagṛdhrolūkavāyasaiḥ|  
-asipattravane chinnā
-
+asipattravane chinnā  
 narā viśvāsaghātinaḥ||
 
 (22)
 
-ayoguḍāni bhojyante
-
+ayoguḍāni bhojyante  
 prataptāni punaḥ punaḥ|  
-pāyyante kvathitaṁ tāmraṁ
-
+pāyyante kvathitaṁ tāmraṁ  
 ye parasvāpahāriṇaḥ||
 
 (23)
 
-krūraiḥ śvabhir ayodaṁṣṭraiḥ
-
+krūraiḥ śvabhir ayodaṁṣṭraiḥ  
 khādyante vivaśā bhṛśam|  
-varṣakoṭī raṭanto 'pi
-
+varṣakoṭī raṭanto 'pi  
 ye sadākheṭake ratāḥ||
 
 (24)
 
-matsyādīñ jalajān hatvā
-
+matsyādīñ jalajān hatvā  
 jvalattāmradravodakām|  
-yāti vaitaraṇīṁ śaśvad
-
+yāti vaitaraṇīṁ śaśvad  
 vahninā dahyate naraḥ||
 
 (25)
 
-yaḥ svārthalavasaṁmūḍho
-
+yaḥ svārthalavasaṁmūḍho  
 vyavahāram adhārmikam|  
-karoti narake krandan
-
+karoti narake krandan  
 sa cakreṇābhipīḍyate||
 
 (26)
 
-pīḍā bahubhir ākāraiḥ
-
+pīḍā bahubhir ākāraiḥ  
 kṛtā yair dehinām iha|  
-pīḍyante te ciraṁ taptair
-
+pīḍyante te ciraṁ taptair  
 yantraparvatamudgaraiḥ||
 
-bhedakā dharmasetūnāṁ
-
+bhedakā dharmasetūnāṁ  
 ye cāsanmārgavādinaḥ|  
-kṣuradhārācitaṁ mārgaṁ
-
+kṣuradhārācitaṁ mārgaṁ  
 gatvā krāmanti te narāḥ||
 
 (27)
 
-nakhaiḥ saṁcūrṇya yūkādīṁś
-
+nakhaiḥ saṁcūrṇya yūkādīṁś  
 cūrṇyante meṣaparvataiḥ|  
-bhūyo bhūyo mahākāyāḥ
-
+bhūyo bhūyo mahākāyāḥ  
 krandantas te śaracchatam||
 
 (28)
 
-vrataṁ yas tu samāśritya
-
+vrataṁ yas tu samāśritya  
 samyag no parirakṣati|  
-sa śīryamānamāṁsāsthiḥ
-
+sa śīryamānamāṁsāsthiḥ  
 kukūle pacyate dhruvam||
 
 (29)
 
-aṇunāpi hi yaḥ kaścin
-
+aṇunāpi hi yaḥ kaścin  
 mithyājīvena jīvati|  
-bhakṣyate kṛmibhiś caṇḍaiḥ
-
+bhakṣyate kṛmibhiś caṇḍaiḥ  
 sa magno gūthamṛttike||
 
 (30)
 
-dṛṣṭvāpi vrīhimadhyasthān
-
+dṛṣṭvāpi vrīhimadhyasthān  
 prāṇinaś cūrṇayanti ye|  
-āyasair muṣalais taptaiḥ
-
+āyasair muṣalais taptaiḥ  
 kṣobhyante te punaḥ punaḥ||
 
 (31)
 
-atyantakrodhanāḥ krūrāḥ
-
+atyantakrodhanāḥ krūrāḥ  
 śaṭhāḥ pāpābhikāṅkṣiṇaḥ|  
-paravyasanahṛṣṭāś ca
-
+paravyasanahṛṣṭāś ca  
 jāyante yamarākṣasāḥ||
 
 (32)
 
-sarveṣām eva duḥkhānāṁ
-
+sarveṣām eva duḥkhānāṁ  
 bījaṁ mṛdvādibhedataḥ|  
-kāyavāgmānasaṁ pāpaṁ
-
+kāyavāgmānasaṁ pāpaṁ  
 yat tad aṇv api varjayet||
 
 narakakāṇḍaṁ samāptam||
 
 (33)
 
-haṁsapārāvatādīnāṁ
-
+haṁsapārāvatādīnāṁ  
 kharāṇām api rāgiṇām|  
-yonau rāgeṇa jāyante
-
+yonau rāgeṇa jāyante  
 mūḍhāḥ kīṭādiyoniṣu||
 
 (34)
 
-sarpāḥ krodhopanāhābhyāṁ
-
+sarpāḥ krodhopanāhābhyāṁ  
 mānastabdhā mṛgādhipāḥ|  
-abhimānena jāyante
-
+abhimānena jāyante  
 gardabhaśvādiyoniṣu||
 
 (35)
 
-mātsaryeṣyādidoṣeṇa
-
+mātsaryeṣyādidoṣeṇa  
 vānarāḥ pretya dehinaḥ|  
-jāyante mukharā dhṛṣṭāś
-
+jāyante mukharā dhṛṣṭāś  
 capalātmāś ca vāyasāḥ||
 
 (36)
 
-vadhabandhanamātsaryair
-
+vadhabandhanamātsaryair  
 gavāśvādiṣu dehinaḥ|  
-jāyante krūrakarmāṇo
-
+jāyante krūrakarmāṇo  
 lūtāḥ kharjūravṛścikāḥ||
 
 (37)
 
-vyāghramārjāragomāyu-
-
+vyāghramārjāragomāyu-  
 ṛkṣagṛdhravṛkādayaḥ|  
-jāyante pretya māṁsādāḥ
-
+jāyante pretya māṁsādāḥ  
 krodhanā matsarā narāḥ||
 
 (38)
 
-dātāraḥ krodhanāḥ krūrā
-
+dātāraḥ krodhanāḥ krūrā  
 narā nāgamaharddhikāḥ|  
-bhavanti tyāgino darpāt
-
+bhavanti tyāgino darpāt  
 krodhāc ca garuḍeśvarāḥ||
 
 (39)
 
-kṛtaṁ yat pāpakaṁ karma
-
+kṛtaṁ yat pāpakaṁ karma  
 svayaṁ vākkāyamānasam|  
-triyañcas tena jāyante
-
+triyañcas tena jāyante  
 tan manāg api mā kṛthāḥ||
 
 triyakkāṇḍaṁ samāptam
 
 (40)
 
-bhakṣyabhojyāpahartāro
-
+bhakṣyabhojyāpahartāro  
 ye kṣudrā dānavarjitāḥ|  
-bhavanti kuṇapāhārāḥ
-
+bhavanti kuṇapāhārāḥ  
 pretās te kaṭapūtanāḥ||
 
 (41)
 
-viheṭhayanti ye bālān
-
+viheṭhayanti ye bālān  
 vañcayanty api tṛṣṇayā|  
-te 'pi garbhamalāhārā
-
+te 'pi garbhamalāhārā  
 jāyante kaṭapūtanāḥ||
 
-hīnācārātidīnāś ca
-
+hīnācārātidīnāś ca  
 matsarā nityakāṅkṣiṇaḥ|  
-jāyante ye narāḥ pretya
-
+jāyante ye narāḥ pretya  
 pretās te galagaṇḍakāḥ||
 
 (42)
 
-dānaṁ nivārayaty eva
-
+dānaṁ nivārayaty eva  
 na ca kiṁcid dadāti yaḥ|  
-kṣutkṣāmo 'sau mahākukṣiḥ
-
+kṣutkṣāmo 'sau mahākukṣiḥ  
 pretaḥ śūcīmukho bhavet||
 
 (43)
 
-dhanaṁ rakṣati vaṁśārthaṁ
-
+dhanaṁ rakṣati vaṁśārthaṁ  
 na bhuṅkte na dadāti yaḥ|  
-dattādāyī tataḥ pretaḥ
-
+dattādāyī tataḥ pretaḥ  
 śrāddhabhoktā sa jāyate||
 
 (44)
 
-yaḥ parasvāpahārepsur
-
+yaḥ parasvāpahārepsur  
 dattvā caivānutapyate|  
-bhoktā viṭśleṣmavāntānāṁ
-
+bhoktā viṭśleṣmavāntānāṁ  
 pretya pretaḥ sa jāyate||
 
 (45)
 
-apriyaṁ vakti yaḥ krodhād
-
+apriyaṁ vakti yaḥ krodhād  
 vākyaṁ marmāvaghaṭṭanam|  
-bhavaty ulkāmukhaḥ pretaḥ
-
+bhavaty ulkāmukhaḥ pretaḥ  
 suciraṁ tena karmaṇā||
 
 (46)
 
-kurute kalahaṁ yas tu
-
+kurute kalahaṁ yas tu  
 niṣkṛpaḥ krūramānasaḥ|  
-kṛmikīṭapataṅgādaḥ
-
+kṛmikīṭapataṅgādaḥ  
 preto 'sau jyotiko bhavet||
 
 (47)
 
-grāmakūṭo dadāty eva
-
+grāmakūṭo dadāty eva  
 yo dānaṁ pīḍayaty api|  
-kumbhāṇḍo vikṛtākāraḥ
-
+kumbhāṇḍo vikṛtākāraḥ  
 pūjyamānaḥ sa jāyate||
 
 (48)
 
-nirdayāḥ prāṇino ghnanti
-
+nirdayāḥ prāṇino ghnanti  
 bhakṣyārthaṁ ye dadaty api|  
-bhakṣyabhojyāni te 'vaśyaṁ
-
+bhakṣyabhojyāni te 'vaśyaṁ  
 labhanti pretya rākṣasāḥ||
 
 (49)
 
-gandhamālāratā nityaṁ
-
+gandhamālāratā nityaṁ  
 mandakrodhāḥ pradāyakāḥ|  
-gandharvāḥ pretya jāyante
-
+gandharvāḥ pretya jāyante  
 devānāṁ ratihetavaḥ||
 
 (50)
 
-krodhanaḥ piśunaḥ kaś cid
-
+krodhanaḥ piśunaḥ kaś cid  
 arthārthaṁ yaḥ prayacchati|  
-sa piśācaḥ praduṣṭātmā
-
+sa piśācaḥ praduṣṭātmā  
 jāyate vikṛtānanaḥ||
 
 (51)
 
-nityapraduṣṭāś capalāḥ
-
+nityapraduṣṭāś capalāḥ  
 parapīḍākarā narāḥ|  
-saṁpradānaratā nityaṁ
-
+saṁpradānaratā nityaṁ  
 bhūtāḥ pretya bhavanti te||
 
-krūrāḥ kruddhāḥ pradātāraḥ
-
+krūrāḥ kruddhāḥ pradātāraḥ  
 priyāsavasurāś ca ye|  
-jāyante pretya yakṣās te
-
+jāyante pretya yakṣās te  
 krūrātmānah surāpriyāḥ||
 
 (52)
 
-mātāpitṛgurūn yānair
-
+mātāpitṛgurūn yānair  
 ye nayanti yathepsitam|  
-vimānacāriṇo yakṣā
-
+vimānacāriṇo yakṣā  
 jāyante te sukhānvitāḥ||
 
 (53)
 
-tṛṣṇāmātsaryadoṣeṇa
-
+tṛṣṇāmātsaryadoṣeṇa  
 pretya pretā bhavanty amī|  
-yakṣādayaḥ śubhaiḥ kliṣṭair
-
+yakṣādayaḥ śubhaiḥ kliṣṭair  
 atas tān parivarjayet||
 
 pretakāṇḍaṁ samāptam
 
 (54)
 
-devāsuramanuṣyeṣu
-
+devāsuramanuṣyeṣu  
 dīrgham āyur ahiṁsayā|  
-jāyate hiṁsayālpāyur
-
+jāyate hiṁsayālpāyur  
 ato hiṁsāṁ vivarjayet||
 
 (55)
 
-kuṣṭhakṣayajvaronmādā
-
+kuṣṭhakṣayajvaronmādā  
 ye cānye vyādhayo nṛṇām|  
-bhavanti kṛtair bhūteṣu
-
+bhavanti kṛtair bhūteṣu  
 vadhabandhanatāḍanaiḥ||
 
 (56)
 
-yo hi hartā parasvānāṁ
-
+yo hi hartā parasvānāṁ  
 na ca kiṁcit prayacchati|  
-mahatāpi prayatnena
-
+mahatāpi prayatnena  
 sa dravyaṁ nādhigacchati||
 
 (57)
 
-adattaṁ vittam ādāya
-
+adattaṁ vittam ādāya  
 dānāni ca dadāti yaḥ|  
-sa pretya dravyavān bhūtvā
-
+sa pretya dravyavān bhūtvā  
 bhūyo bhavati nirdhanaḥ||
 
 (58)
 
-yo na hartā na dātā ca
-
+yo na hartā na dātā ca  
 na cātikṛpaṇo naraḥ|  
-kṛcchreṇa mahatā dravyaṁ
-
+kṛcchreṇa mahatā dravyaṁ  
 sthiraṁ sa labhate dhruvam||
 
 (59)
 
-yo na hartā parasvānāṁ
-
+yo na hartā parasvānāṁ  
 tyāgavān vītamatsaraḥ|  
-ahāryaṁ vipulaṁ vittam
-
+ahāryaṁ vipulaṁ vittam  
 iṣṭaṁ sa labhate naraḥ||
 
 (60)
 
-āyurvarṇabalopetaḥ
-
+āyurvarṇabalopetaḥ  
 śrīmān rogavivarjitaḥ|  
-sukhī ca sa bhaven nityaṁ
-
+sukhī ca sa bhaven nityaṁ  
 yo dadātīha bhojanam||
 
 (61)
 
-salajjo rūpavān bhogī
-
+salajjo rūpavān bhogī  
 succhāyaḥ prāṇināṁ priyaḥ|  
-sa bhaved vastralābhī ca
-
+sa bhaved vastralābhī ca  
 yo vastrāṇi prayacchati||
 
 (62)
 
-āvāsaṁ yo dadātīha
-
+āvāsaṁ yo dadātīha  
 suprasannena cetasā|  
-prāsādāḥ sarvakāmāś ca
-
+prāsādāḥ sarvakāmāś ca  
 jāyante tasya dehinaḥ||
 
 (63)
 
-upānatsaṁkramādīni
-
+upānatsaṁkramādīni  
 ye prayacchanti mānavāḥ|  
-bhavanti sukhino nityaṁ
-
+bhavanti sukhino nityaṁ  
 yānāni ca labhanti te||
 
 (64)
 
-prapākūpataḍāgādīn
-
+prapākūpataḍāgādīn  
 kārayitvā jalāśrayān|  
-sukhinas tyaktasaṁtāpā
-
+sukhinas tyaktasaṁtāpā  
 niṣpipāsā bhavanti te||
 
-puṣpair abhyarcitaḥ śrīmāñ
-
+puṣpair abhyarcitaḥ śrīmāñ  
 charaṇyaḥ sarvadehinām|  
-sadā samṛddhaḥ sa bhaved
-
+sadā samṛddhaḥ sa bhaved  
 ārāmaṁ yaḥ prayacchati||
 
 (65)
 
-vidyādānena pāṇḍityaṁ
-
+vidyādānena pāṇḍityaṁ  
 prajñābhyāsena cāpyate|  
-bhaiṣajyābhayadānena
-
+bhaiṣajyābhayadānena  
 rogamuktas tu jāyate||
 
 (66)
 
-dīpadānena cakṣuṣmān
-
-vādyadānena susvaraḥ
-
-śayanāsanadānena
-
-sukhī bhavati mānavaḥ||
+dīpadānena cakṣuṣmān vādyadānena susvaraḥ śayanāsanadānena sukhī bhavati mānavaḥ||
 
 (67)
 
-gavādīn yo dadātīha
-
+gavādīn yo dadātīha  
 bhojyaṁ kṣīrasamanvitam|  
-balavān varṇavān bhogī
-
+balavān varṇavān bhogī  
 dīrghāyuḥ sa bhaven naraḥ||
 
 (68)
 
-kanyādānena kāmānāṁ
-
+kanyādānena kāmānāṁ  
 lābhī syāt parivāravān|  
-dhanadhānyasamṛddhas tu
-
+dhanadhānyasamṛddhas tu  
 bhūmidānena jāyate||
 
 (69)
 
-pattraṁ puṣpaṁ phalaṁ toyam
-
+pattraṁ puṣpaṁ phalaṁ toyam  
 abhayaṁ vacanaṁ priyam|  
-yad yad evepsitaṁ bhaktyā
-
+yad yad evepsitaṁ bhaktyā  
 dātavyaṁ tat tad arthinaḥ||
 
 (70)
 
-kleśayitvā dadātīha
-
+kleśayitvā dadātīha  
 svargārthaṁ vā bhayena vā|  
-yaśaḥsaukhyābhilāṣād vā
-
+yaśaḥsaukhyābhilāṣād vā  
 kliṣṭaṁ sa labhate phalam||
 
 (71)
 
-svakārthanirapekṣeṇa
-
+svakārthanirapekṣeṇa  
 kṛpāviṣṭena cetasā|  
-parārthaṁ yo dadātīha
-
+parārthaṁ yo dadātīha  
 so 'kliṣṭaṁ phalam aśnute||
 
 (72)
 
-yat kiṁcid dīyate 'nyasmai
-
+yat kiṁcid dīyate 'nyasmai  
 yathākālaṁ yathāvidhi|  
-tena tena prakāreṇa
-
+tena tena prakāreṇa  
 tat sarvam upatiṣṭhate||
 
-parān anupahatyaiva
-
+parān anupahatyaiva  
 yathākālaṁ yathepsitam|  
-akleśayitvā dātavyaṁ
-
+akleśayitvā dātavyaṁ  
 hitaṁ dharmāvirodhi yat||
 
 (73)
 
-evaṁ hi dīyamānasya
-
+evaṁ hi dīyamānasya  
 dānasyaiva phalodayaḥ|  
-dānaṁ hi sarvasaukhyānām
-
+dānaṁ hi sarvasaukhyānām  
 ananyat kāraṇaṁ matam||
 
 (74)
 
-virataḥ paradārebhyo
-
+virataḥ paradārebhyo  
 dārān iṣṭān avāpnuyāt|  
-svebhyo 'py adeśakālau ca
-
+svebhyo 'py adeśakālau ca  
 varjayan puṁstvam ṛcchati||
 
 (75)
 
-paradāreṣu saṁsaktaṁ
-
+paradāreṣu saṁsaktaṁ  
 cittaṁ yo na niyacchati|  
-anaṅgeṣu ca rajyeta
-
+anaṅgeṣu ca rajyeta  
 sa pumān strītvam ṛcchati||
 
 (76)
 
-strītvaṁ jugupsate yā tu
-
+strītvaṁ jugupsate yā tu  
 suśilā mandarāgiṇī|  
-puṁstvam ākāṅkṣate nityaṁ
-
+puṁstvam ākāṅkṣate nityaṁ  
 sā nārī naratāṁ vrajet||
 
-yas tu samyaṅ nirātaṅkaṁ
-
+yas tu samyaṅ nirātaṅkaṁ  
 brahmacaryaṁ niṣevate|  
-tejasvī sadguṇaḥ śrīmān
-
+tejasvī sadguṇaḥ śrīmān  
 devair api sa pūjyate||
 
 (77)
 
-dṛḍhasmṛtir asaṁmūḍho
-
+dṛḍhasmṛtir asaṁmūḍho  
 madyapānāniṣevaṇāt|  
-jāyate satyavādī ca
-
+jāyate satyavādī ca  
 yaśaḥsaukhyānvitaḥ pumān||
 
 (78)
 
-bhinnānām api sattvānāṁ
-
+bhinnānām api sattvānāṁ  
 bhedaṁ naiva karoti yaḥ|  
-abhedyaparivāro 'sau
-
+abhedyaparivāro 'sau  
 jāyate sthiramānasaḥ||
 
 (79)
 
-yas tv ājñāṁ kurute nityaṁ
-
+yas tv ājñāṁ kurute nityaṁ  
 gurūṇāṁ hṛṣṭamānasaḥ|  
-hitāhitābhidhāyī ca
-
+hitāhitābhidhāyī ca  
 sa syād ādeyavāṅ naraḥ||
 
 (80)
 
-nīcāḥ parāvamānena
-
+nīcāḥ parāvamānena  
 viparyāsena codgatāḥ|  
-bhavanti sukhinaḥ saukhyaṁ
-
+bhavanti sukhinaḥ saukhyaṁ  
 duḥkhaṁ dattvā ca duḥkhinaḥ||
 
 (81)
 
-paraprapañcābhiratāḥ
-
-śaṭhāś cānṛtavādinaḥ|  
-kubjavāmanatāṁ yānti
-
-ye ca rūpābhimāninaḥ
+paraprapañcābhiratāḥ śaṭhāś cānṛtavādinaḥ| kubjavāmanatāṁ yānti ye ca rūpābhimāninaḥ
 
 (82)
 
-jaḍo vijñānamātsaryād
-
+jaḍo vijñānamātsaryād  
 bhaven mūkaḥ priyāpriyaḥ|  
-bādhiryaṁ yāti mūḍhātmā
-
+bādhiryaṁ yāti mūḍhātmā  
 hitavākyābhyasūyakaḥ||
 
 (83)
 
-duḥkhaṁ pāpasya puṇyasya
-
+duḥkhaṁ pāpasya puṇyasya  
 sukhaṁ miśrasya miśritam|  
-sarvaṁ sādṛśyanisyandam
-
+sarvaṁ sādṛśyanisyandam  
 abhyūhyaṁ karmaṇaḥ phalam||
 
 manuṣyakāṇḍaṁ samāptam||
 
 (84)
 
-śāṭhyena māyayā nityaṁ
-
+śāṭhyena māyayā nityaṁ  
 caraty akṛtakilbiṣaḥ|  
-kalipriyaḥ pradātā ca
-
+kalipriyaḥ pradātā ca  
 sa bhaved asureśvaraḥ||
 
 asurakāṇḍaṁ samāptam||
 
 (85)
 
-nātmanā yaḥ sukhākāṅkṣī
-
+nātmanā yaḥ sukhākāṅkṣī  
 na ca hṛṣyet parigrahaiḥ|  
-grahāṇām agraṇīś cāsau
-
+grahāṇām agraṇīś cāsau  
 mahārājikatāṁ vrajet||
 
 (86)
 
-mātāpitṛkulayeṣṭha-
-
+mātāpitṛkulayeṣṭha-  
 pūjakas tyāgavān kṣamī|  
-hṛṣyate yo na kalahais
-
+hṛṣyate yo na kalahais  
 tridaśeṣu sa jāyate||
 
 (87)
 
-na vigrahe ratā naiva
-
+na vigrahe ratā naiva  
 kalahe hṛṣṭamānasāḥ|  
-ekāntakuśalodyuktā
-
+ekāntakuśalodyuktā  
 ye ca yāmopagās tu te||
 
 (88)
 
-bahuśrutā dharmadharāḥ
-
+bahuśrutā dharmadharāḥ  
 suprajñā mokṣakāṅkṣiṇaḥ|  
-guṇair ye parihṛṣṇāś ca
-
+guṇair ye parihṛṣṇāś ca  
 narās te tuṣitopagāḥ||
 
 (89)
 
-śīlapradānavinaye
-
+śīlapradānavinaye  
 pravṛttā ye svayaṁ narāḥ|  
-mahotsāhāś ca te 'vaśyaṁ
-
+mahotsāhāś ca te 'vaśyaṁ  
 nirmāṇaratigāminaḥ||
 
-adīnasattvā ye śreṣṭhāḥ
-
+adīnasattvā ye śreṣṭhāḥ  
 pradānadamasaṁyamaiḥ|  
-guṇādhikāś ca ye yānti
-
+guṇādhikāś ca ye yānti  
 paranirmitatāṁ dhruvam||
 
 (90)
 
-śīlena svargam āpnoti
-
+śīlena svargam āpnoti  
 dhyānena ca viśeṣataḥ|  
-yathābhūtaparijñānāt
-
+yathābhūtaparijñānāt  
 paryante cāpunarbhavaḥ||
 
 (91)
 
-śubhāśubhaphalaṁ karma
-
+śubhāśubhaphalaṁ karma  
 yad etat kathitaṁ sphuṭam|  
-śubhena labhyate saukhyaṁ
-
+śubhena labhyate saukhyaṁ  
 duḥkhaṁ tv aśubhasaṁbhavam||
 
 (92)
 
-mṛtyur vyādhir jarā caiva
-
+mṛtyur vyādhir jarā caiva  
 cintanīyam idaṁ trayam|  
-viprayogaḥ priyaiḥ sārdhaṁ
-
+viprayogaḥ priyaiḥ sārdhaṁ  
 karmaṇāṁ ca svakaṁ phalam||
 
 (93)
 
-evaṁ virāgam āpnoti
-
+evaṁ virāgam āpnoti  
 viraktaḥ puṇyam ṛcchati|  
-pāpaṁ ca varjayaty evaṁ
-
+pāpaṁ ca varjayaty evaṁ  
 tac ca saṁkṣepataḥ śṛṇu||
 
 (94)
 
-samyakparārthakaraṇaṁ
-
+samyakparārthakaraṇaṁ  
 parānarthavivarjanam|  
-puṇyaṁ viparyayāt pāpam
-
+puṇyaṁ viparyayāt pāpam  
 uktam etad mahātmanā||
 
 devakāṇḍaṁ samāptam||
 
 (95)
 
-āryasaddharmasmṛtyupasathāna-
-
-mahāyānasūtrāntāt samākṛṣṭā
-
-mahāpaṇḍitāśvaghoṣena
-
-ṣaḍgatikārikāḥ samāptāḥ||
+āryasaddharmasmṛtyupasathānamahāyānasūtrāntāt samākṛṣṭā mahāpaṇḍitāśvaghoṣena ṣaḍgatikārikāḥ samāptāḥ||
 
 (96)

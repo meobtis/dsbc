@@ -1,10 +1,13 @@
 ---
 title: Ārya ṃaitreya-vyākaraṇaṃ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/mahāyānasūtra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 26
 source_url: https://www.dsbcproject.org/canon-text/book/26
+source_edition: 'Gilgit Manuscripts. ed. Dutt, Nalinaksa. Delhi: Sri Satguru Publications, 1984.'
 chapters_count: 1
 bibliography:
   Title: Gilgit Manuscripts
@@ -25,8 +28,7 @@ technical_details:
 
 # Ārya ṃaitreya-vyākaraṇaṃ
 
-ārya ṃaitreya-vyākaraṇaṃ
-
+ārya ṃaitreya-vyākaraṇaṃ  
 namaḥ āryamaitreyāya|  
 śāriputro mahāprajñaḥ dharmasenāpatibibhuḥ|  
 lokānāmanukampāya śāstāraṃ paryapṛcchata||1||
@@ -223,7 +225,8 @@ anenaiva pramāṇena mānavānāṃ puraskṛtaḥ|
 maitreyasya pitā tatra pravrajyāṃ niṣkramiṣyati||63||
 
 tato gṛhapatistatra sudhano nāma viśrutaḥ|  
-pravrajiṣyati śuddhātmā maitreyasyānuśāsane||64|  
+pravrajiṣyati śuddhātmā maitreyasyānuśāsane||64|
+
 strīratnamatha śaṅkhasya viśākhā nāma viśrutā|  
 aśītibhiścaturbhiśca sahasraiḥ saṃpuraṣkṛtā||
 

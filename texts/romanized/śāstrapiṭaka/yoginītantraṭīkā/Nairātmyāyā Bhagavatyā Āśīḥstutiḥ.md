@@ -1,6 +1,8 @@
 ---
 title: Nairātmyāyā Bhagavatyā Āśīḥstutiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 929
@@ -25,61 +27,43 @@ technical_details:
 
 # Nairātmyāyā Bhagavatyā Āśīḥstutiḥ
 
-p.7
-
 nairātmyāyā bhagavatyā āśīḥstutiḥ
 
-oṁ namaḥ śrīnairātmāyai |  
-kleśā(śa)cchedā[di]kartrī sarucamahinibhāmbibhratī savyadiṣṇā
+oṁ namaḥ śrīnairātmāyai |
 
+kleśā(śa)cchedā[di]kartrī sarucamahinibhāmbibhratī savyadiṣṇā  
 bhāvābhāvāntakārddhāmparibhṛtamasṛjā mārahānyā nadoṣṇā |  
-cakraiścitraiścaturbhirbhagā(ga)hṛdayagaloṣṇīṣadeśeṣu yuktā
-
+cakraiścitraiścaturbhirbhagā(ga)hṛdayagaloṣṇīṣadeśeṣu yuktā  
 nairātmyā vo dadātā(vidadyā)cchamasukhamasamaṁ sarvadā raudrarūpāṁ(pā) ||1||
 
-bhāsvat khaṭvāṅgaghaṇṭāravasukhitajanā netrabhāga(?)dagdhaduṣṭā
-
+bhāsvat khaṭvāṅgaghaṇṭāravasukhitajanā netrabhāga(?)dagdhaduṣṭā  
 prajñopāyālikāliprakṛtinaraśiromālabhārā natāṅgī |  
-śrāpa(svāpe) svāntenduvimbe vihitanivā(va)satiḥ sāpi paryaṅkanṛtyā
-
+śrāpa(svāpe) svāntenduvimbe vihitanivā(va)satiḥ sāpi paryaṅkanṛtyā  
 nairātmānandarūpā jinagaṇajananī pātu vaḥ pāpahantrī ||2||
 
-tadvatyāstāṇḍavaṁ sajjinahṛdayahṛdo duṣṭasantrāsakartryā
-
+tadvatyāstāṇḍavaṁ sajjinahṛdayahṛdo duṣṭasantrāsakartryā  
 devyā nairātmikāyā vijitamadhudarābhendranīlāñjanāyāḥ |  
-nīlāmbhojadā(bhojā)ntarasthā taḍidiva kuṭilā bhāsurātīvatīkṣṇā
-
+nīlāmbhojadā(bhojā)ntarasthā taḍidiva kuṭilā bhāsurātīvatīkṣṇā  
 kartrī hantrī khilānāṁ śamayatukaluṣaṁ kāyavāṅmāsamvaḥ ||3||
 
-trāsādvibhrāṇarudramdivasavasurasaṁ sādhyakaṁ niḥsvaviśva -
-
+trāsādvibhrāṇarudramdivasavasurasaṁ sādhyakaṁ niḥsvaviśva -  
 nirbhāṣā(sā)bhāsvarākhyaṁ muṣitanuṣitakaṁ nirgatādityakṛtyam |  
-asya hyasya arutkaṁ (?) vigatamahamahārājikaṁ ragla (tna?)rakṣo
-
+asya hyasya arutkaṁ (?) vigatamahamahārājikaṁ ragla (tna?)rakṣo  
 nṛtyannairātmikāyā bhavatu bhayaharaṁ bhīmamṛ(vṛ)tteḥ sadā vaḥ ||4||
 
-nṛtyantī na[va]bhī rasairanupamairaṭṭa(ṭṭā)ṭṭahāsā'sitā
-
-cakrīkuṇḍalakaṇṭhikārucakasatkāñcīguṇānbibhratī
-
-piṅgordhvasthakarā karoṭakakarā kartrīdharā sasvanā
-
+nṛtyantī na[va]bhī rasairanupamairaṭṭa(ṭṭā)ṭṭahāsā'sitā  
+cakrīkuṇḍalakaṇṭhikārucakasatkāñcīguṇānbibhratī  
+piṅgordhvasthakarā karoṭakakarā kartrīdharā sasvanā  
 meghālīva balākinī sacapalā nairātmikā vo'vatu ||5||
 
-p.8
-
-devyā nirjitabhinnakajjalarucā nairātmyayā yatsvayaṁ
-
+devyā nirjitabhinnakajjalarucā nairātmyayā yatsvayaṁ  
 śuklaṁ padmamidaṅkare vinihitaṁ vāme vilagnopage |  
-pūrṇaṁ pūrayatāntavābhilaṣitaṁ raktena raktodaraṁ
-
+pūrṇaṁ pūrayatāntavābhilaṣitaṁ raktena raktodaraṁ  
 līlābdā(bjā)ntaravartti saṁpuṭamiva prodbhāsi candrārkayoḥ ||6||
 
-vāmasthā lalanāhvayā jalavahā prajñāṁśikā śūnyatā
-
+vāmasthā lalanāhvayā jalavahā prajñāṁśikā śūnyatā  
 savyasthā rasanāhvayāṅgajavahā kāruṇyabhāvātmikā |  
-madhyasthā tvavadhūtikā madavahā yā'bhinnarūpādvayā
-
+madhyasthā tvavadhūtikā madavahā yā'bhinnarūpādvayā  
 sā nāḍītrayarūpiṇī bhagavatī nairātmikā pātu vaḥ ||7||
 
 samāpteyaṁ nairātmyāyā bhagavatyā āśī(śīḥ)stutiḥ ||

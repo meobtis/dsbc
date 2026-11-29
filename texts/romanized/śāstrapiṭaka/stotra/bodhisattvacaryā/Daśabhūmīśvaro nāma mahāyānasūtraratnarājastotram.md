@@ -1,10 +1,13 @@
 ---
 title: Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/bodhisattvacaryā
 category_path: Romanized»śāstrapiṭaka»stotra»bodhisattvacaryā
 book_id: 139
 source_url: https://www.dsbcproject.org/canon-text/book/139
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,95 +30,69 @@ technical_details:
 
 daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram
 
-śamadamaniratānāṃ śāntadāntāśayānāṃ
-
+śamadamaniratānāṃ śāntadāntāśayānāṃ  
 khagapathasadṛśānāmantarīkṣasamānām|  
-khilamalavidhutanāṃ mārgajñānasthitānāṃ
-
+khilamalavidhutanāṃ mārgajñānasthitānāṃ  
 śṛṇuta varaviśeṣaṃ bodhisattvāṃśca śreṣṭhān|| 1||
 
-kuśalasatasahasraṃ saṃcitaṃ kalpakoṭayā
-
+kuśalasatasahasraṃ saṃcitaṃ kalpakoṭayā  
 subuddhaśatasahasraṃ pūjayitvā gṛhītam|  
-pratyekajinavarānvai pūjayitvā tvanantān
-
+pratyekajinavarānvai pūjayitvā tvanantān  
 sakalajagahitāya jāyate bodhicittam|| 2||
 
-uta tapatapitānāṃ kṣāntipāraṃgatānāṃ
-
+uta tapatapitānāṃ kṣāntipāraṃgatānāṃ  
 hṛtaśritacaritānāṃ puṇyajñānodgatānām|  
-vipulagatimatīnāṃ puṇyajñānāśayānāṃ
-
+vipulagatimatīnāṃ puṇyajñānāśayānāṃ  
 daśabalasamatulyaṃ jāyate bodhicittam|| 3||
 
-pramuditasumatīnāṃ dānadharme ratānāṃ
-
+pramuditasumatīnāṃ dānadharme ratānāṃ  
 sakalajagahitārthaṃ nityamevodyatānām|  
-jinaguṇaniratānāṃ sattvarakṣāvratānāṃ
-
+jinaguṇaniratānāṃ sattvarakṣāvratānāṃ  
 tribhuvanahitakartṛ jāyate bodhicittam|| 4||
 
-akuśalaviratānāṃ śuddhamārge sthitānāṃ
-
+akuśalaviratānāṃ śuddhamārge sthitānāṃ  
 vrataniyamaratānāṃ śāntasaumyendriyāṇām|  
-jinaśaraṇagatānāṃ bodhicaryāśayānāṃ
-
+jinaśaraṇagatānāṃ bodhicaryāśayānāṃ  
 tribhuvanahitasādhyaṃ jāyate bodhicittam|| 5||
 
-anugatakuśalānāṃ kṣāntisvārasyabhājāṃ
-
+anugatakuśalānāṃ kṣāntisvārasyabhājāṃ  
 viditaguṇarasānāṃ tyaktamānotsavānām|  
-nihitaśubhamatīnāṃ dānasaumyāśayānāṃ
-
+nihitaśubhamatīnāṃ dānasaumyāśayānāṃ  
 sakalahitavidhānaṃ jāyate bodhicittam|| 6||
 
-pracalati śubhakārye dhīravīryāḥ sahāyā
-
+pracalati śubhakārye dhīravīryāḥ sahāyā  
 nikhilajanahitārthaṃ prodyate mānasiṃhaḥ|  
-avirataguṇasādhyā nirjitakleśasaṃdhā
-
+avirataguṇasādhyā nirjitakleśasaṃdhā  
 jhaṭiti manasi teṣāṃ jāyate bodhicittam|| 7||
 
-susamavahitacittā dhvastamohāndhakārā
-
+susamavahitacittā dhvastamohāndhakārā  
 vigalitamadamānā tyaktasaṃkliṣṭamārgāḥ|  
-samasukhaniratā ye tyaktasaṃsārasaṃgā
-
+samasukhaniratā ye tyaktasaṃsārasaṃgā  
 jhaṭiti manasi teṣāṃ jāyate bodhicittam|| 8||
 
-vimalakhasamacittā jñānavijñānavijñā
-
+vimalakhasamacittā jñānavijñānavijñā  
 nihatanamucimārā vāntakleśābhimānāḥ|  
-jinapadaśaraṇasthā labdhatattvārthakāye
-
+jinapadaśaraṇasthā labdhatattvārthakāye  
 sapadi manasi teṣāṃ jāyate bodhicittam|| 9||
 
-tribhuvanaśivasādhyopāyavijñānadhīrāḥ
-
+tribhuvanaśivasādhyopāyavijñānadhīrāḥ  
 karibalaparihāropāyavidṛddhimantaḥ|  
-sugataguṇasamīhā ye ca puṇyānurāgā
-
+sugataguṇasamīhā ye ca puṇyānurāgā  
 sapadi manasi teṣāṃ jāyate bodhicittam|| 10||
 
-tribhuvanahitakāmā bodhisaṃbhārapūrtyai
-
+tribhuvanahitakāmā bodhisaṃbhārapūrtyai  
 praṇihitamanasā ye duṣkare'pi caranti|  
-avirataśubhakarma prodyatāṃ bodhisattvāḥ
-
+avirataśubhakarma prodyatāṃ bodhisattvāḥ  
 sapadi manasi teṣāṃ jāyate bodhicittam|| 11||
 
-daśabalaguṇakāmā bodhicaryānuraktā
-
+daśabalaguṇakāmā bodhicaryānuraktā  
 vijitakaribalaughāstyaktamānānuṣaṅgāḥ|  
-anugataśubhamārgā labdhadharmārthakāmā
-
+anugataśubhamārgā labdhadharmārthakāmā  
 jhaṭiti manasi teṣāṃ jāyate bodhicittam|| 12||
 
-iti gaṇitaguṇāṃśā bodhicaryāścarantu
-
+iti gaṇitaguṇāṃśā bodhicaryāścarantu  
 jinapadapraṇidhānā satsamṛddhiṃ labhantu|  
-tribhuvanapariśuddhā bodhicittaṃ labhantu
-
+tribhuvanapariśuddhā bodhicittaṃ labhantu  
 triśaraṇapariśuddhā bodhisattvā bhavantu|| 13||
 
 daśapāramitāḥ pūrya daśabhūmīśvaro bhavet|  
@@ -243,6 +220,5 @@ nirvidhnaṃ bodhimāsādya labhadhvaṃ saugataṃ padam|| 54||
 
 etāstā khalvāha jinaputro daśabodhisattvabhūmayaḥ samāsato nirdiṣṭāḥ sarvākāravaropetāḥ sarvajñānānugatā draṣṭavyāḥ| tasyāṃ velāyāmayaṃ trisāhasralokadhātuṣaḍvikāraṃ prākampata vividhāni ca puṇyāni viyatto nyapatan| divyamānuṣakāṇi ca bhūtāni saṃpravāditānyabhūvan, anumodanāṃśagena ca yāvadakaniṣṭhabhuvanaṃ vijñaptamabhūt||
 
-śrībodhisattvacaryāprasthānād daśabhūmīśvaro nāma
-
+śrībodhisattvacaryāprasthānād daśabhūmīśvaro nāma  
 mahāyānasūtraratnarājastotraṃ samāptam|

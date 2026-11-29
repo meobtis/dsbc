@@ -1,10 +1,13 @@
 ---
 title: Pañcaskandhaprakaraṇam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yogācāra
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 334
 source_url: https://www.dsbcproject.org/canon-text/book/334
+source_edition: 'Pañcaskandhaprakaraṇam. ed. Shastri, Shantibhiksu. India: Journal of Sampurnanda Sanskrit University, 1955.'
 chapters_count: 1
 bibliography:
   Title: Pañcaskandhaprakaraṇam
@@ -25,48 +28,41 @@ technical_details:
 
 # Pañcaskandhaprakaraṇam
 
-ācārya vasubandhuviracitam
-
-pañcaskandhaprakaraṇam
-
-prathamādhikāraḥ - skandhoddeśanirdeśakaḥ
-
-pañcaskandhāḥ
-
+ācārya vasubandhuviracitam  
+pañcaskandhaprakaraṇam  
+prathamādhikāraḥ - skandhoddeśanirdeśakaḥ  
+pañcaskandhāḥ  
 rupaskandhaḥ vedanāskandhaḥ saṃjñāskandhaḥ saṃskāraskandhaḥ vijñānaskandhaśca||1||
 
-rupasya dvau bhedau
-
+rupasya dvau bhedau  
 rupaṃ katamat| yat kiñcid rupaṃ sarvaṃ taccatvāri mahābhūtāni catvāri ca mahābhūtānyupādāya||2||
 
 mahābhūtanāmāni
 
 katamāni catvāri mahābhūtāni | pṛthivī dhātuḥ abdhātuḥ tejodhātuḥvāyudhātuśca||3||
 
-mahābhūtalakṣaṇāni
-
+mahābhūtalakṣaṇāni  
 tatra pṛthivīdhātuḥ katamaḥ| kaṭhinatā||4||
 
 abdhātuḥ katamaḥ| niṣyandatā||5||
 
-tejodhātuḥ katamaḥ uṣṇatā||6|  
+tejodhātuḥ katamaḥ uṣṇatā||6|
+
 vāyudhātuḥ katamaḥ| paunaḥ punyakampanatā||7||
 
-upādāyarupanāmāni
+upādāyarupanāmāni  
+upādayarupaṃ katamat| cakṣurindriyam, śrotrendriyam, ghraṇendriyam, jihvendriyam, kāyendriyam, rupam, śabdaḥ, gandhaḥ, rasaḥ, spraṣṭavyaikadeśaḥ, abijñaptiśca||8||
 
-upādayarupaṃ katamat| cakṣurindriyam, śrotrendriyam,  ghraṇendriyam, jihvendriyam, kāyendriyam,   rupam,  śabdaḥ, gandhaḥ, rasaḥ, spraṣṭavyaikadeśaḥ, abijñaptiśca||8||
-
-upādāyarupalakṣaṇāni
-
+upādāyarupalakṣaṇāni  
 cakṣurindrayaṃ katamat| varṇabiṣayo rupaprasādaḥ||9||
 
-śrotrendrayaṃ  katamat| śabdaviṣayo rupaprasādaḥ||10||
+śrotrendrayaṃ katamat| śabdaviṣayo rupaprasādaḥ||10||
 
-ghrāṇendriyam katamat| gandhaviṣayo  rupaprasādaḥ ||11||
+ghrāṇendriyam katamat| gandhaviṣayo rupaprasādaḥ ||11||
 
-jihvendriyam  katamat| rasaviṣayo  rupaprasādaḥ ||12||
+jihvendriyam katamat| rasaviṣayo rupaprasādaḥ ||12||
 
-kāyendriyam katamat| spraṣṭavyaviṣayo  rupaprasādaḥ ||13||
+kāyendriyam katamat| spraṣṭavyaviṣayo rupaprasādaḥ ||13||
 
 rupaṃ katamat| cakṣurgocaraḥ| varṇaḥ saṃsthānam bijñaptiśca||14||
 
@@ -81,8 +77,7 @@ spraṣṭavyaḥ katamaḥ| kāyagocaraḥ | mahābhūtānyupādāya ślakṣ�
 abijñaptirupaṃ katamat |vijñaptisamādhisaṃbhūtaṃ rupam anidarśanam apratigham ||19||
 
 rupaskandhaḥ soniddeśaḥ pariniṣṭhitaḥ |  
-atha vedanā salakṣaṇaprabhedā
-
+atha vedanā salakṣaṇaprabhedā  
 vedanā katamā| trividho'nubhavaḥ | sukhaḥ duḥkhaḥ aduḥkhāsukhaśca ||20||
 
 sukho yasmin nirudhde saṃyogecchā jāyate ||21||
@@ -92,13 +87,13 @@ duḥkho yasminnutpanne viyogecchā jāyate ||22||
 aduḥkhāsukho yasminnutpanne nobhayecchā jāyane ||23||
 
 vedanaskandhaḥ sonideśanirdeśaḥ parinisṭhataḥ |  
-atha saṃjñā lakṣaṇa prabhedā
-
+atha saṃjñā lakṣaṇa prabhedā  
 saṃjñā katamā | viṣayanimittod grahaṇam ||24 ||
 
-sā tridhā parittā mahadgatā  apramāṇā ca ||25||
+sā tridhā parittā mahadgatā apramāṇā ca ||25||
 
-saṃjñā skandhaḥ soddeśanirdeśaḥ parinisṭhitaḥ |  
+saṃjñā skandhaḥ soddeśanirdeśaḥ parinisṭhitaḥ |
+
 saṃskārāṇāṃ dvaubhedau
 
 saṃskārāḥ katame | vedanāsaṃjñābhyāmanye caitāḥ cittaviprayuktāśca ||26||
@@ -107,12 +102,11 @@ tatra caitadharmāḥ katame | ye dharmārścittena saṃprayuktāḥ ||27||
 
 caitaparisaṃkhyānam
 
-te katame| sparśaḥ manaskāraḥ vedanā saṃjñā cetanā  chandaḥ  adhimokṣaḥ  smṛtiḥ  samādhiḥ  prajñā  śradhdā hrīḥ  apatrapā  alobhaḥ  kuśalamūlam adveṣaḥkuśalamūlam amohaḥkuśalamūlam vīryam praśrabdhiḥ  apramādaḥ  upekṣā  avihiṃsā  rāga  pratighaḥ  mānaḥ  avidyā  dṛṣṭiḥ  vicikitsā  krodha upanāhaḥ mrakṣaḥ pradāśaḥ īrṣyā mātsaryarm māyā śāṭhyam madaḥ ahiṃsā  āhrikyam anapatrāpyam  styānam, auddhatyam, āśraddhyam, kauśīddhyam pramādaḥ muṣitāsmṛti, bikṣepaḥ, aprasajanyam, kaukrityam, middham,vitarkaḥ, vicāraśca ||28||
+te katame| sparśaḥ manaskāraḥ vedanā saṃjñā cetanā chandaḥ adhimokṣaḥ smṛtiḥ samādhiḥ prajñā śradhdā hrīḥ apatrapā alobhaḥ kuśalamūlam adveṣaḥkuśalamūlam amohaḥkuśalamūlam vīryam praśrabdhiḥ apramādaḥ upekṣā avihiṃsā rāga pratighaḥ mānaḥ avidyā dṛṣṭiḥ vicikitsā krodha upanāhaḥ mrakṣaḥ pradāśaḥ īrṣyā mātsaryarm māyā śāṭhyam madaḥ ahiṃsā āhrikyam anapatrāpyam styānam, auddhatyam, āśraddhyam, kauśīddhyam pramādaḥ muṣitāsmṛti, bikṣepaḥ, aprasajanyam, kaukrityam, middham,vitarkaḥ, vicāraśca ||28||
 
 eteśāṃ paśca sarvatragāḥ | pañcapratiniyataviṣayā |ekādaśakuśalāḥ |ṣaṭkleśāḥ| śiṣṭā upakleśāḥ| catvāro'nyatrāpi bhavantītyaniyatāḥ||29||
 
-caittalakṣaṇāni
-
+caittalakṣaṇāni  
 sparśaḥkatamaḥ| trikasaṃnipāte indriyavikāraparicchedaḥ||30||
 
 manaskāraḥ katamaḥ| cetasa ābhogaḥ||31||
@@ -151,11 +145,11 @@ upekṣā katamā | alobhādīn vīryantān niśritya cittasamatā | cittapraśa
 
 avihiṃsā katamā | vihiṃsāpratipakṣaḥ karuṇā||48||
 
-rāgaḥ katamaḥ |upādānaskandheṣvabhyarthanā | adhyavasānam ||49
+rāgaḥ katamaḥ |upādānaskandheṣvabhyarthanā | adhyavasānam || 49
 
 pratighaḥ katamaḥ | satveṣvāghātacittatā ||50||
 
-mānaḥ  katamaḥ | mānaḥ saptavidhaḥ | atimānaḥ , mānātimānaḥ asmimānaḥ , abhimānaḥ , ūnamānaḥ ,mithyāmānaśca ||51||
+mānaḥ katamaḥ | mānaḥ saptavidhaḥ | atimānaḥ , mānātimānaḥ asmimānaḥ , abhimānaḥ , ūnamānaḥ ,mithyāmānaśca ||51||
 
 atimānaḥ katamaḥ | hīnāt śreyānahamasmi sadṛśena vā sadṛśo'smīti cintayato yā cittasyonnatiḥ||53||
 
@@ -205,13 +199,13 @@ māyā katamā | paravaścanābhūtārthasadarśanatā ||75||
 
 śāṭhyaṃ katamat |svadoṣapracchādanopāyasaṃgṛhitaṃ cetasaḥ kauṭilyam ||76||
 
-madaḥ katamaḥ | svasaṃpattau raktasyoddharṣaḥ  | cetasaḥ paryādānam ||77||
+madaḥ katamaḥ | svasaṃpattau raktasyoddharṣaḥ | cetasaḥ paryādānam ||77||
 
 vihiṃsā katamā |satveṣu viheṭhanā ||78||
 
 āhrīkyaṃ katamat | avadyena svayamalajjā ||79||
 
-anapatrāp katamat | avadyena parato'lajjā ||80
+anapatrāp katamat | avadyena parato'lajjā || 80
 
 satyānaṃ katamat | cittākarmaṇyatā |staimityam ||81||
 
@@ -281,36 +275,35 @@ iti saṃskāraskandho nāma ||
 
 saṃskāraskandhaḥ soddyeśanirdeśaḥ pariniṣṭhitaḥ ||111||
 
-||vijñānalakṣaṇam ||
+|| vijñānalakṣaṇam ||
 
 vijñānaṃ katamat | ālambanaṃbijñaptiḥ ||112||
 
 cittamanasī vijñānaparyāyau sanirvacano taccitaṃ mano'pi citrīkāratā manoniśrayatāṃ ca upādāya ||113||
 
-||salakṣaṇacittanirdeśaḥ||
+|| salakṣaṇacittanirdeśaḥ||
 
 mūlacittamālayavijñānaṃ tadyathedaṃ sarvasaṃskārāṇāṃ saṃcitaṃ bījam ||114||
 
-tatpunarālambanamapyuparichinnamekasantānavarti | yathā  nirodhasamāpatyasaṃjñisamāpatyā - saṃjñikebhyovyutthitasyāsmād viṣayavijñaptikaṃ nāma pravṛtti vijñānaṃ  jāyate |  ālambanapratyayamapekṣya bhinnākāreṣu vṛttitāmucchiddya punarjātatāṃ saṃsāre pravṛttinivṛtitāṃ copādāya tadālambanaṃ nāma vijñānam ||115||
+tatpunarālambanamapyuparichinnamekasantānavarti | yathā nirodhasamāpatyasaṃjñisamāpatyā - saṃjñikebhyovyutthitasyāsmād viṣayavijñaptikaṃ nāma pravṛtti vijñānaṃ jāyate | ālambanapratyayamapekṣya bhinnākāreṣu vṛttitāmucchiddya punarjātatāṃ saṃsāre pravṛttinivṛtitāṃ copādāya tadālambanaṃ nāma vijñānam ||115||
 
 ālayavijñānaṃ hi sarvabījālayatāmātmabhāvālayahetutāmātmabhāve sthititāṃ copādāya ||116||
 
 ādānavijñānamapi tat | ātmabhāvādānatāmupādāya ||117||
 
-||salakṣaṇamanonirdeśaḥ||
+|| salakṣaṇamanonirdeśaḥ||
 
 mūlamana ālayavijñānamāśritya nityamātmamohātmadṛṣṭyātmamānātmasnehaiḥ saṃprayuktaṃ vijñānamekajātīyasantānavarti arhatvāryamārganirodhasamāpattikāle vyāvartate ||118||
 
 vijñānaskandhaḥ soniddeśanirdeśaḥ pariniṣṭhitaḥ||
 
-||skandhanirvacanam||
+|| skandhanirvacanam||
 
 kimarthaḥ skandhaḥ rāśyarthaḥ| kālagotrākāragativiṣayabhinnānāṃ rupādīnāmabhisaṃkṣepatāmupādāya ||119||
 
 skandhoddyeśanirdeśakaḥ prathamādhikāraḥ pariniṣṭhitaḥ||
 
-dvitīyādhikāraḥ
-
+dvitīyādhikāraḥ  
 āyatanoddyeśanirdeśakaḥ
 
 dvādaśāyatanāni | cakṣurāyatanam , rupāyatanam , śrotrāyatanam, śabdāyatanam , ghrāṇāyatanam , gandhāyatanam , jihvāyatanam , rasāyatanam , kāyāyatanam , spraṣṭavyāyatanam, mana āyatanam,dharmāyatanaṃ ca ||120||
@@ -348,21 +341,20 @@ kimupādāyāyatanamiti | vijñānotpādadvāratāmupādāya ||132||
 āyatanoddyeśanirdeśako dvitīyādhikāraḥ pariniṣṭhitaḥ |  
 tṛtīyādhikāraḥ
 
-dhātūddeśanirdeśakaḥ
-
+dhātūddeśanirdeśakaḥ  
 ||dhātunāmāni||
 
 aṣṭadaśa dhātavaḥ | cakṣurdhātuḥ, rupadhātuḥ, cakṣurvijñānadhātu , śrotradhātuḥ, śabdadhātuḥ, śrotravijñānadhātuḥ, ghrāṇa-dhātuḥ, gandhadhātuḥ, ghrāṇavijñānadhātuḥ, jihvādhātuḥ, rasadhātuḥ, jihvāvijñānadhātuḥ , kāyadhātuḥ , spraṣṭavyadhātuḥ , kāyabijñānadhātuḥ , manodhātuḥ , dharmadhātuḥ , manovijñānadhātuśca ||133||
 
-||dhātuprapaścaḥ||
+|| dhātuprapaścaḥ||
 
 cakṣurādayo dhātavo rupādayo dhātavaśca yathāyatanāni ||134||
 
 ṣaḍvijñānadhātavaścakṣurāddyāśrayā rupādyālambanāvijñaptayaḥ ||135||
 
-manodhātusteṣāmeva  samanantaranirudhyaṃ ṣaḍvijñānadeśanāśrayatāmupādāya ||136||
+manodhātusteṣāmeva samanantaranirudhyaṃ ṣaḍvijñānadeśanāśrayatāmupādāya ||136||
 
-||dhātuvyavasthanam||
+|| dhātuvyavasthanam||
 
 ebamaṣṭādaśadhātuvyavasthānam | yo rupaskandhastāni daśāyatanadhātavaḥ||137||
 
@@ -370,13 +362,13 @@ dharmāyatanaṃ dharmadhātvekadeśaḥ ||138||
 
 yo vijñānaskandhastanmana āyatanam , saptama manodhātavaśca ||139||
 
-anye ye trayaḥ  skandhā rupadhātvekadeśaśca , te'saṃskṛtai sahitā dharmāyatanaṃ dharmadhātuśca ||140||
+anye ye trayaḥ skandhā rupadhātvekadeśaśca , te'saṃskṛtai sahitā dharmāyatanaṃ dharmadhātuśca ||140||
 
-||dhātunirvacanam||
+|| dhātunirvacanam||
 
 kimupādāya dhātava iti| ākārakātmalakṣaṇadhāraṇatāmupādāya||141||
 
-||skandhāyatanadhātukrameṇa dharmadeśanāyāḥ prayojanam||
+|| skandhāyatanadhātukrameṇa dharmadeśanāyāḥ prayojanam||
 
 kimartha skandhādikrameṇa deśanā | trividhātmagrāhapratipakṣeṇāyaṃ kramaḥ ||142||
 
@@ -396,7 +388,10 @@ kati sapratidhāḥ | daśa rupiṇaḥ | yatra yatpratidhātastatra tat saprati
 
 katyapratighāḥ | śiṣṭāḥ||149||
 
-kati sāsravāḥ | pañcadaśa paścimānāṃ trayāṇāmekadeśaśca | te kleśotpādapratyakṣacaryāviṣayatāmupādāyaṃ ||150||
+kati sāsravāḥ |
+
+pañcadaśa paścimānāṃ trayāṇāmekadeśaśca |  
+te kleśotpādapratyakṣacaryāviṣayatāmupādāyaṃ ||150||
 
 katyayanāstravāḥ | paścimānāṃ trayāṇāmekadeśaḥ ||151||
 
@@ -422,7 +417,7 @@ kati sālambanāḥ |saptacittadhātavaḥ dharmadhātvekadeśo'pi yaścaittaḥ
 
 katyanālambanāḥ | śiṣṭā daśa dharmadhātvekadeśaśca||162||
 
-kati savitarkāḥ |  manodhātuḥ manovijñānadhātuḥ dharmadhātvekadeśaśca ||163||
+kati savitarkāḥ | manodhātuḥ manovijñānadhātuḥ dharmadhātvekadeśaśca ||163||
 
 kati niṣpannāḥ| pañcādhyātmikāḥ | caturṇāmekadeśaḥ ||164||
 
@@ -432,10 +427,10 @@ kati sabhāgāḥ | ādhyātmikāḥ pañca rupiṇaḥ | svavijñānasahitavi�
 
 kati tatsabhāgāḥ | ta eva svavijñānavirahitasvānvayasadṛśatāmupādāya ||167||
 
-dhātūddyeśanirdeśakastṛtīyādhikaraḥ pariniṣṭitaḥ |  
+dhātūddyeśanirdeśakastṛtīyādhikaraḥ pariniṣṭitaḥ |
+
 ācāryavasubandhuviracit pañcaskandhaprakaraṇaṃ samāptam |  
 pañcaskandhaprakaraṇaṃ śāstriṇā śāntibhikṣuṇā |  
-bhoṭānuvādamāgamya saṃskṛte punaruddhṛtam
-
+bhoṭānuvādamāgamya saṃskṛte punaruddhṛtam  
 yadatra sukṛtaṃ sarva tadācāryasya dhīmataḥ|  
 yat kukṛtaṃ tadāgo me kṣantavyaṃ sādhusūribhiḥ||

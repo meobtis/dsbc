@@ -1,10 +1,13 @@
 ---
 title: Satyadvayāvatāranāma
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 251
 source_url: https://www.dsbcproject.org/canon-text/book/251
+source_edition: 'Satyadvayavataradigrantha catustayam. ed. Rabten, Sonam. Sarnath: Central Institute of Higher Tibetan Studies, 2000.'
 chapters_count: 1
 bibliography:
   Title: Satyadvayavataradigrantha catustayam
@@ -25,8 +28,7 @@ technical_details:
 
 # Satyadvayāvatāranāma
 
-satyadvayāvatāranāma
-
+satyadvayāvatāranāma  
 || namo mahākāruṇikāya||
 
 dve satye samupāśritya buddhānāṃ dharmadeśanā|  
@@ -77,8 +79,7 @@ nāgāntevāsicandro hi dharmatāsatyadarśakaḥ||15||
 tataḥ paramparāmnāyairdharmatāsatyagamyatā|  
 dharmaskandhasahasrāṇi catvāryuktānyaśīti ca||16||
 
-dharmatāntargataṃ sarvam muktistu śūnyatābodhe-
-
+dharmatāntargataṃ sarvam muktistu śūnyatābodhe-  
 stadarthā śeṣabhāvanā tathyasaṃvṛtimādhūya||17||
 
 śūnyatā'bhyasane sati saṃvṛtihetoḥpuṇyādeḥ|  
@@ -117,12 +118,11 @@ uktīrgurūṇāmiha sampratītya nyastaṃ dvayaṃ nāgamataṃ hi satyam||28|
 rājño'nurodhena suvarṇadvīpe kṛte'tra śrāddho yadi vā jano'dya|  
 gṛhṇātu samyak suparīkṣaṇena na śraddhayā naiva ca gauraveṇa||29||
 
-sauvarṇarājena guroḥphalena
-
+sauvarṇarājena guroḥphalena  
 saṃpreṣito devamatirhi bhikṣuḥ|  
-tasyāgrahāt satyadvayāvatāro
-
+tasyāgrahāt satyadvayāvatāro  
 yuktyā sudhībhistviha vīkṣaṇīyaḥ||30||
 
-ācāryadīpaṅkaraśrījñānaviracitaḥ satyadvayāvatāraḥ samāptaḥ|  
+ācāryadīpaṅkaraśrījñānaviracitaḥ satyadvayāvatāraḥ samāptaḥ|
+
 tenaiva paṇḍitena anuvādakena vīryasiṃhena cānūdya saṃśodhya ca nirṇītaḥ|

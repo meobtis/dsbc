@@ -1,6 +1,8 @@
 ---
 title: Adhyardhaśatikā prajñāpāramitā (New Edition)
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/prajñāpāramitā
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 845-iast
@@ -10,9 +12,9 @@ transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are
-    written | and ||.
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 source_url: https://www.dsbcproject.org/canon-text/book/845
+source_edition: 'Adhyardhaśatikā prajñāpāramitā. ed. Toru Tomabechi. China: China Tibetology Publishing House, 2009.'
 chapters_count: 1
 bibliography:
   Title: Adhyardhaśatikā prajñāpāramitā
@@ -33,7 +35,7 @@ technical_details:
 
 # Adhyardhaśatikā prajñāpāramitā (New Edition)
 
-||adhyardhaśatikā prajñāpāramitā||
+|| adhyardhaśatikā prajñāpāramitā||
 
 namo namaḥ sarvabuddhabodhisattvebhyaḥ|| namo bhagavatyā āryaprajñāpāramitāyai||
 
@@ -83,7 +85,8 @@ atha bhagavānsarvadharmasamatāprapañcastathāgataḥ punarapīmaṃ cakrāk�
 
 22-31 (misśing)
 
-t tatra mahāvajre śvara idaṃ tattvahṛdayamagāt  - oṃ vajranetrībhyaḥ svāhā|  
+t tatra mahāvajre śvara idaṃ tattvahṛdayamagāt - oṃ vajranetrībhyaḥ svāhā|
+
 atha bhagavānanantāparyantaniṣṭhastathāgato 'paryantaniṣṭha dharmā punarapyasya kalpasya pariniṣṭhādhiṣṭhānārthamimaṃ sarvadharmasamatāpariniṣṭhānavajraṃ nāma prajñāpāramitānayārthamabhāṣata - prajñāpāramitānantatayā sarvatathāgatānantatā| prajñāpāramitāparyantatayā sarvadharmāparyantatā| prajñāpāramitānekatayā sarvadharmānekatā| prajñāpāramitāpariniṣṭhatayā sarvadharmāpariniṣṭhatā bhavati||
 
 vajra oṃ sarvadharmatāprapañco hili sarvadharmatā mili sarvānurāgiṇi svāhā||
@@ -92,8 +95,7 @@ yaḥ kaścidvajrapāṇe imaṃ dharmaparyāyaṃ śroṣyati dhārayiṣyati v
 
 namaḥ sarvatathāgatānāṃ namaḥ sarvavajradharāṇām| oṃ bhagavannārātpāraṃ viśodhaya svāhā|| oṃkārapūrvaṅgamādodhottāraṇaṃ kariṣyāmi sarvasattvānām||
 
-atha sarvatathāgatāḥ samājamāgamyāsya dharmaparyāyasyāmoghamapratihatāśusiddyarthaṃ vajrapāṇaye sādhukāramadāt -
-
+atha sarvatathāgatāḥ samājamāgamyāsya dharmaparyāyasyāmoghamapratihatāśusiddyarthaṃ vajrapāṇaye sādhukāramadāt -  
 sādhu sādhu mahāsattva sādhu sādhu mahāsukha|  
 sadhu sādhu mahāyāna sādhu sādhu mahāmate||1||
 
@@ -113,8 +115,7 @@ atha bhagavānvairocanastathāgataḥ sarvatathāgataguhyadharmatāprāptaḥ sa
 
 oṃ vajra| oṃ sarvatathāgatamāte| mahāsukhavajradhāriṇi| sarvasamatāpraveśani| sarvaduḥkhakṣayaṅkari| sarvasukhapradāyi ke| sarvasukhapradāyini svāhā||
 
-tatkasya hetoḥ -
-
+tatkasya hetoḥ -  
 yāvatsaṃsāravāsasthā bhavanti varasūrayaḥ|  
 tāvatsattvārthamatulaṃ śaktrāḥ kartumanirvṛtāḥ||6||
 
@@ -138,7 +139,9 @@ atha bhagavānvajrapāṇiṃ guhyakādhipatimāmantrayate sma| imāni guhyakād
 
 oṃ samantabhadracarye||2|| oṃ cintāmaṇi||3|| oṃ anirodhe||4|| oṃ jātivivartani||5|| oṃ sarvavijñāne||6|| oṃ mahāvirāgadharmate||7|| oṃ vīryakavace||8|| oṃ sarvagāmini||9|| oṃ vajrakavacadṛḍhacitte||10|| oṃ sarvatathāgate||11|| oṃ svabhāvaviśuddhe||12|| oṃ dharmatājñānaviśuddhe||13|| oṃ karmaviśodhani hūṃ||14|| oṃ nisumbhavajriṇi phaṭ||15|| oṃ kāmarāge||16|| oṃ jaha vajre||17|| oṃ hūṃ sarvadāyini||18|| oṃ hrīḥ||19|| oṃ akāramukhe||20|| oṃ prajñāpāramite|| 21|| oṃ aṃ vaṃ hūṃ oṃ aḥ||22|| oṃ sarvatathāgatakāyāgre||23|| oṃ sarvatathāgatavāgviśuddhe||24|| oṃ sarvatathāgatacittavajre||25||
 
-nāyaṃ vajrapāṇe 'navaropitakuśalamūlānāṃ sattvānāṃ karṇapuṭe nipatiṣyati| nāpyanavaropitakuśalamūlaiḥ sattvaiḥ śakyo likhituṃ paṭhituṃ dhārayituṃ vācayituṃ satkartuṃ gurukartuṃ mānayituṃ pūjayitum| anyatra bahubuddhāvaropi-takuśalamūlāste sattvā bhaviṣyanti ya imaṃ prajñāpāramitānayamukhaṃ dharmaparyāyamantaśa ekākṣaramapi śroṣyanti| kiṃ punaḥ sakalaṃ parisamāptam| yena kenacidvajrapāṇe'śītigaṅgānadīvālukāsamāni buddhakoṭiniyutaśatasa hasrāṇi na satkṛtāni na gurukṛtāni na mānatāni na pūjitāni bhavanti tena na śakyo 'yaṃ prajñāpāramitānayamukho dharmaparyāyaḥ śrotum| tasmāccaityabhūtaḥ sa pṛthivīpradeśo bhaviṣyati yatrāyaṃ dharmaparyāyaḥ pracariṣyati| vandanīyaśca sa pudgalo bahukalpakoṭī bhaviṣyati yasyāyaṃ dharmaparyāyaḥ kāyagato vā pustakagato vā bhaviṣyati| jātismaraśca bahukalpakoṭī bhaviṣyati| na cāsya māraḥ pāpīyānantarāyaṃ kariṣyati| catvāraścāsya mahārājānaḥ pṛṣṭhataḥ pṛṣṭhataḥ samanubaddhā bhaviṣyanti rakṣāvaraṇaguptaye, anyāśca devatāḥ| na ca viṣamāparihāreṇa kālaṃ kariṣyati| sarvabuddhabodhisattvasamanvāhṛtaśca bhaviṣyati| samāsato yatra yatra buddhakṣetra ākāṅkṣiṣyate tatra tatropapatsyate| evaṃ bahvanuśaṃsaḥ prajñāpāramitānayamukho dharmaparyāyaḥ| api ca pradeśamātraṃ mayā kīrtitamiti||
+nāyaṃ vajrapāṇe 'navaropitakuśalamūlānāṃ sattvānāṃ karṇapuṭe nipatiṣyati| nāpyanavaropitakuśalamūlaiḥ sattvaiḥ śakyo likhituṃ paṭhituṃ dhārayituṃ vācayituṃ satkartuṃ gurukartuṃ mānayituṃ pūjayitum| anyatra bahubuddhāvaropi-takuśalamūlāste sattvā bhaviṣyanti ya imaṃ prajñāpāramitānayamukhaṃ dharmaparyāyamantaśa ekākṣaramapi śroṣyanti| kiṃ punaḥ sakalaṃ parisamāptam| yena kenacidvajrapāṇe'śītigaṅgānadīvālukāsamāni buddhakoṭiniyutaśatasa hasrāṇi na satkṛtāni na gurukṛtāni na mānatāni na pūjitāni bhavanti tena na śakyo 'yaṃ prajñāpāramitānayamukho dharmaparyāyaḥ śrotum| tasmāccaityabhūtaḥ sa pṛthivīpradeśo bhaviṣyati yatrāyaṃ dharmaparyāyaḥ pracariṣyati| vandanīyaśca sa pudgalo bahukalpakoṭī bhaviṣyati yasyāyaṃ dharmaparyāyaḥ kāyagato vā pustakagato vā bhaviṣyati|
+
+jātismaraśca bahukalpakoṭī bhaviṣyati| na cāsya māraḥ pāpīyānantarāyaṃ kariṣyati| catvāraścāsya mahārājānaḥ pṛṣṭhataḥ pṛṣṭhataḥ samanubaddhā bhaviṣyanti rakṣāvaraṇaguptaye, anyāśca devatāḥ| na ca viṣamāparihāreṇa kālaṃ kariṣyati| sarvabuddhabodhisattvasamanvāhṛtaśca bhaviṣyati| samāsato yatra yatra buddhakṣetra ākāṅkṣiṣyate tatra tatropapatsyate| evaṃ bahvanuśaṃsaḥ prajñāpāramitānayamukho dharmaparyāyaḥ| api ca pradeśamātraṃ mayā kīrtitamiti||
 
 idamavocadbhagavān| āttamanaso vajrapāṇipramukhā bodhisattvā mahāsattvāḥ, sā ca sarvāvatī parṣat, sadevamānuṣāsuragandharvaśca loko bhagavato bhāṣitamabhyanandan||
 

@@ -1,10 +1,13 @@
 ---
 title: mañjuśrīstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/mañjuśrī
 category_path: Romanized»śāstrapiṭaka»stotra»mañjuśrī
 book_id: 161
 source_url: https://www.dsbcproject.org/canon-text/book/161
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,39 +30,29 @@ technical_details:
 
 mañjuśrīstotram
 
-śrīmañjunāthakamalāsanaratnamauli-
-
+śrīmañjunāthakamalāsanaratnamauli-  
 rvidyādhipo bhuvanamaṇḍalacakravartī |  
-dhyānādhipocitavirājitasaumyarūpo
-
+dhyānādhipocitavirājitasaumyarūpo  
 vandāmahe suranarāsuravanditāryam || 1 ||
 
-bālākṛtiḥ kuvalayojjvalalolahastaḥ
-
+bālākṛtiḥ kuvalayojjvalalolahastaḥ  
 keyūrahāramaṇikuṇḍalaghṛṣṭagaṇḍaḥ |  
-khādaṃśca ṣoḍaśaradaṃ sukumārarūpaṃ
-
+khādaṃśca ṣoḍaśaradaṃ sukumārarūpaṃ  
 vandāmahe suravarārcitamañjughoṣam || 2 ||
 
-romāgrakūpavivare parivartamānaṃ
-
+romāgrakūpavivare parivartamānaṃ  
 viśvaprapañcakaraṇaṃ sugatātmajasya |  
-traividyamantra tava nātha  guṇārṇaveṇa
-
+traividyamantra tava nātha guṇārṇaveṇa  
 sūkṣmāya buddhatanayāya namo'stu tasmai || 3 ||
 
-gambhīradharmanayamārgasukhapratiṣṭhaṃ
-
+gambhīradharmanayamārgasukhapratiṣṭhaṃ  
 jñānodadhiṃ nikhilasattvakṛtārthakāram |  
-prajñānidhānaguṇasāgaramaprameyaṃ
-
+prajñānidhānaguṇasāgaramaprameyaṃ  
 mañjuśriyaṃ jinasutaṃ satataṃ namāmi || 4 ||
 
-viditasakalatattvaḥ kṣiptasantāpasattva-
-
+viditasakalatattvaḥ kṣiptasantāpasattva-  
 stribhuvana upakārī sarvaduḥkhāpahārī |  
-madanamathanavīraścārurūpaḥ sucīra-
-
+madanamathanavīraścārurūpaḥ sucīra-  
 stribhuvanajanatoṣaḥ pātu māṃ mañjughoṣaḥ || 5 ||
 
 bālendurucirābhāsaṃ varābharaṇabhūṣitam |  

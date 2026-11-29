@@ -1,10 +1,13 @@
 ---
 title: Vajrasūcī
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/pramāṇa
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 310
 source_url: https://www.dsbcproject.org/canon-text/book/310
+source_edition: 'Vajrasūcī. ed. Dvivedi, Ramayana Prasad. India: Chaukhamba Amarbharati Prakasan, 1985.'
 chapters_count: 1
 bibliography:
   Title: Vajrasūcī
@@ -108,8 +111,7 @@ tāṇḍūlīgarbhasambhūto nārado hi mahāmuniḥ|
 tapasā brāhmaṇo jātastasmājjātirakāraṇam||27||
 
 jitātmā yatirbhavati..................... jitendriyaḥ|  
-[yatātmā yatirbhavati vijitātmā (jitātmā ca) jitendriyaḥ|]
-
+[yatātmā yatirbhavati vijitātmā (jitātmā ca) jitendriyaḥ|]  
 tapasā tāpaso jāto brahmacaryeṇa brāhmaṇaḥ||28||
 
 na ca te brāhmaṇīputrāste ca lokasya brāhmaṇāḥ|  
@@ -191,6 +193,5 @@ kāyena manasā vācā brahma sampadyate tadā||52||
 asmābhiruktaṃ yadidaṃ dvijānāṃ mohaṃ nihantuṃ hatabuddhiṃkānām|  
 gṛhmantu santo yadi yuktametanmuñcantvathāyuktamidaṃ yadi syāt||53||
 
-kṛtiriyaṃ siddhācāryāśvaghoṣapādānāmiti
-
+kṛtiriyaṃ siddhācāryāśvaghoṣapādānāmiti  
 vajra-sūcī samāpteti śubham||

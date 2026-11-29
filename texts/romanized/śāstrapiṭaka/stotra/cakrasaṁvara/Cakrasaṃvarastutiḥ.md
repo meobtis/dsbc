@@ -1,10 +1,13 @@
 ---
 title: Cakrasaṃvarastutiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/cakrasaṁvara
 category_path: Romanized»śāstrapiṭaka»stotra»cakrasaṁvara
 book_id: 142
 source_url: https://www.dsbcproject.org/canon-text/book/142
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha

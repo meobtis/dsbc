@@ -1,10 +1,13 @@
 ---
 title: Prajñopāyaviniścayasiddhiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 784
 source_url: https://www.dsbcproject.org/canon-text/book/784
+source_edition: 'Prajñopāyaviniścayasiddhiḥ. ed. B Bhattacharyya. Baroda: Oriental Institute, 1929.'
 chapters_count: 1
 bibliography:
   Title: Prajñopāyaviniścayasiddhiḥ
@@ -25,20 +28,21 @@ technical_details:
 
 # Prajñopāyaviniścayasiddhiḥ
 
-Prajñopāyaviniścayasiddhiḥ |  
-prathamaḥ paricchedaḥ |  
-namaḥ śrīvajrasattvāya |  
+Prajñopāyaviniścayasiddhiḥ |
+
+## prathamaḥ paricchedaḥ |
+
+namaḥ śrīvajrasattvāya |
+
 yatrā bhūtasamastakalpapaṭalāliptaṃ
 
-svabhāvāmalaṃ
-
+svabhāvāmalaṃ  
 bauddhaṃ dharma śarīramapratisamaṃ saddharmavṛddhyā
 
 spadam |  
 sambhogaṃ ca vicitrarūparacitaṃ sannirmitaṃ
 
-jāyate
-
+jāyate  
 prajñopāyamayaṃ praṇāmya tadalaṃ caitat
 
 tadevīcyate ||1||
@@ -74,7 +78,7 @@ abhāvamātrasādhyo 'pi upāyarahito na ca |
 svaparārthāsamartho'sau abhāvatvāt khapuṣpavat ||11||
 
 evaṃ bhāvaḥ parityājyo bhrāntatvādindra jālavat |  
-abhāvatvādabhāvaśca buddhatvaphalavāñchibhiḥ  ||12||
+abhāvatvādabhāvaśca buddhatvaphalavāñchibhiḥ ||12||
 
 yathānayoḥ parityāge [saṃkṣayo] yadvasthitaḥ |  
 asaṃsāramanirvāṇamadhunā śrūyatāṃ budhāḥ ||13||
@@ -100,7 +104,7 @@ lakṣyalakṣaṇanirmuktaṃ śuddhaṃ prakṛtinirmalam ||19||
 na dvayaṃ nādvayaṃ śāntaṃ śivaṃ sarvatra saṃsthitam |  
 pratyātmavedyamacalaṃ prajñopāyamanākulam ||20||
 
-tadeva   sarvabuddhānāmālayaṃ paramādbhutam |  
+tadeva sarvabuddhānāmālayaṃ paramādbhutam |  
 śreyaḥsampatkaraṃ divyaṃ dharmadhātu prakīrttitam ||21||
 
 apratiṣṭhitanirvāṇaṃ tryadhva sambuddhasevitam |  
@@ -121,17 +125,16 @@ sambuddhyante ca sarvatra sambhotsyante jagadvitāḥ ||26||
 anantasukharūpatvāt śrīmahāsukhamaṃjitam |  
 samantabhadramagyaṃ tadabhisambodhikārakam ||27||
 
-trijagadakhiladuḥkhadhvaṃsanaikapravṛtteḥ
-
+trijagadakhiladuḥkhadhvaṃsanaikapravṛtteḥ  
 anupamakruṇāyāḥ saṅgamuktāgrabuddheḥ |  
-aparimitavicitrajñeyarāśeḥ samatvaṃ
-
+aparimitavicitrajñeyarāśeḥ samatvaṃ  
 svaparaparasukhāṅgaṃ tattvamūcurmunīndrāḥ ||28||
 
-iti prajñopāyaviniścayasiddho prajñopāyavipañco nāma
+iti prajñopāyaviniścayasiddho prajñopāyavipañco nāma  
+prathamaḥ paricchedaḥ |
 
-prathamaḥ paricchedaḥ |  
-dvitīyaḥ paricchedaḥ |  
+## dvitīyaḥ paricchedaḥ |
+
 athātaḥ kathyate kiñcit tattvaratnasya labdhaye |  
 hitāya bhavadurbhedabhrāntibyāmohitātmanām ||1||
 
@@ -231,17 +234,16 @@ daśadik saṃsthitairbuddhaiḥ kāruṇayākṣiptamānasauḥ ||32||
 tūrṇamāgatya sambuddhaiḥ śiṣyo'dhiṣṭhaīyate dhruvam |  
 adhiṣṭhānācca buddhānāṃ sarvabuddhasamo bhavet ||33||
 
-mānaṃ [spardvāṃ] kapaṭapaṭalaṃ sarvamutsṛjya dhīraiḥ
-
+mānaṃ [spardvāṃ] kapaṭapaṭalaṃ sarvamutsṛjya dhīraiḥ  
 yaiḥ sāmnāyo gururamamayā śraddhayā sevyate'tra |  
-agrāḥ prāptāḥ sakalasugatāḥ yat samāsādya bodhiṃ
+agrāḥ prāptāḥ sakalasugatāḥ yat samāsādya bodhiṃ  
+nūnaṃ tattai rjinaguṇapadaṃ prāpyate tattvaratnam ||34||
 
-nūnaṃ tattai rjinaguṇapadaṃ prāpyate tattvaratnam  ||34||
+iti prajñopāyaviniścayasiddhauvajrācāryārādhananirdeśo  
+nāma dvitīyaḥ paricchedaḥ |
 
-iti prajñopāyaviniścayasiddhauvajrācāryārādhananirdeśo
+## tṛtīyaḥ paricchedaḥ |
 
-nāma dvitīyaḥ paricchedaḥ |  
-tṛtīyaḥ paricchedaḥ |  
 athātaḥ kathyate samyak vajrasattvapadārthinām |  
 sādhakānāṃ hitārthāyābhiṣekaṃ tribhavāspadam ||1||
 
@@ -353,25 +355,20 @@ yathā te'nuttarāṃ bodhiṃ prasādāt sādhayāmyaham ||36||
 niṣpādyānuttaraṃ bauddhaṃ padaṃ sarvāgrapūjitam |  
 tatraiva sthāpayiṣyāmi sattvāṃstribhavavarttinaḥ ||37||
 
-deyo'bhiṣeko vidhibhiryathoktaiḥ
-
+deyo'bhiṣeko vidhibhiryathoktaiḥ  
 śiṣyādhimuktiṃ manasā'vagamya |  
-udāragambhīranayādhimukto
-
+udāragambhīranayādhimukto  
 vācaiva dadyādabhiṣekaratnam ||38||
 
-prāptāśeṣā bhiṣekapravarakuliśabhṛddurlabhātulyasampat-
-
+prāptāśeṣā bhiṣekapravarakuliśabhṛddurlabhātulyasampat-  
 sambhogakṣetralakṣmīgrahaṇakṛti mahābodhicittābheṣekaḥ |  
-labdhānujñastrilokī duritaripujayārambhasannaddhabuddhiḥ
-
-bodhāvāropya cittaṃ vipulamiha carennirmalaṃ
-
+labdhānujñastrilokī duritaripujayārambhasannaddhabuddhiḥ  
+bodhāvāropya cittaṃ vipulamiha carennirmalaṃ  
 tattvayogī ||39||
 
-iti prajñopāyaviniścayasiddhau bodhicittābhiṣekastṛtīyaḥ
+iti prajñopāyaviniścayasiddhau bodhicittābhiṣekastṛtīyaḥ  
+paricchedaḥ |
 
-paricchedaḥ |  
 caturthaḥ paricchedaḥ |  
 athātaḥ kathyate spaṣṭaṃ prajñopāyāgrabhāvanā |  
 parārthārabdha vīryāṇāṃ sādhakānāṃ hitāya vai ||1||
@@ -435,41 +432,30 @@ bhāvā bhāvavinirmukto bhāvayan sidhyate laghu ||20||
 aśeṣadoṣavidveṣī saṃkleśavimukho dhruvam |  
 anantāstasya jāyante śrīmantaḥ saugatā guṇāḥ ||21||
 
-analpasaṅkalpatamo'bhibhūtaṃ
-
+analpasaṅkalpatamo'bhibhūtaṃ  
 prabhañjanonmattataḍiccalaṃ ca |  
-rāgādidurvāramalāvaliptaṃ
-
+rāgādidurvāramalāvaliptaṃ  
 cittaṃ hi saṃsāramuvāca vajrī ||22||
 
-prabhāsvaraṃ kalpanayā vimuktaṃ
-
+prabhāsvaraṃ kalpanayā vimuktaṃ  
 prahīṇarāgādimalapralepam |  
-grāhyaṃ na ca grāhakamagra sattvaṃ
-
+grāhyaṃ na ca grāhakamagra sattvaṃ  
 tadeva nirvāṇavaraṃ jagāda ||23||
 
-ataśca nātaḥ paramasti kiñcit
-
+ataśca nātaḥ paramasti kiñcit  
 nimittabhūtaṃ bahuduḥkharāśeḥ |  
-anantasaukhyodayahetubhūtaṃ
-
+anantasaukhyodayahetubhūtaṃ  
 mumukṣavo nāsti tataḥ paraṃca ||24||
 
-aśeṣaduḥkhakṣayavaddhakakṣaiḥ
-
+aśeṣaduḥkhakṣayavaddhakakṣaiḥ  
 sambuddhasatsaukhyamavāptukāmaiḥ |  
-cittaṃ sthirīkṛtya vicārya yatnāt
-
+cittaṃ sthirīkṛtya vicārya yatnāt  
 tasya svabhāvaḥ kriyatāṃ svabhāvaḥ ||25||
 
-yāvat kalpatamaḥ paṭena guruṇā ruddhaṃ mano janmināṃ
-
+yāvat kalpatamaḥ paṭena guruṇā ruddhaṃ mano janmināṃ  
 tāvad duḥkhamanantakaṃ virahitaṃ syāt tena yāvat tataḥ |  
-tāvat saukhyamudāramapratisamaṃ tātparyamāryairataḥ
-
+tāvat saukhyamudāramapratisamaṃ tātparyamāryairataḥ  
 kāryaṃ tatkṛtaye svayaṃ suvipulāṃ rakṣyanti tatsaṅgatim ||26||
 
-iti prajñopāyaviniścayasiddhau tattvabhāvanā
-
+iti prajñopāyaviniścayasiddhau tattvabhāvanā  
 nāma caturthaḥ paricchedaḥ |

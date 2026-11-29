@@ -1,10 +1,12 @@
 ---
 title: Śabdabhedaprakāśaḥ
-script: romanized
+script: iast
+language: sa
 category: śāstrapiṭaka/kośa
 category_path: Romanized»śāstrapiṭaka»kośa
 book_id: 807
 source_url: https://www.dsbcproject.org/canon-text/book/807
+source_edition: Śabdabhedaprakāśaḥ. ed. Śabdabhedaprakāśaḥ.
 chapters_count: 1
 bibliography:
   Title: Śabdabhedaprakāśaḥ
@@ -25,8 +27,7 @@ technical_details:
 
 # Śabdabhedaprakāśaḥ
 
-atha śabdabhedaprakāśaḥ
-
+atha śabdabhedaprakāśaḥ  
 prabodhamādhātumaśābdikānāṁ kṛpāmupetyāpi satāṁ kavīnām |  
 kṛto mayā rūpamavāpya śabdabhedaprakāśo'khilavākpayodheḥ | | 1 | |  
 prāyo bhavedyaḥ pracuraḥ prayogaḥ prāmāṇikodāharaṇapratītaḥ |  
@@ -36,264 +37,390 @@ kvacidarthāntarollekhācchabdānāṁ rūditaḥ kvacit | | 3 | |
 jāgati yasyaiṣa manaḥ saroje sa eva śabdārthavivartaneśaḥ |  
 nijaprayogāpitakāmacāraḥ paraprayogaprasarārgalaśca | | 4 | |  
 vidyādagāramāgāramapagāmāpagāmapi |  
-arātimārātimatho ama āmaśca kīrtitaḥ | | 5 | |  
+arātimārātimatho ama āmaśca kīrtitaḥ | | 5 | |
+
 bhavedamarṣa āmarṣopyañkuro'ṅkūra eva ca |  
 antarikṣamantarīkṣamagastyo'gastirityapi |  
-aṭarūpa āṭarūṣo'vaśyo'vaśyāya ityapi | | 6 | |  
+aṭarūpa āṭarūṣo'vaśyo'vaśyāya ityapi | | 6 | |
+
 pratiśyāyaḥ pratiśyāvo bhālūko bhalluko'pi ca |  
-jambūkaṁ jambūkaṁ prāhuḥ śambūkamapi śambukam | | 7 | |  
+jambūkaṁ jambūkaṁ prāhuḥ śambūkamapi śambukam | | 7 | |
+
 jatukā syājjatūkāpi masuraḥ syānmasūravat |  
-vāstukaṁ cāpi vāstūkaṁ devakī daivakīti ca | | 8 | |  
+vāstukaṁ cāpi vāstūkaṁ devakī daivakīti ca | | 8 | |
+
 jyotiṣaṁ jyautiṣaṁ cāpi ṣṭhevanaṁ ṣṭhīvanaṁ yathā |  
-sutrāmāpi ca sūtrāmā hanūmān hanumānapi | | 9 | |  
+sutrāmāpi ca sūtrāmā hanūmān hanumānapi | | 9 | |
+
 uṣaṇaṁ syādūṣaṇaṁ ca bhaveduṣaramūṣaram |  
-hārīto hārito'pi syānmunipakṣiviśeṣayoḥ | | 10 | |  
+hārīto hārito'pi syānmunipakṣiviśeṣayoḥ | | 10 | |
+
 tuvarastūvare ca syātkuvaraḥ kūvare'pi ca |  
-uttame'nuttamaṁ ca syādāhataṁ syādanāhatam | | 11 | |  
+uttame'nuttamaṁ ca syādāhataṁ syādanāhatam | | 11 | |
+
 udāre cānudāraḥ syādudagre'pyanudagravat |  
-bandhūraṁ bandhuraṁ ca syādūrīkṛtamurīkṛtam | | 12 | |  
+bandhūraṁ bandhuraṁ ca syādūrīkṛtamurīkṛtam | | 12 | |
+
 vālhīkaṁ vālhikaṁ cāpi gāṇḍīvo gāṇḍivo'pi ca |  
-uṣāpyūṣā nanandā ca nanāndā ca prakīrtitā | | 13 | |  
+uṣāpyūṣā nanandā ca nanāndā ca prakīrtitā | | 13 | |
+
 hrīvere hiriveraṁ ca cikūre cikuro'pi ca |  
-caṇḍālo'pi ca caṇḍālo vadanyo'pi vadānyavat | | 14 | |  
+caṇḍālo'pi ca caṇḍālo vadanyo'pi vadānyavat | | 14 | |
+
 hālāhalaṁ hālahalaṁ vadantyapi halāhalam |  
-ḍāhālaṁ ca ḍahālaṁ ca ḍāhalaṁ ca pracakṣate | | 15 | |  
+ḍāhālaṁ ca ḍahālaṁ ca ḍāhalaṁ ca pracakṣate | | 15 | |
+
 koṅkāṇaḥ koṅkaṇaścāpi śyāmākaḥ śyāmako'pi ca |  
-sahācaraḥ sahacaraḥ sfaṭikaṁ sfāṭikaṁ tathā | | 16 | |  
+sahācaraḥ sahacaraḥ sfaṭikaṁ sfāṭikaṁ tathā | | 16 | |
+
 gandharbo'pi ca gāndharbaścamaraṁ cāmare'pi ca |  
-coraścauraścaṭuścāṭuścelaṁ cailaṁ camuścamūḥ | | 17 | |  
+coraścauraścaṭuścāṭuścelaṁ cailaṁ camuścamūḥ | | 17 | |
+
 cañcuścañcūstalastālaḥ śyāmalaḥ śāmalo'pi ca |  
-mahilāyāṁ mahelādyaṁ vidagdhe cchekilo'pi ca | | 18 | |  
+mahilāyāṁ mahelādyaṁ vidagdhe cchekilo'pi ca | | 18 | |
+
 guggulau guggulo'pi syāddhiṅgulau cāpi hiṅgulam |  
-mandire mandirā'pi syādvīrye vīryā'pi kathyate | | 19 | |  
-dhanyākamapi dhānyākaṁ yutakaṁ yautakaṁ yathā  |  
+mandire mandirā'pi syādvīrye vīryā'pi kathyate | | 19 | |
+
+dhanyākamapi dhānyākaṁ yutakaṁ yautakaṁ yathā |  
 kavāṭaṁ ca kapāṭaṁ ca kavilaṁ kapilaṁ matam | | 20 ||
 
-karavālaḥ  karapālo vanīyakavanīpakau |  
-pārāvataḥ pārapato javā syājjapayā saha | | 21 | |  
+karavālaḥ karapālo vanīyakavanīpakau |  
+pārāvataḥ pārapato javā syājjapayā saha | | 21 | |
+
 jaṭāyuṣā jaṭāyuṁ ca vidyādāyuṁ tathā''yuṣā |  
-sāyaṁ sāyo bhavetkoṣaḥ kośaḥ ṣaṇdaśca śaṇdavat | | 22 | |  
+sāyaṁ sāyo bhavetkoṣaḥ kośaḥ ṣaṇdaśca śaṇdavat | | 22 | |
+
 taviśaṁ taviṣaṁ cāpi musalo muśalo'pi ca |  
-veśo veṣaśca kathitaḥ syāddhuso'pi buṣo'pi ca | | 23 | |  
+veśo veṣaśca kathitaḥ syāddhuso'pi buṣo'pi ca | | 23 | |
+
 syāttanustanuṣā sārddha dhanunā ca dhanurviduḥ |  
-śūkaraḥ sūkaro'pi syācchṛgālaśca sṛgālavat | | 24 | |  
+śūkaraḥ sūkaro'pi syācchṛgālaśca sṛgālavat | | 24 | |
+
 sūraḥ sśūraśca taraṇau kalasaḥ kalaśo'pi ca |  
-sunāsīraḥ śunāśīro nārāyaṇanarāyaṇau | | 25 | |  
+sunāsīraḥ śunāśīro nārāyaṇanarāyaṇau | | 25 | |
+
 jāmbavān jāmbavo'pi syāllakṣmaṇo lakṣaṇo'pi ca |  
-saṁstaraḥ srastaro'pi syāccaritraṁ caritaṁ tathā | | 26 | |  
+saṁstaraḥ srastaro'pi syāccaritraṁ caritaṁ tathā | | 26 | |
+
 pārataṁ pāradaṁ vāsro vāsaraḥ kṛmivatkrimiḥ |  
-tṛfalā trifalā cāpi tṛṇatā triṇatā'pi ca | | 27 | |  
+tṛfalā trifalā cāpi tṛṇatā triṇatā'pi ca | | 27 | |
+
 bhavedṛṣṭistathā riṣṭiḥ priyālaḥ syātpiyālavat |  
-kaṇāṭīnaḥ kalāṭīno vātiko vātigo'pi ca | | 28 | |  
+kaṇāṭīnaḥ kalāṭīno vātiko vātigo'pi ca | | 28 | |
+
 mihiro mahiro'pi syānmukuro makuro'pi ca |  
-mukulaṁ makulaṁ cāpi mukuṭaṁ makuṭaṁ viduḥ | | 29 | |  
+mukulaṁ makulaṁ cāpi mukuṭaṁ makuṭaṁ viduḥ | | 29 | |
+
 mukutiṁ makutiṁ cāpi calukaṁ culukaṁ yathā |  
-karañjaḥ karajo'pi syātparetaḥ pretavanmataḥ | | 30 | |  
+karañjaḥ karajo'pi syātparetaḥ pretavanmataḥ | | 30 | |
+
 kirmiro'pi ca kirmoro hayanaṁ hāyanaṁ samam |  
-śauṭīryamapi śauṭīraṁ jyaiṣṭhe jyeṣṭho'pi dṛśyate | | 31 | |  
+śauṭīryamapi śauṭīraṁ jyaiṣṭhe jyeṣṭho'pi dṛśyate | | 31 | |
+
 śuṣke'pi vānaṁ vātaṁ ca udake syāddakaṁ matam |  
-kuṣṭhabhede śatarūṣī śatārūśca nigadyate | | 32 | |  
+kuṣṭhabhede śatarūṣī śatārūśca nigadyate | | 32 | |
+
 dreṣkadrekvāṇadṛkvāṇā bhavantyapi dṛkāṇavat |  
-patraṅgamapi patrāṅge kuddālaṁ ca kudālavat | | 33 | |  
+patraṅgamapi patrāṅge kuddālaṁ ca kudālavat | | 33 | |
+
 māriṣaṁ mārūṣaṁ śāke plīharoge plihā'pi ca |  
-felī felistathocchiṣṭe kākiṇyāṁ kākinīti ca | | 34 | |  
+felī felistathocchiṣṭe kākiṇyāṁ kākinīti ca | | 34 | |
+
 saudāmanī ca saudāmnī saudāminyapi ceṣyate |  
-jaraṭhe jaṭharo'pi syānnimeṣo nimiṣo'pi ca | | 35 | |  
+jaraṭhe jaṭharo'pi syānnimeṣo nimiṣo'pi ca | | 35 | |
+
 buko bakaśca kusume madano mavano drume |  
-āragvadhāragavadhau khurakakṣurakāvapi | | 36 | |  
+āragvadhāragavadhau khurakakṣurakāvapi | | 36 | |
+
 vṛṣṇiḥ pṛśniśca sarayuḥ sarayūśca nigadyate |  
-nīlaṅgurapi nīlāṅgurīśvarī ceśvarā'pi ca | | 37 | |  
+nīlaṅgurapi nīlāṅgurīśvarī ceśvarā'pi ca | | 37 | |
+
 tāpiñchamapi tāpicchaṁ tripuṣaṁ trapuṣaṁ tathā |  
-ḍiṇḍīro'pi ca hiṇḍīraḥ paraśuḥ parśunā saha | | 38 | |  
+ḍiṇḍīro'pi ca hiṇḍīraḥ paraśuḥ parśunā saha | | 38 | |
+
 bālikā bālukā cāpi dordoṣā'pi bhujā bhujaḥ |  
-bāhurbāhā tviṣistviṭ ca sandhyā syātsandhivatpunaḥ | | 39 | |  
+bāhurbāhā tviṣistviṭ ca sandhyā syātsandhivatpunaḥ | | 39 | |
+
 bhaginīmapi bhagnīṁ ca zhillarīṁ zhallarīṁ viduḥ |  
-retaṁ ca retasā sārddhamedhamāhustathaidhasā | | 40 | |  
+retaṁ ca retasā sārddhamedhamāhustathaidhasā | | 40 | |
+
 saṁvananaṁ saṁvadanaṁ tarūṇī talunīti ca |  
-pramadāvanaṁ pramadavanaṁ ca parikīrtitam | | 41 | |  
+pramadāvanaṁ pramadavanaṁ ca parikīrtitam | | 41 | |
+
 kharūlī syāttu khuralī vajraṁ vajrāśanistathā |  
-śilamuñchaṁ śiloñchaṁ ca bhaveduñchaśilaṁ tathā | | 42 | |  
+śilamuñchaṁ śiloñchaṁ ca bhaveduñchaśilaṁ tathā | | 42 | |
+
 dharitrī dhārayitrī ca mahiṣī māhiṣīti ca |  
-vāsudevo'pi vāsuḥ syādvāmadevo'pi vāmavat | | 43 | |  
+vāsudevo'pi vāsuḥ syādvāmadevo'pi vāmavat | | 43 | |
+
 āśīrāśyahidaṁṣṭrāyāṁ lakṣmīrlakṣī haristriyām |  
-rūvako rūvakaḥ proktāvurūvūko'pi tādṛśe | | 44 | |  
+rūvako rūvakaḥ proktāvurūvūko'pi tādṛśe | | 44 | |
+
 kumudaṁ ca kumuccāpi yoṣitā yoṣidityapi |  
-śaradbhaveccharadayā prāvṛṭ prāvṛṣayā saha | | 45 | |  
+śaradbhaveccharadayā prāvṛṭ prāvṛṣayā saha | | 45 | |
+
 nabhaṁ tu nabhasā sārddha tapaṁ tu tapasā saha |  
-sahaṁ ca sahasā sārddha mahaṁ ca mahasā dyutau | | 46 | |  
+sahaṁ ca sahasā sārddha mahaṁ ca mahasā dyutau | | 46 | |
+
 tamena ca tamaḥ proktaṁ rajenā'pi rajaḥ samas |  
-śābdikaistu jalokābhiḥ kathitāśca jalaukasaḥ | | 47 | |  
+śābdikaistu jalokābhiḥ kathitāśca jalaukasaḥ | | 47 | |
+
 divaṁ proktaṁ divā tulyaṁ parṣatpariṣadā saha |  
-varṣāḥ syurvariṣābhiśca harṣo'pi hariṣeṇa ca | | 48 | |  
+varṣāḥ syurvariṣābhiśca harṣo'pi hariṣeṇa ca | | 48 | |
+
 sarṣapaḥ sariṣapaśca karṣaḥ syātkariṣeṇa ca |  
-mārṣo māriṣa ityuktaḥ sparśo'pi spariśo yathā | | 49 | |  
+mārṣo māriṣa ityuktaḥ sparśo'pi spariśo yathā | | 49 | |
+
 evamanye'pi vārhādāvūṣmavarṇāḥ prayogataḥ |  
-mūrdhnirefā vikalpante chandobhaṅgabhayādinā | | 50 | |  
+mūrdhnirefā vikalpante chandobhaṅgabhayādinā | | 50 | |
+
 dakṣiṇasyāmapācyeva prāyaṁ tvanaśane viduḥ |  
-chandāvabhiprāyavaśau kalajñaḥ syātkalāvidi | | 51 | |  
+chandāvabhiprāyavaśau kalajñaḥ syātkalāvidi | | 51 | |
+
 samūhārthasya jātasya cavargāditvamīritam |  
-antasthīyayakāratvaṁ yavasasya tu kathyate | | 52 | |  
+antasthīyayakāratvaṁ yavasasya tu kathyate | | 52 | |
+
 tantuvāyasya vāye'pi tantrāditvaṁ ca dṛśyate |  
-turyasvarādirīrbārūḥ karkaṭyāṁ kathyate budhaiḥ | | 53 | |  
+turyasvarādirīrbārūḥ karkaṭyāṁ kathyate budhaiḥ | | 53 | |
+
 hrasvādirartiḥ pīḍāyāṁ dhanuṣkoṭayāmapīṣyate |  
-etau madhyatavargīyau vaidūryamaṇiśadbalau | | 54 | |  
+etau madhyatavargīyau vaidūryamaṇiśadbalau | | 54 | |
+
 tavargamadhyo rātrau ca jambāle ca niṣadvaraḥ |  
-cullyāmutpūrvakaṁ dhmānaṁ dhānaṁ hānaṁ ca kathyate | | 55 | |  
+cullyāmutpūrvakaṁ dhmānaṁ dhānaṁ hānaṁ ca kathyate | | 55 | |
+
 tālavyamadhyo viśada ūrddhaśabdo vakāravān |  
-yavānī syādvamadhyaiva śrāvaṇo māsi madhyavaḥ | | 56 | |  
+yavānī syādvamadhyaiva śrāvaṇo māsi madhyavaḥ | | 56 | |
+
 śafe khuraḥ kavargīyaḥ kṣakāraśca kṣuraprake |  
-nāpitasyopakaraṇe kaṣasaṁyoga iṣyate | | 57 | |  
+nāpitasyopakaraṇe kaṣasaṁyoga iṣyate | | 57 | |
+
 avyayānavyayaṁ doṣāśabdaṁ rātrau pracakṣate |  
-kanyākubjaṁ kānyakubjaṁ koṣalottarakośalā | | 58 | |  
+kanyākubjaṁ kānyakubjaṁ koṣalottarakośalā | | 58 | |
+
 vārāṇasītyapi proktā tathā vāṇārasīti ca |  
-tāmaliptā dāmaliptā taṅko'thātaṅka ityapi | | 59 | |  
+tāmaliptā dāmaliptā taṅko'thātaṅka ityapi | | 59 | |
+
 nandī nandiśca patrī ca patriḥ syādvasnasā snasā |  
-yamalaṁ yāmalaṁ dvandve samau khaṇḍilakhantiḍau | | 60 | |  
+yamalaṁ yāmalaṁ dvandve samau khaṇḍilakhantiḍau | | 60 | |
+
 janitrī janayitrī ca kafoṇiḥ kafaṇistathā |  
-vālmiko'pi ca vālmīko bālī bāliśca kathyate | | 61 | |  
+vālmiko'pi ca vālmīko bālī bāliśca kathyate | | 61 | |
+
 sumena sārdhaṁ kusumaṁ marando makarandavat |  
-ahituṇḍikamityāhustathā syādāhituṇḍikam | | 62 | |  
+ahituṇḍikamityāhustathā syādāhituṇḍikam | | 62 | |
+
 vidyādaṇḍīramāṇḍīramaṇiḥ syādāṇivatpunaḥ |  
-āmaṇḍamaṇḍāveraṇḍe priyakaṭhepyāsano'sanaḥ | | 63 | |  
+āmaṇḍamaṇḍāveraṇḍe priyakaṭhepyāsano'sanaḥ | | 63 | |
+
 apiśalirmunerbhede bhavedāpiśalistathā |  
-candrabhāgā candrabhāgī khanau khānirapi smṛtā | | 64 | |  
+candrabhāgā candrabhāgī khanau khānirapi smṛtā | | 64 | |
+
 gonāsagonasau sarpe fālgunaḥ falguno'rjune |  
-syāttarjanyā yute'ṅguṣṭhe prādeśo'pi pradeśavat | | 65 | |  
+syāttarjanyā yute'ṅguṣṭhe prādeśo'pi pradeśavat | | 65 | |
+
 gaje mataṅgamātaṅgau nāge kālīyakāliyau |  
-rohītake rohitako'pyūṣaramuṣaraṁ matam | | 66 | |  
+rohītake rohitako'pyūṣaramuṣaraṁ matam | | 66 | |
+
 iṣīkā syādīṣīkāpi vānāyujavanāyujau |  
-guvāko'pi ca gūvākaḥ kucakūcau stane bhavet | | 67 | |  
+guvāko'pi ca gūvākaḥ kucakūcau stane bhavet | | 67 | |
+
 kukare ca kuṇiḥ kūṇirnākau kulakakūlakau |  
-paugaṇḍaḥ syādapogaṇḍa ulūtaḥ syādalūtavat | | 68  | |  
+paugaṇḍaḥ syādapogaṇḍa ulūtaḥ syādalūtavat | | 68 | |
+
 kākācike kākaciko bhavedṛśyastu riṣyavat |  
-vātūlo vātulo'pi syātkaikeyī kekayītyapi | | 69 | |  
+vātūlo vātulo'pi syātkaikeyī kekayītyapi | | 69 | |
+
 viriñciśca vira ( ri ) ñco'pi brahyaṇyapi viriñcanaḥ |  
-varūdo vārūdo'pi syādvikkapikkau gajārbhake | | 70 | |  
+varūdo vārūdo'pi syādvikkapikkau gajārbhake | | 70 | |
+
 karkareṭuḥ kareṭuḥ syātkurkuraḥ kukkuro'pi ca |  
-ambarīṣaṁ cāmbarīṣamutpale kuvalaṁ kuvam | | 71 | |  
+ambarīṣaṁ cāmbarīṣamutpale kuvalaṁ kuvam | | 71 | |
+
 kumārile kumāriśca mathimanthau mathe'pi ca |  
-vajrā vajrī snuhībhārgyorvaralā varaṭā'pi ca | | 72 | |  
+vajrā vajrī snuhībhārgyorvaralā varaṭā'pi ca | | 72 | |
+
 kaiṭabhā kaiṭabhīśvaryā kandaryā kandarā'pi ca |  
-bhidirbhedaśca kuliśe vātirvāte kuṭe kuṭiḥ | | 73 | |  
+bhidirbhedaśca kuliśe vātirvāte kuṭe kuṭiḥ | | 73 | |
+
 kare karirjaṭāyāṁ syājjaṭiḥ śilyāṁ śilā'pi ca |  
-pulinde syātpulindro'pi niṣādaśca niṣādini | | 74 | |  
+pulinde syātpulindro'pi niṣādaśca niṣādini | | 74 | |
+
 yatiśca yatini proktaḥ sṛkviṇyāṁ sṛkvi sṛkva ca |  
-vahitaṁ ca vahitraṁ ca nicule hijjalejjalau | | 75 | |  
+vahitaṁ ca vahitraṁ ca nicule hijjalejjalau | | 75 | |
+
 vikhurvikhastathā vigro nāsāyā vigamāditi |  
-amatiścāmatiḥ kāle rajanyāṁ ca tamā tamī | | 76 | |  
+amatiścāmatiḥ kāle rajanyāṁ ca tamā tamī | | 76 | |
+
 viśvapsaścāpi viśvapsā sidhmā sidhma ca kathyate |  
-syāddhṛkkā bukkayā sākaṁ dharme dharmaṁ ca kīrtitam | | 77 | |  
+syāddhṛkkā bukkayā sākaṁ dharme dharmaṁ ca kīrtitam | | 77 | |
+
 ūṣmayā sārddhamūṣmā'pi majjokto majjayā saha |  
-śepaśefau ca śevaśca śefaṁ proktaṁ ca śefasā | | 78 | |  
+śepaśefau ca śevaśca śefaṁ proktaṁ ca śefasā | | 78 | |
+
 prāpunnāṭakamathāhuḥ prapunnāṭe prapunnaṭam |  
-araraṁ cārariścāpi kapāṭe syātkavāṭavat | | 79 | |  
+araraṁ cārariścāpi kapāṭe syātkavāṭavat | | 79 | |
+
 bhallo bhalliśca bāṇe syāddale pātraṁ ca patravat |  
-īrmamīrmā vraṇe'pi syānnirzhare'pi zharo zhariḥ | | 80 | |  
+īrmamīrmā vraṇe'pi syānnirzhare'pi zharo zhariḥ | | 80 | |
+
 bhavedamātye'pyāmātyaḥ pīnasaṁ syādapīnase |  
-anvāsanaṁ samuddiṣṭaṁ tathā syādanuvāsanam | | 81 | |  
+anvāsanaṁ samuddiṣṭaṁ tathā syādanuvāsanam | | 81 | |
+
 yūṣaśca yabhanaṁ yātu yakārādvayavanmatam |  
-parūṇā ca parūrgranthau kāśmīrī kāsmirīti ca | | 82 | |  
+parūṇā ca parūrgranthau kāśmīrī kāsmirīti ca | | 82 | |
+
 mātuluṅge mātuliṅgaḥ kadalyāṁ kadalo'pi ca |  
-parūṣakaṁ fale proktaṁ purūṣaṁ parūṣaṁ tathā | | 83 | |  
+parūṣakaṁ fale proktaṁ purūṣaṁ parūṣaṁ tathā | | 83 | |
+
 nāraṅge nāgaraṅgo'pi syādvise'pi visaṇḍakam |  
-vārtākurapi vārtāke vṛntāko'pi ca dṛśyate | | 84 | |  
+vārtākurapi vārtāke vṛntāko'pi ca dṛśyate | | 84 | |
+
 kisalaṁ syātkisalaye gutse guccho guluñchavat |  
-amlātake syādamlātamamilātakamityapi | | 85 | |  
+amlātake syādamlātamamilātakamityapi | | 85 | |
+
 jambīre'pi ca jāmbīro jūrṇāyāṁ jūrṇirityapi |  
-tittirau tittiro'pi syātpīlakaḥ syātpipīlake | | 86 | |  
+tittirau tittiro'pi syātpīlakaḥ syātpipīlake | | 86 | |
+
 godā godāvarīnadyāṁ mathurā madhurāpuri |  
-kavikaṁ kavikāyāṁ ca syād gavedhau gavedhukā | | 87 | |  
+kavikaṁ kavikāyāṁ ca syād gavedhau gavedhukā | | 87 | |
+
 mañjūṣāyāṁ ca piṭakaḥ peṭā peṭaka ityapi |  
-pādātau ca padātiḥ syātpādātaśca padātikaḥ | | 88 | |  
+pādātau ca padātiḥ syātpādātaśca padātikaḥ | | 88 | |
+
 pādatrāṇe tu pannadhrī bhavetpraṇihitā'pi ca |  
-jalāyukā jalaukāyāṁ gairike ca gaverūkam | | 89 | |  
+jalāyukā jalaukāyāṁ gairike ca gaverūkam | | 89 | |
+
 nāsikāyāṁ ca nakraḥ syādvakre vaṅko'pyudāhṛtaḥ |  
-saraṇī ca prasāraṇyāṁ muṣke syātfalakaṁ falam | | 90 | |  
+saraṇī ca prasāraṇyāṁ muṣke syātfalakaṁ falam | | 90 | |
+
 bhaveddādā'pi daṁṣṭrāyāṁ śālmalyāṁ śalmalīti ca |  
-vadhvāṁ ca bandhukāpi syādañjanyāmaṅganā'pi ca | | 91 | |  
+vadhvāṁ ca bandhukāpi syādañjanyāmaṅganā'pi ca | | 91 | |
+
 hrasvāntā syādalābūśca dīrghādiśca pratīyate |  
-ūrṇanābha idantaśca kikīdiviḥ kikīdive | | 92 | |  
+ūrṇanābha idantaśca kikīdiviḥ kikīdive | | 92 | |
+
 kareṭau karaṭuścāpi dūtyāṁ dūtirapi smṛtā |  
-syānnicole niculakaṁ syādasiknyāmasiknikā | | 93 | |  
+syānnicole niculakaṁ syādasiknyāmasiknikā | | 93 | |
+
 jīvañjīve jīvajīvaścālanyāmapi cālanam |  
-syūte syūnaṁ tathā syonamabhyuṣe'bhyuṣa ityapi | | 94 | |  
+syūte syūnaṁ tathā syonamabhyuṣe'bhyuṣa ityapi | | 94 | |
+
 karambo miśrite vānto bhāntastu dadhisaktuṣu |  
-āmīkṣā hrasvamadhyā'pi madhyokāraṁ ca yautakam | | 95 | |  
+āmīkṣā hrasvamadhyā'pi madhyokāraṁ ca yautakam | | 95 | |
+
 dhuvitraṁ nirūkārañca syādṛṣau riṣirityapi |  
-iriṇaṁ syācca dīrghādi kṛṣake kṛṣiko'pi ca | | 96 | |  
+iriṇaṁ syācca dīrghādi kṛṣake kṛṣiko'pi ca | | 96 | |
+
 tālavyadantyayorūkte sarvalā sarvalīti ca |  
-tālavyadvayamadhyo'sāvāśuśukṣaṇiriṣyate | | 97 | |  
+tālavyadvayamadhyo'sāvāśuśukṣaṇiriṣyate | | 97 | |
+
 viṣṇau dāśārhaśabdasya madhyatālavyatā matā |  
-tālavyāntaśca koṭīśaḥ prāśastālavyadantyayoḥ | | 98 | |  
+tālavyāntaśca koṭīśaḥ prāśastālavyadantyayoḥ | | 98 | |
+
 dantyopāntaṁ tu karpāsamāhānasamalīmasam |  
-kāñjikādau ca kulmāṣo dantyopānto'pi kīrtyate | | 99 | |  
+kāñjikādau ca kulmāṣo dantyopānto'pi kīrtyate | | 99 | |
+
 ādidantyaṁ tu suṣavīsambākṛtasamūrū ca |  
-kusīdaṁ ca kusūlaṁ ca madhyadantyamudīritam | | 100 | |  
+kusīdaṁ ca kusūlaṁ ca madhyadantyamudīritam | | 100 | |
+
 pārāvāraḥ pamadhyo'pi sopānaṁ dantyamādi tu |  
-viśvastā syādvamadhyaiva na viśastetyudāhṛtā | | 101 | |  
+viśvastā syādvamadhyaiva na viśastetyudāhṛtā | | 101 | |
+
 syātkavargadvitīyādikṣāntādirapi khullakaḥ |  
-syātpavargadvitīyādiḥ faṇāyāṁ tu faṭā'pi ca | | 102 | |  
+syātpavargadvitīyādiḥ faṇāyāṁ tu faṭā'pi ca | | 102 | |
+
 trayodaśasvarādyaṁ tu śobhāñjanamudāhṛtam |  
-tanūnapāttakārānto na tavargatṛtīyabhāk | | 103 | |  
+tanūnapāttakārānto na tavargatṛtīyabhāk | | 103 | |
+
 tavargapañcamopāntamaṅganaṁ kevalaṁ punaḥ |  
-hāhāśabdastu sānto'pi kathito divyagāyanne | | 104 | |  
+hāhāśabdastu sānto'pi kathito divyagāyanne | | 104 | |
+
 catuḥśāle cavargīyamadhyaṁ sañjavanaṁ viduḥ |  
-pavargamadhyasāntaśca refaḥ syādadhamārthakaḥ | | 105 | |  
+pavargamadhyasāntaśca refaḥ syādadhamārthakaḥ | | 105 | |
+
 antasthamadhyaṁ vaiyātyaṁ vemni vemaśca vemakam |  
-kamane kāmano'pi syāddīrghādiḥ kūkudaḥ smṛtaḥ | | 106 | |  
+kamane kāmano'pi syāddīrghādiḥ kūkudaḥ smṛtaḥ | | 106 | |
+
 prabhāyāmapi bhāḥśabdaḥ sāntaḥ puṁliṅga eva ca |  
-eḍamūke'neḍamūkaḥ śūrmyā śūrmirapi smṛtā | | 107 | |  
+eḍamūke'neḍamūkaḥ śūrmyā śūrmirapi smṛtā | | 107 | |
+
 eḍūkaṁ hrasvamadhyaṁ ca hrasvāntā ca padavyapi |  
-śaibale syācca śaibālaṁ śebalaṁ śībalaṁ yathā | | 108 | |  
+śaibale syācca śaibālaṁ śebalaṁ śībalaṁ yathā | | 108 | |
+
 tūṇā tūṇī ca tūṇīre marīcaṁ marice'pi ca |  
-citre'pi citralo'pi syāccintāyāṁ cintiyā'pi ca | | 109 | |  
+citre'pi citralo'pi syāccintāyāṁ cintiyā'pi ca | | 109 | |
+
 chandasi syādanaḍvāhī bhāṣāyāmanaḍuhyapi |  
-madhyekāro'pi cipiṭo hrasvādiścoraṇo'pyavau | | 110 | |  
+madhyekāro'pi cipiṭo hrasvādiścoraṇo'pyavau | | 110 | |
+
 uttamāyāṁ gavi prāhurikārādiśca naicikī |  
-sācyarthe sācirapyukto bhūtārthe ca tathāstathā | | 111 | |  
+sācyarthe sācirapyukto bhūtārthe ca tathāstathā | | 111 | |
+
 cavargādirapi proktā yāmiḥ svasṛkulastriyoḥ |  
-vātāsaho vātasaho vātūle syādidaṁ dvayam | | 112 | |  
+vātāsaho vātasaho vātūle syādidaṁ dvayam | | 112 | |
+
 apsaraḥ svapsarāḥ proktāḥ sumanāḥ sumanaḥ su ca |  
-barbarī barbarā śāke vitunnaṁ suniṣaṇṇakam ( ? ) | | 113 | |  
+barbarī barbarā śāke vitunnaṁ suniṣaṇṇakam ( ? ) | | 113 | |
+
 tandrīstandriśca tandrāyāṁ kuraṅge ca kuraṅgamaḥ |  
-pṛthagacchaśca bhallaśca bhālūke'pyacchabhallavat | | 114 | |  
+pṛthagacchaśca bhallaśca bhālūke'pyacchabhallavat | | 114 | |
+
 jalāyuke jalaukaṁ ca jalokaṁ ca jalūkavat |  
-ghoṣake śambuko'pi syād budhne bradhnaśca dṛśyate | | 115 | |  
+ghoṣake śambuko'pi syād budhne bradhnaśca dṛśyate | | 115 | |
+
 laṅgūlamapi lāṅgūlaṁ bhambharā bhambharālyapi |  
-tvaci tvacaḥ kiro'pi syākirau proktaḥ pathaḥ pathi | | 116 | |  
+tvaci tvacaḥ kiro'pi syākirau proktaḥ pathaḥ pathi | | 116 | |
+
 ajagāvājagāvaṁ ca bhavedājigavaṁ tathā |  
-pināke'jagavaṁ cātha saihikeye tamastamāḥ | | 117 | |  
+pināke'jagavaṁ cātha saihikeye tamastamāḥ | | 117 | |
+
 culukī culupī ca syādulūpī śiśumārake |  
-agādhe'sthāghamasthāgamasthāyaṁ ca prayujyate | | 118 | |  
+agādhe'sthāghamasthāgamasthāyaṁ ca prayujyate | | 118 | |
+
 syānmadhyoṣmacaturthatvamaṁhaso raṁhasastathā |  
-cihne lalāmaśabdo'pi syādadantaśca puṁsi ca | | 119 | |  
+cihne lalāmaśabdo'pi syādadantaśca puṁsi ca | | 119 | |
+
 draviḍaḥ syānmamadhyo'pi kāfalañcāpi kaṭfale |  
-vrīḍāyāñca bhavedvīḍo lajjāmātre'pyapatrapā | | 120 | |  
+vrīḍāyāñca bhavedvīḍo lajjāmātre'pyapatrapā | | 120 | |
+
 ulūkaṁ madhyahrasvaṁ ca hrasvādiḥ syādalimpakaḥ |  
-tathā kurūvake refo nirūkāraḥ prayujyate | | 121 | |  
+tathā kurūvake refo nirūkāraḥ prayujyate | | 121 | |
+
 mañjiṣṭhāyāṁ tu bhaṇḍīrī madhyahrasvā'pi paṭhyate |  
-dīrghādirvṛścike'pi syādalī syādālirityapi | | 122 | |  
+dīrghādirvṛścike'pi syādalī syādālirityapi | | 122 | |
+
 bukko bukkā smṛtau bukkina graiveyake'pi ca |  
-khañje khoḍaśca khoraśca syāttarīstarirityapi | | 123 | |  
+khañje khoḍaśca khoraśca syāttarīstarirityapi | | 123 | |
+
 nāsikāyāñca nasyā'pi mathi manthāka ityapi |  
-kārtasvaraṁ madhyadantyaṁ sīhuṇḍaḥ syātsihuṇḍavat | | 124 | |  
+kārtasvaraṁ madhyadantyaṁ sīhuṇḍaḥ syātsihuṇḍavat | | 124 | |
+
 aoṣṭhyādyanto lulāyo'pi marūte'pi halantatā |  
-vidyātpurūravaḥśabde rūkārasyāpi dīrghatā | | 125 | |  
+vidyātpurūravaḥśabde rūkārasyāpi dīrghatā | | 125 | |
+
 syātkurūṇṭho'pi dīrghādiḥ saireye'pi ca sammataḥ |  
-nālikera idanto'pi tathā dīrghadvitīyavān | | 126 | |  
+nālikera idanto'pi tathā dīrghadvitīyavān | | 126 | |
+
 kāṇḍe śaraḥ śubhaṁ kṣeme śārūḥ śavalavāṇayoḥ |  
-kiṁśukaśca śukaścāpi smṛtastālavyadantyayoḥ | | 127 | |  
+kiṁśukaśca śukaścāpi smṛtastālavyadantyayoḥ | | 127 | |
+
 śūnāsuṅgasuraṅgāstu dantyatālavyayorapi |  
-koṭīśaścāpyadantyastu ribhukṣaḥ svargavajrayoḥ | | 128 | |  
+koṭīśaścāpyadantyastu ribhukṣaḥ svargavajrayoḥ | | 128 | |
+
 kinnarāśvamukhau bhinnābhinnau daityāsurādivat |  
-riṣṭāriṣṭe abhinnārthe bhinnārthe ca kvacinmate | | 129 | |  
+riṣṭāriṣṭe abhinnārthe bhinnārthe ca kvacinmate | | 129 | |
+
 vāgmī ( gmi ? ) vālmīkimitrolkā satracchatrapatatriṇaḥ |  
 saṁskartetyādisaṁyogiśabdeṣvanupayogiṣu | | 130 | |  
 idaṁ tulyānta ( kṣa ) radvandvasyonnayedbhedakaṁ kvacit |  
 yamakādāvapītyeṣā cintā'smābhirūpekṣitā | | 131 | |  
 tathā hyapaśyadadrākṣīdityatrārthe kriyāpadam |  
-apaḥ payastanūkurvadityanyatra padadvayam | | 132 | |  
-athauṣṭhyadantoṣṭhayavakārabhedaḥ |  
+apaḥ payastanūkurvadityanyatra padadvayam | | 132 | |
+
+athauṣṭhyadantoṣṭhayavakārabhedaḥ |
+
 bṛndārakabrajabarāṭakabedibṛndabandārūbairibadarībiṭapān biṭaṁ ca |  
 bidvadbraṇau baraṇabṛṁhaṇabodhabedhabandhūrabandhubadhirāṁśca babandha bṛddhān | | 1 | |  
 belābalau bahulabāhulakān balīkaṁ bolaṁ bilaṁ balajabālakabālukāśca |  
@@ -316,8 +443,10 @@ rolambaḥ śataparbārbā dorvī cārvī ca darbibhṛt | | 9 | |
 kadambakādambanitambanimbavimbapralambāmbuviḍambaḍimbāḥ |  
 karambaherambakuṭumbakumbāstumbī kalambī ca sa ( ka ? ) ḍambicambāḥ | | 10 | |  
 jambūḥ kamburalābūśca śambaḥ śu ( ca? ) mbo'mbayā saha |  
-śimbā lambā ca vā ( cā ? ) ḍambagoḍumbastambakambayaḥ | | 11 | |  
-athāntasthīyavakāraḥ | |  
+śimbā lambā ca vā ( cā ? ) ḍambagoḍumbastambakambayaḥ | | 11 | |
+
+athāntasthīyavakāraḥ | |
+
 vinduvidrumavadānyavikramā vitta ( nda? ) vartmavikhuvikhu ( śaciva, ka ) vidyayā |  
 vyāghravapravaraveravarkarā vādaro ( ? ) vasiravārūvāgurāḥ | | 12 | |  
 vāmavāmanavimānavedanā vānavittavamanaṁ vilepanam |  
@@ -335,10 +464,11 @@ viṣayaṁ varṣaṇaṁ vījaṁ vājaṁ vṛjinavarjane | | 18 | |
 vyajanaṁ vyañjanaṁ vajraṁ vaijayantī viśāradam |  
 vyālavaṅgalavalmīkavīpi ( vrīhi?) lāvālhiko valī | | 19 | |  
 vālo vicakilo vaṅgaṁ viḍaṅgaṁ vegavarṇanam |  
-vedhasā vāsitaṁ veśavaiśyaviśrambhaveśa ( lla ? ) yaḥ  | | 20 | |  
+vedhasā vāsitaṁ veśavaiśyaviśrambhaveśa ( lla ? ) yaḥ | | 20 | |  
 viśvavisrastaviśikha ( pa ) vaṁśavyasanavāsavam | | 21 | |  
 vāyaso vāhaso vāso vībhatso vasatirvasu |  
-vidārī vaṭharo vīrūdityādyantasthavādayaḥ | | 22 | |  
+vidārī vaṭharo vīrūdityādyantasthavādayaḥ | | 22 | |
+
 athāpi madhyadantoṣṭhyāḥ kathyante kecanā'pare |  
 devakaḥ sevakāvuttaprāvārāḥ prādhvaro'pi ca | | 23 | |  
 tantuvāyaḥ pravarako govindaḥ śrāvaṇolvaṇam |  
@@ -348,19 +478,23 @@ adhvā madvā ( vadhvā, ka ) yuvā'tharvā maghavā kharva ( śakva ? ) parva�
 avāvādividhānācca saṁprasāraṇato'pi vā |  
 ityetadādayaḥ śabdā abhede'tra viniścitāḥ | | 25 | |  
 aoṣṭhyadantauṣṭhyayoratra dhātvarthādiviśeṣataḥ |  
-yadi syādanayoḥ kvāpi kādācitko vyatikramaḥ | | 26 | |  
-athoṣmabhedaḥ | |  
+yadi syādanayoḥ kvāpi kādācitko vyatikramaḥ | | 26 | |
+
+athoṣmabhedaḥ | |
+
 atha tālavyamūrdhanyadantyānāmapi leśataḥ |  
-śaṣasānāṁ viśeṣeṇa nirdeśaḥ kriyate'dhunā | | 1 | |  
+śaṣasānāṁ viśeṣeṇa nirdeśaḥ kriyate'dhunā | | 1 | |
+
 śyāmākaśākaśukaśīkaraśaukaśūkaśālūkaśaṁkuśakaśaṅkaraśukla ( kra ) śu ( śa ) krāḥ |  
 śauṭīraśāka ( va ? ) śakaṭāḥ śipiviṣṭaśiṣṭaśākhoṭaśāṭakaśaṭīśaṭitaṁ śalāṭuḥ | | 2 | |  
-śītañca śātaśataśātanaśaṁca ( śambha ) śambaśambūkaśambaraśunā ca ( śca ? ) śivā śilīndhraḥ |  
+śītañca śātaśataśātanaśaṁca ( śambha ) śambaśambūkaśambaraśunā ca ( śca ? ) śivā śilīndhraḥ |
+
 śobhā śubhaṁ śarabhaśībharaśumbhaśambhuśvabhrāṇi śubhraśaradau śakuniḥ śakuntiḥ | | 3 | |  
 śālāśilāśakulaśādvalaśāluśeluśārdūlaśūlaśavalāḥ śamalaṁ śṛgālaḥ |  
 śefālikāśithilaśṛṅkhalaśīlaśailaśevālaśalyaśalaśambalaśarvalāni | | 4 | |  
 śālāluśāluśaliśālmaliśuklaśuṣkaśulkāni śilpaśalabhau śalalaṁ śalākā |  
 śroṇiḥ śaṇaḥ ( śaḥ, ka ) śravaṇaśoṇitaśoṇaśāṇaśreṇīśrutaśrayaṇaśūnyaśaraṇyaśaṅkāḥ | | 5 | |  
-śociḥ śacīśuciśayaḥ śarūśarmaśīrṇaśrīparṇaśothaśapathaśvatha ( ya ) śaṇḍaśīḍāḥ ( śaṇdāḥ )  |  
+śociḥ śacīśuciśayaḥ śarūśarmaśīrṇaśrīparṇaśothaśapathaśvatha ( ya ) śaṇḍaśīḍāḥ ( śaṇdāḥ ) |  
 śreyaḥ śramaḥ śamanaśodhanaśakyaśākyaśāṇḍilyaśālvalaśmīśunakāḥ śraviṣṭhaḥ | | 6 | |  
 śākhāśikhāśikharaśekharaśaṅkhaśāpaśampāśifāśafaraśefaśafāḥ śikhaṇḍaḥ |  
 śṛṅgāraśṛṅgaśaraśāvaśarāriśāriśārāḥ śarāvaśavaraśca śiraṁ śiraśca | | 7 | |  
@@ -371,7 +505,8 @@ atha tālavyamūrdhanyadantyānāmapi leśataḥ |
 śāntaṁ śvetaṁ śiviśyāvaśaṅkuśvayathuśākinī |  
 śiṁṅkuḥ ( kkuḥ , ) śokaśca śulvaṁ ca śālīnañca śilīmukham | | 10 | |  
 ślakṣṇaṁ ślāghā ca śīghrañca śikyaṁ śraddhā ca śiṁśapā |  
-śyonākaḥ śūraṇaḥ śrāṇā śikṣā śyāmā ca śevadhiḥ | | 11 | |  
+śyonākaḥ śūraṇaḥ śrāṇā śikṣā śyāmā ca śevadhiḥ | | 11 | |
+
 uśīrakāśmīrakakiṁśukāṁśukaṁ kiśorakiṁśārūkaśerūkauśikam |  
 jalāśayāśokakṛśānukāśyapā yaśaḥ piśaṅgāśmapiśācaraśmayaḥ | | 12 | |  
 niśāntaveśantaviśālapeśalaṁ bileśayāśvatthaniśīthaviṁśatiḥ |  
@@ -379,7 +514,8 @@ viśaṅkaṭaścānuśayāśayāśrayāḥ sahopaśalyā'śanakāśitāśvinai�
 niśitaṁ piśitaṁ praśnaṁ ( śnaḥ ) piśuno daśano'pi ca |  
 uśanā laśunaṁ veśma kaśmalaṁ viśvamaśvavat | | 14 | |  
 ṛśyāvaśyāyaviśikhaviśākhāviśikhāṁ ( pāṁ ) śavaḥ |  
-viśadaḥ pāśakaḥ pārśvaṁ viśrāmaśceśvaro'śaniḥ | | 15 | |  
+viśadaḥ pāśakaḥ pārśvaṁ viśrāmaśceśvaro'śaniḥ | | 15 | |
+
 īśaprakāśakuśakeśavikāśakāśamākāśakīśakapiśāniśapāśapeśi |  
 triṁśāṁśatādṛśadṛśaḥ sadṛśo vināśakīnāśakarkaśadiśo daśadeśadāśāḥ | | 16 | |  
 krośāśulomaśapalāśaniveśaleśakleśapraveśapariveśyaviśaśca veśaḥ |  
@@ -387,25 +523,33 @@ parśuḥ paśuḥ paraśuraṁśurūpāṁśupāṁśunistriṁśadaṁśaviva�
 vāliśaḥ kuliśo rāśirvarāśirvaḍiśo bhṛśam |  
 apabhraṁśaḥ puroḍāśo vimiśro'śriranekaśaḥ | | 18 | |  
 darśaḥ sparśaḥ spaśo'marśaḥ karśo vāśāniśe kaśā |  
-āśādaśorvaśīkāśīviniveśāḥ pratiṣkaśaḥ | | 19 | |  
+āśādaśorvaśīkāśīviniveśāḥ pratiṣkaśaḥ | | 19 | |
+
 śaurirmurārau śiva eva śarvaḥ śūraḥ samarthe zhaṣa eva śālaḥ |  
 śamaḥ praśāntau śakalaṁ ca khaṇḍe śakṛtpurīṣe'jagare ca śīraḥ | | 20 | |  
 mūrddhanyajyeṣṭhayorvaśyaḥ kariṇyāñca vaśā'śruṇi |  
-aśraṁ vede ca karṇe ca śrutirdāśaśca dhīvare | | 21 | |  
+aśraṁ vede ca karṇe ca śrutirdāśaśca dhīvare | | 21 | |
+
 śiṁśapā śāśvataṁ śvaśrūḥ śvaśuraḥ śiśiraḥ śiśuḥ |  
 śiśnāśaśaśmaśānāni śaśī śaśvat kuśeśayam | | 22 | |  
 śukaśimbiśca kāśīśastathā śītaśivo'pi ca |  
-tālavyaśadvayayutāḥ kiyanto'mī pradarśitāḥ | | 23 | |  
+tālavyaśadvayayutāḥ kiyanto'mī pradarśitāḥ | | 23 | |
+
 tālavyā api dantyāśca śambaśambalaśūkarāḥ |  
-raśanā'pi ca jihvāyāṁ śṛgālaḥ kalaśo'pi ca | | 24 | |  
+raśanā'pi ca jihvāyāṁ śṛgālaḥ kalaśo'pi ca | | 24 | |
+
 āśvāsaḥ śāsanaṁ śāstraṁ śastraṁ śāstā śarāsanam |  
-tālavyānantaraṁ dantyaiḥ śabdāḥ kecidudīritāḥ | | 25 | |  
+tālavyānantaraṁ dantyaiḥ śabdāḥ kecidudīritāḥ | | 25 | |
+
 ṣaṭ ṣaṇḍaḥ ṣaṣṭikā ṣaṣṭiḥ ṣodā ṣoḍaṁśca ṣoḍaśa |  
-ṣālavaścāpi ṣaṇḍālī ṣukkiḥ ṣkambhirvipūrvikā | | 26 | |  
+ṣālavaścāpi ṣaṇḍālī ṣukkiḥ ṣkambhirvipūrvikā | | 26 | |
+
 viṣvakniṣaṅgo'pi ca bhūṣaṇeṣaṇaṁ pāṣāṇaroṣāṇaviṣāṇabhīṣaṇam |  
-pāṣaṇḍakūṣmāṇḍaniṣekamūṣikaṁ gaveṣitaṁ niṣkramadūṣmeṣikam | | 27 | |  
+pāṣaṇḍakūṣmāṇḍaniṣekamūṣikaṁ gaveṣitaṁ niṣkramadūṣmeṣikam | | 27 | |
+
 puṣpābhiṣekauṣadhayoṣidīṣadeṣyat turāṣāḍ viṣuvanniṣedhaḥ |  
-duḥṣedhabhaiṣajyakaṣāyapauṣaṇaṁ hṛṣīkamīrṣyā ca viṣādavarṣaṇe | | 28 | |  
+duḥṣedhabhaiṣajyakaṣāyapauṣaṇaṁ hṛṣīkamīrṣyā ca viṣādavarṣaṇe | | 28 | |
+
 roṣaṇo varṣmabhīṣmoṣmaniṣādāṣādagoṣpadam |  
 abhiṣaṅgo niṣaṅgaśca vu ( śu ? ) ṣkavārdhuṣiko dṛṣat | | 29 | |  
 dūṣikā caṣakaḥ preṣyo bhāṣyaṁ ca dhiṣaṇeṣaṇe |  
@@ -413,7 +557,8 @@ pṛṣataḥ pariṣat parṣat tuṣāroṣaramarṣaṇam | | 30 | |
 vāstoṣpatirdiviṣado duṣpīḍañca vahiṣkṛtam |  
 niṣkuṭaṁ niṣka ( kiṣku ? ) mastiṣkaṁ puṣkaraṁ duṣkaroṣarau | | 31 | |  
 turūṣkamuṣkaviṣkambhaniṣkaniṣkalapuṣkalam |  
-vastiṣkaṁ vaṣkaniṣḥpāvajyeṣṭhaniṣkakaviṣvaṇam | | 32 | |  
+vastiṣkaṁ vaṣkaniṣḥpāvajyeṣṭhaniṣkakaviṣvaṇam | | 32 | |
+
 peyūṣayūṣapīyūṣagaṇḍūṣāṅgūṣavipraṣaḥ |  
 vātarūṣo'ta ( ṭa ) rūṣaśca prāvṛṭpaurūṣapūrūṣāḥ | | 33 | |  
 hanūṣaḥ kalmaṣaḥ pū ( 'rū ) ṣo'bhyuṣasnu ( sū ) ṣā manīṣayā |  
@@ -427,14 +572,18 @@ mañjūṣā nikaṣā dveṣo doṣaḥ koṣaḥ kaṣaḥ kṛṣiḥ | | 37 
 uṣā buṣavṛṣavyoṣaveṣāstarṣabhūṣarṣayaḥ |  
 harṣo varṣaśca saṁharṣaḥ karṣaḥ karṣūḥ pruṣaḥ pluṣaḥ | | 38 | |  
 ambarīṣaṁ karīṣaṁ ca tarīṣaṁ ca purīṣavat |  
-niṣḥpeṣo'lambuṣaḥ pauṣo ghoṣaḥ śeṣaḥ falaṅkaṣaḥ | | 39 | |  
+niṣḥpeṣo'lambuṣaḥ pauṣo ghoṣaḥ śeṣaḥ falaṅkaṣaḥ | | 39 | |
+
 śīrṣa śirīṣaṁ śuṣiraṁ śleṣaḥ śleṣmā ca śemuṣī |  
-viśeṣaḥ śoṣaṇaṁ śaṣpaṁ śiṣyaśailūṣaśauṣkalāḥ | | 40 | |  
+viśeṣaḥ śoṣaṇaṁ śaṣpaṁ śiṣyaśailūṣaśauṣkalāḥ | | 40 | |
+
 tālavyaśādayaḥ proktāḥ kathyante dantyasādayaḥ | | 41 | |  
 suṣūtiḥ suṣamā sarpiṣṭaraṁ cāpi suṣuptakam |  
-suṣīmaṁ ca suṣeṇaśca suṣandhiḥ sarṣapo'pi ca | | 42 | |  
+suṣīmaṁ ca suṣeṇaśca suṣandhiḥ sarṣapo'pi ca | | 42 | |
+
 tālavyāntāśca sū ( du ) ṣpāśaśī ( śa ) ṣpāśavṛṣadaṁśakāḥ | | 43 | |  
-( tālavyāntāśca mūrddhanyāḥ ) iti mūrddhanyanirdeśaḥ |  
+( tālavyāntāśca mūrddhanyāḥ ) iti mūrddhanyanirdeśaḥ |
+
 sārthaḥ sudhāsalilasundarasinduvārasindūvārasindūrasāndrasikatāsitasetusūtāḥ |  
 sālūrasūrasarakasvarūsaurisūrismerasmarāḥ samarasārasamīrasīrāḥ | | 44 | |  
 sauvīrasāgarasaritsutasārameyāḥ saṁvitsamitsakalasihlakasauvidallāḥ |  
@@ -448,7 +597,8 @@ sekasrajau sevakasevasantaḥ sattvaṁ ca sātiśca sakhā sukhaṁ ca | | 48 |
 sanātanasyandanasādhanāni saṁskārasaireyakasarjasarpiḥ |  
 sasāvarau sūnṛtasaṅkulau ca sarva ca sākṣī savitā ca sṛkvaṇī | | 49 | |  
 sairandhrī ca sinīvālī sāraṅgaḥ svapnasāmpratam |  
-snāyuḥ snehaḥ snuhī saṅghaḥ saraghā saurabhaṁ sabhā  | | 50 | |  
+snāyuḥ snehaḥ snuhī saṅghaḥ saraghā saurabhaṁ sabhā | | 50 | |
+
 bāsarāsārakāsārakesaratrasarāsurāḥ |  
 vesavāraḥ parisaro masūrakusumāsanāḥ | | 51 | |  
 prasādāpasadāsandīvyāsaṅgāsravadasyavaḥ |  
@@ -458,22 +608,27 @@ masṛṇaṁ prāsanī ( no ko ) vāsī bhasmākasmikaghasmarāḥ | | 53 | |
 amāvāsyā pratisaraḥ rasaro'vasaro'pi ca |  
 vasantaśca prasāraśca masāraśca rasāñjanam | | 54 | |  
 vasudhāvyavasāyāstavasanavyasanāni ca |  
-tamisraṁ vāsraghasrosrājasravisrambhavāsitāḥ | | 55 | |  
+tamisraṁ vāsraghasrosrājasravisrambhavāsitāḥ | | 55 | |
+
 kailāsalālasakilāsavilāsalāsakārpāsahāsakṛkalāsanivāsarāsam |  
 nyāsāṁsabhāsamasikīkasakaṁsahaṁsadhvaṁsabhrakuṁsapanasāsuvasuprayāsāḥ | | 56 | |  
 niryāsaprāsavītaṁsottaṁsālasamalīmasāḥ |  
 kumbhīnasastāmarasaṁ vāsaścamasacikvasau | | 57 | |  
 vyāsāvabhāsadivasasurasāvāsavāyasāḥ |  
-vāhasaḥ paṭṭiso ghāsavāsāsimisipukvasāḥ | | 58 | |  
+vāhasaḥ paṭṭiso ghāsavāsāsimisipukvasāḥ | | 58 | |
+
 mṛtsācikitsāpsaraso bubhutsurvidhitsitaṁ matsaravatsaraṁ ca |  
 vātsyāyanotsāraṇamatsyaditsugutsotsavotsāhavivitsukutsāḥ | | 59 | |  
 kṛtsnaṁ ca lipsurūtsṛjyamutsanirbhatsanotsmayāḥ |  
-vībhatsā'bhīpsitotpitsusamutsekotsukā api | | 60 | |  
+vībhatsā'bhīpsitotpitsusamutsekotsukā api | | 60 | |
+
 saṁsārasārasasarīsopasasyasāsnāsārasvatāni sarasī ca samañjasaṁ ca |  
 svasrā ca sāhasasahasrasahaḥ samāsāḥ sāmastyasaṁsaraṇasīsakammatāni | | 61 | |  
 sasyakaḥ sādhvasaṁ saṅkasukaḥ sārasanaṁ tathā |  
-amī dantyadvayopetā ūṣmabhede'tra darśitāḥ | | 62 | |  
-atha liṅgabhedaḥ |  
+amī dantyadvayopetā ūṣmabhede'tra darśitāḥ | | 62 | |
+
+atha liṅgabhedaḥ |
+
 ākāśakāśakuliśāṅkuśakośakeśakāśīśakīkasakuśāḥ kaṇiśopavāsau |  
 karpāsaveśavaḍiśāṁśa ( sa ) vataṁsataṁ ( haṁ ) sapīpāsa ( yūṣa ) kaṁca ( sa ) rasamāṁsavisopadaṁśāḥ |  
 niryāsarāsacamasodyamapi ( ci ) kvasāni santānaśaṅkhasukhasaindhavasaṅgamāni |  
@@ -525,7 +680,8 @@ aṣṭāpadaṁ pātakapārśvahemabhrāṣṭraṁ ca rāṣṭraṁ ca makho 
 valmīkavarṇakapiṭārgaṭavimbavaprakaupīnababhrunidhanāni dhanaṁ nidhānam |  
 dyūtāmbarīṣacaṣakāyudhagūthayūthaprothāni tīrthaharicandanakuṅkumāni | | 25 | |  
 pragrīvagomayakavāṭapaṭāḥ paṭolaprāntāyutaprayutabhūtaśatāśataṅkāḥ |  
-sneho gṛhaṁ mahimahemahimāḥ sapucchatāpicchakacchapaṭā ( paṇavāḥ ) paṭahārmadharmāḥ | | 26 | |  
+sneho gṛhaṁ mahimahemahimāḥ sapucchatāpicchakacchapaṭā ( paṇavāḥ ) paṭahārmadharmāḥ | | 26 | |
+
 stambhaḥ śubhaṁ kakubhakaustubhajambhadhūpastūpāpajāpakutapāni tipaḥ sadīpaḥ |  
 dvīpolapau lavaṇakaṅkaṇavākṣu ( cāṭu ) madhyakṣemodyamāni dhamanaudanajīvanāni | | 27 | |  
 sūtraṁ savastramu ( su ) khanetrapavitrapatrapātrīvaśādravaharidravavardhrarandhrāḥ |  
@@ -545,25 +701,29 @@ puṁnapuṁsakaśabdānāṁ racaneyaṁ suniścitā | | 34 | |
 kāmaṁḥ kukūlabalamolakusumbhasāramitradhruvāḥ kuśadurodarakukṣaśuktāḥ |  
 diṣṭādharārdhamalakuṇḍalapuṇḍarīkā ṛkṣyākṣasatvapiṭharāgrayugālakāni | | 35 | |  
 nandanaṁ vṛjinodvegasvajīvaughāśca ( śva , ) rohitam |  
-liṅgavyasthāsahitāḥ śabdāḥ kecitpradarśitāḥ | | 36 | |  
+liṅgavyasthāsahitāḥ śabdāḥ kecitpradarśitāḥ | | 36 | |
+
 bhallātakaṁ kuvalamāmalakaṁ mṛṇālapātrapraṇālakalaśadakamaṇḍalāni |  
 bāṭaṁ kavāṭapuṭadāḍīmakandalāni vidyādvibhītakaharītakapaurūṣāṇi | | 37 | |  
 kapālaṁ śalalaṁ peṭaṁ kaṭāhaṁ pi ( vi , ) ṭakaṁ kaṭam |  
-vaṭaṁ taṭaṁ maṭhaṁ tāḍaṁ khanadīvadudīratam | | 38 | |  
-dhastūrakandaraviṣāṇaviḍaṅgatālajambhāḥ kuthapratisarārgalaśṛṅkhalāśca |  
-mustasfuliṅganakharān saha mandireṇa sandarśitāḥ katipaye nipuṇaiśca māvat | | 39 | |  
-gaṇḍūṣavartakabarāṭakahāra ( la ) kīra ( la ) vrīḍāḥ saṭaḥ saṭarako ( saraṭakro ) baraṭaḥ saśṛṅgaḥ |  
-utsaṅgagarbhabhujajāgaragarjavāṇājvālādayaḥ sarabhasaḥ kṛsaraśca māvat | | 40 | |  
-vetaso vṛścikaḥ sāraḥ śafaraḥ śalya ( lla ) ko ghaṭaḥ |  
-śāṭakīṭau kaṇastūṇaḥ kathitāśca nadīsamāḥ | | 41 | | tri. li. 48.
+vaṭaṁ taṭaṁ maṭhaṁ tāḍaṁ khanadīvadudīratam | | 38 | |
 
+dhastūrakandaraviṣāṇaviḍaṅgatālajambhāḥ kuthapratisarārgalaśṛṅkhalāśca |  
+mustasfuliṅganakharān saha mandireṇa sandarśitāḥ katipaye nipuṇaiśca māvat | | 39 | |
+
+gaṇḍūṣavartakabarāṭakahāra ( la ) kīra ( la ) vrīḍāḥ saṭaḥ saṭarako ( saraṭakro ) baraṭaḥ saśṛṅgaḥ |  
+utsaṅgagarbhabhujajāgaragarjavāṇājvālādayaḥ sarabhasaḥ kṛsaraśca māvat | | 40 | |
+
+vetaso vṛścikaḥ sāraḥ śafaraḥ śalya ( lla ) ko ghaṭaḥ |  
+śāṭakīṭau kaṇastūṇaḥ kathitāśca nadīsamāḥ | | 41 | | tri. li. 48.  
 vaḍiśaṁ tāḍakaṁ tāḍaṁ kroḍaṁ nīḍaṁ ca pāṭalam |  
 laṭaṁ ( kṣaṁ ) baṇijyamanduraṁ rasanaṁ viśvamargalam | | 42 | |  
-napuṁsakatve'pyetacca mālāvat parikīrtitam |  
-ṣaṣṭhyāḥ parā surā śālā senā cchāyā niśā'pi ca | | 43 | | pā.2.4.25
+napuṁsakatve'pyetacca mālāvat parikīrtitam |
 
+ṣaṣṭhyāḥ parā surā śālā senā cchāyā niśā'pi ca | | 43 | | pā.2.4.25  
 strītve'pi vanavaccaitat syānnadīvadathocyate |  
-āsthānaṁ nagaraṁ sthānaṁ sthālaṁ ca paṭalaṁ puram | | 44 | |  
+āsthānaṁ nagaraṁ sthānaṁ sthālaṁ ca paṭalaṁ puram | | 44 | |
+
 śrīsāhasāṅkaracitapramukhāsu gadyapadyaprabandharacanāsu vitanvataiva |  
 vyutpattimujjvalatamāṁ paramāṁ ca śaktimullāsitā jagati yena sarasvatīyam | | 45 | |  
 niḥśeṣavaidyakamatāmbudhipāradṛśvā śabdāgamāmburūhakhaṇḍaraviḥ kavīndraḥ |  
@@ -573,5 +733,6 @@ nāmapārāyaṇoṇādinirūktoktairvikalpitaḥ |
 kartuṁ cetaścamatkāraṁ satāṁ hartuṁ viparyayam |  
 saṁśayaṁ ca nirākartumayamasmatpariśramaḥ | | 48 | |  
 chando'nuprāsayamakaśleṣacitreṣu nirṇayaḥ |  
-eṣvevāsyopayogaśca kaviturjñātureva ca | | 49 | |  
+eṣvevāsyopayogaśca kaviturjñātureva ca | | 49 | |
+
 iti śrīsakalavaidyarājacakramuktāśekharasya padyagadyavidyānidheḥ śrīmanmaheśvarakṛtau viśvaprakāśe śabdabhedaprakāśaḥ parisamāptaḥ | |

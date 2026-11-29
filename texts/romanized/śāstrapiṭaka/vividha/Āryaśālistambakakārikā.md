@@ -1,10 +1,13 @@
 ---
 title: Āryaśālistambakakārikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/vividha
 category_path: Romanized»śāstrapiṭaka»vividha
 book_id: 320
 source_url: https://www.dsbcproject.org/canon-text/book/320
+source_edition: 'Āryaśālistambakakārikā. ed. Rabten, Sonam. Sarnath: Central Institute of Higher Tibetan Studies, 2004.'
 chapters_count: 1
 bibliography:
   Title: Āryaśālistambakakārikā
@@ -27,8 +30,7 @@ technical_details:
 
 āryaśālistambakakārikā
 
-āryamañjuśriye namaḥ
-
+āryamañjuśriye namaḥ  
 anantācintyaguṇyaṃ hi sambuddhaṃ karuṇātmakam |  
 praṇipatya pravakṣyāmi śālistambakakārikām |1||
 

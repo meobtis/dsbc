@@ -1,10 +1,13 @@
 ---
 title: Mahogratārāṣṭakastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/ugratārā
 category_path: Romanized»śāstrapiṭaka»stotra»ugratārā
 book_id: 201
 source_url: https://www.dsbcproject.org/canon-text/book/201
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,60 +30,44 @@ technical_details:
 
 mahogratārāṣṭakastotram
 
-mātarnīlasarasvati praṇamatāṃ saubhāgyasampatprade
-
+mātarnīlasarasvati praṇamatāṃ saubhāgyasampatprade  
 pratyālīḍhapadasthite śavahṛdi smerānanāmbhoruhe |  
-phullendīvaralocanatrayayute kartīkapālotpale
-
+phullendīvaralocanatrayayute kartīkapālotpale  
 khaḍgaṃ cādadhatī tvameva śaraṇaṃ tvāmīśvarīmāśraye || 1 ||
 
-vācāmīśvari bhaktakalpalatike sarvārthasiddhīśvari
-
+vācāmīśvari bhaktakalpalatike sarvārthasiddhīśvari  
 sadyaḥ prākṛtagadyapadyaracanāsarvārthasiddhiprade |  
-nīlendīvaralocanatrayayute kāruṇyavārāṃnidhe
-
+nīlendīvaralocanatrayayute kāruṇyavārāṃnidhe  
 saubhāgyāmṛtavarṣaṇena kṛpayā siñca tvamasmādṛśam || 2 ||
 
-kharve garvasamahapūritatano sarpādibhūṣojjvale
-
+kharve garvasamahapūritatano sarpādibhūṣojjvale  
 vyāghratvakparivītasundarakaṭivyādhūtaghaṇṭāṅkite |  
-sadyaḥkṛttagaladrajaḥparilasanmuṇḍadvayīmūrdhaja-
-
+sadyaḥkṛttagaladrajaḥparilasanmuṇḍadvayīmūrdhaja-  
 granthiśreṇinṛmuṇḍadāmalalite bhīme bhayaṃ nāśaya || 3 ||
 
-māyānaṅgavikārarūpalalanābindvardhacandrātmike
-
+māyānaṅgavikārarūpalalanābindvardhacandrātmike  
 huṃphaṭkāramayi tvameva śaraṇaṃ mantrātmike mādṛśaḥ |  
-mūrtiste janani tridhāmaghaṭitā sthūlātisūkṣmā parā
-
+mūrtiste janani tridhāmaghaṭitā sthūlātisūkṣmā parā  
 vedanāṃ nahi gocarā kathamapi prāptāṃ nu tāmāśraye || 4 ||
 
-tvatpādāmbujasevayā sukṛtino gacchanti sāyujyatāṃ
-
+tvatpādāmbujasevayā sukṛtino gacchanti sāyujyatāṃ  
 tasya śrīparameśvarī trinayanabrahmādisaumyātmanaḥ |  
-saṃsārāmbudhimajjane paṭutanūn devendramukhyān surān
-
+saṃsārāmbudhimajjane paṭutanūn devendramukhyān surān  
 mātastvatpadasevane hi vimukhān ko mandadhīḥ sevate || 5 ||
 
-mātastvatpadapaṅkajadvayarajomudrāṅkakoṭīriṇa-
-
+mātastvatpadapaṅkajadvayarajomudrāṅkakoṭīriṇa-  
 ste devāsurasaṃgare vijayino niḥśaṅkamaṅke gatāḥ |  
-devo'haṃ bhuvane na me sama iti sparddhāṃ vahantaḥ pare
-
+devo'haṃ bhuvane na me sama iti sparddhāṃ vahantaḥ pare  
 tattulyā niyataṃ tathā ciramamī nāśaṃ vrajanti svayam || 6 ||
 
-tvannāmasmaraṇāt palāyanaparā draṣṭuṃ ca śaktā na te
-
+tvannāmasmaraṇāt palāyanaparā draṣṭuṃ ca śaktā na te  
 bhūtapretapiśācarākṣasagaṇā yakṣāśca nāgādhipāḥ |  
-daityā dānavapuṅgavāśca khacarā vyāghrādikā jantavo
-
+daityā dānavapuṅgavāśca khacarā vyāghrādikā jantavo  
 ḍākinyaḥ kupitāntakāśca manujā mātaḥ kṣaṇaṃ bhūtale || 7 ||
 
-lakṣmīḥ siddhagaṇāśca pādukamukhāḥ siddhāstathā vāriṇāṃ
-
+lakṣmīḥ siddhagaṇāśca pādukamukhāḥ siddhāstathā vāriṇāṃ  
 stambhaścāpi raṇāṅgaṇe gajaghaṭāstambhastathā mohanam |  
-mātastvatpadasevayā khalu nṛṇāṃ siddhyanti te te guṇāḥ
-
+mātastvatpadasevayā khalu nṛṇāṃ siddhyanti te te guṇāḥ  
 kāntiḥ kāntatarā bhavecca mahatī mūḍho'pi vācaspatiḥ || 8 ||
 
 tārāṣṭakamidaṃ ramyaṃ bhaktimān yaḥ paṭhennaraḥ |  

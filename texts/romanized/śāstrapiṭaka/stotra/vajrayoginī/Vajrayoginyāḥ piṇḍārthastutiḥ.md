@@ -1,10 +1,13 @@
 ---
 title: Vajrayoginyāḥ piṇḍārthastutiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vajrayoginī
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 216
 source_url: https://www.dsbcproject.org/canon-text/book/216
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -29,7 +32,8 @@ vajrayoginyāḥ piṇḍārthastutiḥ
 
 siddhācārya-virūpādaviaracitā
 
-om namo vajrayoginyai | om namo buddhadharmasaṃghebhyaḥ | om namo gurubuddhabodhisattvebhyaḥ | om namo locanādidaśavajravilāsinībhyaḥ | namo yamāntakādidaśakroḍha(dha) vīrebhyaḥ |  
+om namo vajrayoginyai | om namo buddhadharmasaṃghebhyaḥ | om namo gurubuddhabodhisattvebhyaḥ | om namo locanādidaśavajravilāsinībhyaḥ | namo yamāntakādidaśakroḍha(dha) vīrebhyaḥ |
+
 vārāhī śauṇḍinī caiva caṇḍālī ḍombinī tathā |  
 naṭanī rajakī brāhmī kapālinī ca sāsa(śāśva) tā || 1 ||
 
@@ -42,8 +46,7 @@ amṛtordhvamanā divyā upāyā nityavāhinī || 3 ||
 khecarī bhūcarī caiva pātālavāsinī tathā |  
 pravi(ti)ṣṭhāpūraṇī nityaṃ trailokyakṣobhatī(bhiṇī) tathā || 4 ||
 
-bindunādakalā devī candrasūryātmikā hi sā
-
+bindunādakalā devī candrasūryātmikā hi sā  
 (nityā) nairmāṇikī caiva saṃbhāgī ca mahāsukhā || 5 ||
 
 bindunādakalātītā prajñāpāramitā matā |  
@@ -79,7 +82,6 @@ gurupādaprasādena labdheyaṃ vajrayoginī || 15 ||
 ya(e) tasyāḥ pāṭhamātreṇa puṇyasaṃbhāramādarāt |  
 prāpnoti satataṃ yogī jñānasaṃbhārasaṃbhṛtaḥ || 16 ||
 
-śrīguhyasamayatantre piṇḍārthāḥ ṣoḍaśaślokāstrikāyavajra-
-
+śrīguhyasamayatantre piṇḍārthāḥ ṣoḍaśaślokāstrikāyavajra-  
 yoginyāḥ samāptāḥ |  
 kṛtiriyaṃ siddhācāryaśrīvirupādānāmiti |

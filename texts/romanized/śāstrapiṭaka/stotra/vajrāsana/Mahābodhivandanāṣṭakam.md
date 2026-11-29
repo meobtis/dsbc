@@ -1,10 +1,13 @@
 ---
 title: Mahābodhivandanāṣṭakam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vajrāsana
 category_path: Romanized»śāstrapiṭaka»stotra»vajrāsana
 book_id: 207
 source_url: https://www.dsbcproject.org/canon-text/book/207
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -36,7 +39,7 @@ narottamaṃ śīlaviśuddhadehaṃ śrīmanmahābodhimahaṃ namāmi || 1 ||
 jñānāspadaṃ kleśabhidaṃ dineśaṃ śrīmanmahābodhimahaṃ namāmi || 2 ||
 
 samantabhadraṃ varalakṣaṇāṅgaṃ sattvārthasiddhiṃ sukṛtaiḥ praṇamyam |  
-śreyaskaraṃ  sattvahitaikacittaṃ śrīmanmahābodhimahaṃ namāmi || 3 ||
+śreyaskaraṃ sattvahitaikacittaṃ śrīmanmahābodhimahaṃ namāmi || 3 ||
 
 dharmodakaṃ yaḥ kṛpayotsasarja rāgāgnisandīpitapudgalānām |  
 sukhāya saṃbodhipayomucaṃ taṃ śrīmanmahābodhimahaṃ namāmi || 4 ||

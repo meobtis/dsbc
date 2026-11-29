@@ -1,16 +1,18 @@
 ---
 title: Sukhāvatīvyūhaḥ (saṃkṣiptamātṛkā)
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/mahāyānasūtra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 58
 source_url: https://www.dsbcproject.org/canon-text/book/58
+source_edition: 'Mahāyāna-sūtra-saṃgrahaḥ ( part 1). ed. Vaidya, P.L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1961.'
 chapters_count: 1
 bibliography:
   Title: Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
   Editor: Vaidya, P.L
-  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit
-    Learning
+  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
   Year: '1961'
   Book in Other version: N/A
@@ -27,17 +29,21 @@ technical_details:
 # Sukhāvatīvyūhaḥ (saṃkṣiptamātṛkā)
 
 sukhāvatīvyūhaḥ |  
-(saṃkṣiptamātṛkā |)
-
+(saṃkṣiptamātṛkā |)  
 || namaḥ sarvajñāya ||
 
-evaṃ mayā śrutam | ekasmin samaye bhagavān śrāvastyāṃ viharati sma jetavane'nāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārdhamardhatrayodaśabhirbhikṣuśatairabhijñātābhijñātaiḥ sthavirairmahāśrāvakaiḥ sarvairarhadbhiḥ | tadyathā-sthavireṇa ca śāriputreṇa, mahāmaudgalyāyanena ca mahākāśyapena ca mahākapphiṇena ca mahākātyāyanena ca mahākauṣṭhilena ca revatena ca śuddhipanthakena ca nandena ca ānandena ca rāhulena ca gavāṃpatinā ca bharadvājena ca kālodayinā ca vakkulena ca aniruddhena ca | etaiścānyaiśca saṃbahulairmahāśrāvakaiḥ | saṃbahulaiśca bodhisattvairmahāsattvaiḥ | tadyathā mañjuśriyā ca kumārabhūtena, ajitena ca bodhisattvena, gandhahastinā ca bodhisattvena, nityodyuktena ca bodhisattvena, anikṣiptadhureṇa ca bodhisattvena | etaiścānyaiśca saṃbahulairbodhisattvairmahāsattvaiḥ | śakreṇa ca devānāmindreṇa, brahmaṇā ca sahāṃpatinā | etaiśvānyaiśca saṃbahulairdevaputranayutaśatasahasraiḥ || 1 ||
+evaṃ mayā śrutam | ekasmin samaye bhagavān śrāvastyāṃ viharati sma jetavane'nāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārdhamardhatrayodaśabhirbhikṣuśatairabhijñātābhijñātaiḥ sthavirairmahāśrāvakaiḥ sarvairarhadbhiḥ | tadyathā-sthavireṇa ca śāriputreṇa, mahāmaudgalyāyanena ca mahākāśyapena ca mahākapphiṇena ca mahākātyāyanena ca mahākauṣṭhilena ca revatena ca śuddhipanthakena ca nandena ca ānandena ca rāhulena ca gavāṃpatinā ca bharadvājena ca kālodayinā ca vakkulena ca aniruddhena ca | etaiścānyaiśca saṃbahulairmahāśrāvakaiḥ | saṃbahulaiśca bodhisattvairmahāsattvaiḥ | tadyathā mañjuśriyā ca kumārabhūtena, ajitena ca bodhisattvena, gandhahastinā ca bodhisattvena, nityodyuktena ca bodhisattvena, anikṣiptadhureṇa ca bodhisattvena | etaiścānyaiśca saṃbahulairbodhisattvairmahāsattvaiḥ |
+
+śakreṇa ca devānāmindreṇa, brahmaṇā ca sahāṃpatinā |  
+etaiśvānyaiśca saṃbahulairdevaputranayutaśatasahasraiḥ || 1 ||
 
 tatra khalu bhagavānāyuṣmantaṃ śāriputramāmantrayati sma-asti śāriputra paścime digbhāge ito buddhakṣetraṃ koṭiśatasahasraṃ buddhākṣetrāṇāmatikramya sukhāvatī nāma lokadhātuḥ | tatra amitāyurnāma tathāgato'rhan samyaksaṃbuddha etarhi tiṣṭhati dhriyate yāpayati, dharmaṃ ca deśayati tatkiṃ manyase śāriputra kena kāraṇena sā lokadhātuḥ sukhāvatītyucyate ? tatra khalu punaḥ śāriputra sukhāvatyāṃ lokadhātau nāsti sattvānāṃ kāyaduḥkhaṃ na cittaduḥkham | apramāṇānyeva sukhakāraṇāni | tena kāraṇena sā lokadhātuḥ sukhāvatītyucyate || 2 ||
 
 punaraparaṃ śāriputra sukhāvatī lokadhātuḥ saptabhirvedikābhiḥ saptabhistālapaṅktibhiḥ kiṅkiṇījālaiśca samalaṃkṛtā samantato'nupatikṣiptā citrā darśanīyā caturṇāṃ ratnānām | tadyathā suvarṇasya rūpyasya vaiḍūryasya sphaṭikasya | evaṃrūpaiḥ śāriputra buddhakṣetraguṇavyūhaiḥ samalaṃkṛtaṃ tadbuddhakṣetram || 3 ||
 
-punaraparaṃ śāriputra sukhāvatyāṃ lokadhātau saptaratnamayyaḥ puṣkariṇyaḥ-tadyathā suvarṇasya rūpyasya vaiḍūryasya sphaṭikasya lohitamuktasya aśmagarbhasya musāragalvasya saptamasya ratnasya | aṣṭāṅgopetavāriparipūrṇāḥ samatīrthakāḥ kākapeyā suvarṇavālukāsaṃstṛtāḥ | tāsu ca puṣkariṇīṣu samantāccaturdiśaṃ catvāri sopānāni citrāṇi darśanīyāni caturṇāṃ ratnānām-tadyathā suvarṇasya rūpyasya vaiḍūryasya sphaṭikasya | tāsāṃ ca puṣkariṇīnāṃ samantādratnavṛkṣā jātāścitrā darśanīyāḥ saptānāṃ ratnānām-tadyathā suvarṇasya rūpyasya vaiḍūryasya sphaṭikasya lohitamuktasyāśmagarbhasya musāragalvasya saptamasya ratnasya | tāsu ca puṣkariṇīṣu santi padmāni jātāni nīlāni nīlavarṇāni nīlanirbhāsāni nīlanidarśanāni | pītāni pītavarṇāni pītanirbhāsāni pītanidarśanāni | lohitāni lohitavarṇāni lohitanirbhāsāni lohitanidarśanāni | avadātāni avadātavarṇāni avadātanirbhāsāni avadātanidarśanāni | citrāṇi citravarṇāni citranirbhāsāni citranidarśanāni śakaṭacakrapramāṇapariṇāhāni | evaṃrūpaiḥ śāriputra buddhakṣetraguṇavyūhaiḥ samalaṃkṛtaṃ tadbuddhakṣetram || 4 ||
+punaraparaṃ śāriputra sukhāvatyāṃ lokadhātau saptaratnamayyaḥ puṣkariṇyaḥ-tadyathā suvarṇasya rūpyasya vaiḍūryasya sphaṭikasya lohitamuktasya aśmagarbhasya musāragalvasya saptamasya ratnasya | aṣṭāṅgopetavāriparipūrṇāḥ samatīrthakāḥ kākapeyā suvarṇavālukāsaṃstṛtāḥ | tāsu ca puṣkariṇīṣu samantāccaturdiśaṃ catvāri sopānāni citrāṇi darśanīyāni caturṇāṃ ratnānām-tadyathā suvarṇasya rūpyasya vaiḍūryasya sphaṭikasya | tāsāṃ ca puṣkariṇīnāṃ samantādratnavṛkṣā jātāścitrā darśanīyāḥ saptānāṃ ratnānām-tadyathā suvarṇasya rūpyasya vaiḍūryasya sphaṭikasya lohitamuktasyāśmagarbhasya musāragalvasya saptamasya ratnasya |
+
+tāsu ca puṣkariṇīṣu santi padmāni jātāni nīlāni nīlavarṇāni nīlanirbhāsāni nīlanidarśanāni | pītāni pītavarṇāni pītanirbhāsāni pītanidarśanāni | lohitāni lohitavarṇāni lohitanirbhāsāni lohitanidarśanāni | avadātāni avadātavarṇāni avadātanirbhāsāni avadātanidarśanāni | citrāṇi citravarṇāni citranirbhāsāni citranidarśanāni śakaṭacakrapramāṇapariṇāhāni | evaṃrūpaiḥ śāriputra buddhakṣetraguṇavyūhaiḥ samalaṃkṛtaṃ tadbuddhakṣetram || 4 ||
 
 punaraparaṃ śāriputra tatra buddhakṣetre nityapravāditāni divyāni tūryāṇi | suvarṇavarṇā ca mahāpṛthivī ramaṇīyā | tatra ca buddhakṣetre triṣkṛtvo rātrau triṣkṛtvo divasasya puṣpavarṣaṃ pravarṣati divyānāṃ māndāravapuṣpāṇām | tatra ye sattvā upapannāste ekena purobhaktena koṭiśatasahasraṃ buddhānāṃ vandanti anyāllokadhātūn gatvā | ekaikaṃ ca tathāgataṃ koṭiśatasahasrābhiḥ puṣpavṛṣṭibhirabhyavakīrya punarapi tāmeva lokadhātumāgacchanti divāvihārāya | evaṃrūpaiḥ śāriputra buddhakṣetraguṇavyūhaiḥ samalaṃkṛtaṃ tadbuddhakṣetram || 5 ||
 
@@ -49,7 +55,9 @@ tatkiṃ manyase śāriputra kena kāraṇena sa tathāgato'mitāyurnāmocyate ?
 
 tatkiṃ manyase śāriputra kena kāraṇena sa tathāgato'mitābho nāmocyate ? tasya khalu punaḥ śāriputra tathāgatasyābhā apratihatā sarvabuddhakṣetreṣu | tena kāraṇena sa tathāgato'mitābho nāmocyate | tasya ca śāriputra tathāgatasyāprameyaḥ śrāvakasaṃgho yeṣāṃ na sukaraṃ pramāṇamākhyātuṃ śuddhānāmarhatām | evaṃrūpaiḥ śāriputra buddhakṣetraguṇavyūhaiḥ samalaṃkṛtaṃ tadbuddhakṣetram || 9 ||
 
-punaraparaṃ śāriputra ye amitāyuṣastathāgatasya buddhakṣetre sattvā upapannāḥ śuddhā bodhisattvā avinivartanīyā ekajātipratibaddhāsteṣāṃ śāriputra bodhisattvānāṃ na sukaraṃ pramāṇamākhyātumanyatrāprameyāsaṃkhyeyā iti gacchanti | tatra khalu punaḥ śāriputra buddhakṣetre sattvaiḥ praṇidhānaṃ kartavyam | tatkasmāddhetoḥ ? yatra hi nāma tathārūpaiḥ satpuruṣaiḥ saha samavadhānaṃ bhavati | nāvaramātrakeṇa śāriputra kuśalamūlena amitāyuṣastathāgatasya buddhakṣetre sattvā upapadyante | yaḥ kaścicchāriputra kulaputro vā kuladuhitā vā tasya bhagavato'mitāyuṣastathāgatasya nāmadheyaṃ śroṣyati, śrutvā ca manasikariṣyati, ekarātraṃ vā dvirātraṃ vā trirātraṃ vā catūrātraṃ vā pañcarātraṃ vā ṣaḍrātraṃ vā saptarātraṃ vāvikṣiptacitto manasikariṣyati, yadā sa kulaputro vā kuladuhitā vā kālaṃ kariṣyati, tasya kālaṃ kurvataḥ so'mitāyustathāgataḥ śrāvakasaṃghaparivṛto bodhisattvaguṇapuraskṛtaḥ purataḥ sthāsyati | so'viparyastacittaḥ kālaṃ kariṣyati ca | sa kālaṃ kṛtvā tasyaivāmitāyuṣastathāgatasya buddhakṣetre sukhāvatyāṃ  lokadhātāvupapatsyate | tasmāttarhi śāriputra idamarthavaśaṃ saṃpaśyamāna eva vadāmi-satkṛtya kulaputreṇa vā kuladuhitrā vā tatra buddhakṣetre cittapraṇidhānaṃ kartavyam || 10 ||
+punaraparaṃ śāriputra ye amitāyuṣastathāgatasya buddhakṣetre sattvā upapannāḥ śuddhā bodhisattvā avinivartanīyā ekajātipratibaddhāsteṣāṃ śāriputra bodhisattvānāṃ na sukaraṃ pramāṇamākhyātumanyatrāprameyāsaṃkhyeyā iti gacchanti | tatra khalu punaḥ śāriputra buddhakṣetre sattvaiḥ praṇidhānaṃ kartavyam | tatkasmāddhetoḥ ? yatra hi nāma tathārūpaiḥ satpuruṣaiḥ saha samavadhānaṃ bhavati | nāvaramātrakeṇa śāriputra kuśalamūlena amitāyuṣastathāgatasya buddhakṣetre sattvā upapadyante | yaḥ kaścicchāriputra kulaputro vā kuladuhitā vā tasya bhagavato'mitāyuṣastathāgatasya nāmadheyaṃ śroṣyati, śrutvā ca manasikariṣyati, ekarātraṃ vā dvirātraṃ vā trirātraṃ vā catūrātraṃ vā pañcarātraṃ vā ṣaḍrātraṃ vā saptarātraṃ vāvikṣiptacitto manasikariṣyati, yadā sa kulaputro vā kuladuhitā vā kālaṃ kariṣyati, tasya kālaṃ kurvataḥ so'mitāyustathāgataḥ śrāvakasaṃghaparivṛto bodhisattvaguṇapuraskṛtaḥ purataḥ sthāsyati |
+
+so'viparyastacittaḥ kālaṃ kariṣyati ca | sa kālaṃ kṛtvā tasyaivāmitāyuṣastathāgatasya buddhakṣetre sukhāvatyāṃ lokadhātāvupapatsyate | tasmāttarhi śāriputra idamarthavaśaṃ saṃpaśyamāna eva vadāmi-satkṛtya kulaputreṇa vā kuladuhitrā vā tatra buddhakṣetre cittapraṇidhānaṃ kartavyam || 10 ||
 
 tadyathāpi nāma śāriputra ahametarhi tāṃ parikīrtayāmi, evameva śāriputra pūrvasyāṃ diśi akṣobhyo nāma tathāgato merudhvajo nāma tathāgato mahāmerurnāma tathāgato meruprabhāso nāma tathāgato mañjudhvajo nāma tathāgataḥ | evaṃpramukhāḥ śāriputra pūrvasyāṃ diśi gaṅgānadīvālukopamā buddhā bhagavantaḥ svakasvakāni buddhakṣetrāṇi jihvendriyeṇa saṃchādayitvā nirveṭhanaṃ kurvanti | pratīyatha yūyamidamacintyaguṇaparikīrtanaṃ sarvabuddhaparigrahaṃ nāma dharmaparyāyam || 11 ||
 
@@ -69,7 +77,7 @@ tadyathāpi nāma śāriputra ahametarhi teṣāṃ buddhānāṃ bhagavatāmeva
 
 tanmamāpi śāriputra paramaduṣkaraṃ yanmayā sahāyāṃ lokadhātāvanuttarāṃ samyaksaṃbodhimabhisaṃbudhya sarvalokavipratyayanīyo dharmo deśitaḥ sattvakaṣāye dṛṣṭikaṣāye kleśakaṣāya āyuṣkaṣāye kalpakaṣāye || 19 ||
 
-idamavocadbhagavānāttamanāḥ | āyuṣmān śāriputraste ca bhikṣavaste ca bodhisattvāḥ sadevamānuṣāsuragandharvaśca loko  bhagavato bhāṣitamabhyanandan || 20 ||
+idamavocadbhagavānāttamanāḥ | āyuṣmān śāriputraste ca bhikṣavaste ca bodhisattvāḥ sadevamānuṣāsuragandharvaśca loko bhagavato bhāṣitamabhyanandan || 20 ||
 
 sukhāvatīvyūho nāma mahāyānasūtram ||
 

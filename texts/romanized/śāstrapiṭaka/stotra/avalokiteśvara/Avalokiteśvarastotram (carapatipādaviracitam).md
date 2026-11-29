@@ -1,10 +1,13 @@
 ---
 title: Avalokiteśvarastotram (carapatipādaviracitam)
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 124
 source_url: https://www.dsbcproject.org/canon-text/book/124
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,8 +28,7 @@ technical_details:
 
 # Avalokiteśvarastotram (carapatipādaviracitam)
 
-avalokiteśvarastotram
-
+avalokiteśvarastotram  
 carapatipādaviracitam
 
 om namo'valokiteśvarāya
@@ -35,7 +37,7 @@ devamanuṣyāsuranutacaraṇaḥ pratihatajanmajarārujamaraṇaḥ |
 lokeśa tvaṃ māmaśaraṇyaṃ rakṣa kṛpālo kuru kāruṇyam|| 1||
 
 saṃsārodadhimadhyanimagnaṃ kleśamahormisamāhitabhagnam |  
-māmavadhāraya mā viruvantaṃ trāhi mahākṛpa naumi bhavantam  || 2||
+māmavadhāraya mā viruvantaṃ trāhi mahākṛpa naumi bhavantam || 2||
 
 tṛṣṇātimiropadrutanetraṃ maraṇamahābhayavihvalagātram |  
 pālaya bhagavannavalokaya māṃ yāvadavīciṃ yāmi na viṣamām || 3||
@@ -65,7 +67,7 @@ dantituraṅgamaputrakalatraṃ rājyamakaṇṭakaveśmavicitram |
 asthiśiro'sṛṅmāṃsaparyantaṃ bhavatārthibhyo dattamanantam || 11||
 
 añjanaguṭikāpādukasiddhiḥ siddhauṣadhimaṇimantraviśuddhiḥ|  
-siddhayati yakṣastrīpuraveśaḥ tuṣyasi yasya tvaṃ  lokeśa || 12||
+siddhayati yakṣastrīpuraveśaḥ tuṣyasi yasya tvaṃ lokeśa || 12||
 
 ye karacaraṇavilocanahīnā vividhavyādhimahābhayadīnāḥ |  
 te tvayi tuṣṭe puṣṭaśarīrā vilasantyarujo guṇagambhīrāḥ || 13||
@@ -106,6 +108,5 @@ sthalajalanimnonnatabahudeśe sarati nirantaramaniśamaśeṣe|| 24||
 iti bhagavatsmaraṇādyatpuṇyaṃ mama tenedaṃ jagadakṣuṇṇam |  
 labhatāṃ śrīpotalakācalavāsaṃ janayatu sundaravividhavilāsam || 25||
 
-śrīmadāryāvalokiteśvarabhaṭṭārakasya carapatipādaviracitaṃ stotraṃ
-
+śrīmadāryāvalokiteśvarabhaṭṭārakasya carapatipādaviracitaṃ stotraṃ  
 samāptam |

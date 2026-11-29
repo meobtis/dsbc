@@ -1,10 +1,13 @@
 ---
 title: Niraupamyastavaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»stotra»madhyamaka
 book_id: 155
 source_url: https://www.dsbcproject.org/canon-text/book/155
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -99,11 +102,9 @@ cyutijanmābhisaṃbodhicakranirvṛtilālasaiḥ || 23 ||
 na te'sti manyanā nātha na vikalpo na ceñjanā |  
 anābhogena te loke buddhakṛtyaṃ pravartate || 24 ||
 
-iti sugatamacintyamaprameyaṃ
-
-guṇakusumairavakīrya  mayā prāptam |  
-kuśalamiha bhavantu tena sattvāḥ
-
+iti sugatamacintyamaprameyaṃ  
+guṇakusumairavakīrya mayā prāptam |  
+kuśalamiha bhavantu tena sattvāḥ  
 paramagabhīramunīndradharmabhājanāḥ || 25 ||
 
 niraupamyastavaḥ samāptaḥ ||

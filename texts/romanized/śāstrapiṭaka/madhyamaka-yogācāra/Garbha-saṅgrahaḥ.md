@@ -1,10 +1,13 @@
 ---
 title: Garbha-saṅgrahaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka-yogācāra
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 265
 source_url: https://www.dsbcproject.org/canon-text/book/265
+source_edition: 'Atishavirachita Ekadasa grantha. ed. Negi, Ramesh Chandra. Sarnath: Central Institute of Higher Tibetan Studies, 1992.'
 chapters_count: 1
 bibliography:
   Title: Atishavirachita Ekadasa grantha
@@ -25,8 +28,10 @@ technical_details:
 
 # Garbha-saṅgrahaḥ
 
-garbha-saṅgrahaḥ|  
-namo mahākāruṇikāya |  
+garbha-saṅgrahaḥ|
+
+namo mahākāruṇikāya |
+
 trailokyaduḥkhasindhūnāṃ karmabhyaḥ kṣubdhavīcayaḥ|  
 kuśalākuśalādibhyaḥ sāsravebhyo viniḥsṛtāḥ ||1||
 

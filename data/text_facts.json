@@ -1,0 +1,5 @@
+{
+  "comment": "Books for which the converter does not state 'language: sa' or 'buddhist: true' in the front matter, because it is not certain: Subodhālaṅkāra gives Pāli beside Sanskrit; the grammars and lexica are not clearly Buddhist works.",
+  "language_not_stated": [103, 469],
+  "buddhist_not_stated": [807, 808, 815, 816, 817, 819, 881, 882]
+}

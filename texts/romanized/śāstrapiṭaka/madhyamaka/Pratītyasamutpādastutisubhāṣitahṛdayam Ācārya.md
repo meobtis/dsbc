@@ -1,6 +1,8 @@
 ---
 title: Pratītyasamutpādastutisubhāṣitahṛdayam  Ācārya
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 896
@@ -23,9 +25,10 @@ technical_details:
   Other Version: N/A
 ---
 
-# Pratītyasamutpādastutisubhāṣitahṛdayam  Ācārya
+# Pratītyasamutpādastutisubhāṣitahṛdayam Ācārya
 
-bhagavataḥ śāsturgambhīrapratītyasamutpādadeśanāmādhyamena stutiḥ subhāṣitahṛdayannāma|  
+bhagavataḥ śāsturgambhīrapratītyasamutpādadeśanāmādhyamena stutiḥ subhāṣitahṛdayannāma|
+
 (1)
 
 | namo gurave mañjughoṣāya|  
@@ -135,7 +138,7 @@ stutiste'nena rūpeṇa nānyathā bhavatā stutiḥ|| 21||
 (22)
 
 mohadāsagṛhītatvāt kecit te syurvirodhinaḥ|  
-tairniḥsvabhāvatāghoṣaḥ kimāścaryaṁ na  sahyate|| 22||
+tairniḥsvabhāvatāghoṣaḥ kimāścaryaṁ na sahyate|| 22||
 
 (23)
 
@@ -208,11 +211,9 @@ yastvayyalpo'pi viśvāso manye saubhāgyameva tam|| 36||
 
 (37)
 
-śāstrasya madhye pratītyopadeśaḥ
-
+śāstrasya madhye pratītyopadeśaḥ  
 prajñānamadhye pratītyasya bodhaḥ|  
-śreṣṭhau jinendreṇa tulyau ca loke
-
+śreṣṭhau jinendreṇa tulyau ca loke  
 suṣṭhu tvayā jñāyate naiva cānyaiḥ|| 37||
 
 (38)
@@ -292,63 +293,51 @@ iyaṁ cāpi tadevāsti buddhaḥ smaryo'nayā budhaiḥ||52||
 
 (53)
 
-tañcaiva śāstāramanupravrajya
-
+tañcaiva śāstāramanupravrajya  
 vāṇīṁ jinasyāpyadhikāmadhītya|  
-yogasya cāre kṛtavīryabhikṣoḥ
-
+yogasya cāre kṛtavīryabhikṣoḥ  
 tasmin maharṣo ca tathā''daro'bhūt|| 53||
 
 (54)
 
-anuttarā śāsakaśāsanedṛśī
-
+anuttarā śāsakaśāsanedṛśī  
 guroḥ prasādādabhavatsamāgatā|  
-idaṁ śubhaṁ sarvajagadguroḥ sato'
-
+idaṁ śubhaṁ sarvajagadguroḥ sato'  
 pyanugrahe hetutayā nataṁ bhavet|| 54||
 
 (55)
 
-kalyāṇakartturvacanaṁ bhavānte
-
+kalyāṇakartturvacanaṁ bhavānte  
 dustarkavāyoraviniścalaṁ syāt|  
-jñātvā sadā śāsanasāranītiṁ
-
+jñātvā sadā śāsanasāranītiṁ  
 viśvāsinaḥ śāstari santu pūrṇāḥ||55||
 
 (56)
 
-pratītyatattvasya vikāśakāriṇīṁ
-
+pratītyatattvasya vikāśakāriṇīṁ  
 muneḥ sunītiṁ sakaleṣu janmasu|  
-vapuśca prāṇāṁśca vihāya dhāraṇe
-
+vapuśca prāṇāṁśca vihāya dhāraṇe  
 bhavenna śaithilyamapi kṣaṇasya tu|| 56||
 
 (57)
 
-tannāyakāpāraparātapasyā'
-
+tannāyakāpāraparātapasyā'  
 nuṣṭhānasārairviracayya siddham|  
-kairityupāyaistadiyāt saṁmṛddhiṁ
-
+kairityupāyaistadiyāt saṁmṛddhiṁ  
 naktaṁdivaṁ yātu vicāraṇāyām|| 57||
 
 (58)
 
-śuddhāśayaistannayasatprayāse
-
+śuddhāśayaistannayasatprayāse  
 brahmā tathendraḥ khalu lokapālāḥ|  
-kālādisaubhāgyamayāśca rakṣāḥ
-
+kālādisaubhāgyamayāśca rakṣāḥ  
 nityaṁ nirālasyasahāyakāḥ syuḥ||58||
 
 (59)
 
-sarvalokasya aparicitamahābāndhavam anuttaraśāstāraṁ bhagavantaṁ buddhaṁ prati
-
+sarvalokasya aparicitamahābāndhavam anuttaraśāstāraṁ bhagavantaṁ buddhaṁ prati  
 gambhīrapratītyasamutpādakathanadvāreṇa buhuśrutabhikṣu-sumatikirtiśriyā himavato
 
-madhye parvatendra'vote- guṅagyala'sya 'lhayolavena- nas- lhādiṅa' aparābhidheye ' namparagyala-pa-ī-liṅa' (vijayadvīpa) ityatra racitasya etatsubhāṣita-hṛdayanāma- stavasya lipikāraḥ tu 'namkhāpala' (gaganaśrīḥ)|  
+madhye parvatendra'vote- guṅagyala'sya 'lhayolavena- nas- lhādiṅa' aparābhidheye ' namparagyala-pa-ī-liṅa' (vijayadvīpa) ityatra racitasya etatsubhāṣita-hṛdayanāma- stavasya lipikāraḥ tu 'namkhāpala' (gaganaśrīḥ)|
+
 (60)

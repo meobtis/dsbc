@@ -1,10 +1,13 @@
 ---
 title: Viṃśatikā vijñaptimātratāsiddhiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yogācāra
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 339
 source_url: https://www.dsbcproject.org/canon-text/book/339
+source_edition: 'Vijnaptimatrasiddhi-prakaranam-dvayam. ed. Tripathi, Ram Shankar. Varanasi, India: Sampurnananda Sanskrit University, 1992.'
 chapters_count: 1
 bibliography:
   Title: Vijnaptimatrasiddhi-prakaranam-dvayam
@@ -25,7 +28,8 @@ technical_details:
 
 # Viṃśatikā vijñaptimātratāsiddhiḥ
 
-viṃśatikā vijñaptimātratāsiddhiḥ |  
+viṃśatikā vijñaptimātratāsiddhiḥ |
+
 vijñaptimātramevedamasdadarthāvabhāsanāt|  
 yadvat taimirikasyāsatkeśoṇḍrakādidarśanaṃ||1||
 
@@ -50,8 +54,7 @@ tatraiva neṣyate yatra vāsanā kiṃ nu kāraṇaṃ||7||
 rūpādyāyatanāstitvam tadvineyajanaṃ prati|  
 abhiprāyavaśāduktamupapādukasatvavat||8||
 
-nāstīha sattva ātmā vā dharmāstvete sahetukāḥ
-
+nāstīha sattva ātmā vā dharmāstvete sahetukāḥ  
 yataḥ svabījādvijñaptiryadābhāsa pravartate|  
 dvividhāyatanatvena te tasyā munirabravīt||9||
 

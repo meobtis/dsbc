@@ -1,6 +1,8 @@
 ---
 title: Devātiśayastotra
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 944
@@ -29,226 +31,120 @@ devātiśayastotra
 
 namo buddhāya||
 
-pratyakṣato na bhagavān sugato na viṣṇur
-
+pratyakṣato na bhagavān sugato na viṣṇur  
 ālokyate na ca haro na hiraṇyagarbhaḥ|  
-teṣāṁ tu rūpacaritātiśayaprabhāvān
-
+teṣāṁ tu rūpacaritātiśayaprabhāvān  
 śrutvā vicārayata ko guṇavān na veti||1||
 
-viṣṇuḥ samudyatagadāyudharaudrapāṇiḥ
-
+viṣṇuḥ samudyatagadāyudharaudrapāṇiḥ  
 śaṁbhur lalannara śirograkapālamālī|  
-ekāntaśāntacaritātiśayas tu buddhaḥ
-
+ekāntaśāntacaritātiśayas tu buddhaḥ  
 kaṁ pūjayāmi uta śāntam aśāntarūpam||2||
 
-duryodhanādikulanāśakaro babhūva
-
+duryodhanādikulanāśakaro babhūva  
 viṣṇur haras tripuradāhakaraḥ kilāsīt|  
-krauñcaṁ guho 'pi dṛḍhaśaktihataṁ cakāra
-
+krauñcaṁ guho 'pi dṛḍhaśaktihataṁ cakāra  
 buddhas tu kevalam asau jagato hitaiṣī||3||
 
-pīḍyo mayāyam ayam eva tu rakṣaṇīyo
-
+pīḍyo mayāyam ayam eva tu rakṣaṇīyo  
 vadhyo 'yam ity api surottamanītir eṣā|  
-niḥśreyasābhyudayasaukhyahitaikabuddher
-
+niḥśreyasābhyudayasaukhyahitaikabuddher  
 buddhasya naiva ripavo na ca vañcanīyāḥ||4||
 
-rāgādidoṣajanakāni vacāṁsi viṣṇor
-
+rāgādidoṣajanakāni vacāṁsi viṣṇor  
 unmattaceṣṭitakarāṇi tathaiva śaṁbhoḥ|  
-niḥśeṣadoṣaśamakāni tathāgatasya
-
+niḥśeṣadoṣaśamakāni tathāgatasya  
 vandyatvam arhati ca ko 'tra vicārayadhvam||5||
 
-yaś codyataḥ paravadhāya ghṛṇāṁ prahāya
-
+yaś codyataḥ paravadhāya ghṛṇāṁ prahāya  
 trā ṇāya yaś ca jagataḥ kṛpayā pravṛttaḥ|  
-rāgi ca yo bhavati yaś ca vimuktarāgaḥ
-
+rāgi ca yo bhavati yaś ca vimuktarāgaḥ  
 vandyo 'nayoḥ ka iha nāma vadānucintya||6||
 
-(1)
+śakraṁ vajradharaṁ balaṁ haladharaṁ viṣṇuṁ ca cakrāyudhaṁ skandaṁ śaktidharaṁ śmaśānanilayaṁ rudraṁ triśūlāyudham| etān duḥkhabhayārditān gataghṛṇān bālān vicitrāyudhān
 
-śakraṁ vajradharaṁ balaṁ haladharaṁ
-
-viṣṇuṁ ca cakrāyudhaṁ
-
-skandaṁ śaktidharaṁ śmaśānanilayaṁ
-
-rudraṁ triśūlāyudham|  
-etān duḥkhabhayārditān gataghṛṇān
-
-bālān vicitrāyudhān
-
-nityaṁ prāṇivadhodyatapraharaṇān
-
+nityaṁ prāṇivadhodyatapraharaṇān  
 kas tān namasyed budhaḥ||7||
 
-na yaḥ śūlaṁ dhatte
-
-na ca yuvatim aṅke suvadanāṁ
-
-na cakraṁ śaktiṁ vā
+na yaḥ śūlaṁ dhatte na ca yuvatim aṅke suvadanāṁ na cakraṁ śaktiṁ vā
 
 na ca kuliśam ugraṁ na ca halam|  
-vinirmuktaṁ kleśaiḥ
-
-parahitavidhānodyatadhiyaṁ
-
-śaraṇyaṁ lokānāṁ
-
+vinirmuktaṁ kleśaiḥ  
+parahitavidhānodyatadhiyaṁ  
+śaraṇyaṁ lokānāṁ  
 tam ṛṣim upayāto 'smi śaraṇam||8||
 
-rudro rāgabalāt striyaṁ vahati yo
+rudro rāgabalāt striyaṁ vahati yo hiṁsro hriyā varjito viṣṇuḥ krūrataraḥ kṛtaghnacaritaḥ skandaḥ svayaṁ jñātahā| krūrāśā mahiṣāntakṛn naravasāmāṁsāśinī pārvatī
 
-hiṁsro hriyā varjito
-
-viṣṇuḥ krūrataraḥ kṛtaghnacaritaḥ
-
-skandaḥ svayaṁ jñātahā|  
-krūrāśā mahiṣāntakṛn naravasā-
-
-māṁsāśinī pārvatī
-
-pānepsī ca vināyako daśabale
-
+pānepsī ca vināyako daśabale  
 svalpo 'pi doṣo 'sti kaḥ||9||
 
-bandhur na naḥ sa bhagavān arayo na cānye
-
+bandhur na naḥ sa bhagavān arayo na cānye  
 sākṣān na dṛṣtacara ekatamo 'pi caiṣām|  
-śrutvā vacaḥ suruciraṁ tu pṛthag viśeṣaṁ
-
+śrutvā vacaḥ suruciraṁ tu pṛthag viśeṣaṁ  
 buddhaṁ guṇātiśayalolatayā sritāsma||10||
 
-(2)
+nāsmākaṁ sugataḥ pitā na ripavas tīrthyā dhanaṁ naiva no dattaṁ tena tathāgatena na hṛtaṁ kiṁ cit kāṇādādibhiḥ| kiṁ tv ekāntajagaddhitaḥ sa bhagavān buddho yataś cāmalaṁ
 
-nāsmākaṁ sugataḥ pitā na ripavas
-
-tīrthyā dhanaṁ naiva no
-
-dattaṁ tena tathāgatena na hṛtaṁ
-
-kiṁ cit kāṇādādibhiḥ|  
-kiṁ tv ekāntajagaddhitaḥ sa bhagavān
-
-buddho yataś cāmalaṁ
-
-vākyaṁ sarvamalāpahāri ca tatas
-
+vākyaṁ sarvamalāpahāri ca tatas  
 tadbhaktimanto vayam||11||
 
-hitaiṣī yo nityaṁ
-
-satatam upakārī ca jagataḥ
-
-kṛtaṁ yena svāsthyaṁ
+hitaiṣī yo nityaṁ satatam upakārī ca jagataḥ kṛtaṁ yena svāsthyaṁ
 
 bahuvidharujārtasya jagataḥ|  
-sphuṭaṁ yasya jñeyaṁ
-
-karatala ivābhāti sakalaṁ
-
-prapadyadhvaṁ santaṁ
-
+sphuṭaṁ yasya jñeyaṁ  
+karatala ivābhāti sakalaṁ  
+prapadyadhvaṁ santaṁ  
 tam ṛṣim asamaṁ bhaktimana saḥ|| 12||
 
-asarvabhāvena cikitsayā vā
-
+asarvabhāvena cikitsayā vā  
 parānuvṛttyā vicikitsayā vā|  
-ye tvāṁ namasyanti munīndracandra
-
+ye tvāṁ namasyanti munīndracandra  
 te 'py āmārīṁ saṁpadam āpnuvanti||13||
 
-paurāṇi śrutir eṣa lokamahito
+paurāṇi śrutir eṣa lokamahito buddhaḥ kilāsau harir dṛṣṭvā janma jarāvināśabalatāṁ lokaṁ kṛpābhyudyataḥ| jātaḥ śākyakulendrar adbhutamatis trātā nṛṇāṁ gautamaḥ
 
-buddhaḥ kilāsau harir
-
-dṛṣṭvā janma jarāvināśabalatāṁ
-
-lokaṁ kṛpābhyudyataḥ|  
-jātaḥ śākyakulendrar adbhutamatis
-
-trātā nṛṇāṁ gautamaḥ
-
-śāstāraṁ hitam eva kas tam abudho
-
+śāstāraṁ hitam eva kas tam abudho  
 nāvaiti mūḍho janaḥ|| 14
 
-(3)
-
-yadā rāgadveṣād
-
-asurasurakanyāpaharaṇaṁ
-
-kṛtaṁ māyāvitvaṁ
+yadā rāgadveṣād asurasurakanyāpaharaṇaṁ kṛtaṁ māyāvitvaṁ
 
 dharaṇiharaṇāsaṅgamatinā|  
-tadā pūjyo vandyo
-
-harir api vimukto 'budhatayā
-
-vinirmuktaṁ buddhaṁ
-
+tadā pūjyo vandyo  
+harir api vimukto 'budhatayā  
+vinirmuktaṁ buddhaṁ  
 na namati jano mohabahulaḥ||15||
 
-caturjaladhimekhalākula-
+caturjaladhimekhalākulakapālabhārālasāṁ visṛjya haraye mahīṁ balir avāpa kaṣṭāṁ daśām| pradāya manaye piṇḍaṁ pāṁśulavam aśoko nṛpaḥ
 
-kapālabhārālasāṁ
-
-visṛjya haraye mahīṁ balir
-
-avāpa kaṣṭāṁ daśām|  
-pradāya manaye piṇḍaṁ
-
-pāṁśulavam aśoko nṛpaḥ
-
-kṣitiṁ sakalacandramaṇḍala-
-
+kṣitiṁ sakalacandramaṇḍala-  
 talāṁśukāṁ prāptavān||16||
 
-pakṣapāto na me buddhe
-
+pakṣapāto na me buddhe  
 na dveṣaḥ kapi lādiṣu|  
-yuktimad vacanaṁ yasya
-
+yuktimad vacanaṁ yasya  
 kāryas tasya parigrahaḥ||17||
 
-avaśyam eṣāṁ katamo 'pi sarvavij
-
+avaśyam eṣāṁ katamo 'pi sarvavij  
 jagaddhitaikāntaviśālaśāsanam|  
-sa eva dṛśyo matisūkṣmacakṣuṣā
-
+sa eva dṛśyo matisūkṣmacakṣuṣā  
 samety aśeṣaiḥ kim anarthapaṇḍitaiḥ||18||
 
-yasya ca nikhilā doṣā
-
+yasya ca nikhilā doṣā  
 na santi sarve guṇāś ca vidyante|  
-brahmā vā viṣṇur vā
-
+brahmā vā viṣṇur vā  
 maheśvaro vā sa me śāstā||19||
 
-(4)
-
-yasya doṣā na vidyante
-
+yasya doṣā na vidyante  
 vidyante cāmitā guṇāḥ|  
-sarvajño yaḥ kṛpāluś ca
-
+sarvajño yaḥ kṛpāluś ca  
 tam ahaṁ śaraṇaṁ gataḥ||20||
 
-evaṁ stute stutisahasranadīsamudre
-
+evaṁ stute stutisahasranadīsamudre  
 buddhe vibuddhakamalāyatapattranetre|  
-yat kiṁ cid asti kuśalaṁ mama vāksamutthaṁ
+yat kiṁ cid asti kuśalaṁ mama vāksamutthaṁ  
+jātā bhavantu sukhinaḥ khalu tena sarve||21|
 
-jātā bhavantu sukhinaḥ khalu tena sarve||21|  
 devātiśayastotraṁ samāptam||
 
 kṛtir iyam ācāryabhaṭṭavarāhasvāminaḥ||
-
-(5)

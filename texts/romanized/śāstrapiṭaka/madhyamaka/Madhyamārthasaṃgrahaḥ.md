@@ -1,6 +1,8 @@
 ---
 title: Madhyamārthasaṃgrahaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 244
@@ -25,8 +27,7 @@ technical_details:
 
 # Madhyamārthasaṃgrahaḥ
 
-madhyamārthasaṃgrahaḥ
-
+madhyamārthasaṃgrahaḥ  
 |ṃamo bhagavate śrīsamantabhadrāya ||
 
 ye hi jinā viditānutpādatve'pi vyavahāramukhapūrṇakaruṇayā saṃsṛtisahasre sukhena lokarakṣaṇāyeha pratipannā api nirmalamatayastānahaṃ sadā praṇamāmi ||
@@ -53,7 +54,7 @@ dvividhā sāpi vijñeyā mithyābhūtā ca saṃvṛtiḥ |
 tathyā hi saṃvṛtiśceti vastvarthakaraṇakṣayam || 7||
 
 tathyasaṃvṛtirupaṃ hi dṛśyamarthakriyā 'kṣamam |  
-mithyābhūtā saṃvṛtiḥ  syādvijñeyā dvividhā ca sā ||8 ||
+mithyābhūtā saṃvṛtiḥ syādvijñeyā dvividhā ca sā ||8 ||
 
 sa kalpākalpayugmena sakalpā'higraho guṇe |  
 śaśidvayagraho'kalpā............................... ||9||

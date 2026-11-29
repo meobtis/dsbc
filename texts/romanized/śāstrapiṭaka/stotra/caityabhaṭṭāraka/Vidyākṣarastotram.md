@@ -1,10 +1,13 @@
 ---
 title: Vidyākṣarastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/caityabhaṭṭāraka
 category_path: Romanized»śāstrapiṭaka»stotra»caityabhaṭṭāraka
 book_id: 141
 source_url: https://www.dsbcproject.org/canon-text/book/141
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha

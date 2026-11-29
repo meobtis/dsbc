@@ -1,10 +1,13 @@
 ---
 title: Pañcākṣarastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/dharmadhātu
 category_path: Romanized»śāstrapiṭaka»stotra»dharmadhātu
 book_id: 148
 source_url: https://www.dsbcproject.org/canon-text/book/148
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha

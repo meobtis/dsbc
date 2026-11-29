@@ -1,6 +1,8 @@
 ---
 title: bhāvanāyogam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka-yogācāra
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 913
@@ -27,176 +29,24 @@ technical_details:
 
 bhāvanāyogam
 
-1 (ekaṁ samayaṁ bodhisattvo
+1 (ekaṁ samayaṁ bodhisattvo bhagavān) (u)rubilvā(yāṁ viharaṁ nadyā nairaṁjanāyās tīre bodhimūle sthita āniñjyaprāpto bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viha)rati(|)
 
-bhagavān) (u)rubilvā(yāṁ
+2\. (sa rātryāḥ prathame yāme ṛddhiviṣayajñānasākṣīkriyāyā abhijñāyāṁ cittam abhinirnāmayaty anekavidham ṛ)- (ddhivi)ṣayaṁ pratyanubha(vati|)
 
-viharaṁ nadyā nairaṁjanāyās
+3 ( eko bhūtvā bahudhā bhavati| bahudhā bhūtvaiko bhāvati| āvir bhavati tirobhāvam api jñānadarśanena pra)tyanubhavati(|) tirasku(ḍyaṁ tiraḥprākāraṁ tiraḥparvatam api asajyamāno gacchati tadyathāpy ākāśe| pṛthivyām unmajjananimajjanaṁ) (ka)roti tadyathā udake (|) udake asajyam(āno gacchati tadyathāpi nāma mahāpṛthivyām | ākāśe 'pi paryaṅkena vikramate tadyathā pakṣi śakuniḥ| imāv api candrasūryau) (e)va(ṁ)mahardhikau (evaṁmahānubhāvau pāṇinā āmārajati parimārjayati yāvad brahmalokād api kāyena vaśe vartaya)(e)t(i|)
 
-tīre bodhimūle sthita āniñjya-
+4 (iti) bodhisatvo bhaga(vān uru) (bilvāyāṁ vi)hāraṁ na- (dyā nairaṁjanāyās tīre bodhimūle sthita āniṁjyaprāpto bodhipakṣikeṣu) dharmaṣu bhāvanāyogam anu(yukto viharaṁ) rātryā(ḥ) pra(thame yāme anekavidham ṛddhiviṣayaṁ pratyanubhavati|)
 
-prāpto bodhipakṣikeṣu dha-
+5 (atha bodhisattvo) bhagavān urubilvāyaṁ viha(raṁ pūrvavad yāvad anuyu) (kto vihara)ti (|)
 
-rmeṣu bhāvanāyogam anuyukto
+6 sa rātryāḥ pra(thame yāme pūrvenivāsānusmṛtijñānasākṣīkriyāyā abhijñāyāṁ cittam abhinirnāma) yati so'neka(vidhaṁ pūrvenivāsaṁ samanusmarati|)
 
-viha)rati(|)
+7 (tadyathaikāṁ jātiṁ deve tisraś catasraḥ yāvad anekān api saṁvartakalpān samanusmarati|)
 
-(1)
+8 (iti bodhisattvo bhagavān urubilvāyāṁ viharaṁ nadyā nairaṁjanāyās tīre bodhimūle sthita āniṁjyaprāpto bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṁ rātryāḥ) (prathame) yāme pūrvenivā(saṁ samānusmarati|)
 
-2. (sa rātryāḥ prathame yāme
+9 (atha bodhisattvo bhagavān urubilvāyāṁ viharaṁ pūrvavad yāvad anuyukto viharati|)
 
-ṛddhiviṣayajñānasākṣīkriyāyā a-
+10 (sa rātryā ma)dhyame yā(me divyaśrotrajñānasākṣīkriyāyā abhijñāyāṁ cittam abhinirnāmayati divyena) śrotreṇa viśuddhenātikrāṁta(mā)- (nuṣeṇa ubha)yāṁ śabdāṁ (śṛṇoti mānuṣāṁś cāmānuṣāmś ca ye vā dūre ye vāntike|)
 
-bhijñāyāṁ cittam abhinirnāma-
-
-yaty anekavidham ṛ)-
-
-(ddhivi)ṣayaṁ pratyanubha(vati|)
-
-3 ( eko bhūtvā bahudhā bha-
-
-vati| bahudhā bhūtvaiko bhā-
-
-vati| āvir bhavati tirobhāvam
-
-api jñānadarśanena pra)-
-
-tyanubhavati(|) tirasku(ḍyaṁ
-
-tiraḥprākāraṁ tiraḥparvatam
-
-api asajyamāno gacchati tadya-
-
-thāpy ākāśe| pṛthivyām unma-
-
-jjananimajjanaṁ) (ka)roti
-
-tadyathā udake (|) udake asa-
-
-jyam(āno gacchati tadyathāpi
-
-nāma mahāpṛthivyām | ākāśe 'pi
-
-(2)
-
-paryaṅkena vikramate tadya-
-
-thā pakṣi śakuniḥ| imāv api
-
-candrasūryau) (e)va(ṁ)ma-
-
-hardhikau (evaṁmahānubhāvau
-
-pāṇinā āmārajati parimārjayati
-
-yāvad brahmalokād api kāyena
-
-vaśe vartaya)(e)t(i|)
-
-4 (iti) bodhisatvo bhaga(vān
-
-uru) (bilvāyāṁ vi)hāraṁ na-
-
-(dyā nairaṁjanāyās tīre bodhi-
-
-mūle sthita āniṁjyaprāpto bo-
-
-dhipakṣikeṣu)  dharmaṣu bhā-
-
-vanāyogam anu(yukto vi-
-
-haraṁ) rātryā(ḥ) pra(thame yā-
-
-me anekavidham ṛddhiviṣayaṁ
-
-pratyanubhavati|)
-
-5 (atha bodhisattvo) bha-
-
-gavān urubilvāyaṁ viha(raṁ pū-
-
-rvavad yāvad anuyu) (kto
-
-vihara)ti (|)
-
-6 sa rātryāḥ pra(thame yāme
-
-pūrvenivāsānusmṛtijñānasākṣī-
-
-kriyāyā abhijñāyāṁ cittam abhi-
-
-nirnāma) yati so'neka(vidhaṁ
-
-pūrvenivāsaṁ samanusmara-
-
-ti|)
-
-(3)
-
-7 (tadyathaikāṁ jātiṁ deve ti-
-
-sraś catasraḥ yāvad anekān api
-
-saṁvartakalpān samanusmara-
-
-ti|)
-
-8 (iti bodhisattvo bhagavān
-
-urubilvāyāṁ viharaṁ nadyā nai-
-
-raṁjanāyās tīre bodhimūle sthita
-
-āniṁjyaprāpto bodhipakṣikeṣu
-
-dharmeṣu bhāvanāyogam anu-
-
-yukto viharaṁ rātryāḥ)
-
-(prathame) yāme pūrvenivā(saṁ
-
-samānusmarati|)
-
-9 (atha bodhisattvo bhagavān
-
-urubilvāyāṁ viharaṁ pūrvavad
-
-yāvad anuyukto viharati|)
-
-10 (sa rātryā ma)dhyame
-
-yā(me divyaśrotrajñānasākṣīkri-
-
-yāyā abhijñāyāṁ cittam abhi-
-
-nirnāmayati divyena) śro-
-
-treṇa viśuddhenātikrāṁta(mā)-
-
-(nuṣeṇa ubha)yāṁ śabdāṁ
-
-(śṛṇoti mānuṣāṁś cāmānuṣāmś
-
-ca ye vā dūre ye vāntike|)
-
-11 (iti bodhisattvo bhaga)-
-
-(v)ān urubilvāyām viharaṁ na-
-
-(dyā nai) (raṁjanāyās tīre)
-
-(4)
-
-bodhimūle ( sthita āniṁjyaprāpto
-
-bodhipakṣikeṣu dharmeṣu bhā-
-
-vanāyogam anuyukto viharaṁ
-
-rātryā ma) (dh)y(a)me yā-
-
-me divyaśr(otrajñānaṁ pratya-
-
-nubhavati|)
-
-(5)
+11 (iti bodhisattvo bhaga)- (v)ān urubilvāyām viharaṁ na- (dyā nai) (raṁjanāyās tīre) bodhimūle ( sthita āniṁjyaprāpto bodhipakṣikeṣu dharmeṣu bhāvanāyogam anuyukto viharaṁ rātryā ma) (dh)y(a)me yāme divyaśr(otrajñānaṁ pratyanubhavati|)

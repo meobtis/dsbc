@@ -1,10 +1,13 @@
 ---
 title: Vāṅmaṇḍalanamaskāraślokāḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/advayatantraṭīkā
 category_path: Romanized»śāstrapiṭaka»advayatantraṭīkā
 book_id: 745
 source_url: https://www.dsbcproject.org/canon-text/book/745
+source_edition: 'Dhīh Journal. ed. Prof. Geshe Ngawang Samten. Sarnath, Varanasi: Central University of Tibetan Studies, 2013.'
 chapters_count: 1
 bibliography:
   Title: Dhīh Journal
@@ -27,200 +30,143 @@ technical_details:
 
 Vāṅmaṇḍalanamaskāraślokāḥ
 
-ekānanā vedakarāstrinetrāḥ cacryādidevyaḥ
+ekānanā vedakarāstrinetrāḥ cacryādidevyaḥ suviśākhapādāḥ |
 
-suviśākhapādāḥ |  
-nābhi(bhī)sarojasthitayāmanāḍīśuddhāḥ
-
+nābhi(bhī)sarojasthitayāmanāḍīśuddhāḥ  
 suratnānvitamauliyukttāḥ ||1||
 
-pūrve hakatryudbhavakṛṣṇacācrci vande
+pūrve hakatryudbhavakṛṣṇacācrci vande śavasthāruṇapadhmasaṃsthām |
 
-śavasthāruṇapadhmasaṃsthām |  
-tāṃ kartiśūle ca bhujeṣu śakttiḥ khaṭvāṅga
-
+tāṃ kartiśūle ca bhujeṣu śakttiḥ khaṭvāṅga  
 indro'ṅkagataśca yasyāḥ || 2
 
-padhmeṣu carcikādīnāṃ daṇḍanāḍayātmikāḥ kramāt
+padhmeṣu carcikādīnāṃ daṇḍanāḍayātmikāḥ kramāt |
 
-|  
-saṃmukhāḍḍakṣiṇāvartte dalasthā lalitāṅghrayaḥ
-
+saṃmukhāḍḍakṣiṇāvartte dalasthā lalitāṅghrayaḥ  
 || 3 ||
 
-bhīmogrā kāladaṃṣṭrā jvaladanalamukhā vāyuvegā
+bhīmogrā kāladaṃṣṭrā jvaladanalamukhā vāyuvegā pracaṇḍā
 
-pracaṇḍā
+raudrākṣī sthūlanāsā kamalavasudale carcikādadyāḥ svadikṣu |
 
-raudrākṣī sthūlanāsā kamalavasudale
-
-carcikādadyāḥ svadikṣu |  
-aṣṭau śrīnāyikābhā hi-bhava-ya-yi-yṛ-hī-jātakartyudbhavāyā-
-
-stābhyaḥ śrīyoginībhyo nama iha ihu-yḻṛ-yaṃ-jātakartyudbhavāśca
-
-||4||
+aṣṭau śrīnāyikābhā hi-bhava-ya-yi-yṛ-hī-jātakartyudbhavāyāstābhyaḥ śrīyoginībhyo nama iha ihu-yḻṛ-yaṃ-jātakartyudbhavāśca ||4||
 
 vārāhikārkakamale mahiṣāruṇābhā
 
-haḥkāradaṇḍajanitā sitaśaṅkarāṅkā |  
+haḥkāradaṇḍajanitā sitaśaṅkarāṅkā |
+
 daṇḍaḥ kareṣvasivaro varaśṛṅkhalā ca
 
 kheṭaṃ yame padayugaṃ praṇamāmi tasyāḥ ||5||
 
 kaṅkālī kālarātrī(triḥ) prakupitavadanā kāladaṃṣṭrā (jihvā) karālī
 
-kālī ghorā virūpā kamalavasudale śūkarī
+kālī ghorā virūpā kamalavasudale śūkarī yantradevī |
 
-yantradevī |  
 aṣṭau śrīnāyikābhā hṛbhava-ra-ri-rṛ-jātadaṇḍodbhavāyāḥ
 
-tābhyaḥ śrīyoginībhyo nama iha ru-rḻṛ-raṃ jātadaṇḍodbhavāśca
-
+tābhyaḥ śrīyoginībhyo nama iha ru-rḻṛ-raṃ jātadaṇḍodbhavāśca  
 ||6||
 
 śuklottare vṛṣabhalohitapadmasaṃsthāṃ
 
-raudrīṃ ca haṃjanitaśūlabhavāṃ namāmi |  
+raudrīṃ ca haṃjanitaśūlabhavāṃ namāmi |
+
 yasyāstriśūlaḍamarū kramato bhujeṣu
 
 khaṭvāṅgaśuklabhujagā varuṇo yamo'ṅke ||7||
 
 gaurī gaṅgā ca nityā svaparamantreritā tro(to)talā lakṣmaṇā ca
 
-piṅgā kṛṣṇā tathāṣṭau kamalavasudale nāyikā
+piṅgā kṛṣṇā tathāṣṭau kamalavasudale nāyikā yatra raudrī |
 
-yatra raudrī |  
-śrīmadraudrīsamānā hubhava-va-vi-vṛ-ha-jātaśūlena
+śrīmadraudrīsamānā hubhava-va-vi-vṛ-ha-jātaśūlena jātāḥ
 
-jātāḥ
-
-tābhyaḥ śrīyoginībhyo nama iha vu-vḷ-vaṃ-jātaśūlodbhavāyāḥ
-
+tābhyaḥ śrīyoginībhyo nama iha vu-vḷ-vaṃ-jātaśūlodbhavāyāḥ  
 ||8||
 
-airāvatāruṇapayojagahājavajra-
+airāvatāruṇapayojagahājavajrajātā svavarṇasadṛśī danubhūmitāṅkā |
 
-jātā svavarṇasadṛśī danubhūmitāṅkā |  
-aindrī sthitā ca varuṇe pavivāṇaghaṇṭā-
-
+aindrī sthitā ca varuṇe pavivāṇaghaṇṭā-  
 kodaṇḍapāṇikamalā praṇamāmi tāṃ ca ||9||
 
-vajrābhā vajragātrā varakanakavatī corvaśī
+vajrābhā vajragātrā varakanakavatī corvaśī citralekhā
 
-citralekhā
+rambhā'halyā sutārā kamalavasudale vajrahastādhideve |
 
-rambhā'halyā sutārā kamalavasudale
-
-vajrahastādhideve |  
-aṣṭau śrīnāyikābhā hṛbhava-la-li-ḷ-hṛ-jātavajrodbhavāyā-
-
-stābhyaḥ śrīyoginībhyo nama iha ḷ lḹ laṃ
-
-jātavajrodbhavābhyaḥ ||10||
+aṣṭau śrīnāyikābhā hṛbhava-la-li-ḷ-hṛ-jātavajrodbhavāyāstābhyaḥ śrīyoginībhyo nama iha ḷ lḹ laṃ jātavajrodbhavābhyaḥ ||10||
 
 brāhmī tu haṃsagasitābjagatārkanetrā
 
-kṣmājātasūcitacaturmukhapītavarṇā |  
-vāyau tu tāṃ dhṛtapayobhavadaṇḍakuṇḍī-
+kṣmājātasūcitacaturmukhapītavarṇā |
 
+vāyau tu tāṃ dhṛtapayobhavadaṇḍakuṇḍī-  
 pātrāṃ namāmi ghanavarṇahariryadaṅke ||11||
 
-sāvitrī padmanetrā khalu jalajavatī
+sāvitrī padmanetrā khalu jalajavatī buddhivāgīśvararddhirgāyatrī vidyudeva smṛtirapi kamale vedavaktrādhidaiva |
 
-buddhivāgīśvararddhi-
+tābhyo brāhmīnibhābhyo nama iha satataṃ yoginībhyaḥ kṣṛ-lā-lī-
 
-rgāyatrī vidyudeva smṛtirapi kamale
-
-vedavaktrādhidaiva |  
-tābhyo brāhmīnibhābhyo nama iha satataṃ
-
-yoginībhyaḥ kṣṛ-lā-lī-
-
-ḷ-kṣṝ-lu-ḹ-laḥ ebhiḥ
-
+ḷ-kṣṝ-lu-ḹ-laḥ ebhiḥ  
 kramaparinihitairjātaśūnyodbhavābhyaḥ ||2||
 
 kṣaṃ jātapadmajanitā śaśikāntilakṣmi
 
-siṃhasthaśuklakamale giriśe namāmi |  
+siṃhasthaśuklakamale giriśe namāmi |
+
 padmākṣasūktrakamalāni maṇiśca pāṇau
 
 kroḍe sthito rasamukhaścaraṇaṃ hi tasyāḥ ||13||
 
-śrīścetā candralekhā śaśadharavadanā haṃsavarṇā
+śrīścetā candralekhā śaśadharavadanā haṃsavarṇā dhṛtiśca
 
-dhṛtiśca
+padmeśā tāranetrā vimalaśaśadharā īśapadme sacihnā |
 
-padmeśā tāranetrā vimalaśaśadharā īśapadme
+tābhyo lakṣmīnibhābhyo nama iha satataṃ yoginībhyaṃ kṣu-rā-rī-
 
-sacihnā |  
-tābhyo lakṣmīnibhābhyo nama iha satataṃ
-
-yoginībhyaṃ kṣu-rā-rī-
-
-rṝ-kṣṝ-rū-rḻīī-raḥ-ebhīḥ
-
+rṝ-kṣṝ-rū-rḻīī-raḥ-ebhīḥ  
 kramaparivihitairjātapadmodbhavābhyaḥ ||14||
 
 kṣaṃ-śakticihnajanitāṃ ravisannibhāṃ tāṃ
 
-kekisthaśuklakamale gaṇanāyakāṅkām |  
+kekisthaśuklakamale gaṇanāyakāṅkām |
+
 kaumārikāṃ danudiśi praṇamāmi yasyāḥ
 
 śaktyaṅkṛśau ca maṇipāśavarau kareṣu ||5||
 
-padmānaṅgā kumārī mṛgapatinayanā ratnamālā
+padmānaṅgā kumārī mṛgapatinayanā ratnamālā sunetrā
 
-sunetrā
+klīnā bhadrā payoje varaśikhigamanā nāyikā yatra rājan |
 
-klīnā bhadrā payoje varaśikhigamanā nāyikā
-
-yatra rājan |  
-tābhyo devīsamābhyo nama iha satataṃ yoginībhyaḥ
-
-kṣu-rā-rī-
-
-rṝ-kṣṝ-rū-rḹ-raḥ-ebhiḥ kramaparinihitairjāta[ratnod?]bhavābhyaḥ ||16||
+tābhyo devīsamābhyo nama iha satataṃ yoginībhyaḥ kṣu-rā-rīrṝ-kṣṝ-rū-rḹ-raḥ-ebhiḥ kramaparinihitairjāta[ratnod?]bhavābhyaḥ ||16||
 
 vahnau kṣacakrajanitāsitapadmasaṃsthā
 
-śrīvaiṣṇavī [ca] garuḍā caturānanāṅkā |  
-atyantakṛṣṇatanucakragadāpayoja-
+śrīvaiṣṇavī [ca] garuḍā caturānanāṅkā |
 
+atyantakṛṣṇatanucakragadāpayoja-  
 śaṅkhottamāṅkitakarā ca namostu tasyai ||17||
 
-śrīmāyākīrtilakṣmyau svaparamavijayā śrījayā
+śrīmāyākīrtilakṣmyau svaparamavijayā śrījayā śrījayantī
 
-śrījayantī
+śrīcakrī cāṣṭamī vai kamalasudale vaiṣṇavī dikṣu deśe |
 
-śrīcakrī cāṣṭamī vai kamalasudale vaiṣṇavī dikṣu
+tābhyo devīnibhābhyo nama iha satataṃ yoginībhyaḥ kṣi-yā-yī-
 
-deśe |  
-tābhyo devīnibhābhyo nama iha satataṃ
-
-yoginībhyaḥ kṣi-yā-yī-
-
-yṛ-kṣī-yḷ-yaḥ-ebhiḥ
-
+yṛ-kṣī-yḷ-yaḥ-ebhiḥ  
 kramavidhinihitairjātacakrodbhavābhyaḥ ||18||
 
-savyadvārvāmavedyāṃ khalu ka-kha-ga-gha-ṅa-vyañjairbinduyugma-
+savyadvārvāmavedyāṃ khalu ka-kha-ga-gha-ṅa-vyañjairbinduyugmayuktairbījaiḥ prajātairdvibhujaśaśimukhecchādikāḥ pañca jātāḥ |
 
-yuktairbījaiḥ
+pūrvādeḥ savyavedyāmapi ca-ṭa-pa-ta-vargākṣarebhyaḥ prajātai-
 
-prajātairdvibhujaśaśimukhecchādikāḥ pañca jātāḥ |  
-pūrvādeḥ savyavedyāmapi ca-ṭa-pa-ta-vargākṣarebhyaḥ
-
-prajātai-
-
-ste varṇāḥ pañca pañca pratidiśi nihitā
-
+ste varṇāḥ pañca pañca pratidiśi nihitā  
 bījadhātusvacihnaiḥ ||19||
 
-tadvatsavargajairvāmavedyāṃ pūrvahavargajaiḥ |  
-vāmotthekāpare candre kṣaḥkārajena tāstathā
+tadvatsavargajairvāmavedyāṃ pūrvahavargajaiḥ |
 
+vāmotthekāpare candre kṣaḥkārajena tāstathā  
 ||20||
 
 [|| iti vāṅmaṇḍalanamaskāraślokāḥ || ]

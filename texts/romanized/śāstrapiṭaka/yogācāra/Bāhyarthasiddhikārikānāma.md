@@ -1,10 +1,13 @@
 ---
 title: Bāhyarthasiddhikārikānāma
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yogācāra
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 324
 source_url: https://www.dsbcproject.org/canon-text/book/324
+source_edition: Bāhyarthasiddhikārikānāma. ed. Shastri, N. A.
 chapters_count: 1
 bibliography:
   Title: Bāhyarthasiddhikārikānāma
@@ -69,8 +72,7 @@ tasya tasya svabhāvaśca kiṃ dhruvo'thavā || 13 ||
 nidrādisāmyavattvāccet tadvipākakaro na kim |  
 vidyamāne pākahetau na yuktaḥ pākasaṃkṣayaḥ || 14 ||
 
-dṛṣtaṃ svapne nidritasya nordhvamasti tato'vadhrum
-
+dṛṣtaṃ svapne nidritasya nordhvamasti tato'vadhrum  
 sambhavati yathā tena paripakkātmanaḥ kṣayaḥ || 15 ||
 
 yasyendriyāryavaikalyāt deśanākāraṇaṃ na ca |  
@@ -109,8 +111,7 @@ umayostulyamiticet na yukto'nyonyaniśrayaḥ || 26 ||
 yasyendriyārthajajñānairāropyante ca śaktayaḥ |  
 dikkālakāyādīnāñca viśeṣāt parivṛddhitāḥ || 27 ||
 
-tasya pakṣe na doṣo'sti yasyopādānanāmakāt
-
+tasya pakṣe na doṣo'sti yasyopādānanāmakāt  
 jñānādanyat kāraṇaṃ na pratibandho na tasya ca || 28 ||
 
 dhīmātratvena saṃsādhye yat jñānatvādisādhanam |  
@@ -365,8 +366,7 @@ tadanantaramāste cet tadā tadviṣayaṃ hi tat || 111 ||
 tadā tannārthasadṛśam asti satyaṃ na tulyakam |  
 anityaduḥkhādi yathā tathāgatena [deśitam] || 112 ||
 
-grāhyāvabhāsakaṃ naitat ālambanāyogato bahiḥ
-
+grāhyāvabhāsakaṃ naitat ālambanāyogato bahiḥ  
 grāhyabhāgo'tha iṣṭaścet na yukta tasya lakṣaṇam || 113 ||
 
 kuto buddhi nirvikalpā sa cittasyābhāsa eva ca |  
@@ -484,7 +484,7 @@ jñāyate cet pṛthak kaścit na syāt dhīmātradarśanam |
 advayajñānamātra tve na doṣa iticenmatam || 151 ||
 
 kathaṃ tathāpi vijñānaṃ viṣayasyopalambhakam |  
-jñāne dvayavimukteca  sarvākārapravedanam || 152 ||
+jñāne dvayavimukteca sarvākārapravedanam || 152 ||
 
 iti vimmayamevedaṃ tato'sti grāhakātmakaḥ |  
 sarvajña upalabdho'nyaḥ āste naiveti kaścana |  

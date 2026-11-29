@@ -1,10 +1,13 @@
 ---
 title: Samyaksambuddhabhāṣitaṃ pratimālakṣaṇam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/śilpaśāstra
 category_path: Romanized»śāstrapiṭaka»śilpaśāstra
 book_id: 317
 source_url: https://www.dsbcproject.org/canon-text/book/317
+source_edition: 'Dhih Journal. ed. Samten, Ngawang & Pandey, Janardan. Sarnath: Central Institute of Higher Tibetan Studies, 2003.'
 chapters_count: 1
 bibliography:
   Title: Dhih Journal
@@ -27,8 +30,10 @@ technical_details:
 
 samyaksambuddhabhāṣitaṃ pratimālakṣaṇam
 
-namo buddhāya|  
-[evaṃ mayā śrutamekasmin samaye] buddho bhagavān jetavane viharati sma| tuṣitavarabhavanāt māturdharmadeśanāgamanakālasamaye śāriputro bhagavantametadavocat| bhagavan bhagavatā gate parinirvṛte vā śrāddhaiḥ kulaputraiḥ [kuladuhitṛbhiśca] kathaṃ pratipattavyam| bhagavānāha-śāriputra ! mayi gate parinirvṛte vā nyagrodhaparimaṇḍalaṃ kāyaṃ kartavyam| yāvatkāyaṃ tāvadvyāmaṃ yāvadvyāmaṃ tāvatkāyaṃ pūjāsatkārārthaṃ pratimā kartavyā| sarvāṅgopāṅgāvayavasthaulyalāvaṇyalālityasalīlatvaṃ chatrākāraṃ śiraḥskandhāṃ(dhasu)saṃsthitoṣṇīṣatvādisusaṃsthānāt| tatrāyāmavistāroccheda(tsedha)sandhibandhanirgamaiḥ pramāṇaṃ bodhisattvānāṃ sugatānāñca pravakṣyāmi tacchṛṇu| tatra tāvat pramāṇaṃ bodhisattvānāṃ svenāṅgulīpramāṇenaśataṃ viṃśatyuttaram, buddhānāṃ pañcaviṃśatyuttaram|  
+namo buddhāya|
+
+[evaṃ mayā śrutamekasmin samaye] buddho bhagavān jetavane viharati sma| tuṣitavarabhavanāt māturdharmadeśanāgamanakālasamaye śāriputro bhagavantametadavocat| bhagavan bhagavatā gate parinirvṛte vā śrāddhaiḥ kulaputraiḥ [kuladuhitṛbhiśca] kathaṃ pratipattavyam| bhagavānāha-śāriputra ! mayi gate parinirvṛte vā nyagrodhaparimaṇḍalaṃ kāyaṃ kartavyam| yāvatkāyaṃ tāvadvyāmaṃ yāvadvyāmaṃ tāvatkāyaṃ pūjāsatkārārthaṃ pratimā kartavyā| sarvāṅgopāṅgāvayavasthaulyalāvaṇyalālityasalīlatvaṃ chatrākāraṃ śiraḥskandhāṃ(dhasu)saṃsthitoṣṇīṣatvādisusaṃsthānāt| tatrāyāmavistāroccheda(tsedha)sandhibandhanirgamaiḥ pramāṇaṃ bodhisattvānāṃ sugatānāñca pravakṣyāmi tacchṛṇu| tatra tāvat pramāṇaṃ bodhisattvānāṃ svenāṅgulīpramāṇenaśataṃ viṃśatyuttaram, buddhānāṃ pañcaviṃśatyuttaram|
+
 caturaṅgulamuṣṇīṣaṃ keśasthānaṃ tathaiva ca|  
 sārddhatrayodasī(śī) mātrā mukhabhāgañca tattrayam||1||
 
@@ -191,4 +196,4 @@ maṇḍalaṃ caturasraṃ ca kārayettu mukhadvayam||53||
 samā dṛṣṭiḥ prasannā ca buddhānāmavalokane|  
 nādho nordhvaṃ na dainyena saṃyuktaṃ sarvadarśinām||54||
 
-||iti samyaksambuddhabhāṣitaṃ pratimālakṣaṇaṃ samāptam||
+|| iti samyaksambuddhabhāṣitaṃ pratimālakṣaṇaṃ samāptam||

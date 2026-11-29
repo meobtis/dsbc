@@ -1,6 +1,8 @@
 ---
 title: Śrīhevajrabhaṭṭārakasya Cakraviṃśatikāstotra
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 956
@@ -25,8 +27,6 @@ technical_details:
 
 # Śrīhevajrabhaṭṭārakasya Cakraviṃśatikāstotra
 
-p.1
-
 śrīhevajrabhaṭṭārakasya cakraviṁśatikāstotra ( cvs )
 
 oṁ namaḥ śrīhevajrāya ||
@@ -48,8 +48,6 @@ dhatte vāmabhujāṣṭasthakapāleṣu namāmi tam ||5||
 
 caturmārasamākrāntaṁ catuścaraṇadigambaram |  
 sūryāliḍhapadaṁ nīlaṁ nṛtyamānaṁ namāmy aham ||6||
-
-p.2
 
 catuścakrātmakaṁ ghoraiḥ sravanmuṇḍair vibhūṣitam |  
 tathāgataviśuddhābhir mudrābhiḥ samalaṁkṛtam ||7||
@@ -75,8 +73,6 @@ paraśuṁ vāmetare siṁham aiśānyāṁ ghorarūpiṇīm ||13||
 śabarīṁ śaṁkārajāṁ śuklām āgneyyāṁ dhanadasthitām |  
 vāme khikkhirikā savye namāmi patidhāriṇīm ||14||
 
-p.3
-
 caṇḍālīṁ gaganaśyāmāṁ nairṛtye caṁsamudbhavām |  
 halaṁ vāmetare cakraṁ naumi rākṣasamardanīm ||15||
 
@@ -92,11 +88,9 @@ namāmi sarvabhāvena etāḥ sarvāḥ sukhapradāḥ ||18||
 svadakṣiṇabhujāsaktacihnabījavinirgatāḥ |  
 mahāsukharatāḥ sarvāḥ sadā samyag namāmy aham ||19||
 
-yaś candrārkapuṭasthabījayugalāj jātaḥ savidyaḥ prabhus
-
+yaś candrārkapuṭasthabījayugalāj jātaḥ savidyaḥ prabhus  
 trailokyaṁ nijamaṇḍalākṛtim idaṁ nirmāya yuktyā svayam |  
-saṁhṛtyātmani sarvam etad akhilaṁ vidyāṁ ca satsaukhyadāṁ
-
+saṁhṛtyātmani sarvam etad akhilaṁ vidyāṁ ca satsaukhyadāṁ  
 prajñārāgarasāmṛte nijapade līnas tu tasmai namaḥ ||20||
 
 stutvā sadevatīcakraṁ hevajraṁ ḍākinīprabhum |  

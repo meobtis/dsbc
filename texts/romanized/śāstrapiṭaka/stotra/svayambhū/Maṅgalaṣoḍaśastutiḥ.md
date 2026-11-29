@@ -1,10 +1,13 @@
 ---
 title: Maṅgalaṣoḍaśastutiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/svayambhū
 category_path: Romanized»śāstrapiṭaka»stotra»svayambhū
 book_id: 195
 source_url: https://www.dsbcproject.org/canon-text/book/195
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,8 +30,7 @@ technical_details:
 
 maṅgalaṣoḍaśastutiḥ
 
-om namaḥ samantabhadrāya
-
+om namaḥ samantabhadrāya  
 yena puṇyāṭavīsthenāneke śāsanavartinaḥ |  
 divodāsādayo bhūpāḥ sa no rakṣatu mārajit || 1 ||
 
@@ -65,7 +67,7 @@ vahnidāhāribhayataḥ sa no rakṣatu bhītihā || 11 ||
 yo'ndhībhūtāṃ mātaraṃ svāṃ cūḍāratnaṃ jale vyadhāt |  
 divyanetrān janān kṛtvā sa no rakṣatu netradaḥ || 12 ||
 
-virūpaṃ prākarot  putraṃ chāyāsīnaṃ susundaram |  
+virūpaṃ prākarot putraṃ chāyāsīnaṃ susundaram |  
 sarvalakṣaṇasampannaṃ sa no rakṣatu sarvadaḥ || 13 ||
 
 sakalānandanāmānaṃ rājye yaḥ prābhyaṣecayat |  
@@ -77,6 +79,5 @@ rarakṣa dhāraṇīvijñaḥ sa no rakṣatu nirviṣaḥ || 15 ||
 śrīsvayaṃbhudarśanāya naipālīyān prayāsitum |  
 kapilān prasthito yo'sau sa no rakṣatu santatam || 16 ||
 
-bhadrakalpāvadānoddhṛtā śākyasiṃhasya
-
+bhadrakalpāvadānoddhṛtā śākyasiṃhasya  
 maṅgalaṣoḍaśastutiḥ samāptā |

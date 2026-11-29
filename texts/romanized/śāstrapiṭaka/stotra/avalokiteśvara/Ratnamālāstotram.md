@@ -1,10 +1,13 @@
 ---
 title: Ratnamālāstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 132
 source_url: https://www.dsbcproject.org/canon-text/book/132
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,121 +28,88 @@ technical_details:
 
 # Ratnamālāstotram
 
-ratnamālāstotram
-
+ratnamālāstotram  
 ācāryavanaratnapādaviracitam
 
-lokeśvaraṃ vimalaśūnyakṛpārdracittaṃ
-
+lokeśvaraṃ vimalaśūnyakṛpārdracittaṃ  
 mārgajñatāprathitadeśanayārthavācam |  
-sarvajñatādiparipūrṇaviśuddhadehaṃ
-
+sarvajñatādiparipūrṇaviśuddhadehaṃ  
 jñānādhikāralalitaṃ śirasā namāmi || 1 ||
 
-vaineyabhedavaśato bahudhāvabhāsai-
-
+vaineyabhedavaśato bahudhāvabhāsai-  
 reko'pi pātragajaleṣu śaśīva yasmāt |  
-saṃlakṣase parahitānugataiva tasmād
-
+saṃlakṣase parahitānugataiva tasmād  
 buddhistvaho paramavismayanīyarūpā || 2 ||
 
-saṃpūrṇacandravadane lalito lalāṭa-
-
+saṃpūrṇacandravadane lalito lalāṭa-  
 deśādvinirgatamaheśvaradevaputraḥ |  
-vaineyaśāmbhavajanapratibodhanārthaṃ
-
+vaineyaśāmbhavajanapratibodhanārthaṃ  
 devādhidevapratimānuja īśvarastvam || 3 ||
 
-vaineyakomalabhavapratibodhanāya
-
+vaineyakomalabhavapratibodhanāya  
 kiṃ dhāma saṃbhṛta mahāśubhalakṣaṇaṃ te |  
-niryāta eva hi pitāmahadevapūjāṃ
-
+niryāta eva hi pitāmahadevapūjāṃ  
 lokeśvareśvaraparaṃ śirasā namāmi || 4 ||
 
-vaineyavaiṣṇavajanapratibodhanāya
-
+vaineyavaiṣṇavajanapratibodhanāya  
 rājīvapāṇihṛdayāt pratiniḥsṛto'sau |  
-nārāyaṇo'pi bhuvaneśvara eva tasmāt
-
+nārāyaṇo'pi bhuvaneśvara eva tasmāt  
 puṃsāṃ tvameva paramottama eva nānyaḥ || 5 ||
 
-candrārkasādarabalāhitabhaktibhājāṃ
-
+candrārkasādarabalāhitabhaktibhājāṃ  
 saṃdarśanārthamibhanīlasulocanābhyām |  
-yanniḥsṛtau śaśiravī bhuvi locanābhyāṃ
-
+yanniḥsṛtau śaśiravī bhuvi locanābhyāṃ  
 dhvastāntarālatamasaṃ tamahaṃ namāmi || 6 ||
 
-sārasvatīvinayayojitabhaktibhājāṃ
-
+sārasvatīvinayayojitabhaktibhājāṃ  
 bodhāya vai bhagavatīha sarasvatīyam |  
-dṛṣṭāgratastava jinātmajapaprasūtā
-
+dṛṣṭāgratastava jinātmajapaprasūtā  
 prajñābhilāṣiphaladaṃ tamahaṃ namāmi || 7 ||
 
-vaineyavāyujanitākṣaramārgasiddhyai
-
+vaineyavāyujanitākṣaramārgasiddhyai  
 yo lokanātha sugato'tha viniḥsṛto'sau |  
-devaḥ samīraṇavaro bhuvi janmabhājā-
-
+devaḥ samīraṇavaro bhuvi janmabhājā-  
 mīryāpathārthaphaladaṃ tamahaṃ namāmi || 8 ||
 
-vaineyavāruṇaśivāyanamīpsitānāṃ
-
+vaineyavāruṇaśivāyanamīpsitānāṃ  
 saṃbodhanārthamudarātsugatātmajānām |  
-yanniḥsṛto varuṇadevavaro'pyakasmā-
-
+yanniḥsṛto varuṇadevavaro'pyakasmā-  
 daiśvaryasiddhi phaladaṃ tamahaṃ namāmi || 9 ||
 
-vaineyasaṃmataphalādyabhilāṣiṇo vai
-
+vaineyasaṃmataphalādyabhilāṣiṇo vai  
 saṃsiddhaye pravaralakṣaṇapādapadme |  
-yanniḥsṛtā bhagavatī dharaṇī prasiddhā
-
+yanniḥsṛtā bhagavatī dharaṇī prasiddhā  
 trailokyanāthamasamaṃ satataṃ namāmi || 10 ||
 
-saṃsāramuktamapi susthitameva tatra
-
+saṃsāramuktamapi susthitameva tatra  
 kāruṇyataśca bhavacāriṇi sattvavarge |  
-bhūyāt sthitirmama sadāsthirasā bhavanta-
-
+bhūyāt sthitirmama sadāsthirasā bhavanta-  
 mevaṃ mahāśayavaraṃ paramaṃ namāmi || 11 ||
 
-ekena pādatalakena bhavatsvakena
-
+ekena pādatalakena bhavatsvakena  
 cakrāntasaṃvaramanantaralokadhātau |  
-kalpāntadagdhabhuvane jvalitogravahni-
-
+kalpāntadagdhabhuvane jvalitogravahni-  
 rniḥśvāsavāyubalatastava nirvṛtaḥ syāt || 12 ||
 
-svāṃ tarjanīṃ mukhadhṛto'hitatarjanena
-
+svāṃ tarjanīṃ mukhadhṛto'hitatarjanena  
 saṃcālitāśca bahumerugaṇā nakhasya |  
-koṣoddhṛtaṃ jaladhitoyamaśeṣataḥ syāt
-
+koṣoddhṛtaṃ jaladhitoyamaśeṣataḥ syāt  
 sāmarthyamīdṛśamaho bhavataḥ kuto'nyat || 13 ||
 
-kvedaṃ ca śaiśavaparaṃ nanu cārurupaṃ
-
+kvedaṃ ca śaiśavaparaṃ nanu cārurupaṃ  
 saṃdarśanīyavarakomalabālacandram |  
-durvāramāramathanaṃ ca mayaikasahyaṃ
-
+durvāramāramathanaṃ ca mayaikasahyaṃ  
 vikrāntaduḥsahaparaṃ kva ca ceṣṭitaṃ te || 14 ||
 
-eṣā batāñjananibhorujanāvalī sā
-
+eṣā batāñjananibhorujanāvalī sā  
 kauṭilyacāruvikaṭā svaśiroruhāgre |  
-kleśendhane jvalitavisphuritatvavahne-
-
+kleśendhane jvalitavisphuritatvavahne-  
 rdhūmāvalīva vimalā nanu lakṣyate te || 15 ||
 
-tvatkāntileśavimalā daśadikpratānaiḥ
-
+tvatkāntileśavimalā daśadikpratānaiḥ  
 pakṣāsitakṣayakṛśā sakalā suśobhā |  
-paryanta iṣṭaśaśino bhavaneṣu yatte
-
-manye virāji nikhilaṃ  tava kāntileśāt || 16 ||
+paryanta iṣṭaśaśino bhavaneṣu yatte  
+manye virāji nikhilaṃ tava kāntileśāt || 16 ||
 
 bandhurhi ko mārgikasaṃmataṃ mataṃ naro narī sā sa ca satpathaṃ patham |  
 parārthasaṃpāditasaṃvaraṃ varaṃ namāmi bhūmīśvararājinaṃ jinam || 17 ||
@@ -168,6 +138,5 @@ padabhūṣaṇalakṣaṇatānuparaṃ praṇame dharaṇīśvararājavaram || 
 lokeśvareyaṃ (māṃ) tava ratnamālāmacīkaracchrīvanaratnapādaḥ |  
 avāpi yattena śubhapraviṣṭaṃ tenaiva loko'stu samantabhadraḥ || 25 ||
 
-śrīmadāryāvalokiteśvarabhaṭṭārakasya
-
+śrīmadāryāvalokiteśvarabhaṭṭārakasya  
 ratnamālāstotraṃ samāptam |

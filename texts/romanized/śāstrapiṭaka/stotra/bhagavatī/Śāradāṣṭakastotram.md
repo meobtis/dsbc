@@ -1,10 +1,13 @@
 ---
 title: Śāradāṣṭakastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/bhagavatī
 category_path: Romanized»śāstrapiṭaka»stotra»bhagavatī
 book_id: 137
 source_url: https://www.dsbcproject.org/canon-text/book/137
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,60 +30,44 @@ technical_details:
 
 śāradāṣṭakastotram
 
-śaṅkhendukundahimasannibhacārudehāṃ
-
+śaṅkhendukundahimasannibhacārudehāṃ  
 haṃsasthitāṃ kamalapatrasurocanīyām |  
-divyāmbarābharaṇabhūṣitasaumyarūpāṃ
-
+divyāmbarābharaṇabhūṣitasaumyarūpāṃ  
 śrīśāradāṃ bhagavatīṃ satataṃ namāmi || 1 ||
 
-saṃsārasāgaramahodadhimagnasattva-
-
+saṃsārasāgaramahodadhimagnasattva-  
 santāriṇīṃ suranarārcitapādapadmām |  
-hārārddhahāramaṇikuṇḍalamaṇḍitāṅgīṃ
-
+hārārddhahāramaṇikuṇḍalamaṇḍitāṅgīṃ  
 śrīśāradāṃ bhagavatīṃ satataṃ namāmi || 2 ||
 
-yā bhāratīti kathitā jananī ca loke
-
+yā bhāratīti kathitā jananī ca loke  
 mohāndhakārabharabhagnakṛtāṃ janānām |  
-saṃkīrtitā munibhirastasamastadoṣaiḥ
-
+saṃkīrtitā munibhirastasamastadoṣaiḥ  
 śrīśāradāṃ bhagavatīṃ satataṃ namāmi || 3 ||
 
-vīṇānuvādanaratāṃ sphaṭikākṣamālā-
-
+vīṇānuvādanaratāṃ sphaṭikākṣamālā-  
 saṃdhāriṇīṃ kanakapustakadhāriṇīṃ ca |  
-ratnaiḥ śubhaiḥ surucirāṃ kṛtahastapadmāṃ
-
+ratnaiḥ śubhaiḥ surucirāṃ kṛtahastapadmāṃ  
 śrīśāradāṃ bhagavatīṃ satataṃ namāmi || 4 ||
 
-pūjyā sadaiva jananī parivandanīyā
-
+pūjyā sadaiva jananī parivandanīyā  
 devyā gaṇā manasi saṃparimodanīyāḥ |  
-jīvārthinaḥ phalabhṛto guṇavarṇanā ca
-
+jīvārthinaḥ phalabhṛto guṇavarṇanā ca  
 śrīśāradāṃ bhagavatīṃ satataṃ namāmi || 5 ||
 
-natvā bhajejjagati yo jananīṃ prasiddhāṃ
-
+natvā bhajejjagati yo jananīṃ prasiddhāṃ  
 kuryātsadā bhagavatī kilapañcasaukhyam |  
-saundaryarūpaguṇavittasubhogabhājaṃ
-
+saundaryarūpaguṇavittasubhogabhājaṃ  
 śrī śāradāṃ bhagavatīṃ satataṃ namāmi || 6 ||
 
-pūjopahāravalibhiḥ paripūjanīyā
-
+pūjopahāravalibhiḥ paripūjanīyā  
 devyā gaṇādikamanojñasuvaktrapadmāḥ |  
-yaiḥ pūjitā bhagavatī kila jāḍyahantrī
-
+yaiḥ pūjitā bhagavatī kila jāḍyahantrī  
 śrīśāradāṃ bhagavatīṃ satataṃ namāmi || 7 ||
 
-yasyāḥ prasādamavagamya sukhapradāyā-
-
+yasyāḥ prasādamavagamya sukhapradāyā-  
 strailokyanāthauditārkasamaprabhaḥ syāt |  
-dharmārthakāmaphaladāmatha mokṣadāṃ ca
-
+dharmārthakāmaphaladāmatha mokṣadāṃ ca  
 śrīśāradāṃ bhagavatīṃ satataṃ namāmi || 8 ||
 
 śrīśāradāṣṭakastotraṃ samāptam |

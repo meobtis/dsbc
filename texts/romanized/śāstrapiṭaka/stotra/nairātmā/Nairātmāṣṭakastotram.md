@@ -1,10 +1,13 @@
 ---
 title: Nairātmāṣṭakastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/nairātmā
 category_path: Romanized»śāstrapiṭaka»stotra»nairātmā
 book_id: 163
 source_url: https://www.dsbcproject.org/canon-text/book/163
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha

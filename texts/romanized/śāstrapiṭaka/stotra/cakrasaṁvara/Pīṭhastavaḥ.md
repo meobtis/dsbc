@@ -1,10 +1,13 @@
 ---
 title: Pīṭhastavaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/cakrasaṁvara
 category_path: Romanized»śāstrapiṭaka»stotra»cakrasaṁvara
 book_id: 144
 source_url: https://www.dsbcproject.org/canon-text/book/144
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,17 +30,13 @@ technical_details:
 
 pīṭhastavaḥ
 
-1
-
-brahmāṇī tattvarūpā vividhaghanaravā ghoracaṇḍī ca raudrī
-
+1  
+brahmāṇī tattvarūpā vividhaghanaravā ghoracaṇḍī ca raudrī  
 kaumārī kīrtikāmā pibati madhumadaṃ vaiṣṇavī gāyamānā |  
-vārāhī vādayantī paṭutarapaṭahān nṛtyamānā tathaindrī
-
+vārāhī vādayantī paṭutarapaṭahān nṛtyamānā tathaindrī  
 cāmuṇḍā cāpi lakṣmīrharagaṇasahitā mātaro vaḥ punantu || 1 ||
 
-2
-
+2  
 gaṇapatiṃ ca herambaṃ vighnarājaṃ vināyakam |  
 devaputraṃ mahāvīryaṃ mahābalaparākramam || 2 ||
 
@@ -53,8 +52,7 @@ nāgayajñopavītāṅgaṃ nānāvighnavināśanam || 5 ||
 devāsuramanuṣyaiśca siddhagandharvakinnaraiḥ |  
 pūjitaṃ vighnahantāraṃ mūṣakāṭaṃ namāmyaham || 6 ||
 
-3
-
+3  
 brahmāṇī brahmasāvitrī brahmatattvavivedinī |  
 caturbhujā caturvaktrā caturdevaparāyaṇā || 7 ||
 
@@ -68,8 +66,7 @@ pītopahārasaṃyuktā pītagandhānulepinī |
 udumbaradrumasthā ca prayāgakṣetravāsinī || 10 ||
 
 pūrvapīṭhe sthitā nityaṃ brahmaśaktirnamo'stu te |  
-4
-
+4  
 māheśvarī mahādevī mohamāyāniraṃja(kṛṃta) nī || 11 ||
 
 mahāvṛṣasamārūḍhā mahāhuṃkāranādinī |  
@@ -85,8 +82,7 @@ sṛṣṭisthitivināśānāṃ sarvathāpīśvareśvarī |
 vārāṇasyāṃ mahākṣetre tāra(la)vṛkṣanivāsinī || 15 ||
 
 uttare saṃsthitā pīṭhe māheśvarī namo'stu te |  
-5
-
+5  
 bālabhāve mahāraudrī kaumārī raktalocanī || 16 ||
 
 raktavarṇadharā devī sindūrārūṇavigrahā |  
@@ -98,21 +94,20 @@ raktavastraparīdhānā raktamāṃsāvasāyinī || 18 ||
 kolāpuramahākṣetre vaṭavṛkṣanivāsinī |  
 agnipīṭhasthitā nityaṃ kaumārī te namo namaḥ || 19 ||
 
-6
-
+6  
 vaiṣṇavī viṣṇumāyā ca daityadurdāntanāśinī |  
 haritaśyāmavarṇāṅgī garuḍopari saṃsthitā || 20 ||
 
 śaṅkhacakragadāhastā caturbāhuvibhūṣitā |  
-raktajvālā  mahākrīḍā nānābharaṇabhūṣitā || 21 ||
+raktajvālā mahākrīḍā nānābharaṇabhūṣitā || 21 ||
 
 haritapuṣpagandhā ca haritavastradhāriṇī |  
-aṭṭahāse mahākṣetre kadambavṛkṣavāsinī || 22 |  
+aṭṭahāse mahākṣetre kadambavṛkṣavāsinī || 22 |
+
 svarge martye ca pātāle sthitirūpeṇa saṃsthitā |  
 tiṣṭhantī pīṭhanairṝtye nārāyaṇī namo'stu te || 23 ||
 
-7
-
+7  
 vārāhī ghoraraktāṅgī raktakeśī mahodarī |  
 daṃṣṭrāvādinī gambhīrā raktanetrā trilocanī || 24 ||
 
@@ -125,8 +120,7 @@ trinetrā jvalitadehā ca duṣṭadarpavināśinī || 26 ||
 jayantīkṣetrasaṃsthānā nimbavṛkṣasamāśritā |  
 yāmyapīṭhe sthitā nityaṃ kolarūpī namo'stu te || 27 ||
 
-8
-
+8  
 śakreśvarī sahasrākṣo kuṅkumāruṇavigrahā |  
 sureśvarī devadevī sarvālaṅkārabhūṣitā || 28 ||
 
@@ -139,8 +133,7 @@ nānāgandhaviliptāṅgī nānāvastravirājinī || 30 ||
 cīra(na)kṣetre mahākṣetre karañjavṛkṣasaṃsthitā |  
 nāgapīṭhasthitā nityaṃ śakreśvari namo'stu te || 31 ||
 
-9
-
+9  
 cāmuṇḍā caṇḍikā caṇḍī pracaṇḍasurasundarī |  
 caṇḍāṭṭahāsā caṇḍākṣī pracaṇḍacaṇḍanāśinī || 32 ||
 
@@ -160,8 +153,7 @@ bhūtavetālaḍākinyaḥ parivārāśca rākṣasāḥ |
 ekamakṣamahākṣetre aśvatthavṛkṣavāsinī |  
 pīṭhe marutasaṃsthāne cāmuṇḍāyai namo'stu te || 37 ||
 
-10
-
+10  
 mahālakṣmīrmahādevī bhogāḍhyā guṇasundarī |  
 vaidūryapādukārūḍhā siṃhāsanasthitā sudhīḥ || 38 ||
 
@@ -177,8 +169,7 @@ siddhagandharvanamitā vidyādharasurārcitā || 41 ||
 devīkoṭamahākṣetre plakṣasaṃsthā varā balā |  
 īśānapīṭhasaṃsthānā mahālakṣmīḥ namo'stu te || 42 ||
 
-11
-
+11  
 jananī sarbabuddhānāṃ sarvasantoṣakāriṇī |  
 tvameva sarvarūpā ca tvameva viśvarūpiṇī || 43 ||
 
@@ -191,8 +182,7 @@ babhrurardhaśirorūhā dāvāgnisamatejasā || 45 ||
 trilocanā mahātejā agnisūryasamaprabhā |  
 triśūlaṃ muṇḍaṃ khaṭvāṅgaṃ ḍamaruṃ tarjanīṃ dhvajam || 46 ||
 
-12
-
+12  
 prajñāṃ tatpustakaṃ caiva khaḍgacarmadharā śubhā |  
 pāśāṅkuśadharaṃ devaṃ vajrasūcīmahādharam || 47 ||
 
@@ -205,32 +195,28 @@ sālaṅkāreṇa sarvāṅgaṃ narāsthipuṣpaśobhitam |
 cūḍāmaṇiṃ mahātejaṃ kapālaṃ candrabhūṣitam |  
 mahāpretāsanaṃ nityaṃ nīyamānā sadā priyā || 50 ||
 
-13
-
+13  
 sahasrasūryasaṃkāśā chatrabindusamanvitā |  
 catuṣpīṭhasthitā nityam aṣṭakṣetranivāsinī || 51 ||
 
 aṣṭamūrtisthitā devī aṣṭakayoginīpriyā |  
 bhadrapīṭhe sthitā nityaṃ bhadrakālīsamāvṛtā || 52 ||
 
-14
-
+14  
 bhadrakāraṇakartā tvaṃ vīrabhadra namo'stu te |  
 asitāṅgo ruruścaiva caṇḍo'tha krodhabhairavaḥ || 53 ||
 
 unmattabhairavaścaiva kapālī bhīṣaṇastathā |  
 saṃhārabhairavaścāṣṭabhairavāya namo'stu te || 54 ||
 
-15
-
+15  
 svasthānā svādhikārā ca svasvarūpā svavīrakā |  
 svasvacchavṛkṣatānaṃ na divyākṣaṃ caiva bhūmigāḥ || 55 ||
 
 daśadikkṣetrapālaṃ ca kṣetrāṇi ca caturdaśa |  
 pañcāśakṣetrapālaṃ ca kṣetrapāla namo'stu te || 56 ||
 
-16
-
+16  
 nāthanātha mahānātha ādinātha mahāmate |  
 śrīnātha siddhanātha mīnanātha namo'stu te || 57 ||
 
@@ -241,14 +227,13 @@ trināthaṃ navanāthaṃ ca ṣoḍaśanāthamuttamam |
 saptaviṃśatipañcāśacaturaśīti namo'stu te || 59 ||
 
 sarveṣāṃ nāthasiddhānāṃ mataṃ cakṣustvamavyayam |  
-potasadma tathā vīrastataḥ  sarva namo'stu te || 60 ||
+potasadma tathā vīrastataḥ sarva namo'stu te || 60 ||
 
-17
-
+17  
 ekavāraṃ dvivāraṃ ca trivāraṃ yaḥ paṭhennaraḥ |  
 śatamāvartayed yena prāpnoti phalamuttamam || 61 ||
 
-nāśayecchokacintādi  nāśayed vighnamaṇḍalam |  
+nāśayecchokacintādi nāśayed vighnamaṇḍalam |  
 nāśeyed rogakalahān nāśayed duḥkhaduṣkaram || 62 ||
 
 nāśayed bhayadāridrayaṃ nāśayed ripujaṃ bhayam |  

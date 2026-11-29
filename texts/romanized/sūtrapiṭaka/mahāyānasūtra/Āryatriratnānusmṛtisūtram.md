@@ -1,6 +1,8 @@
 ---
 title: Āryatriratnānusmṛtisūtram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/mahāyānasūtra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 33
@@ -29,20 +31,21 @@ technical_details:
 
 (kha) saṃskṛtapāṭhaḥ
 
-bhāratīyabhāṣāyām-āryatriratnānusmṛtisūtram
-
+bhāratīyabhāṣāyām-āryatriratnānusmṛtisūtram  
 bhoṭabhāṣāyām-phags-pā-dakon-mcchog-gsum-jes-su-ḍran-pāī-mdo
 
 namaḥ sarvabuddhabodhisattvebhyaḥ
 
-(buddhānusmṛtiḥ)
+(buddhānusmṛtiḥ)  
+ityapi buddho bhagavāṃstathāgato'rhan samyaksaṃbuddho vidyācaraṇasampannaḥ sugato lokavidanuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavāniti|
 
-ityapi buddho bhagavāṃstathāgato'rhan samyaksaṃbuddho vidyācaraṇasampannaḥ sugato lokavidanuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavāniti|  
-niṣyandaḥ sa tathāgataḥ puṇyānām, avipraṇāśaḥ kuśalamūlānām, alaṅkṛtaḥ kṣāntyā, ālayaḥ puṇyanidhānānām, citrito'nuvyañjanaiḥ kusumito lakṣaṇaiḥ, pratirūpo gocareṇa, apratikūlo darśanena, abhiratiḥ śraddhā(śuddhā)dhimuktānām, anabhibhūtaḥ prajñayā, anavamardanīyo balaiḥ, śāstā sarvasattvānām, pitā bodhisattvānām, rājā āryapudgalānām, sārthavāhaḥ nirvāṇanagarasamprasthitānām, aprameyo jñānena, acintyaḥ pratibhānena, viśuddhaḥ svareṇa, āsvadanīyo ghoṣeṇa, asecanako rūpeṇa, apratisamaḥ kāyena, aliptaḥ kāmaiḥ, anupalipto rūpaiḥ asaṃsṛṣṭa ārūpyaiḥ, vipramuktaḥ skandhebhyaḥ, visamprayukto dhātubhiḥ, saṃvṛta āyatanaiḥ, pracchinno granthaiḥ, vimuktaḥ paridāghnaiḥ, parimuktastṛṣṇayā, oghāduttīrṇaḥ paripūrṇo jñānena, pratiṣṭhito'tītānāgatapratyutpannānāṃ buddhānāṃ bhagavatāṃ jñāne, apratiṣṭhito nirvāṇe, sthito bhūtakoṭyām, sthitaḥ sarvasattvālokanīyāyāṃ bhūmau, sarva ime tathāgatānāṃ viśeṣataḥ samyag guṇāḥ|  
+niṣyandaḥ sa tathāgataḥ puṇyānām, avipraṇāśaḥ kuśalamūlānām, alaṅkṛtaḥ kṣāntyā, ālayaḥ puṇyanidhānānām, citrito'nuvyañjanaiḥ kusumito lakṣaṇaiḥ, pratirūpo gocareṇa, apratikūlo darśanena, abhiratiḥ śraddhā(śuddhā)dhimuktānām, anabhibhūtaḥ prajñayā, anavamardanīyo balaiḥ, śāstā sarvasattvānām, pitā bodhisattvānām, rājā āryapudgalānām, sārthavāhaḥ nirvāṇanagarasamprasthitānām, aprameyo jñānena, acintyaḥ pratibhānena, viśuddhaḥ svareṇa, āsvadanīyo ghoṣeṇa, asecanako rūpeṇa, apratisamaḥ kāyena, aliptaḥ kāmaiḥ, anupalipto rūpaiḥ asaṃsṛṣṭa ārūpyaiḥ, vipramuktaḥ skandhebhyaḥ, visamprayukto dhātubhiḥ, saṃvṛta āyatanaiḥ, pracchinno granthaiḥ, vimuktaḥ paridāghnaiḥ, parimuktastṛṣṇayā, oghāduttīrṇaḥ paripūrṇo jñānena, pratiṣṭhito'tītānāgatapratyutpannānāṃ buddhānāṃ bhagavatāṃ jñāne, apratiṣṭhito nirvāṇe, sthito bhūtakoṭyām, sthitaḥ sarvasattvālokanīyāyāṃ bhūmau, sarva ime tathāgatānāṃ viśeṣataḥ samyag guṇāḥ|
+
 (dharmānusmṛtiḥ)
 
-saddharmastu ādau kalyāṇaḥ, madhye kalyāṇaḥ, paryavasāne kalyāṇaḥ, svarthaḥ suvyañjanaḥ, kevalaḥ, paripūrṇaḥ, pariśuddhaḥ, paryavadātaḥ, svākhyātaḥ bhagavato dharmaḥ, sāndṛṣṭikaḥ, nirjvaraḥ, ākālikaḥ, aupanāyikaḥ, aihipaśyikaḥ, pratyātmavedanīyo vijñaiḥ, svākhyāto bhagavato dharmavinayaḥ supraveditaḥ nairyāṇikaḥ, saṃbodhigāmī, abhinnaḥ saṃstūpaḥ, sapratiśaraṇaḥ, chinnaplotikaḥ|  
-(saṃghānusmṛtiḥ)
+saddharmastu ādau kalyāṇaḥ, madhye kalyāṇaḥ, paryavasāne kalyāṇaḥ, svarthaḥ suvyañjanaḥ, kevalaḥ, paripūrṇaḥ, pariśuddhaḥ, paryavadātaḥ, svākhyātaḥ bhagavato dharmaḥ, sāndṛṣṭikaḥ, nirjvaraḥ, ākālikaḥ, aupanāyikaḥ, aihipaśyikaḥ, pratyātmavedanīyo vijñaiḥ, svākhyāto bhagavato dharmavinayaḥ supraveditaḥ nairyāṇikaḥ, saṃbodhigāmī, abhinnaḥ saṃstūpaḥ, sapratiśaraṇaḥ, chinnaplotikaḥ|
 
-supratipanno bhagavata āryasaṃghaḥ, nyāyapratipannaḥ, ṛjupratipannaḥ, sāmīcīpratipannaḥ, añjalīkaraṇīyaḥ, sāmīcīkaraṇīyaḥ, puṇyaśrīkṣetraḥ, mahādakṣiṇāpariśodhakaḥ, prāhavanīyaḥ, āhavanīyaḥ|  
+(saṃghānusmṛtiḥ)  
+supratipanno bhagavata āryasaṃghaḥ, nyāyapratipannaḥ, ṛjupratipannaḥ, sāmīcīpratipannaḥ, añjalīkaraṇīyaḥ, sāmīcīkaraṇīyaḥ, puṇyaśrīkṣetraḥ, mahādakṣiṇāpariśodhakaḥ, prāhavanīyaḥ, āhavanīyaḥ|
+
 || āryatriratnānusmṛtisūtraṃ samāptam||

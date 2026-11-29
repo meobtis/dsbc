@@ -1,6 +1,8 @@
 ---
 title: Guhyavajravilāsinīsādhanam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 342
@@ -27,25 +29,22 @@ technical_details:
 
 sidhdācāryaśrīśabarapādānām
 
-guhyavajravilāsinīsādhanam  yoginīsarvasvam
+guhyavajravilāsinīsādhanam yoginīsarvasvam
 
 guhyavajravilāsinīsādhanam
 
 yoginīsarvasvam
 
-om namaḥ śrīvajravilāsinyai |  
-yasmin surāsurasurendranarendravṛndā
+om namaḥ śrīvajravilāsinyai |
 
+yasmin surāsurasurendranarendravṛndā  
 statpādapadmapatitā bhramarāḥ śirobhiḥ |  
-taṃ sidhdisādhanapayodhimahānidhānaṃ
-
+taṃ sidhdisādhanapayodhimahānidhānaṃ  
 śrīlokanāthacaraṇaṃ śaraṇaṃ vrajāmi ||1||
 
-yā śrīrvajravilāsinī bhagavatī sambhogabhaktyādbhutaṃ
-
+yā śrīrvajravilāsinī bhagavatī sambhogabhaktyādbhutaṃ  
 nityānandamahotsavaṃ vitanute nirvākapītaṃśukā |  
-sattvānāṃ tathataiva vigrahavatī catīva rāgojjvalā
-
+sattvānāṃ tathataiva vigrahavatī catīva rāgojjvalā  
 tasyāḥ pādayugaṃ jagajjāyakaraṃ vande'bhivandyottamam ||2||
 
 na śrutaṃ na paṭhitaṃ kiñciccabareṇādricāriṇā |  
@@ -72,13 +71,13 @@ vidhinā bhāvayed yastvāṃ tasmai dāsyasi tatphalam ||9||
 bhagavatā yathoddiṣṭaṃ sādhanaṃ bhodhisādhanam |  
 tasyāḥ saṃkṣepataḥ sāraṃ likhellabdhanimittakaḥ ||10||
 
-lobhakāyā mā  diyuktānāṃ tīrthikānāṃ viśeṣataṃ |  
+lobhakāyā mā diyuktānāṃ tīrthikānāṃ viśeṣataṃ |  
 hiṃsābhiḥ krūracittānāṃ na deyaṃ sādhanottamam ||11||
 
 budhdatīrthikasattvānāmaparipācitacetasām |  
 vigamadivyonmattānāṃ na deyaṃ sādhanottamam ||12||
 
-khañjakubjādighaṇṭā  ṣaṇḍhā nāṃ vyādhiduḥkhitacetasām |  
+khañjakubjādighaṇṭā ṣaṇḍhā nāṃ vyādhiduḥkhitacetasām |  
 eteṣāṃ naranārīṇāṃ na deyaṃ sādhanottamam ||13||
 
 labdhābhiṣekaśudhdāya bahujñāya kṛpālave |  
@@ -94,7 +93,7 @@ naranārījanāyedaṃ pradeyaṃ divyasādhanam ||16||
 guruvākyāmṛtaistṛptastataḥ sādhanamārabhet ||17||
 
 parvatādiguhya madhye sugandhikusumāśraye |  
-bhāvanīyā sakā  ntena guhyavajravilāsinī ||18||
+bhāvanīyā sakā ntena guhyavajravilāsinī ||18||
 
 śūnyaveśmani svaccandamudyāne vijane vane |  
 pūjanīyā sadā devī sādhanīyā yathāvidhi ||19||
@@ -108,7 +107,7 @@ vidyayā tacca kartavyaṃ nijalāvaṇyahetave ||21||
 padmapāṇitalaṃ kuryād bahumūlayugaṃ tatha |  
 sukhasparśaṃ sadāmodi sukhasaubhāgyahetave ||22||
 
-pravālakāntamadharaṃ  bhālaṃ  sindūrarājitam|  
+pravālakāntamadharaṃ bhālaṃ sindūrarājitam|  
 lalāṭe lākṣakārekhaṃ karṇaṃ vā'śokabhūṣitam ||23||
 
 tyaktvā'nyābharaṇānyeṣā muktāhārapralambinī |  
@@ -121,7 +120,7 @@ dvayordvayoścaturdaśyāṃ tathāṣṭamyāṃ vidhānataḥ |
 rātrāvevārcayed devīṃ mase vāracatuṣṭayam ||26||
 
 pradīpaṃ jvālayet tatra prabhākarasamaprabham |  
-yathā prakāśate viśvaṃ  vimvaṃ pratyaṅgaṃ ca viśeṣataḥ ||27||
+yathā prakāśate viśvaṃ vimvaṃ pratyaṅgaṃ ca viśeṣataḥ ||27||
 
 sidhdayarthamupaviśyātha sattvārthākṛtacetaśā |  
 mahāmudrāpadaṃ gantuṃ sarvabudhdasamāhitaḥ ||28||
@@ -129,13 +128,13 @@ mahāmudrāpadaṃ gantuṃ sarvabudhdasamāhitaḥ ||28||
 lajjādikaṃ parityajya kopalobhādikaṃ tathā |  
 aṇumātrāṃ ghṛṇāṃ śaṅkāṃ dūrataḥ parivarjayet ||29||
 
-sukhāsana  samā  sīno vivāsā muktakuntalaḥ |  
-svajaṅghāṃ  ki  ñcidākuñcya dakṣiṇāṅgulaṃ prasārayet ||30||
+sukhāsana samā sīno vivāsā muktakuntalaḥ |  
+svajaṅghāṃ ki ñcidākuñcya dakṣiṇāṅgulaṃ prasārayet ||30||
 
 tayormadhyagatāṃ vidyāṃ nivasanāṃ muktakuntalām |  
-tathā  lāvaṇyasampannāṃ kuryāt tu suparicitām ||31||
+tathā lāvaṇyasampannāṃ kuryāt tu suparicitām ||31||
 
-madho  dhye  maculakaṃ dattvā tyaktapadmotkaṭāsanām |  
+madho dhye maculakaṃ dattvā tyaktapadmotkaṭāsanām |  
 devībāhudvaya miva tasyā bāhudvayaṃ caret ||32||
 
 tasyā dharmodayāpanne kṛtvā vartulamaṇḍalam|  
@@ -165,7 +164,7 @@ manohlādakarīṃ pītāṃ kṣarallākṣādravojjvalām ||40||
 sarvakāmasukhadhārāṃ sphuradaṃśvabjavibhramām |  
 dharmasambhoganirmāṇasarvākāravilakṣaṇam ||41||
 
-abhiṇayādayo   raktaṃ jagaccadrārkamiśritam |  
+abhiṇayādayo raktaṃ jagaccadrārkamiśritam |  
 bhagagarbhasthitaṃ paśyed bhramantaṃ cakrasannibham ||42||
 
 tasyopari mahābījaṃ taptākāñcanavigraham |  
@@ -178,7 +177,7 @@ dravībhūtaṃ jagatsarvaṃ viśantaṃ tatra maṇḍale |
 draṣṭavyaṃ vaśagaṃ viśvaṃ satvānāṃ kṛtacetasām ||45||
 
 etatpariṇatāṃ devīṃ bandhūkakusumaprabhām |  
-rakta  tapta  hemojjvalāṃ gaurīṃ nijalāvaṇyabhūṣitām ||46||
+rakta tapta hemojjvalāṃ gaurīṃ nijalāvaṇyabhūṣitām ||46||
 
 navayauvanasampannāṃ karṇe cāśokaśobhitām |  
 lalāṭe lākṣakārekhāṃ muktāhāravilambinīm ||47||
@@ -216,7 +215,7 @@ mahārāgarasādhāraṃ muktakeśaṃ digambaram ||57||
 vāmakuñcitayā kiñcidvitataṃ dakṣiṇāṅgayā |  
 jaṅghayā suratācārya kiñciduttānaśāyinam ||58||
 
-svakuryā  kucā  pirtabāhubhyāṃ bhaktyāliṅganamudrakam |  
+svakuryā kucā pirtabāhubhyāṃ bhaktyāliṅganamudrakam |  
 suvyaktaṃ guhyavajreṇa nartayantaṃ vilāsinīm ||59||
 
 pītapadmadharaṃ vāme dakṣiṇe vajradhāriṇam |  
@@ -430,16 +429,15 @@ sphuṭākṣarapadaireva bījamantro na likhitaḥ ||128||
 jhānto vahati rīkāraṃ rukāraṃ vaśca līya(pa)raḥ ||129||
 
 eṣa pañcākṣaro mantra indubinduvibhūṣitaḥ |  
-e ā rī ra brī |  
+e ā rī ra brī |
+
 iti mantraḥ sarvakāmaphalado jāpyo yathāvidhi ||130||
 
 mantrarājasya sāmarthyaṃ pratyakṣaṃ vā bhaviṣyati |  
 sarvasiddhimahādhenorvatsalo hyativatsalaḥ ||131||
 
-rate surate nityaklinne madadrave sukhena sukhayone subale vihvale
-
-liṅgavajraṃ grasa grasa ha ha ha a a a mama sarvasattvānāṃ
-
+rate surate nityaklinne madadrave sukhena sukhayone subale vihvale  
+liṅgavajraṃ grasa grasa ha ha ha a a a mama sarvasattvānāṃ  
 sarvasiddhiṃ dehi dehi saḥ ||132||
 
 tataḥ prathamākṣaraṃ dattvā suratāntaṃ samuccaret |  
@@ -449,8 +447,7 @@ tṛtīyākṣaramudgīrya sukhayonyantaṃ subhaṇyate |
 caturthākṣaramādāya vihvalāntaṃ pragīyate |  
 pañcamaṃ ca samuccārya liṅgavajrādikaṃ paṭhet ||134||
 
-rate surate e nityaklinne madadrave vīṃ sukhena sukhayoe rī subale
-
+rate surate e nityaklinne madadrave vīṃ sukhena sukhayoe rī subale  
 vihvale ra liṅgavajraṃ brī grasa grasa ha ha ha a a a mama sarvasattvānāṃ sarvasiddhiṃ dehi dehi saḥ ||135||
 
 mantro'yaṃ validāne'pi paṭhayate |  
@@ -463,8 +460,7 @@ raktacandanavṛkṣasya phalairvā racitā priyā |
 [ayaṃ] yogavareṇyasya yogīndrasya tathā striyaḥ |  
 karaṇīyaḥ sadācāro jñeyaḥ siddhavidhau sthitaḥ ||138||
 
-sa(sva)kaṃ śaṅkenna vā bhāvaṃ kartavyo dica (kartavyaṃ divya)
-
+sa(sva)kaṃ śaṅkenna vā bhāvaṃ kartavyo dica (kartavyaṃ divya)  
 lakṣaṇam | sarvasiddhividhau jñeyaṃ sarvajñena yathoditam ||139||
 
 śvāsalābho bhavenmāse ṣaṇmāse vāñcitaṃ phalam |  
@@ -500,15 +496,12 @@ ekasya galapāśaḥ syādaparasya bandhakartikā ||149||
 aho upāyasāmarthyaṃ mahāyānānuyāyinām |  
 kāminīṃ ghāḍhamāliṅgaya bhuñjanti makaradhvajam ||150||
 
-rasāśa(rasa)syāṃśo vyādhirvividhaghanakāmaikaphaladaḥ
-
+rasāśa(rasa)syāṃśo vyādhirvividhaghanakāmaikaphaladaḥ  
 sadā sattvārāmā ramaṇasahajānandamuditā |  
-tad(to) bhūyo bhūyo bhuvanasukhasantuṣṭamanaso
-
+tad(to) bhūyo bhūyo bhuvanasukhasantuṣṭamanaso  
 vinākleśāpāśo(yāsaṃ) jagadakhilamāproti tathatām ||151||
 
-iti guhyasamayatantre mahāyoginījālatantre śrīmallokanāthapādena deśitaṃ
-
+iti guhyasamayatantre mahāyoginījālatantre śrīmallokanāthapādena deśitaṃ  
 yoginīsarvasvaṃ nāma guhyavajravilāsinīsādhanaṃ samāptam ||
 
 kṛtiriyaṃ siddhācāryaśabarapādānām ||

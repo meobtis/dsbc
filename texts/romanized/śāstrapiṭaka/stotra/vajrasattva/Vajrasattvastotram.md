@@ -1,10 +1,13 @@
 ---
 title: Vajrasattvastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vajrasattva
 category_path: Romanized»śāstrapiṭaka»stotra»vajrasattva
 book_id: 209
 source_url: https://www.dsbcproject.org/canon-text/book/209
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,39 +30,31 @@ technical_details:
 
 vajrasattvastotram
 
-vande śrī vajrasattvaṃ bhuvanavaraguruṃ  sarvabuddhaṃ bhavantaṃ
-
+vande śrī vajrasattvaṃ bhuvanavaraguruṃ sarvabuddhaṃ bhavantaṃ  
 nānārūpaṃ jinendraṃ timirabhayaharaṃ nirmitaṃ meruśāntam |  
-dharmādhāraṃ munīnāṃ jinaguṇaśubhadaṃ maṇḍalaṃ vajradhātuṃ
-
+dharmādhāraṃ munīnāṃ jinaguṇaśubhadaṃ maṇḍalaṃ vajradhātuṃ  
 sarvānandaikarūpaṃ paramasukhamayaṃ dehināṃ mokṣahetum || 1 ||
 
-ajñānagāḍhatimirārṇavamagnasattva-
-
+ajñānagāḍhatimirārṇavamagnasattva-  
 mohāndhakāratamavāraṇacandraraśmiḥ |  
-jñānaṃ prakāśya paripūritavīryadhyānaṃ
-
+jñānaṃ prakāśya paripūritavīryadhyānaṃ  
 śrīvajrasattvamasamaṃ śirasā namāmi ||2 ||
 
-yasmin surāsurasurendranarendravṛndā-
-
-stvatpādapadmapatitā bhramarāḥ  śirobhiḥ |  
-tatsiddhisādhanapayodhimahānidhānaṃ
-
+yasmin surāsurasurendranarendravṛndā-  
+stvatpādapadmapatitā bhramarāḥ śirobhiḥ |  
+tatsiddhisādhanapayodhimahānidhānaṃ  
 śrīlokanāthacaraṇaṃ śaraṇaṃ prayāmi || 3 ||
 
-buddhaṃ trailokyanāthaṃ suravaranamitaṃ pārasaṃsāratīrṇaṃ
-
+buddhaṃ trailokyanāthaṃ suravaranamitaṃ pārasaṃsāratīrṇaṃ  
 dhīraṃ gāmbhīryavantaṃ sakalaguṇanidhiṃ dharmarājābhiṣiktam |  
-tṛṣṇāmohāndhakāraṃ kalikaluṣaharaṃ kāmalobhādavantaṃ
-
+tṛṣṇāmohāndhakāraṃ kalikaluṣaharaṃ kāmalobhādavantaṃ  
 taṃ vande śākyasiṃhaṃ praṇamitaśirasā sarvakālaṃ namāmi || 4 ||
 
 hrīṃkārasaṃbhavaṃ nāthaṃ karuṇāsnigdhamānasam |  
 amoghapāśanāmānaṃ lokanāthaṃ namāmyaham || 5 ||
 
 māmakī locanā tārā padminī jinadhātave |  
-sarvabuddhālayaṃ caityaṃ  dharmadhātuṃ namāmi tam || 6 ||
+sarvabuddhālayaṃ caityaṃ dharmadhātuṃ namāmi tam || 6 ||
 
 namastāre ture vīre tuttāre bhayanāśini |  
 ture sarvāture kāle svāhākāraṃ namāmyaham || 7 ||

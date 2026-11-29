@@ -1,10 +1,13 @@
 ---
 title: Ṣaṭtriṃśatsaṃvarastutiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/cakrasaṁvara
 category_path: Romanized»śāstrapiṭaka»stotra»cakrasaṁvara
 book_id: 145
 source_url: https://www.dsbcproject.org/canon-text/book/145
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -33,7 +36,7 @@ namāmi sarvabhāvena yoginījālanāyakam || 1 ||
 ḍākinīṃ ca tathā lāmāṃ khaṇḍarohāṃ ca rūpiṇīm |  
 caturo'mṛtabhāṇḍāṃśca bodhicittena pūritān || 2 ||
 
-pullīramalayodbhūtaṃ  khaṇḍakapālasaṃvaram |  
+pullīramalayodbhūtaṃ khaṇḍakapālasaṃvaram |  
 pracaṇḍāliṅgaṇaṃ vīraṃ namāmi śirasi sthitam || 3 ||
 
 jālandharātsamutpannaṃ mahākaṃkālasaṃvaram |  
@@ -90,7 +93,7 @@ khaṇḍarohāsamāpannaṃ namāmi gudamadhyagam || 20 ||
 saurāṣṭradeśasaṃbhūtaṃ hayagrīvākhyasaṃvaram |  
 śauṇḍinyāliṅgaṇaṃ vīraṃ namāmi urumadhyagam || 21 ||
 
-suvarṇadvīpasaṃjātam  ākāśagarbhasaṃvaram |  
+suvarṇadvīpasaṃjātam ākāśagarbhasaṃvaram |  
 cakravarmiṇīsamāpannaṃ jaṅghāmadhyagataṃ name || 22 ||
 
 nagarapīṭhamadhyasthaṃ śrīherukākhyasaṃvaram |  

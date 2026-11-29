@@ -1,10 +1,13 @@
 ---
 title: Pañcarakṣādevīstotrāṇi
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/pañcarakṣādevī
 category_path: Romanized»śāstrapiṭaka»stotra»pañcarakṣādevī
 book_id: 168
 source_url: https://www.dsbcproject.org/canon-text/book/168
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,10 +28,8 @@ technical_details:
 
 # Pañcarakṣādevīstotrāṇi
 
-pañcarakṣādevīstotrāṇi
-
-1 mahāpratisarāstotram
-
+pañcarakṣādevīstotrāṇi  
+1 mahāpratisarāstotram  
 om namaḥ śrīmahāpratisarāyai
 
 tathāgatādyāstathatāṃ tattvamāpurmahattaram |  
@@ -37,7 +38,7 @@ dhāraṇīdhāraṇādyasyāḥ pratisarāṃ namāmi tām || 1 ||
 raṇe śakro'jayaddaityān dhāraṇīdhvajadhṛg bahūn |  
 saṃgrāmajayadāṃ bhīmāṃ pratisarāṃ namāmi tām || 2 ||
 
-yatprabhāvād  brahmadatto'labhad rājyamakaṇṭakam |  
+yatprabhāvād brahmadatto'labhad rājyamakaṇṭakam |  
 sārvabhaumapradāṃ devīṃ pratisarāṃ namāmi tām || 3 ||
 
 bahvaparādho'pi yadbhakto rājyādhikāramāptavān |  
@@ -46,7 +47,8 @@ bahvaparādho'pi yadbhakto rājyādhikāramāptavān |
 ratnānyavāpurvaṇijo yāṃ smṛtvodadhinirgatāḥ |  
 sarvabādhāpraśamanīṃ pratisarāṃ namāmi tām || 5 ||
 
-śrīmahāpratisarārakṣādevīstotraṃ samāptam |  
+śrīmahāpratisarārakṣādevīstotraṃ samāptam |
+
 2 mahāmantrānusāriṇīstotram
 
 om namaḥ śrīmahāmantrānusāriṇyai
@@ -58,7 +60,7 @@ yanmantroccāraṇādeva ṣaḍītayaḥ sudāruṇāḥ |
 nāśaṃ prayānti varadāṃ namo mantrāmusāriṇīm || 2 ||
 
 mantrānusāriṇo lokān nānye mantrādayo grahāḥ |  
-pīḍayanti priyāṃścāpi namo mantrānusāriṇīm  || 3 ||
+pīḍayanti priyāṃścāpi namo mantrānusāriṇīm || 3 ||
 
 buddho'bhyabhāṣad gāthāstā yanmantrakathanāntaram |  
 yābhiḥ sarvatra svasti syānnamo mantrānusāriṇīm || 4 ||
@@ -66,7 +68,8 @@ yābhiḥ sarvatra svasti syānnamo mantrānusāriṇīm || 4 ||
 kalau buddhavihīne'smin lokānāṃ hitamācaret |  
 pāpotpātapraśamanīṃ namo mantrānusāriṇīm || 5 ||
 
-śrīmahāmantrānusāriṇīstotraṃ samāptam |  
+śrīmahāmantrānusāriṇīstotraṃ samāptam |
+
 3 mahāmāyūrīstotram
 
 om namaḥ śrīmahāmāyūrīryai
@@ -86,7 +89,8 @@ mṛtasaṃjīvinīṃ devīṃ māyūrīṃ praṇamāmi tām || 4 ||
 yanmantrisaṅgāt pavano mahopadravaśāntikṛt |  
 buddhānāṃ bodhidāṃ nityaṃ māyūrīṃ praṇamāmi tām || 5 ||
 
-śrīmahāmāyūrīrakṣādevīstotraṃ samāptam |  
+śrīmahāmāyūrīrakṣādevīstotraṃ samāptam |
+
 4 mahāśītavatīrakṣādevīstotram
 
 om namo mahāśītavatyai
@@ -106,7 +110,8 @@ grahopadravaśāntyarthaṃ śītavatīṃ namāmyaham || 4 ||
 grahābhibhūtavātānāṃ granthipadavidhāriṇām |  
 grahabhītipraśamanīṃ śītavatīṃ namāmyaham || 5 ||
 
-śrī mahāśītavatīrakṣādevīstotraṃ samāptam |  
+śrī mahāśītavatīrakṣādevīstotraṃ samāptam |
+
 5 mahāsāhasrapramardinīstotram
 
 om namaḥ śrīmahāsāhasrapramardinye

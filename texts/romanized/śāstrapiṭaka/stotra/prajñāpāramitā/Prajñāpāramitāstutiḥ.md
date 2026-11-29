@@ -1,10 +1,13 @@
 ---
 title: Prajñāpāramitāstutiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/prajñāpāramitā
 category_path: Romanized»śāstrapiṭaka»stotra»prajñāpāramitā
 book_id: 171
 source_url: https://www.dsbcproject.org/canon-text/book/171
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha

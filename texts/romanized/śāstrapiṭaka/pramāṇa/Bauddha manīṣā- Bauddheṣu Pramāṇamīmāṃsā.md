@@ -1,6 +1,8 @@
 ---
 title: Bauddha manīṣā- Bauddheṣu Pramāṇamīmāṃsā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/pramāṇa
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 719
@@ -27,8 +29,7 @@ technical_details:
 
 Bauddha manīṣā
 
-Bauddheṣu Pramāṇamīmāṃsā
-
+Bauddheṣu Pramāṇamīmāṃsā  
 asti mahad rikthaṃ bauddhanaiyāyikānāṃ bhāratīyapramāṇamīmāṃsāśastrāṇāṃ
 
 samudbhāvane saṃvikāse samupabṛṃhaṇe ca | ramāṇamīmāṃsakeṣu bauddhataditarayoḥ
@@ -78,7 +79,8 @@ na tāvāhaṃ pāpima, parinibbāyissāmi yāva me
 
 bhikkhū uppannaṃ parapvādaṃ sahadhammena suniggahitaṃ niggahetvā sapāṭihāriyaṃ
 
-dhammaṃ desisantī ' ti ( udāne 6/9 ) bhagavadvacanaṃ praśasyataramiva bhavati |  
+dhammaṃ desisantī ' ti ( udāne 6/9 ) bhagavadvacanaṃ praśasyataramiva bhavati |
+
 etadgarbhikṛtamidam aṣṭasāhasnikāvacanamapi samyagavadheyaṃ bhavati - praġyāpāramitaiva āyuṣmana sāriputra, sārvayānikī' iti | kiṃ bahunā , ' yatkiñcidudayadharmakaṃ tannirodhadharmakam ' yaṃ kiṃci samudayadhammaṃ sabbaṃ taṃ
 
 nirodhadhammaṃ ' ti ( udāne 5/3 ) nāhamekadharmamapi anabhijñāyāpariġyāya duḥkhasyāntakriyāṃ
@@ -93,7 +95,8 @@ bauddhadārśanikā avidyā-pratipakṣatvena aṅgībhūtāyāṃ
 
 madhyamāyāṃ pratipadi prathamatvena ca anubhavāvasānāṃ samyagdṛṣṭirūpāṃ vidyāṃ
 
-puraskurvanti | eṣa prajñāpuraskāra evotsabhūmiḥ bauddhapramāṇaśāstrāṇām |  
+puraskurvanti | eṣa prajñāpuraskāra evotsabhūmiḥ bauddhapramāṇaśāstrāṇām |
+
 prajñāparāṇāṃ saugatānāṃ pramāṇavyasanitvaṃ sahajenaiva sambhāvayituṃ śakyaṃ
 
 yena lokottaravādibhistaiḥ diṅgnāgapramukhaiḥ śūnyatādvayādhigamarūpasya
@@ -106,9 +109,9 @@ namaskāro'bhihitaḥ dharmakīrttinā ca pramāṇavārttikaprathamaparicchedap
 
 avisaṃvādanāt bhagavataḥ pramāṇabhūtatvamiti vyākhyātam | etatsarvam
 
-abhiprotyoktaṃ prajñākāramatinā bhagavataḥ pramāṇabhūtatvamiti vyākhyātam |  
-etatsarvam abhiprotyoktaṃ prajñākāramatinā pramāṇavārttikālaṅkārabhāṣye ( pṛ 116 ) pramāṇādeva samastasiddhiriti pratipādayatā -
+abhiprotyoktaṃ prajñākāramatinā bhagavataḥ pramāṇabhūtatvamiti vyākhyātam |
 
+etatsarvam abhiprotyoktaṃ prajñākāramatinā pramāṇavārttikālaṅkārabhāṣye ( pṛ 116 ) pramāṇādeva samastasiddhiriti pratipādayatā -  
 pramāṇatattvaṃ bhagavāṃstathāgato dideśa yasmādubhayena
 
 nityam |  
@@ -191,7 +194,8 @@ svalakṣaṇam, yadā tu pāramparyeṇa śaktatvāttasyaiva
 
 pratīti tadā sāmānyarūpeṇa lakṣaṇamiti sāmānyalakṣaṇam | pāramparyeṇa śaktirevāśaktiḥ
 
-paryudāsavṛttyā , na śaktayabhāva eveti |  
+paryudāsavṛttyā , na śaktayabhāva eveti |
+
 yataścārthakriyārūpatvena viśeṣa eva vastuna svarūpam atastadevāvisaṃvādanāt paramārthasadapi
 
 | evaṃ sthite asataḥ sāmānyalakṣaṇasyāsatvaṃ svalakṣaṇāśrayatvenaiva yatastad
@@ -214,7 +218,8 @@ jñeyatvādipararūpeṇāpi na siddhyati, ato na kathamapyanarthabhūtānāṃ 
 
 | uktaṃ pramāṇavārtike- keśādayo na sāmānyamanarthābhiniveśataḥ
 
-iti |  
+iti |
+
 evaṃ caikasyaiva sataḥ svarūpa-pararūpābhyāṃ sva-sāmānyalakṣaṇābhyāṃ yathā viṣayadvayavyavasthā, tathaiva svalakṣaṇamevaikaṃ pratyakṣānumānābhyāṃ
 
 dvābhyāmapi viṣayikriyate | ataeva yat svalakṣaṇarūpaṃ dṛśyaṃ, yacca sāmānyasvarūpaṃ vikalpyaṃ, te ubhe ekīkṛtyaiva lokavyavahāraḥ pravartate
@@ -235,7 +240,8 @@ pravṛttiviṣayo'sya khyāpanīya iti evaṃ ekasyaiva ca tasya ratipattiprak�
 
 evāyaṃ pramāṇabhedasya prayojako nānyaḥ | evaṃ ca paramārthabhūtaṃ yatsvalakṣaṇākhyaṃ
 
-prameyaṃ tadevaikaṃ pramāṇasya grāhyamiti paryavasyati, taddhi anadhyavaseyamanabhidheyantattvam |  
+prameyaṃ tadevaikaṃ pramāṇasya grāhyamiti paryavasyati, taddhi anadhyavaseyamanabhidheyantattvam |
+
 pramāṇādhyavaseyaṃ tu kevalaṃ pararūpaṃ sāmānyameva | evaṃ ca paramārthasaṃvṛttibhyāmapi
 
 pramāṇaprameyadvayavyavasthā sarvabauddhairadhigatā bhavati | itthaṃ sautrāntikanaye
@@ -328,7 +334,8 @@ bhede vastunaḥ sthiratva - kṣaṇikatve eva prayojake
 | jñāne pratimāsamāna ākāra eva vastunaḥ arthakriyā, eṣa eva ca vastunaḥ sattvam < etadadhigamenaiva dhiyaḥ saṃvāditvam, saṃvāditvācca pramāṇyaṃ svīkṛtam |  
 evaṃ ca pratyakṣānumānayoḥ dvayorapi sākṣāt
 
-paramparayā vā aviśeṣato vastvadhigamena avisaṃvādanāt prāmāṇyaṃ siddhyati |  
+paramparayā vā aviśeṣato vastvadhigamena avisaṃvādanāt prāmāṇyaṃ siddhyati |
+
 yadyapi abauddhanaiyāyikairapi dhiyo nirākāratayā arthenaiva viśeṣo manyate, kintu arthakriyākāritvena vastunaḥ sattvamanaṅgīkṛtya, taiḥ jñānārthendriyāṇām ekakālikatvakṣaṇasattvapakṣaḥ
 
 apahastitaḥ | ata eva teṣāṃ mate pūrvakālato vartamānayoḥ indriyārthayoḥ, avayavisatoḥ , saṃyogena trikṣaṇāvasthāyinoḥ jñānagunasyotpādaḥ
@@ -362,7 +369,7 @@ samarthitaśca | kimadhikena, satyadvayaṃ trayaṃ vā ādhṛtya śaṃkarabh
 
 yo hi khyāpitaḥ sa sautrāntikānāṃ sva-samānyagatavastusattādvayavādasya anukaraṇamātrameva
 
-|  
+\|  
 na tirohitaṃ yad bauddhamate yathā svalakṣaṇamāśrityaiva
 
 mithyābhūtaṃ sāmānyalakṣaṇaṃ vastutvena adhyavasīyate, tathaiva brahyavāde brahyādhiṣṭhānakaṃ nānātvaṃ
@@ -408,7 +415,7 @@ bāhyārthavādibhiḥ bāhyārthamantareṇa kāryakāraṇabhāvo
 
 jñāpyajñāpakabhāvaḥ tadabhāve ca anumānavyavahāro na svīkriyate, kintu diṅnāgadharmakīrttiprabhṛtayaḥ pramāṇyavivecanāya
 
-vijñānavādaṃ yathā avirūddhamanukūlaṃ ca jānanti , na tathā bāhyārthavādam  | yadyapi bāhyārthasatprameyamapekṣyaiva jñānaprāmāṇyaprasaṃge
+vijñānavādaṃ yathā avirūddhamanukūlaṃ ca jānanti , na tathā bāhyārthavādam | yadyapi bāhyārthasatprameyamapekṣyaiva jñānaprāmāṇyaprasaṃge
 
 arthakriyākāritvam, arthaprāpakatvam, arthādhyavasāyaḥ , pratyakṣe indriyādi vijñānam, anumāne liṅgaliṅginoḥ sambandhaḥ, dhūmādagnibodhaścetyādikaṃ sampadyata iti āpātataḥ
 
@@ -426,9 +433,10 @@ syādityanenāpi na kācid vyavahārabādhā | vijñānavādinaiyāyikaiḥ yā 
 
 urarīkriyate, sā na bāhyārthavyapekṣayā
 
-apitu dhiyo vinimayāpekṣayā tattvāvagāhinī bhavati |  uktaṃ pramāṇavārtike tadupekṣitatattvārtheḥ bāhyacintā
+apitu dhiyo vinimayāpekṣayā tattvāvagāhinī bhavati | uktaṃ pramāṇavārtike tadupekṣitatattvārtheḥ bāhyacintā
 
-pratanyate' iti ' kasyacit kiṃcidevāntarvāsanāyāḥ prayojakam |  
+pratanyate' iti ' kasyacit kiṃcidevāntarvāsanāyāḥ prayojakam |
+
 tato dhiyāṃ vinimayā na bāhyārthavyapekṣayā | | iti ca |  
 ' upalambha eva vastusattā' iti matamāmanadbhiḥ vijñānavādibhiḥ na arthena
 
@@ -436,7 +444,8 @@ prayojanamaṅgīkriyate apitu pratibhāsenaiva | pratibhāso hi bāhyamantare�
 
 bhavati iti khyātameva | evaṃ sati dhūmādagnyanumāne dhūmapratibhāsā buddhiḥ
 
-agnivāsanāpratibaddhā satī ekapratyayasāmagrībalād agnibhāsāṃ dhiyaṃ janayati |  
+agnivāsanāpratibaddhā satī ekapratyayasāmagrībalād agnibhāsāṃ dhiyaṃ janayati |
+
 vastutastu ācāryadharmakīrtimate vāsanaiva arthakriyākāritvena paramārthaḥ | sa
 
 ca pratibhāsarūpaḥ, yo hi jñānasya paramārthato
@@ -445,10 +454,11 @@ viṣayaḥ | bāhyārthavāde'pi bahisthaḥ tātkāliko bahnirna anumīyate , 
 
 bhāvibhūtaḥ | bhāvibhūtaścāgniḥ pratibhāsarūpa eva | ata eva nahi apratibhāsena
 
-agninā pramāṇacarcāyāṃ kiṃcit prayojanaṃ siddhayati | evaṃ vāsanaiva bhāvipratibhāsā, ekatayā ca pratīyamānā pravartikā bhavat |  
-uktaṃ ca pramāṇavārtike -
+agninā pramāṇacarcāyāṃ kiṃcit prayojanaṃ siddhayati | evaṃ vāsanaiva bhāvipratibhāsā, ekatayā ca pratīyamānā pravartikā bhavat |
 
-tatrāpi dhūmābhāsā dhīḥ prabodhapaṭuvāsanām |  
+uktaṃ ca pramāṇavārtike -  
+tatrāpi dhūmābhāsā dhīḥ prabodhapaṭuvāsanām |
+
 gameyadagninirbhāsāṃ dhiyameva na pāvakam | | iti |  
 yattu sautrāntikavādamanusṛtya bāhyārthapekṣayā
 
@@ -460,11 +470,10 @@ yo hi ācāryervihitaḥ sa parāpekṣayaiva , na vijñānavādāpekṣayā | s
 
 tu pramāṇavyavasthāyāṃ vijñānavāda eva śaraṇamiti, ubhayathā'pi pramāṇaprameyadvairūpyasiddhāntaḥ
 
-samañjasaḥ | uktaṃ cācāryeṇa -
-
+samañjasaḥ | uktaṃ cācāryeṇa -  
 astyeva viduṣāṃ vādo bāhyaṃ tvāśritya varṇyate
 
-|  
+\|  
 dvairūpyaṃ sahasaṃvittiniyamāt tacca siddhyati
 
-| |
+\| |

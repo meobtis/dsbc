@@ -1,10 +1,13 @@
 ---
 title: Paramārthastavaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»stotra»madhyamaka
 book_id: 156
 source_url: https://www.dsbcproject.org/canon-text/book/156
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -39,7 +42,7 @@ na gatirnāgatirnātha abhāvāya namo'stu te || 3 ||
 na bhāvo nāpyabhāvo'si nocchedo nāpi śāśvataḥ |  
 na nityo nāpyanityastvamadvayāya namo'stu te || 4 ||
 
-na hyeko  haritamāñjiṣṭho varṇaste nopalabhyate |  
+na hyeko haritamāñjiṣṭho varṇaste nopalabhyate |  
 na pītaḥ śuklaḥ kṛṣṇo vā avarṇāya namo'stu te || 5 ||
 
 na mahān nāpi hrasvo'si na dīrghaḥ parimaṇḍalaḥ |  

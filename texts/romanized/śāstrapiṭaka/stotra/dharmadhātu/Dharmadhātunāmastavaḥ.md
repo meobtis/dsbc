@@ -1,10 +1,13 @@
 ---
 title: Dharmadhātunāmastavaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/dharmadhātu
 category_path: Romanized»śāstrapiṭaka»stotra»dharmadhātu
 book_id: 147
 source_url: https://www.dsbcproject.org/canon-text/book/147
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -31,10 +34,9 @@ vaṃ kāraṃ vajrasattvaṃ ca vajrāsanasadāsthitam |
 vāruṇamaṇḍalavyāpi vairocana namo'stu te || 1 ||
 
 akāramādisvabhāvamākāśe vyāpitaṃ tathā |  
-arkanīlasamasteja akṣobhyaśrī  namo'stu te || 2 ||
+arkanīlasamasteja akṣobhyaśrī namo'stu te || 2 ||
 
-rakāraṃ lakṣmīsvabhāvaṃ nānāratnamanekadhā
-
+rakāraṃ lakṣmīsvabhāvaṃ nānāratnamanekadhā  
 raṃ vyāpitaṃ ca pṛthvīṃ ratnasaṃbhava namo'stu te || 3 ||
 
 akāramasthiraṃ bhāvaṃ padmanāgasamaprabham |  

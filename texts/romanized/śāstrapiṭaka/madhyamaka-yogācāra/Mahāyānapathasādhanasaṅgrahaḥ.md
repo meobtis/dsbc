@@ -1,10 +1,13 @@
 ---
 title: Mahāyānapathasādhanasaṅgrahaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka-yogācāra
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 266
 source_url: https://www.dsbcproject.org/canon-text/book/266
+source_edition: 'Atisha-virachita Ekadasagrantha. ed. Negi, R.C. Sarnath: Central Institute of Higher Tibetan Studies, 1992.'
 chapters_count: 1
 bibliography:
   Title: Atisha-virachita Ekadasagrantha
@@ -25,8 +28,7 @@ technical_details:
 
 # Mahāyānapathasādhanasaṅgrahaḥ
 
-mahāyānapathasādhanasaṅgrahaḥ
-
+mahāyānapathasādhanasaṅgrahaḥ  
 namaḥ sarvabuddhabodhisattvebhyaḥ
 
 sarvātītādyabuddhānāṃ janakatvāt pitarau tathā|  

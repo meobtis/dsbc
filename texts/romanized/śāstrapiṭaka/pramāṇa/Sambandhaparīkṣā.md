@@ -1,6 +1,8 @@
 ---
 title: Sambandhaparīkṣā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/pramāṇa
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 919
@@ -41,8 +43,6 @@ saṁś ca sarvanirāśaṁso bhāvaḥ katham apekṣate||3
 dvayor ekābhisambandhāt sambandho yadi taddvayoḥ|  
 kaḥ sambandho 'navasthā ca na sambandhamatis tathā||4
 
-(1)
-
 tau ca bhāvau tadanyaś ca sarve te svātmani sthitāḥ|  
 ity amiśrāḥ svayaṁ bhāvās tān miśrayati kalpanā|| 5
 
@@ -61,8 +61,6 @@ upakārī hy apekṣyaḥ syāt kathaṁ copakaroty asan||9
 yady ekārthābhisambandhāt kāryakāraṇatā tayoḥ|  
 prāptā dvitvādisambandhāt savyetaraviṣāṇa yoḥ|| 10
 
-(2)
-
 dviṣṭho hi kaścit sambanbho nāto 'nyat tasya lakṣaṇam|  
 bhāvābhāvopadhir yogaḥ kāryakāraṇatā yadi|| 11
 
@@ -78,8 +76,6 @@ kāryādiśrutir apy atra lāghavārthaṁ niveśitā|| 14
 tadbhāvabhāvāt tatkāryagatir yāpy anuvarṇyate|  
 saṇketaviṣayākhyā sā sāsnāder gogatir yathā||15
 
-(3)
-
 bhāve bhāvini tadbhāvo bhāva eva ca bhāvitā|  
 prasiddhe hetuphalate pratyakṣānupalambhataḥ|| 16
 
@@ -94,8 +90,6 @@ anyonyānupakārāc can na sambandhī ca tādṛśaḥ||19
 
 janane 'pi hi kāryasya kenacit samavāyinā|  
 samavāyī tadā nāsau na tato 'tiprasaṅgataḥ||20
-
-(4)
 
 tayor anupakāre 'pi samavāye paratra vā||
 
@@ -113,8 +107,4 @@ vibhāgayogagatibhiḥ kim anyair gamanādibhiḥ|| 24
 teṣu satsv api tasyeti sambandhasyāprasiddhitaḥ|  
 yuktaḥ svabhāvabhedo 'yaṁ tat pratikṣaṇajanmanām||25
 
-sambandhaparīkṣākārikā samāptā|| || kṛtir ācāryadharma-
-
-kīrtipādānām|| ||
-
-(5)
+sambandhaparīkṣākārikā samāptā|| || kṛtir ācāryadharmakīrtipādānām|| ||

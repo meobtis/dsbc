@@ -1,10 +1,13 @@
 ---
 title: Hastavālaprakaraṇa
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 238
 source_url: https://www.dsbcproject.org/canon-text/book/238
+source_edition: 'Hastabalapranavrtti. ed. Jain, Bhagchandra. Nagpur: Aloka Prakashan, 1971.'
 chapters_count: 1
 bibliography:
   Title: Hastabalapranavrtti
@@ -27,24 +30,23 @@ technical_details:
 
 hastavālaprakaraṇa
 
-mañjuśrīye jñānasattvāya namaḥ
-
+mañjuśrīye jñānasattvāya namaḥ  
 trailokye vyavahāramātre sati paramarthābhimānāt tattvārthānavagāhibhiḥ sattvairvastusvabhāvavivekadvāreṇāviparyayajñānasaṃprāptaye śāstraracaneyaṃ ||
 
-1. rajjau sarpamanaskāro rajjuṃ dṛṣṭvā nirarthakaḥ|  
+1\. rajjau sarpamanaskāro rajjuṃ dṛṣṭvā nirarthakaḥ|  
 tadaṃśān vīkṣya tatrāpi bhrāntā buddhirahāviva || 6||
 
-2. sarvāṇyāśritavastūni svarupe suvicarite |  
+2\. sarvāṇyāśritavastūni svarupe suvicarite |  
 āśritānyanyato yāvat saṃvṛtijñānagocaraḥ||24||
 
-3. niraṃśānāmacintyatvadaṇtyo'pyavastunā samaḥ |  
+3\. niraṃśānāmacintyatvadaṇtyo'pyavastunā samaḥ |  
 bhrāntamatramataḥ prājñaiḥ rnacintyaṃ paramārthataḥ||45||
 
-4. bhrāntaṃ tadapya samyaktvad yathā bhanaṃ tathāsti na|  
+4\. bhrāntaṃ tadapya samyaktvad yathā bhanaṃ tathāsti na|  
 anarthakaṃ bhāsamānaṃ tatsadṛśātmakaṃ bhavet||
 
-5. sarvamevāśritaṃ yena vidyate sūksmabuddhinā|  
+5\. sarvamevāśritaṃ yena vidyate sūksmabuddhinā|  
 tyajet sa buddhiman suṣthurāgādyahibhayaṃ yathā||
 
-6. laukikārthavicareṣu lokasiddhimanuvrajet|  
+6\. laukikārthavicareṣu lokasiddhimanuvrajet|  
 kleśan sarvasaṃ tyaktumana yateta paramārthataḥ||

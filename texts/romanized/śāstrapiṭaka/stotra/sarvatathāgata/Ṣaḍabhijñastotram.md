@@ -1,10 +1,13 @@
 ---
 title: Ṣaḍabhijñastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/sarvatathāgata
 category_path: Romanized»śāstrapiṭaka»stotra»sarvatathāgata
 book_id: 193
 source_url: https://www.dsbcproject.org/canon-text/book/193
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -39,7 +42,7 @@ saṃprāpaya jina kṣāntiṃ namaste kṣāntipāraga || 3 ||
 rasalakṣaṇasaṃpūrṇaḥ sujihvo dharmadeśakaḥ |  
 bhāṣasva saugataṃ dharmaṃ namaste vīryapāragaḥ || 4 ||
 
-sparśalakṣaṇasaṃpūrṇaḥ aniruddho nirīhakaḥ  |  
+sparśalakṣaṇasaṃpūrṇaḥ aniruddho nirīhakaḥ |  
 saṃsparśaya jina dhyānaṃ namaste dhyānapāraga || 5 ||
 
 dharmalakṣaṇasaṃpūrṇaḥ sattveṣu samacintakaḥ |  

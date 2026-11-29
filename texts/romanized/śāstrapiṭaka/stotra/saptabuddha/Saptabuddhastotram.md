@@ -1,10 +1,13 @@
 ---
 title: Saptabuddhastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/saptabuddha
 category_path: Romanized»śāstrapiṭaka»stotra»saptabuddha
 book_id: 189
 source_url: https://www.dsbcproject.org/canon-text/book/189
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,67 +30,49 @@ technical_details:
 
 saptabuddhastotram
 
-utpanno vandhumatyāṃ nṛpativarakule yo vipaśyītināmnā
-
+utpanno vandhumatyāṃ nṛpativarakule yo vipaśyītināmnā  
 yasyāśītisahasrāṇyamaranaragurorāyurāsīd gatānām |  
-yena prāptaṃ jinatvaṃ daśabalabalinā potalāvṛkṣamūle
-
+yena prāptaṃ jinatvaṃ daśabalabalinā potalāvṛkṣamūle  
 taṃ vande jñānavāri praṇamitasakalaṃ kleśavahniṃ jinendram || 1 ||
 
-vaṃśe pṛthvīśvarāṇāṃ mahati puravare yaḥ prajāto'rūṇākṣo
-
+vaṃśe pṛthvīśvarāṇāṃ mahati puravare yaḥ prajāto'rūṇākṣo  
 varṣāṇāmāyurāsīt sakalaguṇanidheryasya saptāyutānām |  
-saṃprāptā yena bodhiḥ parahitapaṭunā puṇḍarīkasya mūle
-
+saṃprāptā yena bodhiḥ parahitapaṭunā puṇḍarīkasya mūle  
 taṃ vande jñānarāśiṃ śikhinamṛṣivaraṃ prāptasaṃsārapāram || 2 ||
 
-yo jāto nopamāyāṃ suprathitayaśasāmanvaye pārthivānā-
-
+yo jāto nopamāyāṃ suprathitayaśasāmanvaye pārthivānā-  
 māyuḥ ṣaṣṭisahasrādabhavadurumateryasya saṃvatsarāṇām |  
-jitvā kleśānaśeṣānamṛtamadhigataṃ yena śālasya mūle
-
+jitvā kleśānaśeṣānamṛtamadhigataṃ yena śālasya mūle  
 taṃ vande dharmarājaṃ bhuvanahitakaraṃ viśvabhūnāmadheyam || 3 ||
 
-kṣemāvatyāṃ prajāto manujapatisame yo vaśī vipravaṃśe
-
+kṣemāvatyāṃ prajāto manujapatisame yo vaśī vipravaṃśe  
 āyurvarṣāyutāni pravaraguṇanidheraṣṭacatvāri caiva |  
-jainendraṃ yena labdhaṃ tribhavavadhakaraṃ jñānakhaḍgeśvareṇa
-
+jainendraṃ yena labdhaṃ tribhavavadhakaraṃ jñānakhaḍgeśvareṇa  
 vande'haṃ siṃhakāyaṃ sugatamanupamaṃ kakupchandaṃ munīndram || 4 ||
 
-śobhāvatyāṃ dvijānāṃ narapatimahite yo'nvaye saṃprasūta-
-
+śobhāvatyāṃ dvijānāṃ narapatimahite yo'nvaye saṃprasūta-  
 stasyāmāyuḥ sahasrāṇyatiśayavapuṣastriṃśadevaṃ babhūva |  
-buddhatvaṃ yena ratnācalavaraguruṇaudumbare prāptamāsīd
-
+buddhatvaṃ yena ratnācalavaraguruṇaudumbare prāptamāsīd  
 taṃ vande śāsitāraṃ kanakamunimṛṣiṃ dhvastamohāndhakāram || 5 ||
 
-vārāṇasyāṃ kṛṣīśakṣitipatimahite vipravaṃśe'bhijāto
-
+vārāṇasyāṃ kṛṣīśakṣitipatimahite vipravaṃśe'bhijāto  
 yasyāmāyuḥ sahasrāṇyatiśayamahitaṃ viṃśatirvatsarāṇām |  
-yena nyagrodhamūle tribhavajalanidhiḥ poṣito divyagatyā
-
+yena nyagrodhamūle tribhavajalanidhiḥ poṣito divyagatyā  
 taṃ vande vandanīyaṃ munivaramanaghaṃ kāśyapaṃ lokanātham || 6 ||
 
-yo jātaḥ śrīviśāle kapilapuravare śākyarājendravaṃśe
-
+yo jātaḥ śrīviśāle kapilapuravare śākyarājendravaṃśe  
 yasyāsīdāyurekaṃśatamiha śaradāṃ sarvalokaikabandhoḥ |  
-nirgatyāśvatthamūle namucimapi satā'nuttarā yena bodhi-
-
+nirgatyāśvatthamūle namucimapi satā'nuttarā yena bodhi-  
 staṃ vande śākyasiṃhaṃ suranaranamitaṃ buddhamādityabandhum || 7 ||
 
-jātiṃ vipretivaṃśe nṛpavaramahite ketumatyāṃ gṛhītvā
-
+jātiṃ vipretivaṃśe nṛpavaramahite ketumatyāṃ gṛhītvā  
 buddhatvaṃ yena labdhamatiguṇanidhinā nāgavṛkṣasya mūle |  
-aṣṭāvabdāyutāni kṣapitabhagavato bhāvi yasyāgramāyu-
-
+aṣṭāvabdāyutāni kṣapitabhagavato bhāvi yasyāgramāyu-  
 rvande maitreyanāthaṃ tuṣitapuravare bhāvinaṃ lokanātham || 8 ||
 
-stutvā vai saptabuddhān sakalamupagatān saptasaptārkabhāso
-
+stutvā vai saptabuddhān sakalamupagatān saptasaptārkabhāso  
 maitreyaṃ ca stuvan vai tuṣitapuragataṃ bhāvinaṃ lokanātham |  
-yatpuṇyaṃ saṃprasūtaṃ śubhagatiphaladaṃ dehināmeva sarvaṃ
-
+yatpuṇyaṃ saṃprasūtaṃ śubhagatiphaladaṃ dehināmeva sarvaṃ  
 chitvā saṃkleśapāśān munaya iva caran nirvṛtiṃ sa prayātu || 9 ||
 
 śrīsaptabuddhastotraṃ samāptam |

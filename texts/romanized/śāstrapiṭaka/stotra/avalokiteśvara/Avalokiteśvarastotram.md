@@ -1,10 +1,13 @@
 ---
 title: Avalokiteśvarastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 123
 source_url: https://www.dsbcproject.org/canon-text/book/123
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,48 +28,37 @@ technical_details:
 
 # Avalokiteśvarastotram
 
-avalokiteśvarastotram
-
+avalokiteśvarastotram  
 vāsukināgarājakṛtam
 
 om namo'valokiteśvarāya
 
-jaṭādharaṃ saumyaviśālalocanaṃ
-
+jaṭādharaṃ saumyaviśālalocanaṃ  
 sadāprasannānanacandramaṇḍalam |  
-surāsurairvanditapādapaṅkajaṃ
-
+surāsurairvanditapādapaṅkajaṃ  
 namāmi nāthaṃ maṇipadmasaṃbhavam ||1||
 
-sarojapatrāyatadivyalocanaṃ
-
+sarojapatrāyatadivyalocanaṃ  
 kudṛṣṭisaṃśodhitaśuddhalocanam |  
-kṛpāmṛtārdraṃ jagadekalocanaṃ
-
+kṛpāmṛtārdraṃ jagadekalocanaṃ  
 namāmi nāthaṃ maṇipadmasaṃbhavam ||2||
 
-hārenduhārārdhahimādhikojjavalaṃ
-
+hārenduhārārdhahimādhikojjavalaṃ  
 nighṛṣṭagaṇḍāmalalolakuṇḍalam |  
-gabhastimālākulakoṭisaṃkulaṃ
-
+gabhastimālākulakoṭisaṃkulaṃ  
 namāmi nāthaṃ maṇipadmasaṃbhavam ||3||
 
-prabuddhadharmādhvani dharmadhātukaṃ
-
+prabuddhadharmādhvani dharmadhātukaṃ  
 sahasrabāhuṃ dvicatuśca ṣaḍbhujam |  
-khadhātunā tulyamanantabāhukaṃ
-
+khadhātunā tulyamanantabāhukaṃ  
 namāmi nāthaṃ maṇipadmasaṃbhavam ||4||
 
-upāyaprajñodadhimanthanodbhavaṃ
-
+upāyaprajñodadhimanthanodbhavaṃ  
 tridhātusaṃrakṣaṇahetusaṃbhavam |  
-jinendramauliṃ jinadhātusaṃbhavaṃ
-
+jinendramauliṃ jinadhātusaṃbhavaṃ  
 namāmi nāthaṃ maṇipadmasaṃbhavam ||5||
 
 padmopari gataṃ nāthaṃ padmahastaṃ jaṭādharam |  
 āryāvalokitaṃ vande sarvasattvānukampakam ||6||
 
-śrīvāsukināgarājakṛtamāryāvalokiteśvarastotraṃ samāptam  |
+śrīvāsukināgarājakṛtamāryāvalokiteśvarastotraṃ samāptam |

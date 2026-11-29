@@ -1,10 +1,13 @@
 ---
 title: Śākyasiṃhastotram (viṣṇukṛtam)
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 185
 source_url: https://www.dsbcproject.org/canon-text/book/185
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,87 +28,63 @@ technical_details:
 
 # Śākyasiṃhastotram (viṣṇukṛtam)
 
-śākyasiṃhastotram
-
-viṣṇukṛtam
-
+śākyasiṃhastotram  
+viṣṇukṛtam  
 om namaḥ sarvajñāya
 
-name śrīghana tvāṃ sadābhāvabhakto
-
+name śrīghana tvāṃ sadābhāvabhakto  
 bhavāmbhodhisetuṃ lasanmokṣahetum |  
-tridhātuṃ vidhātuṃ surakṣāṃ virakṣāṃ
-
+tridhātuṃ vidhātuṃ surakṣāṃ virakṣāṃ  
 sudakṣaṃ sukakṣāṃ sujātaṃ sudāntam || 1
 
-name dānaśīlakṣamādhyānavīryaṃ
-
+name dānaśīlakṣamādhyānavīryaṃ  
 mahajjñānapāraṃgataṃ saugatatvam |  
-caturbrahmavaihāralokoddharantaṃ
-
+caturbrahmavaihāralokoddharantaṃ  
 catuḥsatyadharmopadeśaṃ suveśam || 2 ||
 
-name bodhirājaṃ sugamye virājaṃ
-
+name bodhirājaṃ sugamye virājaṃ  
 suramye vane devarājādigamyam |  
-caturthāsanasthaṃ hitārthaṃ diśantaṃ
-
+caturthāsanasthaṃ hitārthaṃ diśantaṃ  
 kṛtānekasusthaṃ jagadrakṣaṇastham || 3 ||
 
-caturmāralokaṃ  mahadvīryavantaṃ
-
+caturmāralokaṃ mahadvīryavantaṃ  
 jayantaṃ hasantaṃ trijālaṃ ca kālam |  
-kṣamānaddhadehaṃ name muktagehaṃ
-
+kṣamānaddhadehaṃ name muktagehaṃ  
 trilokyaikanāthaṃ tathā śākyanātham || 4 ||
 
-name mārasainyaṃ jitaṃ yena sarvaṃ
-
+name mārasainyaṃ jitaṃ yena sarvaṃ  
 nirastreṇa sāhāyyamuktena nūnam |  
-kṣamāvarma maitrīdhanurdhāriṇā ca
-
+kṣamāvarma maitrīdhanurdhāriṇā ca  
 jagatpālituṃ bodhivṛkṣasthitena || 5 ||
 
-name śītavyañjairlasaddehagehaṃ
-
+name śītavyañjairlasaddehagehaṃ  
 jane snehavantaṃ vane gehavantam |  
-yutaṃ dvādhikaistriṃśakairlakṣaṇākhyai-
-
+yutaṃ dvādhikaistriṃśakairlakṣaṇākhyai-  
 rmahādurlabhaṃ traibhave lokapūjyam || 6 ||
 
-name dharmameghāsthitaṃ  supratiṣṭhaṃ
-
+name dharmameghāsthitaṃ supratiṣṭhaṃ  
 kalau nāthahīne bhaveyaṃ sanāthaḥ |  
-tathā pālituṃ svāṃ pratijñāṃ cakāra
-
+tathā pālituṃ svāṃ pratijñāṃ cakāra  
 janiṃ śākyavaṃśe mahīpāvataṃse || 7 ||
 
-name bhāgyato labhyate darśanaṃ te
-
+name bhāgyato labhyate darśanaṃ te  
 tathā bhāgyabhājo svayameti buddhiḥ |  
-sthito dharmameghe kathaṃ darśanaṃ syād
-
+sthito dharmameghe kathaṃ darśanaṃ syād  
 vihīnā na tatrābhigantuṃ praśaktāḥ || 8 ||
 
-idānīṃ  bhavatpādapadmotthitena
-
+idānīṃ bhavatpādapadmotthitena  
 rajaḥpuñjakena trilokaṃ pavitram |  
-tathāsmācchirāṃsi pavitrāṇi satyaṃ
-
+tathāsmācchirāṃsi pavitrāṇi satyaṃ  
 cariṣyāmi bodhiṃ bhavacchāsanena || 9 ||
 
-bhujaṅgaprayātaṃ kṛtaṃ mādhavena
-
+bhujaṅgaprayātaṃ kṛtaṃ mādhavena  
 paṭhed yo jinasyāgratastho hi nityam |  
-sadā maṅgalaṃ tasya gehe sudehe
-
+sadā maṅgalaṃ tasya gehe sudehe  
 prasannāśca rakṣāṃ kariṣyanti buddhāḥ || 10 ||
 
-trijālaṃ ca chitvā sukhāni prabhuktvā
-
+trijālaṃ ca chitvā sukhāni prabhuktvā  
 tathā dānaśīlādipāraṃgatāśca |  
-mahābodhilabdhā jagatpālakṣodaṃ
-
+mahābodhilabdhā jagatpālakṣodaṃ  
 gamiṣyanti cānte sukhāvatyupākhyām || 11 ||
 
 śrīśākyasiṃhasya viṣṇukṛtaṃ bhujaṅgaprayātastotraṃ samāptam |

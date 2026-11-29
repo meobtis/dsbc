@@ -1,10 +1,13 @@
 ---
 title: Gaṇeśastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/gaṇeśa
 category_path: Romanized»śāstrapiṭaka»stotra»gaṇeśa
 book_id: 151
 source_url: https://www.dsbcproject.org/canon-text/book/151
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,11 +30,9 @@ technical_details:
 
 gaṇeśastotram
 
-kharvaṃ sthūlataraṃ gajendravadanaṃ lambodaraṃ sundaraṃ
-
+kharvaṃ sthūlataraṃ gajendravadanaṃ lambodaraṃ sundaraṃ  
 vidhneśaṃ madhugandhalubdhamadhupavyālolagaṇḍasthalam|  
-dantodghāṭavidāritāhitajanaṃ sindūraśobhākaraṃ
-
+dantodghāṭavidāritāhitajanaṃ sindūraśobhākaraṃ  
 vande śailasutāsutaṃ gaṇapatiṃ siddhipradaṃ kāmadam|| 1||
 
 herambaḥ paramo devaḥ kāryasiddhividhāyakaḥ|  
@@ -40,18 +41,14 @@ saibhāgyarupasampannāṃ dehi me sukhasampadam|| 2||
 ekadantaṃ mahākāyaṃ lambodaraṃ gajānanam|  
 sarvasiddhipradātāraṃ gaṅgāputraṃ namāmyaham|| 3||
 
-vande taṃ gaṇanāthamāryamanaghaṃ dāridrayadāvānalaṃ
-
+vande taṃ gaṇanāthamāryamanaghaṃ dāridrayadāvānalaṃ  
 śuṇḍādaṇḍavidhūyamānaśamalaṃ saṃsārasindhostarim|  
-yaṃ natvā surakoṭayaḥ prabhuvaraṃ siddhiṃ labhante parāṃ
-
+yaṃ natvā surakoṭayaḥ prabhuvaraṃ siddhiṃ labhante parāṃ  
 sindūrārūṇavigrahaṃ paripataddānāmbudhārāhṛtam|| 4||
 
-uccairbrahmāṇḍakhaṇḍadvitayasahacaraṃ kumbhayugmaṃ dadhānaḥ
-
+uccairbrahmāṇḍakhaṇḍadvitayasahacaraṃ kumbhayugmaṃ dadhānaḥ  
 preṣannāgāripakṣapratibhaṭavikaṭaśrotratālābhirāmaḥ |  
-devaḥ śambhorapatyaṃ bhujagapatitanusparddhivardhiṣṇuhasta-
-
+devaḥ śambhorapatyaṃ bhujagapatitanusparddhivardhiṣṇuhasta-  
 strailokyāścaryamūrtirjayati trijagatāmīśvaraḥ kuñjarāsyaḥ|| 5||
 
 gaṇapatiśca herambo vidhnarājo vināyakaḥ|  

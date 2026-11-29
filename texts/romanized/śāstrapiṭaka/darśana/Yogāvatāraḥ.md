@@ -1,6 +1,8 @@
 ---
 title: Yogāvatāraḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/darśana
 category_path: Romanized»śāstrapiṭaka»darśana
 book_id: 486-iast
@@ -10,8 +12,7 @@ transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are
-    written | and ||.
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 source_url: https://www.dsbcproject.org/canon-text/book/486
 chapters_count: 1
 bibliography:
@@ -63,6 +64,6 @@ prajñāpāramitāṃ vāsmin sarvadā pravṛttasya||8||
 
 siddhyantyanye bahavaḥ samādhiyogadānarāgādyāḥ||9||
 
-||yogāvatāraḥ samāptaḥ||
+|| yogāvatāraḥ samāptaḥ||
 
-||kṛtiriyamāryadig nāgapādānāmiti||
+|| kṛtiriyamāryadig nāgapādānāmiti||

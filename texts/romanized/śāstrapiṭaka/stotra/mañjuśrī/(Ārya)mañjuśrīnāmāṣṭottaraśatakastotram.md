@@ -1,10 +1,13 @@
 ---
 title: (Ārya)mañjuśrīnāmāṣṭottaraśatakastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/mañjuśrī
 category_path: Romanized»śāstrapiṭaka»stotra»mañjuśrī
 book_id: 160
 source_url: https://www.dsbcproject.org/canon-text/book/160
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -40,7 +43,7 @@ acintyaḥ sarvadharmāṇāmacintyo manasastathā || 3 ||
 śūnyastvamadhimuktiśca śūnyatribhavadeśakaḥ || 4 ||
 
 sarvajñaḥ sarvadarśī ca sarvabhūmipatirvibhuḥ |  
-mañjuśrīvaśavartī ca padmākṣaḥ  padmasaṃbhavaḥ || 5 ||
+mañjuśrīvaśavartī ca padmākṣaḥ padmasaṃbhavaḥ || 5 ||
 
 padmakiñjalkavarṇaśca padmaparyaṅkavāsanaḥ |  
 nīlotpaladharaḥ pūtaḥ pavitraḥ śāntamānasaḥ || 6 ||
@@ -64,7 +67,7 @@ sarvadevamayo vīraḥ sarvadevairnamaskṛtaḥ |
 lokadharmamalātītastvaṃ loke cāgrapudgalaḥ || 12 ||
 
 lokajño lokavijñāto jñānināṃ pravaro varaḥ |  
-varado layanaṃ trāṇamadhṛṣyo  mārakarmiṇām || 13 ||
+varado layanaṃ trāṇamadhṛṣyo mārakarmiṇām || 13 ||
 
 gambhīraścānavadyaśca kalyāṇamitrasaṃpadaḥ |  
 vaidyastvaṃ śalyahartā na naradamyaḥ susārathiḥ || 14 ||

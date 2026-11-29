@@ -1,10 +1,13 @@
 ---
 title: Avadhānastotram (vandanāstavaṃ vā)
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 119
 source_url: https://www.dsbcproject.org/canon-text/book/119
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,8 +30,7 @@ technical_details:
 
 avadhānastotram (vandanāstavaṃ vā)
 
-om namo lokanāthāya
-
+om namo lokanāthāya  
 ārādhito'si bhujagāsuralokasaṃghairgandharvayakṣamunibhiḥ parivanditāya |  
 dvātriṃśadādivaralakṣaṇabhūṣitāya nityaṃ namāmi śirasā karuṇāmayāya || 1||
 
@@ -56,10 +58,10 @@ tvatpādapaṅkajayugaprativanditāya nityaṃ namāmi śirasā karuṇāmayāya
 mārtaṇḍamaṇḍalarucistathatāsvabhāvaṃ tvāṃ naumyahaṃ suphaladaṃ vimalaprabhāvam |  
 cintāmaṇiṃ susadṛśaṃ tvatidurbhago'haṃ nityaṃ namāmi śirasā karuṇāmayāya || 9||
 
-yadbhaktito daśanakhāñjalisottamāṅgamaṣṭāṅgakaiḥ  praṇamitaṃ tava pādapadma|  
+yadbhaktito daśanakhāñjalisottamāṅgamaṣṭāṅgakaiḥ praṇamitaṃ tava pādapadma|  
 duḥkhārṇave patitamuddhara māṃ kṛpālo nityaṃ namāmi śirasā karuṇāmayāya || 10||
 
-saptāṣṭabhūtagatamādhavaśuklapakṣe tārāpunarvasu  sahe bhṛgusūnuvāre |  
+saptāṣṭabhūtagatamādhavaśuklapakṣe tārāpunarvasu sahe bhṛgusūnuvāre |  
 śrīkrauṃcadāraṇatithau ca stutiṃ karomi me dehi vāñchitaphalaṃ bhuvanaikanātha|| 11||
 
 ye paṭhanti mahāpuṇyaṃ pavitraṃ pāpanāśanam |  

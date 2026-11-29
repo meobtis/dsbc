@@ -1,6 +1,8 @@
 ---
 title: ālavakasūttam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/caturāgama
 category_path: Romanized»sūtrapiṭaka»caturāgama
 book_id: 893
@@ -27,26 +29,21 @@ technical_details:
 
 chatracaryā
 
-p.12
-
 jayaṁ prāpnuvantaḥ pitrārjitaṁ dhanaṁ vṛthā vyayīkurvanto na kiñcidapi phalaṁ prāpnuvanti | ata eva hyadyatanā bālā īdṛśacaryāvikalāḥ paṇḍitamahāśayānāmivābhyāsaparipāṭīmalabhamānāḥ svopajīvanāyāpyaprabhaviṣṇavo bhavanti | etādṛśīñca duravasthāṁ katipayānāmapi nirāsayitukāmairvibudhagaṇamaṇimukuṭai rasabharamedureṇa pīyūṣamapyadharīkurvatā svakavitāprapañcena vidvajjanānāmanyeṣāñcātitarāmāhlādaṁ janayadbhiḥ, nānābirudalāñchitairmahāmahimaśālibhiḥ keralavarmadevaiḥ protsāhitenaṁ sakaladharmamūlenānvarthanāmnā paramakāruṇika-śrīmūlakamahārājena sacchātravṛttyadhiṣṭhāpitāyāmasyāṁ pāṭhaśālāyāmadhīyānā vayaṁ kṛtajñatāsūcakamaparaṁ katumakṣamāḥ kevalamidamāśāsmahe -
 
-śrīmatkeralavarmadevanipuṇaprajñāsamālocita-
-
+śrīmatkeralavarmadevanipuṇaprajñāsamālocita-  
 śreṣṭhārambhagṛhītadharmyadhiṣaṇassantrāyamāṇo bhuvam |  
-sūtrāmeva divaṁ bṛhaspatimatiprakrāntadharmotkaraḥ
-
+sūtrāmeva divaṁ bṛhaspatimatiprakrāntadharmotkaraḥ  
 śrīmān mūlakabhūpatirvijayatāmācandratāraṁ sukhī ||
 
 padmanābhaśāstrī |  
-trivendram , trivaṅkuram |  
-ālavakasūttam
+trivendram , trivaṅkuram |
 
+ālavakasūttam  
 ( āḍavakasūtram )
 
 mūlapālibhāṣātaḥ pratyakṣarānuvādarūpam |  
-namastasmai bhagavate arhate samyak sambuddhāya |  
-p.13
+namastasmai bhagavate arhate samyak sambuddhāya |
 
 evaṁ mayā śrutamḥ -
 
@@ -56,28 +53,25 @@ ekasmin samaye (1) bhagavān ālavyām (2) viharati ālavakasya yakṣasya bhava
 " sādhu bandho " (3), iti bhagavān niṣkrāntaḥ |  
 "praviśa śramaṇeti" |  
 " sādhu, bandho" iti bhagavān prāvikṣat |  
-dvitīyamapi khalu ālavako yakṣo bhagavantametadavocatḥ -
-
+dvitīyamapi khalu ālavako yakṣo bhagavantametadavocatḥ -  
 "niṣkrāma śramaṇeti" |  
 " sādhu, bandho" iti bhagavān niṣkrantaḥ |  
 "praviśa śramaṇeti" |  
 " sādhu, bandho" iti bhagavān prāvikṣat |  
-tṛtīyamapi khalu ālavako yakṣo bhagavantametadevāvocatḥ -
-
+tṛtīyamapi khalu ālavako yakṣo bhagavantametadevāvocatḥ -  
 "niṣkrāma śramaṇeti" |  
 "sādhu, bandho" iti bhagavān niṣkrāntaḥ |  
 "praviśa śramaṇeti" |  
 "sādhu, bandho" iti bhagavān prāvikṣat |  
-caturthamapi khalvāṁlaṣako yakṣo bhagavantametadevāvocatḥ -
-
+caturthamapi khalvāṁlaṣako yakṣo bhagavantametadevāvocatḥ -  
 "niṣkrāma śramaṇeti" |  
 "na khalu punarahaṁ bandho niṣkramiṣyāmi, yatte karaṇīyaṁ tatkuru" |  
 " praśnaṁ tvāṁ śramaṇā, prakṣyāmi, sa cenme na vyākariṣyasi, cittaṁ vā
 
-p.14
+te kṣepsyāmi, hṛdayaṁ vā te phālayiṣyāmi (1), pādeṣu vā gṛhītvā pāraṁ gaṅgāyāḥ kṣepsyāmīti" |
 
-te kṣepsyāmi, hṛdayaṁ vā te phālayiṣyāmi (1), pādeṣu vā gṛhītvā pāraṁ gaṅgāyāḥ kṣepsyāmīti" |  
-" na khalvahaṁ taṁ bandho, paśyāmi sadevake loke samārake (2) sabrahmake, saśramaṇābrāhmaṇāyāṁ prajāyāṁ sadevamanuṣyāyāṁ yo me cittaṁ vā kṣipet, hṛdayaṁ vā phālayet, pādeṣu vā gṛhītvā pāraṁ gaṅgāyāḥ kṣipet | api ca tvaṁ bandho pṛccha yadākāṅghasīti" |  
+" na khalvahaṁ taṁ bandho, paśyāmi sadevake loke samārake (2) sabrahmake, saśramaṇābrāhmaṇāyāṁ prajāyāṁ sadevamanuṣyāyāṁ yo me cittaṁ vā kṣipet, hṛdayaṁ vā phālayet, pādeṣu vā gṛhītvā pāraṁ gaṅgāyāḥ kṣipet | api ca tvaṁ bandho pṛccha yadākāṅghasīti" |
+
 1
 
 " kiṁ svidiha vittaṁ puruṣasya śreṣṭhaṁ,  
@@ -98,8 +92,6 @@ kathaṁ svit tarati oghaṁ,
 kathaṁ tarati arṇavam (4) |  
 kathaṁ svid duḥkhamatyeti,  
 kathaṁ svit pariśudhyati ||
-
-p.15
 
 4
 
@@ -128,8 +120,6 @@ satyaṁ dharmo dhṛtistyāgaḥ sa vai pretya na śocati ||
 "iṅgha" (4) anyān pṛccha pṛthak śramaṇabrāhmaṇān |  
 yadi satyād dharmāt tyāgāt kṣāntyā bhūyo'tha vidyate ||
 
-p.16
-
 7
 
 kathaṁ nvidānīṁ pṛccheyaṁ pṛthak śramaṇābrāhmaṇān |  
@@ -140,16 +130,16 @@ so'hamadya vijānāmi yatra dattaṁ mahāphalam |
 so'haṁ vicariṣyāmi grāmād grāmaṁ purātpuram |  
 namasyan sambuddhaṁ dharmasya ca sudharmaṁ tam ||
 
-iti ālavakasūtram |  
-vidhuśekharaśarmā |  
+iti ālavakasūtram |
+
+vidhuśekharaśarmā |
+
 sāharāmarubhūḥ
 
-priyavācamahābhāgāḥ ! smaryatāṁ bhavadbhirbhuvabhūteḥ sūktiratnaṁ -
-
-purā yatra srotaḥ pulinamadhunā tatra saritāṁ
-
+priyavācamahābhāgāḥ ! smaryatāṁ bhavadbhirbhuvabhūteḥ sūktiratnaṁ -  
+purā yatra srotaḥ pulinamadhunā tatra saritāṁ  
 viparyāsaṁ yāto ghanaviralabhāvaḥ kṣitiruhām |  
-bahordṛṣṭaṁ kālādaparamiva manye vanamidaṁ
+bahordṛṣṭaṁ kālādaparamiva manye vanamidaṁ  
+niveśaḥ śailānāṁ tadidamiti buddhiṁ draḍhayati || iti |
 
-niveśaḥ śailānāṁ tadidamiti buddhiṁ draḍhayati || iti |  
 gacchatā punaḥ kālena śailā api sakatībhavanti | tannaitadāścaya yanmarubhūśiromaṇiḥ sāharāpi ṣaṭsahasravarṣataḥ pūrva saraḥsaridādisanāthā samṛddhatamā mahānagaryāsīditi | sāmprataṁ 45 pharāsīyavaijñānikaiḥ samagrāṁ sāhārābhūmiṁ paribhramyaitannirṇītam | sarvaṁ haratīti marubhuvo'syāḥ sā haretyanvarthā samākhyā | prasiddhaviṣayakastacchabdaḥ |

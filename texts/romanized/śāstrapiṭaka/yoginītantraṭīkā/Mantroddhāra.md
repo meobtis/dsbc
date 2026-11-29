@@ -1,10 +1,13 @@
 ---
 title: Mantroddhāra
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 778
 source_url: https://www.dsbcproject.org/canon-text/book/778
+source_edition: Mantroddhāra. ed. Mantroddhara.
 chapters_count: 1
 bibliography:
   Title: Mantroddhāra
@@ -33,55 +36,36 @@ namo buddhāya||
 
 sādhanopāyikānupūrvīṃ darśayannāha-
 
-mantrāvadhāraṇaṃ pūrvaṃ dvītīyā nyāsadeśanā|  
-vyavastholistṛtīyā ca caturthaṃ
+mantrāvadhāraṇaṃ pūrvaṃ dvītīyā nyāsadeśanā| vyavastholistṛtīyā ca caturthaṃ
 
 tattvadarśanam||
 
 iti| asya sūtrasyāyamarthaḥ - prathamaṃ
 
-tāvadaśeṣamantrapadaṃ sādhanā-
+tāvadaśeṣamantrapadaṃ sādhanāṅgāduddhṛtya cetasyevāvaropyāvadhārayediti
 
-ṅgāduddhṛtya cetasyevāvaropyāvadhārayediti
+mantrāvadhāraṇaṃ pūrvam| tataḥ skandhadhātvāyatanādiṣu vairocanādyākāreṇa
 
-mantrāvadhāraṇaṃ pūrvam| tataḥ
+svakāyamaṇḍale nyasediti dvitīyā nyāsadeśanā|
 
-skandhadhātvāyatanādiṣu vairocanādyākāreṇa
+vinyastadevatānāmekaikasyānupūrveṇa svalakṣaṇaṃ parijñāya nirūpitaṃ devatācakramiti vyavastholistṛtīyā|
 
-svakāyamaṇḍale nyasediti
-
-dvitīyā nyāsadeśanā|  
-vinyastadevatānāmekaikasyānupūrveṇa svalakṣaṇaṃ
-
-parijñāya nirūpitaṃ devatācakramiti vyavastholistṛtīyā|  
 sūkṣmayogenaikīkṛtya
 
-praveśasthitivyutthānairmantrānnyasediti caturthaṃ tattva-
-
+praveśasthitivyutthānairmantrānnyasediti caturthaṃ tattva-  
 darśanam||
 
-idānīṃ mantrāvadhāraṇamantro likhyate- vajraghṛk|  
-hūṃ| oṃ sumbha
+idānīṃ mantrāvadhāraṇamantro likhyate- vajraghṛk|
 
-nisumbha hūṃ gṛhṇa gṛhṇa hūṃ gṛhṇāpaya gṛhṇāpaya
+hūṃ| oṃ sumbha nisumbha hūṃ gṛhṇa gṛhṇa hūṃ gṛhṇāpaya gṛhṇāpaya
 
-hūṃ ānaya ho bhagavan vidyārāja
+hūṃ ānaya ho bhagavan vidyārāja hūṃ phaṭ| oṃ gha 4 ghātaya ghātaya sarvaduṣṭān
 
-(1)
+phaṭ 2 kīlaya 2 sarvapāpān phaṭ 2 hūṃ 2 vajrakīla vajradharo
 
-hūṃ phaṭ| oṃ gha 4 ghātaya ghātaya sarvaduṣṭān
+ājñāpayati sarva vighnānāṃ kāyavākcittavajraṃ kīlaya 2 hūṃ 2 phaṭ 2| ṭakki hūṃ
 
-phaṭ 2 kīlaya 2 sarva-
-
-pāpān phaṭ 2 hūṃ 2 vajrakīla vajradharo
-
-ājñāpayati sarva vighnānāṃ kāya-
-
-vākcittavajraṃ kīlaya 2 hūṃ 2 phaṭ 2| ṭakki hūṃ
-
-jaḥ| hūṃ| bhrūṃ| oṃ āḥ
-
-hūṃ| anena rakṣācakrālambanam||
+jaḥ| hūṃ| bhrūṃ| oṃ āḥ hūṃ| anena rakṣācakrālambanam||
 
 abhāve bhāvanā'bhāvo bhāvanā naiva bhāvanā|  
 iti bhāvo na bhāvaḥ syādbhāvanā nopalabhyate||
@@ -90,38 +74,21 @@ niḥsvabhāvālambanam||
 
 hūṃ yaṃ hūṃ| hūṃ raṃ hūṃ| hūṃ vaṃ hūṃ| hūṃ laṃ
 
-hūṃ| caturmaṇḍalaniṣpādanam||
+hūṃ| caturmaṇḍalaniṣpādanam|| bhrūṃ| kūṭāgāraniṣpādanam||
 
-bhrūṃ| kūṭāgāraniṣpādanam||
+oṃ śūnyatājñānavajrasvabhāvātmako'ham|
 
-oṃ śūnyatājñānavajrasvabhāvātmako'ham|  
-paramārthamaṇḍalapraveśaḥ||
+paramārthamaṇḍalapraveśaḥ|| sūryacadrapadmaṃ ca tryakṣaravālaṃ ca| paryante
 
-sūryacadrapadmaṃ ca tryakṣaravālaṃ ca| paryante
+candramaṇḍalālambanam|| oṃ dharmadhātusvabhāvātmako'ham| dṛḍhīkaraṇam|
 
-candramaṇḍalālambanam||
+iti yogaḥ|| oṃ āḥ hūṃ| mahāvajradharaniṣpādanam| anuyogaḥ|| oṃ āḥ hūṃ svāṃ hāa| pañcaskandhānupraveśaḥ|| moharati dveṣarati rāgarati vajrarati|
 
-oṃ dharmadhātusvabhāvātmako'ham| dṛḍhīkaraṇam|  
-iti yogaḥ||
+dhātvanupraveśaḥ|| thlīṃ oṃ oṃ oṃ hūṃ oṃ saṃ maiṃ| cakṣurādyāyatanānupraveśaḥ||
 
-oṃ āḥ hūṃ| mahāvajradharaniṣpādanam| anuyogaḥ||
+hūṃ| yamāntaka-prajñāntaka-padmāntaka-amṛtakuṇḍali-acala-ṭakkirājanīladaṇḍa-mahābala-uṣṇīṣacakravarti-nisumbharājaśceti
 
-oṃ āḥ hūṃ svāṃ hāa| pañcaskandhānupraveśaḥ||
-
-moharati dveṣarati rāgarati vajrarati|  
-dhātvanupraveśaḥ||
-
-thlīṃ oṃ oṃ oṃ hūṃ oṃ saṃ maiṃ| cakṣurādyāyatanānupraveśaḥ||
-
-(2)
-
-hūṃ| yamāntaka-prajñāntaka-padmāntaka-amṛtakuṇḍali-acala-ṭakkirāja-
-
-nīladaṇḍa-mahābala-uṣṇīṣacakravarti-nisumbharājaśceti
-
-svakāyamaṇḍala-
-
-niṣpāditasvabhāvālambanaṃ ceti| atiyogaḥ||
+svakāyamaṇḍalaniṣpāditasvabhāvālambanaṃ ceti| atiyogaḥ||
 
 oṃ| anena locanāvyūhaspharaṇaṃ||
 
@@ -136,14 +103,12 @@ anena prārthanā||
 yatkāyaṃ sarvabuddhānāṃ pañcaskandhaprapūritam|  
 buddhakāyasvabhāvena mamāpi tādṛśaṃ bhavet||
 
-oṃ sarvatathāgatakāyavajrasvabhāvātmako'ham|  
-anena kāyavajrādhi-
+oṃ sarvatathāgatakāyavajrasvabhāvātmako'ham|
 
+anena kāyavajrādhi-  
 ṣṭhānam||
 
 āḥ| pāṇḍaravādinīvyūhaspharaṇam||
-
-(3)
 
 dharmo vai vākpathaḥ śrīmāṃstrivajrābhedyabhāvitaḥ|  
 adhiṣṭhānapadaṃ me'dya karotu vāgvajriṇaḥ||
@@ -156,9 +121,9 @@ anena prārthanā||
 yedeva vajradharmasya vācā niruktisampadā|  
 mamāpi tādṛśī vācā bhaveddharmadharopamā||
 
-oṃ sarvatathāgatavāgvajrasvabhāvātmako'ham|  
-anena vāgvajrāhaṅkāraṃ
+oṃ sarvatathāgatavāgvajrasvabhāvātmako'ham|
 
+anena vāgvajrāhaṅkāraṃ  
 kuryāditi vāgvajrādhiṣṭhānam||
 
 hūṃ| māmakīvyūhaspharaṇam||
@@ -171,136 +136,91 @@ adhiṣṭhānapadaṃ me'dya kurvantu cittavajriṇaḥ||
 
 anena prārthanā||
 
-(4)
-
 yaccittaṃ samantabhadrasya guhyakendrasya
 
 dhīmataḥ|  
 mamāpi tādṛśaṃ cittaṃ bhavedvajradharopamam||
 
-oṃ sarvatathāgatacittavajrasvabhāvātmako'ham|  
-anena cittavajrāhaṅkāraṃ
+oṃ sarvatathāgatacittavajrasvabhāvātmako'ham|
 
+anena cittavajrāhaṅkāraṃ  
 kuryāditi cittavajrādhiṣṭhānam||
 
 oṃ
 
-sarvatathāgatakāyavākcittavajrasvabhāvātmako'ham| anena mahāvajra-
-
-dharāhaṅkāraṃ kuryāditi||
+sarvatathāgatakāyavākcittavajrasvabhāvātmako'ham| anena mahāvajradharāhaṅkāraṃ kuryāditi||
 
 hūṃ| anena samādhisatvālambanam||
 
 evaṃ trisatvātmakaṃ mahāvajradharamātmānaṃ niṣpādya
 
-devatīsaṃskāraṃ kuryāt|  
-anena krameṇa- oṃ āḥ hūṃ svā hā| locanā māmakī
+devatīsaṃskāraṃ kuryāt| anena krameṇa- oṃ āḥ hūṃ svā hā| locanā māmakī
 
-pāṇḍaravāsinī
+pāṇḍaravāsinī samayatārā| rūpavajrā śabdavajrā gandhavajrā
 
-samayatārā| rūpavajrā śabdavajrā gandhavajrā
+rasavajrā sparśavajrā| vajravetālī aparājitā bhṛkuṭī viśvavajrī viśvaratnī
 
-rasavajrā sparśavajrā| vajra-
-
-vetālī aparājitā bhṛkuṭī viśvavajrī viśvaratnī
-
-viśvapadmī viśvakarmī
-
+viśvapadmī viśvakarmī  
 gaganavajriṇī dharaṇīṃdharī ceti prākṛtastrībhāvāpanayanam||
 
-oṃ hūṃ| vajrasaṃskāraḥ||
+oṃ hūṃ| vajrasaṃskāraḥ|| āḥ| padmasaṃskāraḥ||
 
-āḥ| padmasaṃskāraḥ||
+oṃ sarvatathāgatānurāgaṇavajrasvabhāvātmako'ham|
 
-oṃ sarvatathāgatānurāgaṇavajrasvabhāvātmako'ham|  
-ratnasambhavādhi-
-
+ratnasambhavādhi-  
 ṣṭhānam||
 
 hūṃ| cālanaṃ||
 
-(5)
-
 phaṭ| utsargaḥ||
 
-oṃ sarvatathāgatapūjāvajrasvabhāvātmako'ham|  
+oṃ sarvatathāgatapūjāvajrasvabhāvātmako'ham|
+
 amoghasiddhyadhiṣṭhānam||
 
-utsargamaṇḍalasya mantrapadāni bhavanti-
+utsargamaṇḍalasya mantrapadāni bhavantivajradhṛk jinajik ratnadhṛk ārolik prajñādhṛk moharati dveṣarati rāgarati vajrarati rūpavajrā śabdavajrā gandhavajrā
 
-vajradhṛk jinajik ratnadhṛk
+rasavajrā sparśavajrā maitreyaḥ kṣitigarbhaḥ vajrapāṇiḥ khagarbhaḥ lokeśvaraḥ
 
-ārolik prajñādhṛk moharati dveṣarati rāgarati
+mañjuśrīḥ sarvanivaraṇaviṣkambhī samantabhadraḥ yamāntakṛt
 
-vajrarati rūpavajrā śabdavajrā gandhavajrā
+prajñāntakṛt padmāntakṛt vighnāntakṛt acalaḥ ṭakkirājaḥ nīladaṇḍaḥ
 
-rasavajrā sparśavajrā maitreyaḥ
-
-kṣitigarbhaḥ vajrapāṇiḥ khagarbhaḥ lokeśvaraḥ
-
-mañjuśrīḥ
-
-sarvanivaraṇaviṣkambhī samantabhadraḥ yamāntakṛt
-
-prajñāntakṛt padmā-
-
-ntakṛt vighnāntakṛt acalaḥ ṭakkirājaḥ nīladaṇḍaḥ
-
-mahābalaḥ
-
+mahābalaḥ  
 uṣṇīṣacakravartī sumbharājaścetyutsargamaṇḍalam||
 
 sukṣmayogaḥ||
 
 oṃ āḥ hūṃ| vāgjāpaḥ||
 
-tvaṃ vajracitta bhuvaneśvara sattvadhāto
-
+tvaṃ vajracitta bhuvaneśvara sattvadhāto  
 trāyāhi māṃ ratimanojña mahārthakāmaiḥ|  
-kāmāhi māṃ janaka sattvamahāgrabandho
-
+kāmāhi māṃ janaka sattvamahāgrabandho  
 yadīcchase jīvitumadya nātha||
 
-tvaṃ vajrakāya bahusattvapriyāṅkacakra
+tvaṃ vajrakāya bahusattvapriyāṅkacakra buddhārtha bodhiparamārthaṃ hitānudarśī|
 
-buddhārtha bodhiparamārthaṃ hitānudarśī|  
-(6)
-
-rāgeṇa rāgasamayāṃ mama kāmayasva
-
+rāgeṇa rāgasamayāṃ mama kāmayasva  
 yadīcchase jīvitumadya nātha||
 
-tvaṃ vajravāca sakalasya hitānukampī
-
+tvaṃ vajravāca sakalasya hitānukampī  
 lookārthakāryakaraṇe sada sampravṛttaḥ|  
-kāmāhi māṃ suratacarya samantabhadra
-
+kāmāhi māṃ suratacarya samantabhadra  
 yadīcchase jīvitumadya nātha||
 
-tvaṃ vajrakāma samayāgra mahāhitārtha
-
-sambuddhavaṃśatilaka samatānukampī
-
-kāmāhi māṃ gunanidhiṃ bahuratnabhūtāṃ
-
-yadīcchase jīvitumadya nātha||
+tvaṃ vajrakāma samayāgra mahāhitārtha sambuddhavaṃśatilaka samatānukampī kāmāhi māṃ gunanidhiṃ bahuratnabhūtāṃ yadīcchase jīvitumadya nātha||
 
 paramārthapraviṣṭasya sañcodanā||
 
-akṣobhyavajra mahājñāna vajradhātu mahābudha|  
-trimaṇḍala trivajrāgri bhāṣa guhyaṃ namo'stu
+akṣobhyavajra mahājñāna vajradhātu mahābudha| trimaṇḍala trivajrāgri bhāṣa guhyaṃ namo'stu
 
 te||
 
-vairocana mahāśuddha vajraśānta mahārate|  
-prakṛtiprabhāsvarāndharmāndeśa vajra namo'stu
+vairocana mahāśuddha vajraśānta mahārate| prakṛtiprabhāsvarāndharmāndeśa vajra namo'stu
 
 te||
 
-(7)
-
-ratnarāja sugāmbhīrya khavajrākāśanirmala|  
-svabhāvaśuddha nirlepa bhāṣa guhyaṃ namo'stu
+ratnarāja sugāmbhīrya khavajrākāśanirmala| svabhāvaśuddha nirlepa bhāṣa guhyaṃ namo'stu
 
 te||
 
@@ -310,14 +230,8 @@ rāgapāramitāprāpta bhāṣa vajra namo'stu te||
 amoghavajra sambuddha sarvāśāparipūraka|  
 śuddhasvabhāvasambhūta vajrasatva namo'stu te||
 
-pūvapraṇidhānavaśādvyutthitasya stutikaraṇam||
-
-hūṃ|| anena mantropasaṃhāraḥ||
+pūvapraṇidhānavaśādvyutthitasya stutikaraṇam|| hūṃ|| anena mantropasaṃhāraḥ||
 
 iti śrīguhyasamājamahāyogatantre
 
-bhavotpattikramasādhanasya mantroddhāraḥ
-
-samāptaḥ|| kṛtiriyaṃ candrakīrtipādānām|| ||
-
-(8)
+bhavotpattikramasādhanasya mantroddhāraḥ samāptaḥ|| kṛtiriyaṃ candrakīrtipādānām|| ||

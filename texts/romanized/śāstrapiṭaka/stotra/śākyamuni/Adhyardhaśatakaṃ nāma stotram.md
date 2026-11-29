@@ -1,10 +1,13 @@
 ---
 title: Adhyardhaśatakaṃ nāma stotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 173
 source_url: https://www.dsbcproject.org/canon-text/book/173
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,12 +28,9 @@ technical_details:
 
 # Adhyardhaśatakaṃ nāma stotram
 
-Adhyardhaśatakaṃ nāma stotram
-
-ācāryamātṛceṭaviracitam
-
-1 upodghātaḥ
-
+Adhyardhaśatakaṃ nāma stotram  
+ācāryamātṛceṭaviracitam  
+1 upodghātaḥ  
 namo buddhāya
 
 sarvadā sarvathā sarve yasya doṣā na santi ha |  
@@ -54,13 +54,14 @@ anityatāvyanusṛtāṃ karmacchidrasasaṃśayām|
 ityasaṃkhyeyaviṣayānavetyāpi guṇānmuneḥ|  
 tadekadeśapraṇayaḥ kriyate svārthagauravāt || 7||
 
-svayambhuve namaste'stu  prabhūtādbhutakarmaṇe |  
+svayambhuve namaste'stu prabhūtādbhutakarmaṇe |  
 yasya saṃkhyāprabhāvābhyāṃ na guṇeṣvasti niścayaḥ|| 8||
 
-iyanta iti nāstyanta  īdṛśā iti kā kathā |  
+iyanta iti nāstyanta īdṛśā iti kā kathā |  
 puṇyā ityeva tu guṇānprati te mukharā vayam|| 9||
 
-upodghātastavo nāma prathamaḥ paricchedaḥ|  
+upodghātastavo nāma prathamaḥ paricchedaḥ|
+
 hetustavaḥ
 
 viṣahyamaviṣahyaṃ vetyavadhūya vicāraṇām|  
@@ -75,7 +76,7 @@ prāṇairapi tvayā sādho mānitaḥ praṇayī janaḥ|| 12||
 svaiḥ śarīraiḥśarīrāṇi prāṇaiḥprāṇāḥ śarīriṇām |  
 jighāṃsubhirupāttānāṃ krītāni śataśastvayā || 13||
 
-na durgatibhyāṃ neṣṭā[bhyā] mabhiprārthayatā  gatim|  
+na durgatibhyāṃ neṣṭā[bhyā] mabhiprārthayatā gatim|  
 kevalāśayaśuddhayaiva śolaṃ sātmīkṛtaṃ tvayā|| 14||
 
 jihmāanāṃ nityavikṣepādṛjūnāṃ nityasevanāt|  
@@ -115,12 +116,11 @@ iti tribhirasaṃkhyeyairevamudyacchatā tvayā |
 vyavasāyadvitīyena prāptaṃ padamanuttaram || 26||
 
 hetustavo nāma dvitīyaḥ paricchedaḥ |  
-3 nirupamastavaḥ
-
+3 nirupamastavaḥ  
 akṛtverṣyāṃ viśiṣṭeṣu hīnānanavamatya ca |  
 agatvā sadṛśaiḥ spardhāṃ tvaṃ loke śreṣṭhatāṃ gataḥ || 27||
 
-hetuṣvabhiniveśo'bhūd guṇānāṃ na  phaleṣu te |  
+hetuṣvabhiniveśo'bhūd guṇānāṃ na phaleṣu te |  
 tena samyakpratipadā tvayi niṣṭhāṃ guṇā gatāḥ || 28||
 
 tathātmā pracayaṃ nītastvayā sucaritairyathā|  
@@ -153,7 +153,7 @@ na ravirviṣaye bhūmiṃ khādyotimapi vindati || 37||
 malinatvamivāyānti śaraccandrāmbarāmbhasām |  
 tava vāgbuddhiceṣṭānāṃ śuddhiṃ prati viśuddhayaḥ || 38||
 
-anena sarvaṃ  vyākhyātaṃ yat kiñcitsādhu laukikam |  
+anena sarvaṃ vyākhyātaṃ yat kiñcitsādhu laukikam |  
 dūre hi buddhadharmāṇāṃ lokadharmāstapasvinaḥ || 39||
 
 yasyaiva dharmaratnasya prāptyā prāptastvamagratām |  
@@ -162,14 +162,15 @@ tenaiva kevalaṃ sādho sāmyaṃ te tasya ca tvayā|| 40||
 ātmecchācchalamātraṃ tu sāmānyopāṃśu kiṃcana |  
 yatropakṣipya kathyeta sā vakturatilolatā || 41||
 
-nirupamastavo nāma tṛtīyaḥ paricchedaḥ |  
+nirupamastavo nāma tṛtīyaḥ paricchedaḥ |
+
 4 adbhutastava ḥ
 
 pratanviva hi paśyāmi dharmatāmanucintayan |  
 sarvaṃ cāvarjitaṃ māravijayaṃ prati te jagat || 42||
 
 mahato'pi hi saṃrambhāt pratihantuṃ samudyatāḥ |  
-kṣamāyā nātibhāro'sti pātrasthāyā  viśeṣataḥ || 43||
+kṣamāyā nātibhāro'sti pātrasthāyā viśeṣataḥ || 43||
 
 yattu mārajayānvakṣaṃ sumahatkleśavaiśasam |  
 tasyāmeva kṛtaṃ rātrau tadeva paramādbhutam || 44||
@@ -195,7 +196,8 @@ mano nityaprasannaṃ te pratyakṣamiva dṛśyate || 50||
 ābālebhyaḥ prasiddhāste matismṛtiviśuddhayaḥ |  
 gamitā bhāvapiśunaiḥ suvyāhṛtasuceṣṭitaiḥ || 51||
 
-adbhutastavo nāma caturthaḥ paricchedaḥ |  
+adbhutastavo nāma caturthaḥ paricchedaḥ |
+
 5 rupastavaḥ
 
 upaśāntaṃ ca kāntaṃ ca dīptamapratighāti ca |  
@@ -205,7 +207,7 @@ yenāpi śataśo dṛṣṭaṃ yo'pi tatpūrvamīkṣate |
 rupaṃ prīṇāti te cakṣuḥ samaṃ tadubhayorapi || 53||
 
 asecanakabhāvāddhi saumyabhāvācca te vapuḥ|  
-darśane darśane  prītiṃ vidadhāti navāṃ navām || 54||
+darśane darśane prītiṃ vidadhāti navāṃ navām || 54||
 
 adhiṣṭhānaguṇairgātramadhiṣṭhātṛguṇairguṇaḥ |  
 parayā saṃpadopetāstavānyonyānurupayā || 55||
@@ -216,8 +218,9 @@ kvānyatra suniviṣṭāḥ syurime tāthāgatā guṇāḥ |
 dhanyamasmīti te rupaṃ vadatīvāśritān guṇān |  
 sunikṣiptā vayamiti pratyāhuriva tadguṇāḥ || 57||
 
-rupastavo nāma pañcamaḥ paricchedaḥ |  
-6  karuṇāstavaḥ
+rupastavo nāma pañcamaḥ paricchedaḥ |
+
+6 karuṇāstavaḥ
 
 sarvamevāviśeṣeṇa kleśairbaddhamidaṃ jagat|  
 tvaṃ jagatkleśamokṣārthaṃ baddhaḥ karuṇayā ciram || 58||
@@ -246,7 +249,8 @@ pareṣāmarthasiddhayarthaṃ tvāṃ vikṣiptavatī diśaḥ || 65||
 tvadicchayaiva tu vyaktamanukūlā pravartate |  
 tathā hi bādhamānāpi tvāṃ satī nāparādhyate|| 66||
 
-karuṇāstavo nāma ṣaṣṭhaḥparicchedaḥ |  
+karuṇāstavo nāma ṣaṣṭhaḥparicchedaḥ |
+
 7 vacanastavaḥ
 
 supadāni mahārthāni tathyāni madhurāṇi ca |  
@@ -268,7 +272,7 @@ asmaddhi netrasubhagādidaṃ śrutimanoharam |
 mukhāt kṣarati te vākyaṃ candrāddravamivāmṛtam || 72||
 
 rāgareṇuṃ praśamayadvākyaṃ te jaladātaye |  
-vainateyāyate dveṣabhujaṅgoddharaṇaṃ  prati || 73||
+vainateyāyate dveṣabhujaṅgoddharaṇaṃ prati || 73||
 
 divākarāyate bhūyo'pyajñānatimiraṃ nudat |  
 śakrāyudhāyate mānagirīnabhividārayat|| 74||
@@ -280,7 +284,7 @@ manāṃsi tāvacchrotṝṇāṃ harantyādau vacāṃsi te|
 tato vimṛśyamānāni rajāṃsi ca tamāṃsi ca || 76||
 
 āśvāsanaṃ vyasanināṃ trāsanaṃ ca pramādinām |  
-saṃvejanaṃ ca sukhināṃ  yogavāhi vacastava || 77||
+saṃvejanaṃ ca sukhināṃ yogavāhi vacastava || 77||
 
 viduṣāṃ prītijananaṃ madhyānāṃ buddhivardhanam |  
 timiraghnaṃ ca mandānāṃ sārvajanyamidaṃ vacaḥ || 78||
@@ -294,9 +298,9 @@ avandhyaṃ tena sarvatra sarvaṃ vyākaraṇaṃ tava || 80||
 yannādeśe na cākāle naivāpātre pravartase |  
 vīryaṃ samyagivārabdhaṃ tenāmoghaṃ vacastava || 81||
 
-vacanastavo nāma saptamaḥ paricchedaḥ |  
-8  śāsanastavaḥ
+vacanastavo nāma saptamaḥ paricchedaḥ |
 
+8 śāsanastavaḥ  
 ekāyanaṃ sukhopāyaṃ svanuvandhi niratyayam |  
 ādimadhyāntakalyāṇaṃ tava nānyasya śāsanam || 82||
 
@@ -307,7 +311,7 @@ anavabhuṅkthā yadasyārthe jagato vyasanaṃ bahu|
 tat saṃsmṛtya virupe'pi stheyaṃ te śāsane bhavet|| 84||
 
 prāgeva hitakartuśca hitavaktuśca śāsanam |  
-kathaṃ na nāma  kāryaṃ syādādīptaśirasāpi te || 85||
+kathaṃ na nāma kāryaṃ syādādīptaśirasāpi te || 85||
 
 bhujiṣyatā bodhisukhaṃ tvadguṇāpacitiḥ śamaḥ |  
 prāpyate tvanmatāt sarvamidaṃ bhadracatuṣṭayam || 86||
@@ -327,9 +331,9 @@ kālatrayavibhāgo'sti nānyatra tava śāsanāt || 90||
 evaṃ kalyāṇakalitaṃ tadevamṛṣipuṅgava|  
 śāsanaṃ nādriyante yat kiṃ vaiśasataraṃ tataḥ || 91||
 
-śāsanastavo nāmāṣṭamaḥ paricchedaḥ |  
-9 praṇidhistavaḥ
+śāsanastavo nāmāṣṭamaḥ paricchedaḥ |
 
+9 praṇidhistavaḥ  
 śravaṇaṃ tarpayati te prasādayati darśanam |  
 vacanaṃ hlādayati te vimocayati śāsanam || 92||
 
@@ -360,8 +364,9 @@ ekāntakāntaḥ saumyatvāt sarvairbahumato guṇaiḥ || 100||
 hṛdyo'si niravadyatvādramyo vāgarupasauṣṭhavāt |  
 dhanyaḥ sarvārthasiddhatvānmāṅgalyo guṇasaṃśrayāt || 101||
 
-praṇidhistavo nāma navamaḥ paricchedaḥ |  
-10  mārgāvatārastavaḥ
+praṇidhistavo nāma navamaḥ paricchedaḥ |
+
+10 mārgāvatārastavaḥ
 
 sthāyināṃ tvaṃ parikṣeptā viniyantāpahariṇām |  
 samādhātā vijihmānāṃ prerako mandagāminām || 102||
@@ -396,19 +401,20 @@ upāsate prāñjalayaḥ śrāvakānapi te surāḥ || 111||
 aho saṃsāramaṇḍasya buddhotpādasya dīptatā |  
 mānuṣyaṃ yatra devānāṃ spṛhaṇīyatvamāgatam || 112||
 
-mārgāvatārastavo nāma daśamaḥ paricchedaḥ|  
+mārgāvatārastavo nāma daśamaḥ paricchedaḥ|
+
 11 duṣkarastavaḥ
 
-khedaḥ  śamasukhajyānirasajjanasamāgamaḥ |  
+khedaḥ śamasukhajyānirasajjanasamāgamaḥ |  
 dvandvānyākīrṇatā ceti doṣān guṇavadudvahan || 113||
 
 jagaddhitārthaṃ ghaṭase yadasaṅgeta cetasā |  
-kā nāmāsau bhagavati buddhānāṃ buddhadharmatā  || 114||
+kā nāmāsau bhagavati buddhānāṃ buddhadharmatā || 114||
 
 kadannānyapi bhuktāni kvacitkṣudadhivāsitā |  
-panthāno viṣamāḥ kṣuṇṇāḥ suptaṃ  gokaṇṭakeṣvapi|| 115||
+panthāno viṣamāḥ kṣuṇṇāḥ suptaṃ gokaṇṭakeṣvapi|| 115||
 
-prāptāḥ kṣepāvṛtāḥ  sevā veṣabhāṣāntaraṃ  kṛtam |  
+prāptāḥ kṣepāvṛtāḥ sevā veṣabhāṣāntaraṃ kṛtam |  
 nātha vaineyavātsalyāt prabhuṇāpi satā tvayā || 116||
 
 prabhūtamapi te nātha sadā nātmani vidyate |  
@@ -429,10 +435,11 @@ tatrābhūdabhisaṃyānaṃ sadayaṃ sāmṛtaṃ ca te || 121||
 akroṣṭāro jitāḥ kṣāntyā drugdhāḥ svastyayanena ca |  
 satyena cāpavaktārastvayā maitryā jighāṃsavaḥ || 122||
 
-anādikālaprahatā bahṛyaḥ  prakṛtayo nṛṇām |  
+anādikālaprahatā bahṛyaḥ prakṛtayo nṛṇām |  
 tvayā vibhāvitāpāyāḥ kṣaṇena parivartitāḥ || 123||
 
-duṣkarastavo nāmaikādaśaḥ paricchedaḥ |  
+duṣkarastavo nāmaikādaśaḥ paricchedaḥ |
+
 12 kauśalastavaḥ
 
 yatsauratyaṃ gatāstīkṣṇāḥ kadaryāśca vadānyatām |  
@@ -447,7 +454,7 @@ aśerata sukhaṃ dhīrāstṛptā dharmarasasya te || 126||
 pṛṣṭenāpi kvacinnoktamupetyāpi kathā kṛtā |  
 tarṣayitvā paratroktaṃ kālāśayavidā tvayā|| 127||
 
-pūrvaṃ dānakathādyābhiścetasyutpādya  sauṣṭhavam |  
+pūrvaṃ dānakathādyābhiścetasyutpādya sauṣṭhavam |  
 tato dharmo gatamale vastre raṅga ivārpitaḥ || 128||
 
 na so'styupāyaḥ śaktirvā yena na vyāyataṃ tava|  
@@ -456,7 +463,7 @@ ghorāt saṃsārapātālāduddhartṛṃ kṛpaṇaṃ jagat || 129||
 bahūni bahurupāṇi vacāṃsi caritāni ca |  
 vineyāśayabhedena tatra tatra gatāni te || 130||
 
-viśuddhānyaviruddhāni pūjitānyarcitāni  ca|  
+viśuddhānyaviruddhāni pūjitānyarcitāni ca|  
 sarvāṇyeva nṛdevānāṃ hitāni mahitāni ca|| 131||
 
 na hi vaktuṃ ca kartuṃ ca bahu sādhu ca śakyate |  
@@ -468,7 +475,8 @@ yasmānnaivaṃvidhaṃ kṣetraṃ triṣu lokeṣu vidyate || 133||
 prāgevātyantanaṣṭānāmanādau bhavasaṃkaṭe |  
 hitāya sarvasattvānāṃ yastvamevaṃ samudyataḥ || 134||
 
-kauśalastavo nāma dvādaśaḥ paricchedaḥ |  
+kauśalastavo nāma dvādaśaḥ paricchedaḥ |
+
 13 ānṛṇyastavaḥ
 
 na tāṃ pratipadaṃ vedmi syādyayāpacitistava|  
@@ -522,19 +530,15 @@ ataḥ prasaṅgabhīrutvāt sthīyate na vitṛptitaḥ || 150||
 aprameyamasaṃkhyeyamacintyamanidarśanam|  
 svayamevātmanā''tmānaṃ tvameva jñātumarhasi || 151||
 
-na te guṇāṃśāvayavo'pi kīrtitaḥ
-
+na te guṇāṃśāvayavo'pi kīrtitaḥ  
 parā ca nastuṣṭiravasthitā hṛdi |  
-akarśanenaiva mahāhradāmbhasāṃ
-
+akarśanenaiva mahāhradāmbhasāṃ  
 janasya tarṣāḥ praśamaṃ vrajanti ha || 152||
 
-phalodayenāsya śubhasya karmaṇo
-
+phalodayenāsya śubhasya karmaṇo  
 muniprasādapratibhodbhavasya me|  
-asadvitarkākulamāruteritaṃ
-
+asadvitarkākulamāruteritaṃ  
 prayātu cittaṃ jagatāṃ vidheyatām || 153||
 
 ānṛṇyastavo nāma trayodaśamaḥ paricchedaḥ |  
-adhyardhaśatakaṃ samāptam|  kṛtirācāryamātṛceṭasya||
+adhyardhaśatakaṃ samāptam| kṛtirācāryamātṛceṭasya||

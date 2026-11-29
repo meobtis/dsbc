@@ -1,10 +1,13 @@
 ---
 title: Aparimitāyuḥ nāma mahāyāna sūtram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/mahāyānasūtra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 24
 source_url: https://www.dsbcproject.org/canon-text/book/24
+source_edition: 'Manuscripts Remains of Buddhist literature found in Eastern Turkestan. ed. Hoernle, A.F.Rudolf. Delhi: Sri Satguru Publications, 1988.'
 chapters_count: 1
 bibliography:
   Title: Manuscripts Remains of Buddhist literature found in Eastern Turkestan
@@ -85,7 +88,7 @@ om namo bhagavate [etc., as para. 5]| yaidamaparimitāyuḥ sūtraṃ dharmapary
 
 om namo bhagavate [etc., as para 5]| yaidaṃ dharmabhāṇakaṃ pūjāyiṣyati, tena sakalasamāptaḥ saddharmaḥ pūjito bhavati| [29]
 
-om namo bhagavate [etc., as para 5]| yathā vipaśvi-śikhi-viśvabhu-krakucchanda-kanakamuni-kāśyapa-śākyamuni-prabhṛtīnaṃ tathāgatānāṃ saptaratnamayāḥ pūjāḥ kṛtvā tasya  puṇyaskadhasya pramāṇaṃ śakyaṃ gaṇayituṃ, na tvaparimitāyuḥ sūtrasya puṇyaskandhasya pramāṇaṃ śakyaṃ gaṇayitum| [30]
+om namo bhagavate [etc., as para 5]| yathā vipaśvi-śikhi-viśvabhu-krakucchanda-kanakamuni-kāśyapa-śākyamuni-prabhṛtīnaṃ tathāgatānāṃ saptaratnamayāḥ pūjāḥ kṛtvā tasya puṇyaskadhasya pramāṇaṃ śakyaṃ gaṇayituṃ, na tvaparimitāyuḥ sūtrasya puṇyaskandhasya pramāṇaṃ śakyaṃ gaṇayitum| [30]
 
 om namo bhagavate [etc., as para. 5]| yathā sūmeroḥ parvatarājasya samānaṃ ratnarāśiṃ kṛtvā dānaṃ dadyāt, tasya puṇyaskandhasya pramāṇaṃ śakyaṃ gaṇayituṃ, na tvaparimitāyuḥsūtrasya puṇyaskandhasya pramāṇāṃ gaṇayitum| [31]
 
@@ -93,8 +96,7 @@ om namo bhagavate [etc., as para. 5]| yathā catvāro mahāsamudrā udakaparipū
 
 om namo bhagavate [etc., as para. 5]| yaidamaparimitāyuḥsūtraṃ likhiṣyati likhāpayiṣyati saṃskṛtya pūjayiṣyati tena daśasu dikṣu sarvabuddhakṣetreṣu sarvatathāgatā vanditāḥ pūjitāśca bhaviṣyanti| [33]
 
-om namo bhagavate [etc., as para. 5]
-
+om namo bhagavate [etc., as para. 5]  
 dānabalena samudgata buddho dānabalādhigatā narasiṃhāḥ|  
 dānabalasya ca śrūyati śabdaḥ kāruṇikasya pure praviśāntam || [34]
 

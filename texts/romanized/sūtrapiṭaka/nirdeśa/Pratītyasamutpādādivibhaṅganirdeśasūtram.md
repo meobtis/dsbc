@@ -1,16 +1,18 @@
 ---
 title: Pratītyasamutpādādivibhaṅganirdeśasūtram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/nirdeśa
 category_path: Romanized»sūtrapiṭaka»nirdeśa
 book_id: 65
 source_url: https://www.dsbcproject.org/canon-text/book/65
+source_edition: 'Mahāyāna-sūtra-saṃgrahaḥ ( part 1). ed. Vaidya, P.L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1961.'
 chapters_count: 1
 bibliography:
   Title: Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
   Editor: Vaidya, P.L
-  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit
-    Learning
+  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
   Year: '1961'
   Book in Other version: N/A
@@ -26,22 +28,21 @@ technical_details:
 
 # Pratītyasamutpādādivibhaṅganirdeśasūtram
 
-pratītyasamutpādādivibhaṅganirdeśasūtram |  
-evaṃ mayā śrutam | ekasmin samaye bhagavān śrāvastyāṃ viharati sma jetavane anāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārdhamardhatrayodaśabhirbhikṣuśataiḥ | tatra  bhagavānāmantrayate sma-pratītyasamutpādasya vo bhikṣavaḥ ādiṃ vo deśayiṣyāmi vibhaṅgaṃ ca | tacchṛṇuta, sādhu ca suṣṭhu ca manasikuruta, bhāṣiṣye-
+pratītyasamutpādādivibhaṅganirdeśasūtram |
 
-pratītyasamutpādasya ādiḥ katamaḥ ? yaduta asmin sati idaṃ bhavati, asyotpādādidamutpadyate | yaduta avidyāpratyayāḥ saṃskārāḥ | saṃskārapratyayaṃ vijñānam | vijñānapratyayaṃ nāmarūpam | nāmarūpapratyayaṃ ṣaḍāyatanam | ṣaḍāyatanapratyayaḥ sparśaḥ | sparśapratyayā vedanā | vedanāpratyayā tṛṣṇā | tṛṣṇāpratyayamupādānam | upādānapratyayo bhavaḥ | bhavapratyayā jātiḥ | jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopāyāsāḥ saṃbhavanti | evamasya kevalasya mahato duḥkhaskandhasya samudayo bhavati | ayamucyate pratītyasamutpādasyādiḥ ||
+evaṃ mayā śrutam | ekasmin samaye bhagavān śrāvastyāṃ viharati sma jetavane anāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārdhamardhatrayodaśabhirbhikṣuśataiḥ | tatra bhagavānāmantrayate sma-pratītyasamutpādasya vo bhikṣavaḥ ādiṃ vo deśayiṣyāmi vibhaṅgaṃ ca | tacchṛṇuta, sādhu ca suṣṭhu ca manasikuruta, bhāṣiṣyepratītyasamutpādasya ādiḥ katamaḥ ? yaduta asmin sati idaṃ bhavati, asyotpādādidamutpadyate | yaduta avidyāpratyayāḥ saṃskārāḥ | saṃskārapratyayaṃ vijñānam | vijñānapratyayaṃ nāmarūpam | nāmarūpapratyayaṃ ṣaḍāyatanam | ṣaḍāyatanapratyayaḥ sparśaḥ | sparśapratyayā vedanā | vedanāpratyayā tṛṣṇā | tṛṣṇāpratyayamupādānam | upādānapratyayo bhavaḥ | bhavapratyayā jātiḥ | jātipratyayā jarāmaraṇaśokaparidevaduḥkhadaurmanasyopāyāsāḥ saṃbhavanti | evamasya kevalasya mahato duḥkhaskandhasya samudayo bhavati | ayamucyate pratītyasamutpādasyādiḥ ||
 
 vibhaṅgaḥ katamaḥ ? avidyāpratyayāḥ saṃskārāḥ ityavidyā katamā ? yat pūrvānte'jñānam, aparānte'jñānam, pūrvāntāparānte'jñānam, adhyātmajñānam, bahirdhājñānam, adhyātmabahirdhājñānam, karmaṇyajñānam, vipāke'jñānam, karmavipāke'jñānam, buddhe'jñānam, dharme'jñānam, saṃghe'jñānam, duḥkhe'jñānam, samudaye'jñānam, nirodhe'jñānam, mārge'jñānam, hetāvajñānam, hetusamutpanneṣu dharmeṣvajñānam, kuśalākuśaleṣu sāvadyānavadyeṣu sevitavyāsevitavyeṣu hīnapraṇītakṛṣṇaśuklasapratibhāgapratītyasamutpanneṣu dharmeṣvajñānam, ṣaṭsu vā punaḥ sparśāyataneṣu yathābhūta(tā ?) saṃprativedhaḥ iti | yadatra tatra yathābhūtasyājñānam, adarśanam, anabhisamayaḥ, tamaḥ, saṃmohaḥ, avidyāndhakāram, iyamucyate'vidyā ||
 
 avidyāpratyayāḥ saṃskārāḥ katame ? trayaḥ saṃskārāḥ-kāyasaṃskārāḥ vāksaṃskārāḥ manaḥsaṃskārā iti ||
 
-saṃskārapratyayaṃ vijñānamiti  vijñānaṃ katamat ? ṣaḍ vijñānakāyāḥ-cakṣurvijñānaṃ śrotraghrāṇajihvākāyamanovijñānam ||
+saṃskārapratyayaṃ vijñānamiti vijñānaṃ katamat ? ṣaḍ vijñānakāyāḥ-cakṣurvijñānaṃ śrotraghrāṇajihvākāyamanovijñānam ||
 
-vijñānapratyayaṃ nāmarūpamiti nāma katamat ?catvāra arūpiṇaḥ skandhāḥ | katame catvāraḥ ? vedanāskandhaḥ saṃjñāskandhaḥ saṃskāraskandhaḥ vijñānaskandhaḥ | rūpaṃ katamat? yat kiṃcidrūpam, sarvaṃ tat catvāri mahābhūtāni | catvāri ca  mahābhūtānyupādāya itīdaṃ ca nāma, tadaikadhyamabhisaṃkṣipya nāmarūpamityucyate ||
+vijñānapratyayaṃ nāmarūpamiti nāma katamat ?catvāra arūpiṇaḥ skandhāḥ | katame catvāraḥ ? vedanāskandhaḥ saṃjñāskandhaḥ saṃskāraskandhaḥ vijñānaskandhaḥ | rūpaṃ katamat? yat kiṃcidrūpam, sarvaṃ tat catvāri mahābhūtāni | catvāri ca mahābhūtānyupādāya itīdaṃ ca nāma, tadaikadhyamabhisaṃkṣipya nāmarūpamityucyate ||
 
 nāmarūpapratyayaṃ ṣaḍāyatanamiti ṣaḍāyatanaṃ katamat ? ṣaḍādhyātmikānyāyatanāni | cakṣurādhyātmikamāyatanaṃ śrotaghrāṇajihvākāyamanaādhyātmikamāyatanam ||
 
-ṣaḍāyatanapratyayaḥ  sparśa iti sparśaḥ katamaḥ ? ṣaṭ sparśakāyāḥ | cakṣuḥsaṃsparśaḥ śrotraghrāṇajihvākāyamanaḥsaṃsparśaḥ ||
+ṣaḍāyatanapratyayaḥ sparśa iti sparśaḥ katamaḥ ? ṣaṭ sparśakāyāḥ | cakṣuḥsaṃsparśaḥ śrotraghrāṇajihvākāyamanaḥsaṃsparśaḥ ||
 
 sparśapratyayā vedaneti vedanā katamā ? tisro vedanāḥ | sukhā duḥkhā aduḥkhāsukhā ca ||
 
@@ -57,7 +58,7 @@ jātipratyayaṃ jarāmaraṇamiti jarā katamā ? yattat khālatyaṃ pālitya�
 
 maraṇaṃ karamat ? yā teṣāṃ teṣāṃ sattvānāṃ tasmāttasmāt sattvanikāyāt cyutiḥ cyavanato bhedaḥ antarahāṇiḥ āyuṣo hāṇiḥ uṣmaṇo hāṇiḥ jīvitendriyasya nirodhaḥ skandhānāṃ nikṣepaḥ maraṇaṃ kālakriyā| idamucyate maraṇamiti | idaṃ ca maraṇa pūrvikā ca jarā, tadubhayamaikadhyamabhisaṃkṣipya jarāmaraṇamityucyate ||
 
-ayamucyate pratītyasamutpādasya vibhaṅgaḥ | pratītyasamutpādasyādiṃ vo deśayiṣyāmi iti vibhaṅgaṃ ca iti  vo yaduktam, tadetat pratyuktam ||
+ayamucyate pratītyasamutpādasya vibhaṅgaḥ | pratītyasamutpādasyādiṃ vo deśayiṣyāmi iti vibhaṅgaṃ ca iti vo yaduktam, tadetat pratyuktam ||
 
 idamavocadbhagavān | āttamanasaste bhikṣavo bhagavato bhāṣitamabhyanandan ||
 

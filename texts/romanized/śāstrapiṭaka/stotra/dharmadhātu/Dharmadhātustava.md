@@ -1,10 +1,13 @@
 ---
 title: Dharmadhātustava
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/dharmadhātu
 category_path: Romanized»śāstrapiṭaka»stotra»dharmadhātu
 book_id: 796
 source_url: https://www.dsbcproject.org/canon-text/book/796
+source_edition: 'Dharmadhātustava. ed. Liu Zhen. Bejing & Hamburg: China Tibetology Publishing House, 2015.'
 chapters_count: 1
 bibliography:
   Title: Dharmadhātustava
@@ -27,642 +30,400 @@ technical_details:
 
 dharmadhātustava
 
-dharmadhāto' namas tubhyaṃ
+dharmadhāto' namas tubhyaṃ sarvasattveṣv avasthita|  
+yasya te aparijñānād bhramanti tribhavālaye||
 
-sarvasattveṣv avasthita|  
-yasya te aparijñānād
+<1>
 
-bhramanti tribhavālaye|| <1>
+ye eva dhātuḥ saṃsāre śodhyamānaḥ sa eva tu|  
+śuddhaḥ sa eva nirvāṇe dharmakāyaḥ sa eva hi||
 
-ye eva dhātuḥ saṃsāre
+<2>
 
-śodhyamānaḥ sa eva tu|  
-śuddhaḥ sa eva nirvāṇe
+yathā hi kṣīrasammiśaraṃ sarpimaṇḍaṃ na dṛśyate tathā hi kleśasammiśro dharmadhātur na dṛśyate|| <3>
 
-dharmakāyaḥ sa eva hi||  <2>
+yathā viśodhitaṃ kṣīraṃ ghṛtadravyaṃ sunirmalam|  
+tathā viśodhitāḥ kleśā dharmadhātuḥ sunirmalaḥ||
 
-yathā hi kṣīrasammiśaraṃ
+<4>
 
-sarpimaṇḍaṃ na dṛśyate
+yathā dīpo ghaṭastho hi na kiñcid avabhāsate|  
+tathā kleśaghaṭastho hi dharmadhātur na bhāsate||
 
-tathā hi kleśasammiśro
+<5>
 
-dharmadhātur na dṛśyate||  <3>
+yena yena hi pārśvena cchidrībhavati tad ghaṭam|  
+tena tena hi pārśvena raśmayas tasya nirgatāḥ||
 
-yathā viśodhitaṃ kṣīraṃ
+<6>
 
-ghṛtadravyaṃ sunirmalam|  
-tathā viśodhitāḥ kleśā
+yadā samādhivajreṇa bhinnaṃ bhavati tad ghaṭam|  
+sa tadākāśaparyantaṃ samantād avabhāsate||
 
-dharmadhātuḥ sunirmalaḥ||  <4>
+<7>
 
-yathā dīpo ghaṭastho hi
+dharmadhātur na cotpanno na niruddhaḥ kadācana|  
+sarvakālam asaṅkliṣṭa ādimadhyāntanirmalaḥ||
 
-na kiñcid avabhāsate|  
-tathā kleśaghaṭastho hi
+<8>
 
-dharmadhātur na bhāsate||  <5>
+yathā vaiḍuryaratnaṃ hi sarvakālaprabhāsvaram|  
+pāṣāṇakośe sañchannam ābhā tasya na rājate||
 
-(1)
+<9>
 
-yena yena hi pārśvena
+evaṃ hi kleśasañchanno dharmadhātuḥ sunirmalaḥ|  
+nāsau bhrājati saṃsāre nirvāṇe tu prabhāsvaraḥ||
 
-cchidrībhavati tad ghaṭam|  
-tena tena hi pārśvena
+<10> gotre ca sati vyāyāmo jātarūpanidarśanāt|  
+gotre asati vyāyāmaḥ śramaḥ kevalam iṣyate||
 
-raśmayas tasya nirgatāḥ||  <6>
+<11>
 
-yadā samādhivajreṇa
+yathā hi tuṣasañchannaṃ na dhānyaṃ tat phalaṃ matam|  
+tathā hi kleśasañchanno nāsau buddheti kalpyate||
 
-bhinnaṃ bhavati tad ghaṭam|  
-sa tadākāśaparyantaṃ
+<12>
 
-samantād avabhāsate|| <7>
+yathā hi tuṣanirmuktaṃ tat phalaṃ pratibhāsate|  
+tathā hi kleśanirmukto dharmakāyaḥ prabhāsate||
 
-dharmadhātur na cotpanno
+<13>
 
-na niruddhaḥ kadācana|  
-sarvakālam asaṅkliṣṭa
+upamā kriyate loke kadalyā nāsti sāratā|  
+phalāni tasya sārāṇi bhakṣyate amṛtopamā||
 
-ādimadhyāntanirmalaḥ|| <8>
+<14>
 
-yathā vaiḍuryaratnaṃ hi
+evaṃ hy asāre saṃsāre nirvṛte kleśasāgare|
 
-sarvakālaprabhāsvaram|  
-pāṣāṇakośe sañchannam
+phalaṃ tasyāpi buddhatvam amṛtaṃ sarvadehinām|| <15>
 
-ābhā tasya na rājate|| <9>
+evaṃ hi sarvabījeṣu sādṛśyāṃ jāyate phalam|  
+bījair vinā phalaṃ nāsti kaḥ prājñaḥ pratipatsyate||
 
-evaṃ hi kleśasañchanno
+<16>
 
-dharmadhātuḥ sunirmalaḥ|  
-nāsau bhrājati saṃsāre
+bījabhūtas tv asau dhātur dharmāṇām āśrayo mataḥ|  
+śodhyamānaḥ krameṇaivaṃ buddhatvāspadam āvahet||
 
-nirvāṇe tu prabhāsvaraḥ|| <10>
+<17>
 
-gotre ca sati vyāyāmo
+nirmālau candrasūryau hi āvṛtau pañcabhir malaiḥ|  
+abhranīhāradhūmena rāhuvaktrarajādibhiḥ||
 
-(2)
+<18>
 
-jātarūpanidarśanāt|  
-gotre asati vyāyāmaḥ
+evaṃ prabhāsvaraṃ cittam āvṛtaṃ pañcabhir malaiḥ|  
+kāmavyāpādamiddhena auddhatyavicikitsayā||
 
-śramaḥ kevalam iṣyate|| <11>
+<19>
 
-yathā hi tuṣasañchannaṃ
+agniśaucaṃ yathā vastraṃ malinaṃ vividhair malaiḥ|  
+agnimadhye yathā kṣiptaṃ malaṃ dagdhaṃ na vastratā||
 
-na dhānyaṃ tat phalaṃ matam|  
-tathā hi kleśasañchanno
+<20>
 
-nāsau buddheti kalpyate|| <12>
+evaṃ prabhāsvaraṃ cittaṃ malinaṃ rāgajair malaiḥ|  
+jñānāgninā malaṃ dagdhaṃ na dagdhaṃ tat prabhāsvaram||
 
-yathā hi tuṣanirmuktaṃ
+<21>
 
-tat phalaṃ pratibhāsate|  
-tathā hi kleśanirmukto
+śūnyatāhārakāḥ sūtrā ye kecid bhāṣitā jinaiḥ|  
+sarvais taiḥ kleśavyāvṛttir naiva dhātor vināśanam||
 
-dharmakāyaḥ prabhāsate|| <13>
+<22>
 
-upamā kriyate loke
+pṛthivyantarhitaṃ toyaṃ yathā tiṣṭhati nirmalam|  
+kleśair antaritaṃ jñānaṃ tathābhāti sunirmalam||
 
-kadalyā nāsti sāratā|  
-phalāni tasya sārāṇi
+<23>
 
-bhakṣyate amṛtopamā|| <14>
+dharmadhātur yato nātmā na ca strīnṛnapuṃsakaḥ|
 
-evaṃ hy asāre saṃsāre
+sarvagrāhavinirmuktaḥ katham ātmeti kalpyate|| <24>
 
-nirvṛte kleśasāgare|  
-(3)
+sarve dharmā hy asaṃsaktāḥ strīpuṃstvaṃ hi na vidyate|  
+rāgāndhavineyārthāya strīpuṃstvaṃ hi pradarśitam||
 
-phalaṃ tasyāpi buddhatvam
+<25>
 
-amṛtaṃ sarvadehinām|| <15>
+anityaduḥkhaśūnyeti cittanidhyaptayas trayaḥ|  
+paramā cittanidhyaptir dharmāṇāṃ niḥsvabhāvatā||
 
-evaṃ hi sarvabījeṣu
+<26>
 
-sādṛśyāṃ jāyate phalam|  
-bījair vinā phalaṃ nāsti
+yathā hi garbho garbhiṇyāṃ vidyate na ca dṛśyate|  
+tathā hi kleśasañchannaṃ dharmatattvaṃ na dṛśyate||
 
-kaḥ prājñaḥ pratipatsyate|| <16>
+<27>
 
-bījabhūtas tv asau dhātur
+caturṇāṃ hi vikalpānām utpattir bhūtabhautikāt|  
+ahaṃmamavikalpo hi nāmasañjñānimittajaḥ||
 
-dharmāṇām āśrayo mataḥ|  
-śodhyamānaḥ krameṇaivaṃ
+<28>
 
-buddhatvāspadam āvahet|| <17>
+praṇidhānaṃ hi buddhānāṃ nirābhāsam alakṣaṇam|  
+pratyāmavedyayogitvād buddhānāṃ nityadharmatā||
 
-nirmālau candrasūryau hi
+<29>
 
-āvṛtau pañcabhir malaiḥ|  
-abhranīhāradhūmena
+yathā śaśaviṣāṇāṃ hi kalpyamānaṃ na vidyate|  
+tathā hi sarvadharmeṣu kalpitaṃ naiva vidyate||
 
-rāhuvaktrarajādibhiḥ|| <18>
+<30>
 
-evaṃ prabhāsvaraṃ cittam
+paramāṇurajaḥ kintu goviṣānaṃ na vidyate|  
+yathā pūrvaṃ tathā paścāt tasya kiṃ kalpyate buddhaiḥ||
 
-āvṛtaṃ pañcabhir malaiḥ|  
-kāmavyāpādamiddhena
+<31>
 
-auddhatyavicikitsayā|| <19>
+pratītyopadyate caiva pratītya ca nirudhyate|  
+ekasya sambhavo nāsti kathaṃ bālair vikalpyate||
 
-(4)
+<32>
 
-agniśaucaṃ yathā vastraṃ
+śaśagośṛṅgadṛṣṭānatam ubhau kalpitalakṣaṇau|  
+madhyamā pratipadyeta yathā sugatadharmatā||
 
-malinaṃ vividhair malaiḥ|  
-agnimadhye yathā kṣiptaṃ
+<33>
 
-malaṃ dagdhaṃ na vastratā|| <20>
+yathā candrārkatārāṇāṃ svaccha udakabhājane|  
+dṛśyate pratibimbaṃ hi tathā niṣpannalakṣaṇam||
 
-evaṃ prabhāsvaraṃ cittaṃ
+<34>
 
-malinaṃ rāgajair malaiḥ|  
-jñānāgninā malaṃ dagdhaṃ
+ādhimadhyāntakalyāṇam avisaṃvādakaṃ dhruvam|  
+yasya caivaṃvidhānātmā katham ātmeti kalpyate||
 
-na dagdhaṃ tat prabhāsvaram|| <21>
+<35>
 
-śūnyatāhārakāḥ sūtrā
+grīṣmakāle yathā vāri uṣṇam ity abhidhīyate|  
+tad eva śītakāleṣu śītam ity abhidhīyate||
 
-ye kecid bhāṣitā jinaiḥ|  
-sarvais taiḥ kleśavyāvṛttir
+<36>
 
-naiva dhātor vināśanam|| <22>
+āvṛtaṃ kleśajālena cittam ity abhidhīyate|
 
-pṛthivyantarhitaṃ toyaṃ
+tad eva kleśāpagamād buddha ity abhidhīyate|| <37>
 
-yathā tiṣṭhati nirmalam|  
-kleśair antaritaṃ jñānaṃ
+cakṣuḥ pratītya rūpaṃ ca avabhāsāḥ sunirmalāḥ|  
+anutpannāniruddhās te dharmadhātuṃ prajānatha||
 
-tathābhāti sunirmalam|| <23>
+<38>
 
-dharmadhātur yato nātmā
+śrotram pratītya śabdaṃ ca cittaṃ vijñaptayas trayaḥ|  
+śrūyate svavikalpena dharmadhātur alakṣaṇaḥ||
 
-na ca strīnṛnapuṃsakaḥ|  
-(5)
+<39>
 
-sarvagrāhavinirmuktaḥ
+ghrāṇaṃ gandhāśritaṃ ghrāṇi arūpam anidarśanam|  
+ghrāṇavijñānatathātā dharmadhātur vikalpyate||
 
-katham ātmeti kalpyate|| <24>
+<40>
 
-sarve dharmā hy asaṃsaktāḥ
+jihvā svabhāvaśūnyā hi rasadhātur viviktatā|
 
-strīpuṃstvaṃ hi na vidyate|  
-rāgāndhavineyārthāya
+apratiṣṭhitavijñānaṃ dharmadhātusvabhāvatā|| <41>
 
-strīpuṃstvaṃ hi pradarśitam|| <25>
+śuddhakāyasvabhāvena sparśapratyayalakṣaṇam|  
+pratyayebhyo vinirmuktaṃ dharmadhātuṃ vadāmy aham||
 
-anityaduḥkhaśūnyeti
+<42>
 
-cittanidhyaptayas trayaḥ|  
-paramā cittanidhyaptir
+manaḥ pradhānadharmeṣu kalpyakalpanavarjitam|  
+dharmāṇāṃ niḥsvabhāvatvaṃ dharmadhātur vibhāvyate||
 
-dharmāṇāṃ niḥsvabhāvatā|| <26>
+<43>
 
-yathā hi garbho garbhiṇyāṃ
+paśyate śṛṇute ghrāti svādate spṛśatīti ca|  
+dharmān vijānate yogī evaṃ niṣpannalakṣaṇam||
 
-vidyate na ca dṛśyate|  
-tathā hi kleśasañchannaṃ
+<44>
 
-dharmatattvaṃ na dṛśyate|| <27>
+cakṣuḥ śrotraṃ ca ghrāṇaṃ ca jihvā kāyo manas tathā|  
+ṣaḍāyatanaṃ viśuddham etat tattvasya lakṣaṇam||
 
-caturṇāṃ hi vikalpānām
+<45>
 
-utpattir bhūtabhautikāt|  
-ahaṃmamavikalpo hi
+cittam eva dvidhā dṛṣṭaṃ loki lokottaraṃ ca yat|  
+ātmagrāheṇa saṃsāraḥ pratyātma tathātā hi tat||
 
-(6)
+<46>
 
-nāmasañjñānimittajaḥ|| <28>
+rāgakṣayo hi nirvāṇaṃ dveṣamohakṣayaś ca yat|  
+tasya bodhāya buddhatvaṃ śaraṇaṃ sarvadehinām||
 
-praṇidhānaṃ hi buddhānāṃ
+<47>
 
-nirābhāsam alakṣaṇam|  
-pratyāmavedyayogitvād
+asmiṃ kalevare sarvaṃ jñānam ajñānam eva ca|  
+badhyate svavikalpena mucyate svaparijñayā||
 
-buddhānāṃ nityadharmatā|| <29>
+<48>
 
-yathā śaśaviṣāṇāṃ hi
+bodhir na dūre nāsanne na gatā nāpi vāgatā|  
+na dṛśyate dṛśyate caiva atraiva kleśapañjare||
 
-kalpyamānaṃ na vidyate|  
-tathā hi sarvadharmeṣu
+<49>
 
-kalpitaṃ naiva vidyate|| <30>
+uktaṃ ca sūtravargeṣu viharaty ātmacintakaḥ|  
+prajñādīpavihāreṇa paramāṃ śāntim āgataḥ||
 
-paramāṇurajaḥ kintu
+<50>
 
-goviṣānaṃ na vidyate|  
-yathā pūrvaṃ tathā paścāt
+na bodher dūraṃ sañjñī syān na sāsannā ca sañjñinaḥ|  
+ṣaṇṇāṃ hi viṣayābhāso yathābhūtaṃ parijñāyā||
 
-tasya kiṃ kalpyate buddhaiḥ|| <31>
+<51>
 
-pratītyopadyate caiva
+yathādakena sammiśraṃ kṣīram ekatra bhājane|  
+kṣīraṃ pibanti haṃsā hi udakaṃ ca tathā sthitam||
 
-pratītya ca nirudhyate|  
-ekasya sambhavo nāsti
+<52>
 
-kathaṃ bālair vikalpyate|| <32>
+evaṃ hi kleśasammiśraṃ jñānam ekatra bhājane|  
+pibanti yogino jñānam ajñānaṃ sphorayanti te||
 
-(7)
+<53>
 
-śaśagośṛṅgadṛṣṭānatam
+ahaṃ mameti vā grāho yāvad bāhyo vikalpyate|  
+dṛṣṭe viṣayanairātmye bhavabījaṃ nirudhyate||
 
-ubhau kalpitalakṣaṇau|  
-madhyamā pratipadyeta
+<54>
 
-yathā sugatadharmatā|| <33>
+buddho hi parinirvāti śucir nityaśubhālayaḥ|  
+kalpayanti dvayaṃ bālā advayaṃ yogināṃ padam||
 
-yathā candrārkatārāṇāṃ
+<55>
 
-svaccha udakabhājane|  
-dṛśyate pratibimbaṃ hi
+duṣkarair vividhair dānaiḥ śīlaiḥ sattvārthasaṅgrahaiḥ|  
+sattvopakārakṣāntyā ca dhātupuṣṭir iyaṃ tridhā||
 
-tathā niṣpannalakṣaṇam|| <34>
+<56>
 
-ādhimadhyāntakalyāṇam
+vīryaṃ ca sarvadharmeṣu dhyāne cittaṃ pracāritam|  
+prajñāyām acalaṃ nityaṃ bodhipuṣṭir iyaṃ punaḥ||
 
-avisaṃvādakaṃ dhruvam|  
-yasya caivaṃvidhānātmā
+<57>
 
-katham ātmeti kalpyate|| <35>
+upāyasahitā prajñā praṇidhānair viśodhitā|  
+baleṣu suṣṭhitaṃ jñānaṃ dhātupuṣṭiś caturvidhā||
 
-grīṣmakāle yathā vāri
+<58>
 
-uṣṇam ity abhidhīyate|  
-tad eva śītakāleṣu
+mā bhodhisattvān tu vandeti atidurbhāṣitaṃ kṛtam| bodhisattvam ajīvaṃ tu ---------- <59>
 
-śītam ity abhidhīyate|| <36>
+---------- ---------- ---------- ---------- <60>
 
-āvṛtaṃ kleśajālena
+---------- sannidhāyātra cintayet| guḍaśarkarakhaṇḍānām utpattis tatra jāyate|| <61>
 
-cittam ity abhidhīyate|  
-(8)
+rakṣite bodhicitte hi sannidhāyātra cintayet|  
+arhatpratyekabuddhānām utpattis tatra jāyate||
 
-tad eva kleśāpagamād
+<62>
 
-buddha ity abhidhīyate|| <37>
+yathā śālyāṅkurādīnāṃ rakṣāṃ kurvanti kārṣikāḥ|  
+tathāśrayādhimuktānāṃ rakṣāṃ kurvanti nāyakāḥ||
 
-cakṣuḥ pratītya rūpaṃ ca
+<63>
 
-avabhāsāḥ sunirmalāḥ|  
-anutpannāniruddhās te
+yathā kṛṣṇacaturdaśyāṃ dṛśyate candravigraham| tathāgrayānādhimuktānāṃ dṛśyate buddhavigraham| <64>
 
-dharmadhātuṃ prajānatha|| <38>
+yathaiva bālacandrasya dṛṣṭā vṛddhiḥ kṣaṇe kṣaṇe|  
+tathā bhūmipraviṣṭānāṃ dṛṣṭā vṛddhiḥ kṣaṇe kṣaṇe||
 
-śrotram pratītya śabdaṃ ca
+<65>
 
-cittaṃ vijñaptayas trayaḥ|  
-śrūyate svavikalpena
+yathā hi pañcadaśyāṃ vai pūrṇacandro hi jāyate|  
+tathā niṣṭhāgatābhūmyāṃ dharmakāyo hi jāyate||
 
-dharmadhātur alakṣaṇaḥ|| <39>
+<66>
 
-ghrāṇaṃ gandhāśritaṃ ghrāṇi
+adhimuktidṛḍhaṃ yasya buddhe dharme ca nityaśaḥ|  
+utpādayati tac cittam anivartyam bhave bhave||
 
-arūpam anidarśanam|  
-ghrāṇavijñānatathātā
+<67>
 
-dharmadhātur vikalpyate|| <40>
+kṛṣṇāśrayaparāvṛttiḥ śuklāśrayaparigrahaḥ|
 
-jihvā svabhāvaśūnyā hi
+tadā tasyāvabodhena muditety abhidhīyate|| <68>
 
-rasadhātur viviktatā|  
-(9)
+malimaṃ nityakālaṃ hi rāgādyair vividhair malaiḥ|  
+malābhāve ca yā śuddhiḥ vimalety abhidhīyate||
 
-apratiṣṭhitavijñānaṃ
+<69>
 
-dharmadhātusvabhāvatā|| <41>
+nirodhāt kleśajālasya prabhābhrājavinirmalā|  
+apramāṇāndhakārasya vigatā tu prabhākarī||
 
-śuddhakāyasvabhāvena
+<70>
 
-sparśapratyayalakṣaṇam|  
-pratyayebhyo vinirmuktaṃ
+śuddhā prabhāsvarā nityaṃ saṅgajaiḥ parivarjitā|  
+jñānārciṣaiḥ parivṛtā bhūmir arciṣmatī matā||
 
-dharmadhātuṃ vadāmy aham|| <42>
+<71>
 
-manaḥ pradhānadharmeṣu
+sarvavidyākalāśilpadhyānānāṃ ca vicitratā|  
+durjayānāṃ hi kleśānāṃ vijayā tu sudurjayā||
 
-kalpyakalpanavarjitam|  
-dharmāṇāṃ niḥsvabhāvatvaṃ
+<72>
 
-dharmadhātur vibhāvyate|| <43>
+tisṛṇām api bodhīnāṃ saṅgrahaḥ sarvasampadām|  
+utpādavyayagambhīrā bhūmis tv abhimukhībhūtā||
 
-paśyate śṛṇute ghrāti
+<73>
 
-svādate spṛśatīti ca|  
-dharmān vijānate yogī
+krīḍate raśmijālena cakravyūhaiḥ samantataḥ|  
+trilokāt tīrṇapaṅkaughair dūraṅgamā iti smṛtā||
 
-evaṃ niṣpannalakṣaṇam|| <44>
+<74>
 
-cakṣuḥ śrotraṃ ca ghrāṇaṃ ca
+buddhaiḥ sandhriyamāṇo'sau praviṣṭo jñānasāgare|  
+anābhogavaśiprāptaḥ akampyā mārakiṅkaraiḥ||
 
-jihvā kāyo manas tathā|  
-ṣaḍāyatanaṃ viśuddham
+<75>
 
-etat tattvasya lakṣaṇam|| <45>
+pratisaṃvitsu sarvāsu sa yogī pāramīgataḥ|  
+dharmadeśana sāṅkathyair bhūmiḥ sādhumatī smṛtā||
 
-(10)
+<76>
 
-cittam eva dvidhā dṛṣṭaṃ
+kāyaṃ jñānamayaṃ rāmyam ākāśam iva nirmalam| sandhārayati buddhānāṃ dharmameghā samantataḥ| <77>
 
-loki lokottaraṃ ca yat|  
-ātmagrāheṇa saṃsāraḥ
+āśrayaḥ sarvadharmāṇāṃ caryāphalaparigrahaḥ|  
+āśrayasya parāvṛttir dharmakāyo'bhidhīyate||
 
-pratyātma tathātā hi tat|| <46>
+<78>
 
-rāgakṣayo hi nirvāṇaṃ
+acintyo vāsanād muktaś cintyaḥ saṃsāravāsanaḥ|  
+tvam acintyo'si sarveṣāṃ kas tvā vijñātum arhati||
 
-dveṣamohakṣayaś ca yat|  
-tasya bodhāya buddhatvaṃ
+<79>
 
-śaraṇaṃ sarvadehinām|| <47>
+sarvavāgviṣayātītaṃ sarvendriyam agocaram|  
+manovijñānagamyo'si yo'si yo'si namo'stu te||
 
-asmiṃ kalevare sarvaṃ
+<80>
 
-jñānam ajñānam eva ca|  
-badhyate svavikalpena
+krameṇa samudānītā buddhaputrā mahāyaśāḥ|  
+dharmameghena jñānena śūnyaṃ paśyanti dharmatām||
 
-mucyate svaparijñayā|| <48>
+<81>
 
-bodhir na dūre nāsanne
+yadā prakṣālitaṃ cittam uttīrṇaṃ bhavasāgarāt|
 
-na gatā nāpi vāgatā|  
-na dṛśyate dṛśyate caiva
+mahāpadmamayaṃ tasya āsanaṃ sampratiṣṭhati|| <82>
 
-(11)
+anekaratnapattrābhaṃ lakṣaṇojjvalakalpikam|  
+anekaiḥ padmakoṭībhiḥ samantāt parivāritam||
 
-atraiva kleśapañjare|| <49>
+<83>
 
-uktaṃ ca sūtravargeṣu
+daśabhiś ca balair bālas tiṣṭhate bālacandravat|  
+kleśair malinasattvānāṃ na paśyati tathāgatam||
 
-viharaty ātmacintakaḥ|  
-prajñādīpavihāreṇa
+<84>
 
-paramāṃ śāntim āgataḥ|| <50>
+yadā pretāḥ samantāt tu śuṣkaṃ paśyanti sāgaram| tathaivājñānadagdhānāṃ buddho nāstīti kalpanā| <85>
 
-na bodher dūraṃ sañjñī syān
-
-na sāsannā ca sañjñinaḥ|  
-ṣaṇṇāṃ hi viṣayābhāso
-
-yathābhūtaṃ parijñāyā|| <51>
-
-yathādakena sammiśraṃ
-
-kṣīram ekatra bhājane|  
-kṣīraṃ pibanti haṃsā hi
-
-udakaṃ ca tathā sthitam|| <52>
-
-evaṃ hi kleśasammiśraṃ
-
-jñānam ekatra bhājane|  
-pibanti yogino jñānam
-
-ajñānaṃ sphorayanti te|| <53>
-
-ahaṃ mameti vā grāho
-
-yāvad bāhyo vikalpyate|  
-dṛṣṭe viṣayanairātmye
-
-(12)
-
-bhavabījaṃ nirudhyate|| <54>
-
-buddho hi parinirvāti
-
-śucir nityaśubhālayaḥ|  
-kalpayanti dvayaṃ bālā
-
-advayaṃ yogināṃ padam|| <55>
-
-duṣkarair vividhair dānaiḥ
-
-śīlaiḥ sattvārthasaṅgrahaiḥ|  
-sattvopakārakṣāntyā ca
-
-dhātupuṣṭir iyaṃ tridhā|| <56>
-
-vīryaṃ ca sarvadharmeṣu
-
-dhyāne cittaṃ pracāritam|  
-prajñāyām acalaṃ nityaṃ
-
-bodhipuṣṭir iyaṃ punaḥ|| <57>
-
-upāyasahitā prajñā
-
-praṇidhānair viśodhitā|  
-baleṣu suṣṭhitaṃ jñānaṃ
-
-dhātupuṣṭiś caturvidhā|| <58>
-
-mā bhodhisattvān tu vandeti
-
-(13)
-
-atidurbhāṣitaṃ kṛtam|  
-bodhisattvam ajīvaṃ tu
-
----------- <59>
-
-----------
-
-----------
-
-----------
-
----------- <60>
-
-----------
-
-sannidhāyātra cintayet|  
-guḍaśarkarakhaṇḍānām
-
-utpattis tatra jāyate||  <61>
-
-rakṣite bodhicitte hi
-
-sannidhāyātra cintayet|  
-arhatpratyekabuddhānām
-
-utpattis tatra jāyate||  <62>
-
-yathā śālyāṅkurādīnāṃ
-
-rakṣāṃ kurvanti kārṣikāḥ|  
-tathāśrayādhimuktānāṃ
-
-(14)
-
-rakṣāṃ kurvanti nāyakāḥ||  <63>
-
-yathā kṛṣṇacaturdaśyāṃ
-
-dṛśyate candravigraham|  
-tathāgrayānādhimuktānāṃ
-
-dṛśyate buddhavigraham|  <64>
-
-yathaiva bālacandrasya
-
-dṛṣṭā vṛddhiḥ kṣaṇe kṣaṇe|  
-tathā bhūmipraviṣṭānāṃ
-
-dṛṣṭā vṛddhiḥ kṣaṇe kṣaṇe||  <65>
-
-yathā hi pañcadaśyāṃ vai
-
-pūrṇacandro hi jāyate|  
-tathā niṣṭhāgatābhūmyāṃ
-
-dharmakāyo hi jāyate||  <66>
-
-adhimuktidṛḍhaṃ yasya
-
-buddhe dharme ca nityaśaḥ|  
-utpādayati tac cittam
-
-anivartyam bhave bhave||  <67>
-
-kṛṣṇāśrayaparāvṛttiḥ
-
-śuklāśrayaparigrahaḥ|  
-(15)
-
-tadā tasyāvabodhena
-
-muditety abhidhīyate||  <68>
-
-malimaṃ nityakālaṃ hi
-
-rāgādyair vividhair malaiḥ|  
-malābhāve ca yā śuddhiḥ
-
-vimalety abhidhīyate||  <69>
-
-nirodhāt kleśajālasya
-
-prabhābhrājavinirmalā|  
-apramāṇāndhakārasya
-
-vigatā tu prabhākarī||  <70>
-
-śuddhā prabhāsvarā nityaṃ
-
-saṅgajaiḥ parivarjitā|  
-jñānārciṣaiḥ parivṛtā
-
-bhūmir arciṣmatī matā|| <71>
-
-sarvavidyākalāśilpa-
-
-dhyānānāṃ ca vicitratā|  
-durjayānāṃ hi kleśānāṃ
-
-vijayā tu sudurjayā|| <72>
-
-tisṛṇām api bodhīnāṃ
-
-saṅgrahaḥ sarvasampadām|  
-utpādavyayagambhīrā
-
-bhūmis tv abhimukhībhūtā|| <73>
-
-(16)
-
-krīḍate raśmijālena
-
-cakravyūhaiḥ samantataḥ|  
-trilokāt tīrṇapaṅkaughair
-
-dūraṅgamā iti smṛtā|| <74>
-
-buddhaiḥ sandhriyamāṇo'sau
-
-praviṣṭo jñānasāgare|  
-anābhogavaśiprāptaḥ
-
-akampyā mārakiṅkaraiḥ|| <75>
-
-pratisaṃvitsu sarvāsu
-
-sa yogī pāramīgataḥ|  
-dharmadeśana sāṅkathyair
-
-bhūmiḥ sādhumatī smṛtā|| <76>
-
-kāyaṃ jñānamayaṃ rāmyam
-
-ākāśam iva nirmalam|  
-sandhārayati buddhānāṃ
-
-dharmameghā samantataḥ| <77>
-
-āśrayaḥ sarvadharmāṇāṃ
-
-(17)
-
-caryāphalaparigrahaḥ|  
-āśrayasya parāvṛttir
-
-dharmakāyo'bhidhīyate|| <78>
-
-acintyo vāsanād muktaś
-
-cintyaḥ saṃsāravāsanaḥ|  
-tvam acintyo'si sarveṣāṃ
-
-kas tvā vijñātum arhati|| <79>
-
-sarvavāgviṣayātītaṃ
-
-sarvendriyam agocaram|  
-manovijñānagamyo'si
-
-yo'si yo'si namo'stu te|| <80>
-
-krameṇa samudānītā
-
-buddhaputrā mahāyaśāḥ|  
-dharmameghena jñānena
-
-śūnyaṃ paśyanti dharmatām|| <81>
-
-yadā prakṣālitaṃ cittam
-
-uttīrṇaṃ bhavasāgarāt|  
-(18)
-
-mahāpadmamayaṃ tasya
-
-āsanaṃ sampratiṣṭhati|| <82>
-
-anekaratnapattrābhaṃ
-
-lakṣaṇojjvalakalpikam|  
-anekaiḥ padmakoṭībhiḥ
-
-samantāt parivāritam|| <83>
-
-daśabhiś ca balair bālas
-
-tiṣṭhate bālacandravat|  
-kleśair malinasattvānāṃ
-
-na paśyati tathāgatam|| <84>
-
-yadā pretāḥ samantāt tu
-
-śuṣkaṃ paśyanti sāgaram|  
-tathaivājñānadagdhānāṃ
-
-buddho nāstīti kalpanā| <85>
-
-sattvānām alpapuṇyānāṃ
-
-bhagavān kiṃ kariṣyati|  
-jātya .........
-
-(19)
+sattvānām alpapuṇyānāṃ bhagavān kiṃ kariṣyati| jātya .........

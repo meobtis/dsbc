@@ -1,10 +1,13 @@
 ---
 title: Madhyāntavibhāga kārikāḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yogācāra
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 331
 source_url: https://www.dsbcproject.org/canon-text/book/331
+source_edition: 'Madhyanatavibhagashastram. ed. Pandeya, Ramchandra. Delhi: Motilal Banarsidass, 1971.'
 chapters_count: 5
 bibliography:
   Title: Madhyanatavibhagashastram
@@ -13,14 +16,26 @@ bibliography:
   Place of Publication: Delhi
   Year: '1971'
   Book in Other version: N/A
+technical_details:
+  Text Version: Romanized
+  Input Personnel: DSBC Staff
+  Input Date: '2004'
+  Proof Reader: Miroj Shakya
+  Supplier: Nagarjuna Institute of Exact Methods
+  Sponsor: University of the West
+  Parallel Devanāgarī version:
+  - लक्षणपरिच्छेदः प्रथमः
+  - आवरणपरिच्छेदो द्वितीयः
+  - तत्त्वपरिच्छेदस्तृतीयः
+  - प्रतिपक्षभावनाऽवस्थाफलपरिच्छेदश्चतुर्थः
+  - यानाऽनुत्तर्यपरिच्छेदः पञ्चमः
 ---
 
 # Madhyāntavibhāga kārikāḥ
 
 ## Lakṣaṇaparicchedaḥ prathamaḥ
 
-ārya maitreyapraṇītā
-
+ārya maitreyapraṇītā  
 madhyāntavibhāgakārikā
 
 lakṣaṇaparicchedaḥ prathamaḥ
@@ -94,7 +109,7 @@ viśuddhā cedbhavennā'sau vyāyāmo niṣphalo bhavet||22||
 na kliṣṭā nā'pi va'ākliṣṭā śuddhā'śuddhā na caiva sā|  
 prabhāsvaratvāccittasya kleśasyāgantukatvataḥ||23||
 
-||iti lakṣaṇaparicchedaḥ prathamaḥ||
+|| iti lakṣaṇaparicchedaḥ prathamaḥ||
 
 ## Āvaraṇaparicchedo dvitīyaḥ
 
@@ -151,7 +166,7 @@ daśabhūmivipakṣeṇa pratipakṣāstu bhūmayaḥ||16||
 kleśāvaraṇamākhyātaṃ jñeyāvaraṇameva ca|  
 sarvāṇyāvaraṇānīha yatkṣayānmuktiriṣyate||17||
 
-||ityāvaraṇaparicchedo dvitīyaḥ||
+|| ityāvaraṇaparicchedo dvitīyaḥ||
 
 ## Tattvaparicchedastṛtīyaḥ
 
@@ -225,7 +240,7 @@ niryāṇādaparaṃ jñeyaṃ saprajñaptisahetukāt||22||
 
 nimittāt praśamāt sārthāt paścimaṃ samudāhṛtam||
 
-||iti tattvaparicchedastṛtīyaḥ||
+|| iti tattvaparicchedastṛtīyaḥ||
 
 ## Pratipakṣabhāvanā'vasthāphalaparicchedaścaturthaḥ
 
@@ -285,8 +300,9 @@ rucirvṛddhirviśuddhiśca phalametad yathākramam||17||
 uttarottaramādyañca tadabhyāsat samāptitaḥ|  
 ānukūlyād vipakṣācca visaṃyogād viśeṣataḥ||18||
 
-uttarā'nuttaratvācca phalamanyat samāsataḥ|  
-||iti pratipakṣabhāvanādiparicchedaścaturthaḥ||
+uttarā'nuttaratvācca phalamanyat samāsataḥ|
+
+|| iti pratipakṣabhāvanādiparicchedaścaturthaḥ||
 
 ## Yānā'nuttaryaparicchedaḥ pañcamaḥ
 
@@ -385,6 +401,6 @@ nirāvaraṇatā tasyā'praśrabdhisamudāgamaḥ||30||
 śāstraṃ madhyavibhāgaṃ hi gūḍhasārārthameva ca|  
 mahārthañcaiva sarvārthaṃ sarvā'narthapraṇodanam||31||
 
-||iti yānānuttarya paricchedaḥ pañcamaḥ||
+|| iti yānānuttarya paricchedaḥ pañcamaḥ||
 
 samāptā madhyāntavibhāgakārikāḥ

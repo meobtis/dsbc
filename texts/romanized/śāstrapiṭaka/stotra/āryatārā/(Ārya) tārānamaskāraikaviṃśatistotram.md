@@ -1,10 +1,13 @@
 ---
 title: (Ārya) tārānamaskāraikaviṃśatistotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/āryatārā
 category_path: Romanized»śāstrapiṭaka»stotra»āryatārā
 book_id: 113
 source_url: https://www.dsbcproject.org/canon-text/book/113
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,10 +28,8 @@ technical_details:
 
 # (Ārya) tārānamaskāraikaviṃśatistotram
 
-(ārya) tārānamaskāraikaviṃśatistotram
-
-om namo bhagavatyai āryaśrī-ekaviṃśatitārāyai
-
+(ārya) tārānamaskāraikaviṃśatistotram  
+om namo bhagavatyai āryaśrī-ekaviṃśatitārāyai  
 namastāre ture vīre kṣaṇadyutinibhekṣaṇe|  
 trailokyanāthavaktrābjavikasatkamalodbhave|| 1||
 
@@ -110,6 +111,5 @@ anyeṣāṃ caiva sattvānāṃ dvisaptamabhivartitam|| 26||
 putrakāmo labhet putraṃ ghanakāmo labheddhanam|  
 sarvakāmānavāpnoti na vighnaiḥ pratihanyate|| 27||
 
-iti śrīsamyaksaṃbuddhavailo(ro)canabhāṣitaṃ bhagavatyāryatārādevyā
-
+iti śrīsamyaksaṃbuddhavailo(ro)canabhāṣitaṃ bhagavatyāryatārādevyā  
 namaskāraikaviṃśatināmāṣṭottaraśatakaṃ buddhabhāṣitaṃ parisamāptam

@@ -1,10 +1,13 @@
 ---
 title: Māravijayastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vajrāsana
 category_path: Romanized»śāstrapiṭaka»stotra»vajrāsana
 book_id: 208
 source_url: https://www.dsbcproject.org/canon-text/book/208
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,88 +30,64 @@ technical_details:
 
 māravijayastotram
 
-jitamārakaliṃ jagadekaguruṃ
-
+jitamārakaliṃ jagadekaguruṃ  
 surayakṣamahoragadaityanatam |  
-catusatyasudeśitamārgamimaṃ
-
+catusatyasudeśitamārgamimaṃ  
 guṇameghamahaṃ praṇamāmi sadā || 1 ||
 
-bhavabhīmamahodadhimadhyagataṃ
-
+bhavabhīmamahodadhimadhyagataṃ  
 kṛpaṇārtaravaṃ samavekṣya janam |  
-parimocayituṃ ya iha praṇidhiṃ
-
+parimocayituṃ ya iha praṇidhiṃ  
 pracakāra vibhuṃ tamahaṃ praṇataḥ || 2 ||
 
-girirājanibhaṃ śaradindudhiyaṃ
-
+girirājanibhaṃ śaradindudhiyaṃ  
 sumukhaṃ subhujaṃ vararūpadharam |  
-sugataṃ gatamapratimaṃ sugataṃ
-
+sugataṃ gatamapratimaṃ sugataṃ  
 praṇato'smi sadā jagadarthakaram || 3 ||
 
-kanakaprabhayā paripītatanuṃ
-
+kanakaprabhayā paripītatanuṃ  
 varadundubhitoyadavalgurutam |  
-gajahaṃsavilambitadhīragataṃ
-
+gajahaṃsavilambitadhīragataṃ  
 śirasā'bhinato'smi guṇaikanidhim || 4 ||
 
-taruṇārkasamairacalairnayanaiḥ
-
+taruṇārkasamairacalairnayanaiḥ  
 sphuradugramahāśanibhīmaravaiḥ |  
-namucipraharairasiśaktidharai-
-
+namucipraharairasiśaktidharai-  
 ścalito'si vibho na hi tvaṃ vikṛtaiḥ || 5 ||
 
-lavalīphalapāṇḍurakarṇapuṭāḥ
-
+lavalīphalapāṇḍurakarṇapuṭāḥ  
 kucabhāravināmitagātralatāḥ |  
-nahi tvāmaśakan khalu nāgasutāḥ
-
+nahi tvāmaśakan khalu nāgasutāḥ  
 śvasitaiḥ skhalitairapi kampayitum || 6 ||
 
-taravaḥ kusumastabakābharaṇā
-
+taravaḥ kusumastabakābharaṇā  
 bahuratnasahasracitāśca nagāḥ |  
-na tathābhiratiṃ janayanti satāṃ
-
+na tathābhiratiṃ janayanti satāṃ  
 janayanti yathā tava vīraguṇāḥ || 7 ||
 
-sphuṭacitrapadaṃ bahuyuktiyutaṃ
-
+sphuṭacitrapadaṃ bahuyuktiyutaṃ  
 gamakaṃ vacanaṃ tava karṇasukham |  
-śubhamārgaphalaṃ prasamīkṣyajanā
-
+śubhamārgaphalaṃ prasamīkṣyajanā  
 na gṛṇanti punastvadṛte'nyavacaḥ || 8 ||
 
-iti vaḥ śaraṇaṃ samavekṣya janā
-
+iti vaḥ śaraṇaṃ samavekṣya janā  
 na patantyapi kalpaśatairniraye |  
-vinihatya ca doṣaripūn bahulān
-
+vinihatya ca doṣaripūn bahulān  
 pariyanti śubhaṃ varamokṣapuram || 9 ||
 
-tava  saumyatayā'pyabhibhūtatamo
-
+tava saumyatayā'pyabhibhūtatamo  
 na virājati śītakaro gagane |  
-tava kāñcanakuṅkumasaprabhayā
-
+tava kāñcanakuṅkumasaprabhayā  
 prabhayā'bhihato na vibhāti raviḥ || 10 ||
 
-tava nātha śubhe vadanāmburūhe
-
+tava nātha śubhe vadanāmburūhe  
 nayanabhramarā nipatanti nṛṇām |  
-pratibuddhadale kamale vimale
-
+pratibuddhadale kamale vimale  
 bhramarā iva puṣpaśatākulitāḥ || 11 ||
 
-iti toṭakamantravarairatulaiḥ
-
+iti toṭakamantravarairatulaiḥ  
 parikīrtya mayā tava varṇalavān |  
-yadupārjitamadya śubhaṃ vipulaṃ
-
+yadupārjitamadya śubhaṃ vipulaṃ  
 śivamastu tato bhuvi devanṛṇām || 12 ||
 
 śrīmāravijayastotraṃ samāptam ||

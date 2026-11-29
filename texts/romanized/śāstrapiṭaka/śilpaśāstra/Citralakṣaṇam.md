@@ -1,10 +1,13 @@
 ---
 title: Citralakṣaṇam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/śilpaśāstra
 category_path: Romanized»śāstrapiṭaka»śilpaśāstra
 book_id: 314
 source_url: https://www.dsbcproject.org/canon-text/book/314
+source_edition: 'Citralakṣaṇam: an old text of Indian Art. ed. Nagnajitacarya. The Asiatic Society, 1987.'
 chapters_count: 1
 bibliography:
   Title: 'Citralakṣaṇam: an old text of Indian Art'
@@ -27,8 +30,9 @@ technical_details:
 
 citralakṣaṇam
 
-atha bhāratīyabhāṣāyāṃ citralakṣaṇam |  
-prathamaḥ  parivarttaḥ
+atha bhāratīyabhāṣāyāṃ citralakṣaṇam |
+
+prathamaḥ parivarttaḥ
 
 brahmāṇaṃ ca mahādevaṃ nārāyaṇaṃ sarasvatīm |  
 varadāṃ ca mayā natvā kriyate jayamaṃgalam ||1
@@ -37,7 +41,8 @@ prajāpatestathā śambhoḥ padmāsyāyāstathā giram |
 pārvatyā anusṛtyaiva jāyatāṃ kila paṇḍitāḥ ||2
 
 tadanantaraṃ citralakṣaṇamucyate |  
-maṃgalamastu |  
+maṃgalamastu |
+
 mahādevāya devāya sarvavidyavijānate |  
 namo namo mayā samyagucyate citralakṣaṇam ||3
 
@@ -365,7 +370,7 @@ munināgāsurāṇāṃ ca pretānāṃ yakṣarakṣasām |
 gandharvāṇāṃ ca rājendra vidhivat kakṣaṇādikam |  
 likhitvā vividhaṃ samyak tubhyaṃ mayā pradaśryate || 109
 
-||iti nagnajiccitralakṣaṇanirdeśe nagnajayo nāma prathamaḥ parivarttaḥ ||
+|| iti nagnajiccitralakṣaṇanirdeśe nagnajayo nāma prathamaḥ parivarttaḥ ||
 
 dvitīyaḥ parivarttaḥ
 
@@ -440,7 +445,7 @@ pāpahānikaraṃ bhītenaśikam netramodakaṃ || 22
 ādyutpannañca doṣeṇa hīnaṃ nānāśrayaṃ param |  
 vijānīhi kṣitīndra tvaṃ yaśorāśivivardhakam || 23
 
-||iti citralakṣaṇe pūjotpattirnām dvitīyaḥ parivarttaḥ ||
+|| iti citralakṣaṇe pūjotpattirnām dvitīyaḥ parivarttaḥ ||
 
 tṛtīyaḥ parivarttaḥ
 
@@ -853,7 +858,7 @@ sugandhastvak kṛśaḥ snigdhī darpaṇasparśakomalaḥ |
 dhūlimalena nirliptaḥ lakṣaṇaṃ cakravarttinaḥ || 124
 
 pradīptamaṇisaṃkāśaḥ shvetavastrasuśobhitaḥ |  
-samantāt kiraṇāvṛtaḥ rājā lekhyaḥ kṛśaḥ sadā  || 125
+samantāt kiraṇāvṛtaḥ rājā lekhyaḥ kṛśaḥ sadā || 125
 
 nirmedhaśaśiccāru prabhāmaṇḍalamaṇḍitam |  
 śarīraṃ yasya rājendra lakṣaṇaṃ cakravarttinaḥ || 126
@@ -985,5 +990,6 @@ samyag vicārya śemuṣyā bahusthānapratiṣṭhitam || 164
 samadvibhāgasampannaṃ niṣkuṭilaṃ sukomalam |  
 lekhyaṃ citramaninditaṃ netraprītivivarddhanaṃ || 165
 
-iti citralakṣaṇe parimāṇo nāmstṛtīyaḥ parivartaḥ |  
+iti citralakṣaṇe parimāṇo nāmstṛtīyaḥ parivartaḥ |
+
 yāvat brahmaṇaḥ parimāṇalekhayaḥ samāptaḥ |

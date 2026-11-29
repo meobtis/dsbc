@@ -1,10 +1,13 @@
 ---
 title: Śrīsahajasiddhi
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 786
 source_url: https://www.dsbcproject.org/canon-text/book/786
+source_edition: 'Śrīsahajasiddhi. ed. Malati J. Shendge. Tokyo: Indo-Iranian Journal, 1967.'
 chapters_count: 1
 bibliography:
   Title: Śrīsahajasiddhi
@@ -25,8 +28,7 @@ technical_details:
 
 # Śrīsahajasiddhi
 
-Śrīsahajasiddhi
-
+Śrīsahajasiddhi  
 namaḥ śrīvajranāthāya
 
 sahajasiddhiṃ pravakṣyāmi sattvānugrahahetunā|  
@@ -35,26 +37,22 @@ homayāgatapotītaṃ ādikarmikavarjitaṃ||1||
 sahajavastusvarūpaṃ tu sāntyadiddhir ucyate|  
 sahajasiddhir bhavet tasmāt [avācyaṃ] sahajaṃ smṛtaṃ||2||
 
-khadhātau ca bhagaṃ dhyātvā madhye kurvīta bhāvanā
-
+khadhātau ca bhagaṃ dhyātvā madhye kurvīta bhāvanā  
 cakrapūrvaṃ yathānyāyaṃ devatānāṃ yathodayaṃ||3||
 
 khadhātāv iti padmeti jñānaṃ bhagam iti smṛtam|  
 bhāvaneti samāpatti tatsukhaṃ cakram ucyate||4||
 
-yathānyāyaṃ svasaṃvedyaṃ bodhicittan tu devatā
-
+yathānyāyaṃ svasaṃvedyaṃ bodhicittan tu devatā  
 yathodayaṃ bhavet śūnyaṃ dvividhaṃ sahajaṃ sthitam||5||
 
-yoṣitā tu bhavet prajñā upāyaḥ puruṣaḥ smṛtam
-
+yoṣitā tu bhavet prajñā upāyaḥ puruṣaḥ smṛtam  
 paścād anayor dvaividhyaṃ vivṛti[saṃvṛti]bhedataḥ||6||
 
 pūṃṣi tāvat dvaividhyaṃ śukraṃ tasya sukhaṃ ca vā|  
 prajñāyām api yathā pūṃsi śukraṃ tasya sukhaṃ ca vā||7||
 
-ataḥ eva hi ānandaḥ caturṇāṃ saṃprabhedataḥ|  
-(1)
+ataḥ eva hi ānandaḥ caturṇāṃ saṃprabhedataḥ|
 
 sahajaṃ caturvidhaṃ yasmāt samyaksaṃbuddhabhāṣitaṃ||8||
 
@@ -73,16 +71,17 @@ dahati locanādīn dagdhe ham sravate śaśī||12||
 pūrvaṃ yadva [c ca] dvaividhyaṃ bodhicittaṃ kṛtaṃ ji [naiḥ]|  
 tadvad atrāpi draṣṭavyaṃ prajñāvajrasamāgamaṃ||13||
 
-rūpaṃ śabdaḥ tathā gandho [ra]saḥ sparśas tathaiva ca|  
-(2)
+rūpaṃ śabdaḥ tathā gandho [ra]saḥ sparśas tathaiva ca|
 
 dharmadhātusvabhāvaś ca yathā īrṣyeṇa caryate|  
 ekaikāyatane [nandah sa] draṣṭavyaḥ [catuścatuḥ] ||14||
 
-nānyena kathayate sahajaṃ na kasminn api labhyate|  
+nānyena kathayate sahajaṃ na kasminn api labhyate|
+
 [ātmanā] jñāyate puṇyaguruṃ prabodhasevayā||15||
 
-śrīḍombiherukapādakṛtāyāṃ sahajasiddhau sahajanirdeśaḥ prathamaḥ|  
+śrīḍombiherukapādakṛtāyāṃ sahajasiddhau sahajanirdeśaḥ prathamaḥ|
+
 II
 
 hīnamadhyamotkṛṣṭāni anyāni yāni tāni ca|  
@@ -99,8 +98,6 @@ samarasaṃ ekabhāvyaṃ tu etenārthena bhaṇyate||4||
 
 kulāni bhajate loke pañcasaṃkhyāni ca|  
 kulasevā[ = vayā] bhavet siddhiḥ sarvakāmapradā śubhā||5||
-
-(3)
 
 akṣobhayaś cāmitābhaś ca ratnasaṃbhava bhūpatiḥ|  
 amoghaś ca tathā proktā sattvānāṃ siddhihetunā||6||
@@ -131,16 +128,14 @@ tenaiva vyāpitaṃ [sarvaṃ] pānamaḥ ya jagat||14||
 
 evaṃ matvā tu yogī ahaṃ etādṛśo dhruvam
 
-(4)
-
 vicāryate mahādhīmān surataṃ sahajānandavat||15||
 
 khāne pāne tathā [snāne] jāgratah svapne'pi cintayet|  
 sātatyaṃ tu tato yānti sukh[ā]vaty[abhi]kāṅkṣiṇaḥ||16||
 
-śrīḍombiherukapādakṛtāyāṃ sahajasiddhau samayatattvanirdeśaḥ
+śrīḍombiherukapādakṛtāyāṃ sahajasiddhau samayatattvanirdeśaḥ  
+dvitīyaḥ|
 
-dvitīyaḥ|  
 III
 
 yad uktaṃ bāhyaṃ ca yat tu samomathevatāyane|  
@@ -158,8 +153,6 @@ sevayā sevakānāṃ tu caret sā caryeti smṛta||4||
 siddhilabdho'pi yaḥ śiṣyaḥ guruvan nābhivandayet|  
 avīcyādiviśo'pi syāt kṣaṇāt gurūktilaṅ ghanāt||5||
 
-(5)
-
 bhāvyate hi jagat sarvaṃ manasā yan na bhāvyate|  
 sarvadharmaparijñānaṃ bhāvanā naiva bhāvanā||6||
 
@@ -175,8 +168,7 @@ svayaṃ kartā svayaṃ hartā svayaṃ rājā svayaṃ prabhūḥ|| 9||
 rāgadveṣaṃ tathaive[rṣyā]moho māno tathaiva ca|  
 pañcakleśā tu draṣṭavyā vidyārājño mahāsukhāt||10||
 
-avabhuktāmapi...........................................................
-
+avabhuktāmapi...........................................................  
 .................................................................................. ||11||
 
 tato yānti sukhāvatyāṃ siddhavīro mahāsukha|  
@@ -185,14 +177,9 @@ paramārthaṃ samā[śri]tya sarvākāreṇa tiṣṭhati||12||
 [siddhisamaye] pañcabhijño'pi bhavati|  
 divya cakṣuḥ divya śrota divyaghrāṇaḥ divya sparśaḥ divya rasaḥ divya
 
-(6)
-
 manokāyaḥ anyatra sthitā saṃbhogasamanvitaśceti||
 
-śrīḍombiherukapādakṛtāyāṃ sahajasiddhau samaya siddhinirṇay-
-
+śrīḍombiherukapādakṛtāyāṃ sahajasiddhau samaya siddhinirṇay-  
 anirdeśaḥ [tṛtīyaḥ]||
 
 śrīḍombiherukapādakṛtīḥ sahajasiddhiḥ samāptā||
-
-(7)

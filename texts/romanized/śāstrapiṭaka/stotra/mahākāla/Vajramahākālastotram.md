@@ -1,10 +1,13 @@
 ---
 title: Vajramahākālastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/mahākāla
 category_path: Romanized»śāstrapiṭaka»stotra»mahākāla
 book_id: 159
 source_url: https://www.dsbcproject.org/canon-text/book/159
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -29,66 +32,49 @@ vajramahākālastotram
 
 ācāryanāgārjunakṛtam
 
-hāṃ hāṃ hāṃkāranādaiḥ kilikilitaravaiḥ bhūtavetālavṛndai-
-
+hāṃ hāṃ hāṃkāranādaiḥ kilikilitaravaiḥ bhūtavetālavṛndai-  
 rhu huṃkāraiḥ samantānnarapiśitamukhai raktamālākulāṅgaiḥ |  
-khaṭvāṅgaskannapāṇirnarakarakadharaḥ kāmarūpī virūpī
-
+khaṭvāṅgaskannapāṇirnarakarakadharaḥ kāmarūpī virūpī  
 piṅgākṣaḥ piṅgakeśaḥ śavagaṇanalakaḥ kṣetrapālo'vatādvaḥ || 1 ||
 
-pheṃ pheṃ pheṃkāranādaiḥ pratijanitabṛhadvahnigarbhāṅgavaktre
-
+pheṃ pheṃ pheṃkāranādaiḥ pratijanitabṛhadvahnigarbhāṅgavaktre  
 mālāṃ kaṇṭhe nidhāya prakaṭabhayavapurbhūṣitāṅgopaśobhaḥ |  
-īṣadraktādharoṣṭho'sṛkasakalavṛtāmālinā muktapāṇiḥ
-
+īṣadraktādharoṣṭho'sṛkasakalavṛtāmālinā muktapāṇiḥ  
 klīṃ ḍāṃ klīṃ ḍāṃ ninādairvaradahanabhuvi kṣetrapaḥ pātu yuṣmān || 2 ||
 
 kṣaṃ kṣaṃ kṣaṃ kṣāntimūrtiḥ kalakalakalakṛt kṣāntivṛddhiṃ prakurvan |  
 krāntākrāntaikaviśvaḥ kahakahakathano nīlajīmūtavarṇaḥ |  
-hrīṃ śrīṃ klīṃ mantradehaḥ paca paca dahanairjātamantraḥ samantād
-
+hrīṃ śrīṃ klīṃ mantradehaḥ paca paca dahanairjātamantraḥ samantād  
 vighnānutsāryamāṇaḥ śamayatu niyataṃ śātravān kṣetrapālaḥ || 3 ||
 
-hā hā hā hāṭṭahāsairatiśayabhayakṛt sarvadā'satpaśūnāṃ
-
+hā hā hā hāṭṭahāsairatiśayabhayakṛt sarvadā'satpaśūnāṃ  
 pāpānām, vighnahantā pratidivasamasau prāptasaṃbodhilābhaḥ |  
-huṃ phaṭ huṃphaṭaninādaistribhuvanakuharaṃ pūrayan pūrṇaśaktiḥ
-
+huṃ phaṭ huṃphaṭaninādaistribhuvanakuharaṃ pūrayan pūrṇaśaktiḥ  
 pāyācchrīkṣetrapālaḥ kapilatarajaṭājūṭakleśāṅgabhāraḥ || 4 ||
 
-khaṃ khaṃ khaṃ khaṅgapāṇirlalalalalalito rūpato raktapāṇiḥ
-
+khaṃ khaṃ khaṃ khaṅgapāṇirlalalalalalito rūpato raktapāṇiḥ  
 raṃ raṃ raṃ raktanetro ru ru rudhirakaraścarcitaścaṇḍavegaḥ |  
-kruṃ kruṃ kruṃ krodhadṛṣṭiḥ kuha kuha kuṭilaḥ kuñcitāśeṣaduṣṭaḥ
-
+kruṃ kruṃ kruṃ krodhadṛṣṭiḥ kuha kuha kuṭilaḥ kuñcitāśeṣaduṣṭaḥ  
 ḍaṃ ḍaṃ ḍaṃ ḍāmarāṅgo ḍamarukasahito rakṣatāt kṣetrapālaḥ || 5 ||
 
-yaṃ yaṃ yaṃ yāti viśvaṃ yamaniyamayuto yāmino'yāmino vā
-
-vaṃ vaṃ vaṃ vātavego jhaṭiti  karakadhṛt prāptalokopacāraḥ |  
-bhrūṃ bhrūṃ bhrūṃ bhīṣaṇāṅgo bhṛkuṭikṛtabhayo muktivān sādhakānāṃ
-
+yaṃ yaṃ yaṃ yāti viśvaṃ yamaniyamayuto yāmino'yāmino vā  
+vaṃ vaṃ vaṃ vātavego jhaṭiti karakadhṛt prāptalokopacāraḥ |  
+bhrūṃ bhrūṃ bhrūṃ bhīṣaṇāṅgo bhṛkuṭikṛtabhayo muktivān sādhakānāṃ  
 kṣaṃ kṣaṃ kṣaṃ kṣemakārī kṣapayatu duritaṃ rakṣatāt kṣetrapālaḥ || 6 ||
 
-klāṃ klāṃ klāṃ krāntimūrtistribhuvanamaniśaṃ kledayan sarvadā yaḥ
-
+klāṃ klāṃ klāṃ krāntimūrtistribhuvanamaniśaṃ kledayan sarvadā yaḥ  
 paṃ paṃ paṃ pāśahastaḥ paraśudhṛtakaraḥ pālayan pālanīyān |  
-mudrāṇāṃ mantramūrtistvamabhimataphalado mantriṇāṃ mantratulyaḥ
+mudrāṇāṃ mantramūrtistvamabhimataphalado mantriṇāṃ mantratulyaḥ  
+kṣetrāṇāṃ pālako'sau sakalajitatanuḥ pātu yuṣmāṃścirāyuḥ || 7 ||
 
-kṣetrāṇāṃ pālako'sau sakalajitatanuḥ pātu  yuṣmāṃścirāyuḥ || 7 ||
-
-klīṃ klīṃ klīṃ kṛttivāsā kṛtaripuniyamaḥ kleśitānāṃ sadeśaḥ
-
+klīṃ klīṃ klīṃ kṛttivāsā kṛtaripuniyamaḥ kleśitānāṃ sadeśaḥ  
 kaṃ kaṃ kaṃ kapālamālī kalikaluṣaharaḥ kālavṛndābhakāyaḥ |  
-caṃ caṃ caṃ caṇḍavegaḥ pracaritasamayāḥ kālabhūtaikalokaḥ
-
+caṃ caṃ caṃ caṇḍavegaḥ pracaritasamayāḥ kālabhūtaikalokaḥ  
 saṃ saṃ saṃ saṃyatātmā samayaśubhaphalaṃ lakṣyatāṃ pātu yuṣmān || 8 ||
 
-mantrāṇāṃ manrakāyo niyatayamadyutiḥ satpathe śūddhatīre
-
+mantrāṇāṃ manrakāyo niyatayamadyutiḥ satpathe śūddhatīre  
 ācāryaḥ sādhako vā japati ca niyataṃ puṇyavān jāyate'sau |  
-āyuḥ śrīḥ kīrtilakṣmīrdhṛtibalamatulaṃ śāntipuṣṭī prabhā ca
-
+āyuḥ śrīḥ kīrtilakṣmīrdhṛtibalamatulaṃ śāntipuṣṭī prabhā ca  
 sarvajñatvaṃ ca nityaṃ dinaniśamatulaṃ naśyate vighnajātam || 9 ||
 
 śrīvajramahākālastotraṃ samāptam |

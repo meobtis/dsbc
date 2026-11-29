@@ -1,10 +1,13 @@
 ---
 title: Ālambanaparīkṣā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/pramāṇa
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 283
 source_url: https://www.dsbcproject.org/canon-text/book/283
+source_edition: 'Ālambanaparīkṣā. ed. Shastri, N. .Aiyaswami. Madras: The Adyar Library, 1942.'
 chapters_count: 1
 bibliography:
   Title: Ālambanaparīkṣā
@@ -27,32 +30,31 @@ technical_details:
 
 ālambanaparīkṣā
 
-ācāryadiṅnāgakṛtā
-
+ācāryadiṅnāgakṛtā  
 namaḥ sarvabuddhabodhisattvebhyaḥ
 
-1. yadyapīndriyavijñaptergrāhyāṃśaḥ (=aṇavaḥ) kāraṇaṃ bhavet|  
+1\. yadyapīndriyavijñaptergrāhyāṃśaḥ (=aṇavaḥ) kāraṇaṃ bhavet|  
 atadābhatayā tasyā nākṣavadviṣayaḥ sa tu (aṇavaḥ)||
 
-2.  yadābhāsā na tasmāt sā dravyābhāvāt dvicandravat|  
+2\. yadābhāsā na tasmāt sā dravyābhāvāt dvicandravat|  
 evaṃ bāhyadvayañcaiva na yuktaṃ matigocaraḥ||
 
-3. sādhanaṃ sañcitākāramicchanti kila kecana|  
+3\. sādhanaṃ sañcitākāramicchanti kila kecana|  
 aṇvākāro na vijñapterarthaḥ kaṭhinatādivat||
 
-4. bhaveddhaṭaśarāvādestathā sati samā matiḥ|  
+4\. bhaveddhaṭaśarāvādestathā sati samā matiḥ|  
 ākārabhedādbhedaścet, nāsti tu dravyasatyaṇau||
 
-5. pramāṇabhedābhāvāt saḥ, adravye'sti tataḥ sa hi|  
+5\. pramāṇabhedābhāvāt saḥ, adravye'sti tataḥ sa hi|  
 aṇūnāṃ parihāre hi tadābhajñānaviplavāt||
 
-6. yadantarjñeyarūpaṃ tu vahirvadavabhāsate|  
+6\. yadantarjñeyarūpaṃ tu vahirvadavabhāsate|  
 so'rtho vijñānarūpatvāttatpratyayatayāpi ca||
 
-7. ekāṃśaḥ pratyayo'vītāt śaktyarpaṇātkrameṇa [vā]|  
+7\. ekāṃśaḥ pratyayo'vītāt śaktyarpaṇātkrameṇa [vā]|  
 sahakārivaśādyaddhi śaktirūpaṃ [tat] indriyam||
 
-8. sā cāviruddhā vijñapterevaṃ viṣayarūpakam|  
+8\. sā cāviruddhā vijñapterevaṃ viṣayarūpakam|  
 pravartate'nādikālaṃ śaktiścānyonyahetuke||
 
 ityācāryadiṅnāgakṛtā ālambanaparīkṣāprakaraṇakārikā samāptā

@@ -1,10 +1,13 @@
 ---
 title: Buddhastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 177
 source_url: https://www.dsbcproject.org/canon-text/book/177
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,84 +28,61 @@ technical_details:
 
 # Buddhastotram
 
-buddhastotram
-
+buddhastotram  
 om namo buddhāya
 
-namo'stu buddhāya viśuddhabodhaye
-
+namo'stu buddhāya viśuddhabodhaye  
 viśuddhadharmapratibhāsabuddhaye |  
-saddharmapuṇyopagatānubuddhaye
-
+saddharmapuṇyopagatānubuddhaye  
 bhavāgraśūnyāya viśuddhabuddhaye || 1 ||
 
-aho aho buddhamanantatejasaṃ
-
+aho aho buddhamanantatejasaṃ  
 aho aho sāgaramerugulmam |  
-aho aho buddhamanantagocaram
-
+aho aho buddhamanantagocaram  
 audumbaraṃ puṣpamivātidurlabham || 2 ||
 
-aho mahākāruṇikastathāgataḥ
-
+aho mahākāruṇikastathāgataḥ  
 aho aho śākyakulasya ketuḥ |  
-aho praṇamyaḥ sa narendrasūryo
-
+aho praṇamyaḥ sa narendrasūryo  
 yenedṛśaṃ bhāṣitasūtramuttamam || 3 ||
 
-anugrahārthaṃ sa hi sarvasattvān
-
+anugrahārthaṃ sa hi sarvasattvān  
 saddharmacaryāmupadiśya nūnam |  
-śānteśvaraḥ śākyamunistathāgataḥ
-
+śānteśvaraḥ śākyamunistathāgataḥ  
 sattvottamaḥ śāntapuraṃ praviṣṭaḥ || 4 ||
 
-gambhīraśāntaṃ  virajāsamādhi-
-
+gambhīraśāntaṃ virajāsamādhi-  
 padaṃ praviṣṭe jinabuddhagocare |  
-śūnyāśca kāyāstvatha śrāvakāṇāṃ
-
+śūnyāśca kāyāstvatha śrāvakāṇāṃ  
 śūnyā vihārā dvipadottamānām || 5 ||
 
-te sarvadharmā prakṛtiśca śūnyā
-
+te sarvadharmā prakṛtiśca śūnyā  
 sattvā hi śūnyā nahi jātu vidyate || 6 ||
 
-nityaṃ ca nityaṃ ca jinaṃ smarāmi
-
+nityaṃ ca nityaṃ ca jinaṃ smarāmi  
 nityaṃ ca śocāmi jinasya darśanam |  
-nityaṃ ca nityaṃ praṇidhiṃ karomi
-
+nityaṃ ca nityaṃ praṇidhiṃ karomi  
 saṃbuddhapūjyasya ca darśanārtham || 7 ||
 
-sthāpyeha nityaṃ dharaṇīṣu jānu
-
+sthāpyeha nityaṃ dharaṇīṣu jānu  
 śokābhitapto jinadarśanāya |  
-odantakāruṇyavināyakastva-
-
+odantakāruṇyavināyakastva-  
 matīva tṛṣṇā sugatasya darśane || 8 ||
 
-satāṃ varo yadvijahāra nityaṃ
-
+satāṃ varo yadvijahāra nityaṃ  
 dadāhi me darśanatoyaśītalam |  
-sattvāḥ satṛṣṇāstava rūpadarśane
-
+sattvāḥ satṛṣṇāstava rūpadarśane  
 prahlādayainān karuṇājalena || 9 ||
 
-kāruṇyabhāvaṃ kuru nātha nāyaka
-
+kāruṇyabhāvaṃ kuru nātha nāyaka  
 dadāhi me darśanaṃ saumyarūpam |  
-tvaṃ pāhi trātarjagadekadeśitā
-
+tvaṃ pāhi trātarjagadekadeśitā  
 śūnyāśca kāyāstvatha śrāvakāṇām || 10 ||
 
-ākāśatulyā gaganasvabhāvā
-
+ākāśatulyā gaganasvabhāvā  
 māyāmarīcyodakacandrakāyāḥ |  
-sarve ca sattvāḥ sukhitasvabhāvā
-
+sarve ca sattvāḥ sukhitasvabhāvā  
 bhavantu bho nāyaka tvatprasādāt || 11 ||
 
-bodhisattvasamuccayānāma kuladevatāviracitaṃ
-
+bodhisattvasamuccayānāma kuladevatāviracitaṃ  
 buddhastotraṃ samāptam ||

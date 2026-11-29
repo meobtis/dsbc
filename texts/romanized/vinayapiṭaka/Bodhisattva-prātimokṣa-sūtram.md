@@ -1,10 +1,13 @@
 ---
 title: Bodhisattva-prātimokṣa-sūtram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: vinayapiṭaka
 category_path: Romanized»vinayapiṭaka
 book_id: 89
 source_url: https://www.dsbcproject.org/canon-text/book/89
+source_edition: 'Bodhisattva-prātimokṣa-sūtram. ed. Dutt, Nalinaksa. Calcutta: Calcutta Oriental Press, 1931.'
 chapters_count: 1
 bibliography:
   Title: Bodhisattva-prātimokṣa-sūtram
@@ -27,9 +30,13 @@ technical_details:
 
 Bodhisattva-prātimokṣa-sūtram
 
-om namaḥ sarvvabuddhabodhisattvebhyaḥ| ye ca te bodhisattvānāṃ trayaḥ śīlaskandhā uktāḥ| saṃvara śīlaṃ kuśaladharmmasaṃgrāhakaśīlaṃ sattvārthakriyāśīlaṃ ca teṣu śikṣitukāmena gṛhiṇā vā pravrajitena vā'nuttarāyāṃ samyaksaṃbodhau kṛtapraṇidhānena sahadhārmmikasya bodhisattvasya mahāpuṇyanidhānasya vāg vijñaptyartha grahaṇāvabodhasamarthasya pādayornnipatyādhyeṣaṇā kāryā| tavāhaṃ kulaputrāyuṣman bhadanteti vā'ntikāt bodhisattvaśīlasaṃvarasamādānamākāṅkṣābhyādātum| tadarhasyanuparodhena muhūrttamadanukampayā dātuṃ śrotuñceti|| trirevamadhyeṣya ekāṃsamuttarāṅgaṃ kṛtvādaśasu dikṣvatītānāgatapratyutpannānāṃ buddhānāṃ bhagavatāṃ mahābhūmipraviṣṭānāṃ ca bodhisattvānāṃ sāmīcīṃ kṛttvā teṣāṃ guṇānāmukhīkṛtya ghanarasaṃ cetaḥprasādaṃ saṃjanayya nīcairjānumaṇḍalenotkuṭukena vā sthitvā tathāgatapratimāṃ purataḥ saṃsthāpya saṃpūjya puraskṛtyaivaṃ syādvacanīyaḥ|  
-anuprayaccha me kulaputrāyuṣmān bhadanteti vā bodhisattvaśīlasaṃvarasamādānamiti|  
-tat ekāgrāṃ smṛtimupasthāpya citta prasādamevānuvṛṃhayata| na cirasyedānī me'kṣayasyāprameyasya niruttarasya mahāpuṇyanidhānasya prāptirbhaviṣyatīti| evamevārthamanuvicintayatā tūṣṇīṃ bhavitavyam| tena punarvvijñena bodhisattvena sa tathā pratipanno bodhisattvo'vikṣiptena cetasā sthitena vā niṣaṇṇena vā evaṃ syādvacanīyaḥ| śṛṇu tvamevannāman kulaputrāyuṣman bhadanteti vā bodhisattvo'si bodhau ca kṛtapraṇidhānaḥ| tena omiti pratijñātavyaṃ| sa punaruttari evaṃsyādvacanīyaḥ| pratīcchasi tvamevannāman kulaputrāyuṣmān bhadanteti vā bodhisattvo'si bodhau kṛtapraṇidhāno mamāntikāt sarvvāṇi bodhisattvaśikṣāpadāni sarvvañca bodhisattvaśīlaṃ saṃvaraśīlaṃ kuśaladharmmasaṃgrāhakaśīlaṃ sattvārthakriyāśīlaṃ ca yacchīlamatītānāṃ bodhisattvanāmabhūt yāni ca śikṣāpadāni| yacchīlamanāgatānām bodhisattvānāṃ bhaviṣyati yāni ca śikṣāpadāni| yacchīlametarhi daśasu dikṣu pratyutpannānāṃ bodhisattvānāṃ bhavati yāni ca śikṣāpadāni| yeṣu ca śikṣāpadeṣu yeṣu śīleṣvatītāḥ sarvvabodhisattvāḥ śikṣitavantaḥ| anāgatāḥ sarvvabodhisattvāḥ śikṣiṣyante| pratyutpannāḥ sarvvabodhisattvāḥ śikṣante| tena pratigṛṇhāmīti pratijñātavyaṃ|| trirevam||
+om namaḥ sarvvabuddhabodhisattvebhyaḥ| ye ca te bodhisattvānāṃ trayaḥ śīlaskandhā uktāḥ| saṃvara śīlaṃ kuśaladharmmasaṃgrāhakaśīlaṃ sattvārthakriyāśīlaṃ ca teṣu śikṣitukāmena gṛhiṇā vā pravrajitena vā'nuttarāyāṃ samyaksaṃbodhau kṛtapraṇidhānena sahadhārmmikasya bodhisattvasya mahāpuṇyanidhānasya vāg vijñaptyartha grahaṇāvabodhasamarthasya pādayornnipatyādhyeṣaṇā kāryā| tavāhaṃ kulaputrāyuṣman bhadanteti vā'ntikāt bodhisattvaśīlasaṃvarasamādānamākāṅkṣābhyādātum| tadarhasyanuparodhena muhūrttamadanukampayā dātuṃ śrotuñceti|| trirevamadhyeṣya ekāṃsamuttarāṅgaṃ kṛtvādaśasu dikṣvatītānāgatapratyutpannānāṃ buddhānāṃ bhagavatāṃ mahābhūmipraviṣṭānāṃ ca bodhisattvānāṃ sāmīcīṃ kṛttvā teṣāṃ guṇānāmukhīkṛtya ghanarasaṃ cetaḥprasādaṃ saṃjanayya nīcairjānumaṇḍalenotkuṭukena vā sthitvā tathāgatapratimāṃ purataḥ saṃsthāpya saṃpūjya puraskṛtyaivaṃ syādvacanīyaḥ|
+
+anuprayaccha me kulaputrāyuṣmān bhadanteti vā bodhisattvaśīlasaṃvarasamādānamiti|
+
+tat ekāgrāṃ smṛtimupasthāpya citta prasādamevānuvṛṃhayata| na cirasyedānī me'kṣayasyāprameyasya niruttarasya mahāpuṇyanidhānasya prāptirbhaviṣyatīti| evamevārthamanuvicintayatā tūṣṇīṃ bhavitavyam| tena punarvvijñena bodhisattvena sa tathā pratipanno bodhisattvo'vikṣiptena cetasā sthitena vā niṣaṇṇena vā evaṃ syādvacanīyaḥ| śṛṇu tvamevannāman kulaputrāyuṣman bhadanteti vā bodhisattvo'si bodhau ca kṛtapraṇidhānaḥ| tena omiti pratijñātavyaṃ| sa punaruttari evaṃsyādvacanīyaḥ| pratīcchasi tvamevannāman kulaputrāyuṣmān bhadanteti vā bodhisattvo'si bodhau kṛtapraṇidhāno mamāntikāt sarvvāṇi bodhisattvaśikṣāpadāni sarvvañca bodhisattvaśīlaṃ saṃvaraśīlaṃ kuśaladharmmasaṃgrāhakaśīlaṃ sattvārthakriyāśīlaṃ ca yacchīlamatītānāṃ bodhisattvanāmabhūt yāni ca śikṣāpadāni|
+
+yacchīlamanāgatānām bodhisattvānāṃ bhaviṣyati yāni ca śikṣāpadāni| yacchīlametarhi daśasu dikṣu pratyutpannānāṃ bodhisattvānāṃ bhavati yāni ca śikṣāpadāni| yeṣu ca śikṣāpadeṣu yeṣu śīleṣvatītāḥ sarvvabodhisattvāḥ śikṣitavantaḥ| anāgatāḥ sarvvabodhisattvāḥ śikṣiṣyante| pratyutpannāḥ sarvvabodhisattvāḥ śikṣante| tena pratigṛṇhāmīti pratijñātavyaṃ|| trirevam||
 
 samanvāharantu māṃ daśadiglokadhānusannipatitā buddhā bhagavanto bodhisattvāḥ| samanvāharatvācāryyo'hamevannāmā yatkiñcitkāyavāṅmanobhirbuddha bodhisattvān mātāpitarau tadanyān vā sattvān samāgamyehajanmanyanyeṣu vā janmāṃ tareṣu mayāpāyaṃ kṛtaṃ kāritamanumoditam vā tat sarvvamaikadhyamabhisaṃkṣipya piṇḍayitvā tulayitvā sarvvabuddhabodhisattvānāmācāryyasya cāntike'grayā pravarayā pratideśanayā pratideśayāmi jānan smaran na praticchādayāmi|| trirevam||
 

@@ -1,10 +1,13 @@
 ---
 title: Caryāsaṅgrahapradīpaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka-yogācāra
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 263
 source_url: https://www.dsbcproject.org/canon-text/book/263
+source_edition: 'Minor Buddhist Texts. ed. Tucci, G. Delhi: Motilal Banarsidas, 1986.'
 chapters_count: 1
 bibliography:
   Title: Minor Buddhist Texts
@@ -25,7 +28,8 @@ technical_details:
 
 # Caryāsaṅgrahapradīpaḥ
 
-caryāsaṅgrahapradīpaḥ|  
+caryāsaṅgrahapradīpaḥ|
+
 namo lokeśvarāya
 
 madādyaśeṣamūḍhānāṃ yasya vacanaraśmibhiḥ|  
@@ -94,5 +98,6 @@ dharmo nāyaṃ mamaiveti susadāśayapūrvakam||21||
 dharmāṃśca laukikān pṛcched, nijamitrasamīritaḥ|  
 nepālaviṣaye kṛtavān, ratirmantranaye na ced||22||
 
-evaṃ sthavira! karttavyam| 23, a|  
+evaṃ sthavira! karttavyam| 23, a|
+
 ‘caryāsaṅgrahapradīpo’ mahāpaṇḍitācārya-dīpaṅkara-śrījñānakṛtaḥ samāptaḥ|

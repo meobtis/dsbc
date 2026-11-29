@@ -24,6 +24,7 @@ from .config import (
 from .converter import DSBCConverter
 from .translit import capitalise, devanagari_to_iast, tool_version
 from .indexer import DSBCIndexer
+from .readable import escape, front_matter
 from .scraper import DSBCScraper
 
 console = Console()
@@ -197,6 +198,8 @@ def convert(script: str, book_id: Optional[int], split_chapters: bool):
         f"[bold green]✓[/bold green] Converted {stats['converted_books']}/{stats['total_books']} books to [cyan]{TEXTS_DIR}[/cyan]"
     )
     console.print(f"[bold green]✓[/bold green] Generated catalog index at [cyan]{TEXTS_DIR / 'CATALOG.md'}[/cyan]")
+    for name, count in sorted(converter.stats.items()):
+        console.print(f"  {count:>8,}  {name}")
 
 
 @main.command(name="all")
@@ -247,6 +250,19 @@ def _read_md(path):
     return yaml.safe_load(head), body
 
 
+MARKDOWN_LINE = re.compile(r"^(#{1,6} |)(.*?)(  |)$", re.M)
+ESCAPED = re.compile(r"\\([!-/:-@\[-`{-~])")
+
+
+def _transliterate_markdown(body: str) -> str:
+    """Transliterate a converted book, escaping each line again: "<ग>" is plain text but "<ga>" would be a tag."""
+    plain = ESCAPED.sub(r"\1", body)
+    return MARKDOWN_LINE.sub(
+        lambda m: m.group(1) + escape(m.group(2)) + m.group(3) if m.group(2) else m.group(0),
+        devanagari_to_iast(plain),
+    )
+
+
 def _safe_name(name: str) -> str:
     name = unicodedata.normalize("NFC", name)
     name = re.sub(r'[/\\:*?"<>|]+', "_", name)
@@ -291,7 +307,7 @@ def transliterate(book_ids):
             if key == "title":
                 new[key] = title
             elif key == "script":
-                new[key] = "romanized"
+                new[key] = "iast"
             elif key == "category":
                 new[key] = category
             elif key == "category_path":
@@ -313,12 +329,12 @@ def transliterate(book_ids):
                 new[key] = details
             else:
                 new[key] = value
-        new_body = devanagari_to_iast(body)
-        head = yaml.dump(new, allow_unicode=True, default_flow_style=False, sort_keys=False, width=100).strip()
+        new_body = _transliterate_markdown(body)
         # The "# Title" line of the body is the Devanāgarī title: use the IAST one.
-        new_body = re.sub(r"^\n# .*\n", f"\n# {title}\n", new_body, count=1)
+        heading = f"\n# {escape(title)}\n"
+        new_body = re.sub(r"^\n# .*\n", lambda _m: heading, new_body, count=1)
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(f"---\n{head}\n---\n{new_body}", encoding="utf-8")
+        target.write_text(front_matter(new) + new_body, encoding="utf-8")
         rows.append((book_id, title, target.relative_to(TEXTS_DIR)))
         console.print(f"  IAST   {book_id:>4}  {title[:44]:44} {target.stat().st_size // 1024:5} KB")
 

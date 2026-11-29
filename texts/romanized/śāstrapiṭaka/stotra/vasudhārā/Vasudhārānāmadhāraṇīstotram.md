@@ -1,10 +1,13 @@
 ---
 title: Vasudhārānāmadhāraṇīstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vasudhārā
 category_path: Romanized»śāstrapiṭaka»stotra»vasudhārā
 book_id: 218
 source_url: https://www.dsbcproject.org/canon-text/book/218
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -90,7 +93,7 @@ namaste'stu mahādevī sarvasattvārthadāyinī |
 namaste divyarūpī ca vasudhārā namo'stu te || 20 ||
 
 aṣṭottaraśataṃ nāma trikālaṃ yaṃ paṭhet pumān |  
-prāpnoti  niyataṃ siddhimīpsitārthamanorathān || 21 ||
+prāpnoti niyataṃ siddhimīpsitārthamanorathān || 21 ||
 
 yadajñānakṛtaṃ pāpam ānantaryasudāruṇam |  
 tatsarvaṃ kṣapayatyāśu smaraṇāt sa(rva)bhadrakam || 22 ||
@@ -101,6 +104,5 @@ priyaścādeyavākyena rūpavān priyadarśanaḥ || 23 ||
 viprakṣatriyakuleṣu ādeyamupajāyate |  
 ante bhūmīśvaraṃ prāptaḥ paścāt prāpta(ḥ) sukhāvatīm || 24 ||
 
-śrīvasudhārānāmadhāraṇīstotraṃ
-
+śrīvasudhārānāmadhāraṇīstotraṃ  
 samyaksaṃbuddhabhāṣitaṃ samāptam |

@@ -1,10 +1,13 @@
 ---
 title: Mahāpratisarāstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/pañcarakṣādevī
 category_path: Romanized»śāstrapiṭaka»stotra»pañcarakṣādevī
 book_id: 167
 source_url: https://www.dsbcproject.org/canon-text/book/167
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -38,7 +41,7 @@ prākṣipad goviṣaṃ nadyāṃ namastasyai namo namaḥ || 2 ||
 yā'rakṣat vaṇijaḥ putraṃ krūrasarpād vadhodyatāt |  
 viṣadāhamumūrṣuṃ ca namastasyai namo namaḥ || 3 ||
 
-brahmadatto  mahārājo yayā rakṣitamastakaḥ |  
+brahmadatto mahārājo yayā rakṣitamastakaḥ |  
 ripuṃ jitvā virājo'bhūnnamastasyai namo namaḥ || 4 ||
 
 bhikṣurduḥśīlako rogī yayā kaṇṭhe prabandhitaḥ |  
@@ -63,7 +66,7 @@ apadhīro vadhārho'pi prakṣiptaḥ sarvasaṅkaṭe |
 yāṃ smṛtvā parimukto'bhūnnamastasyai namo namaḥ || 11 ||
 
 yayā bandhitakaṇṭhaśca mukto'bhūt pāpasaṅkaṭāt |  
-nagare nāyako'bhūcca namastasyai namo  namaḥ || 12 ||
+nagare nāyako'bhūcca namastasyai namo namaḥ || 12 ||
 
 yā cā'parājitā vidyā sarvabuddhaiśca dhāritā |  
 mudritā bhāṣitā nityaṃ paṭhitā parideśitā || 13 ||
@@ -81,7 +84,7 @@ mahābalā mahāvīryā mahātejā mahatprabhā |
 mahāguṇavatī vidyā sarvabhāravidāraṇī || 17 ||
 
 pāpasandhisamudghātī mārabandhapramocanī |  
-jananī bodhisattvānāṃ sarvaduṣṭavināśinī  || 18 ||
+jananī bodhisattvānāṃ sarvaduṣṭavināśinī || 18 ||
 
 rakṣaṇī poṣaṇī dhātrī paramantravighātinī |  
 kārkhodaviṣayogānāṃ vidhvaṃsanakarī śivā || 19 ||
@@ -123,7 +126,7 @@ vajrapāṇiśca yakṣendraḥ śakraśca tridaśaiḥ saha |
 catvāraśca mahārājā brahmaviṣṇumaheśvarāḥ || 31 ||
 
 nandikṛṣṇo mahākālaḥ kārtikeyo gaṇeśvaraḥ |  
-bhairavā  mātṛkā durgāstathā'nye mārakāyikāḥ || 32 ||
+bhairavā mātṛkā durgāstathā'nye mārakāyikāḥ || 32 ||
 
 vidyādevyo mahāvīryā mahābalaparākramāḥ |  
 māmakī bhṛkuṭī tārā cāṅkuśī vajraśṛṅkhalā || 33 ||

@@ -1,10 +1,13 @@
 ---
 title: Samādhisaṃbhāraparivartaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka-yogācāra
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 267
 source_url: https://www.dsbcproject.org/canon-text/book/267
+source_edition: 'Atisha-virachita Ekadasagrantha. ed. Negi, R.C. Sarnath: Central Institute of Higher Tibetan Studies, 1992.'
 chapters_count: 1
 bibliography:
   Title: Atisha-virachita Ekadasagrantha
@@ -27,8 +30,7 @@ technical_details:
 
 samādhisaṃbhāraparivartaḥ
 
-lokanāthāya namaḥ
-
+lokanāthāya namaḥ  
 bodhicittaṃ dṛḍhaṃ kuryāt pūrva kāruṇyaśaktijam|  
 bhavabhogasukhe'saktaḥ parigrahaparāṅmukhaḥ||1||
 

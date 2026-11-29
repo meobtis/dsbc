@@ -1,10 +1,13 @@
 ---
 title: Buddhabhaṭṭārakastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 175
 source_url: https://www.dsbcproject.org/canon-text/book/175
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -25,10 +28,8 @@ technical_details:
 
 # Buddhabhaṭṭārakastotram
 
-buddhabhaṭṭārakastotram
-
-om namo buddhāya
-
+buddhabhaṭṭārakastotram  
+om namo buddhāya  
 saṃbuddhaṃ puṇḍarīkākṣaṃ sarvajñaṃ karuṇātmakam |  
 samantabhadraṃ śāstāraṃ śākyasiṃhaṃ namāmyaham || 1 ||
 
@@ -78,7 +79,7 @@ etaiḥ stutvā muniśreṣṭhaṃ narā vigatakalmaṣāḥ |
 prāpnuvanti padaṃ mokṣaṃ divyaṃ tvatha sanātanam || 16 ||
 
 yastvidaṃ paṭhate nityaṃ prātarūtthāya paṇḍitaḥ |  
-nāmnāmaṣṭottaraśataṃ  pavitraṃ pāpanāśanam || 17 ||
+nāmnāmaṣṭottaraśataṃ pavitraṃ pāpanāśanam || 17 ||
 
 labhate cepsitān bhogān saumanasyena varṇitān |  
 vyādhayo'pi na bādhyante pātakaṃ ca vinaśyati || 18 ||

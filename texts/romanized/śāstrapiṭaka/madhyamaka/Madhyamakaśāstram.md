@@ -1,29 +1,67 @@
 ---
 title: Madhyamakaśāstram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 242
 source_url: https://www.dsbcproject.org/canon-text/book/242
+source_edition: 'Madhyamakaśāstra of Nāgārjuna. ed. Vaidya, P. L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1960.'
 chapters_count: 27
 bibliography:
   Title: Madhyamakaśāstra of Nāgārjuna
   Editor: Vaidya, P. L.
-  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit
-    Learning
+  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
   Year: '1960'
   Book in Other version: N/A
+technical_details:
+  Text Version: Romanized
+  Input Personnel: DSBC Staff
+  Input Date: '2006'
+  Proof Reader: Miroj Shakya
+  Supplier: Nagarjuna Institute of Exact Methods
+  Sponsor: University of the West
+  Parallel Devanāgarī version:
+  - प्रत्ययपरीक्षा नाम प्रथमं प्रकरणम्
+  - गतागतपरीक्षा द्वितीयं प्रकरणम्
+  - चक्षुरादीन्द्रियपरीक्षा तृतीयं प्रकरणम्
+  - स्कन्धपरीक्षा चतुर्थं प्रकरणम्
+  - धातुपरीक्षा पञ्चमं प्रकरणम्
+  - रागरक्तपरीक्षा षष्ठं प्रकरणम्
+  - संस्कृतपरीक्षा सप्तमं प्रकरणम्
+  - कर्मकारकपरीक्षा अष्टमं प्रकरणम्
+  - पूर्वपरीक्षा नवमं प्रकरणम्
+  - अग्नीन्धनपरीक्षा दशमं प्रकरणम्
+  - पूर्वापरकोटिपरीक्षा एकादशमं प्रकरणम्
+  - दुःखपरीक्षा द्वादशमं प्रकरणम्
+  - संस्कारपरीक्षा त्रयोदशमं प्रकरणम्
+  - संसर्गपरीक्षा चतुर्दशमं प्रकरणम्
+  - स्वभावपरीक्षा पञ्चदशमं प्रकरणम्
+  - बन्धमोक्षपरीक्षा षोडशमं प्रकरणम्
+  - कर्मफलपरीक्षा सप्तदशमं प्रकरणम्
+  - आत्मपरीक्षा अष्टादशमं प्रकरणम्
+  - कालपरीक्षा एकोनविंशतितमं प्रकरणम्
+  - सामग्रीपरीक्षा विंशतितमं प्रकरणम्
+  - संभवविभवपरीक्षा एकविंशतितमं प्रकरणम्
+  - तथागतपरीक्षा द्वाविंशतितमं प्रकरणम्
+  - विपर्यासपरीक्षा त्रयोविंशतितमं प्रकरणम्
+  - आर्यसत्यपरीक्षा चतुर्विंशतितमं प्रकरणम्
+  - निर्वाणपरीक्षा पञ्चविंशतितमं प्रकरणम्
+  - द्वादशाङ्गपरीक्षा षड्विंशतितमं प्रकरणम्
+  - दृष्टिपरीक्षा सप्तविंशतितमं प्रकरणम्
 ---
 
 # Madhyamakaśāstram
 
 ## Pratyayaparīkṣā nāma prathamaṃ prakaraṇam
 
-nāgārjuna kṛta
+nāgārjuna kṛta  
+madhyamakaśāstram|
 
-madhyamakaśāstram|  
-pratyayaparīkṣā nāma prathamaṃ prakaraṇam|  
+pratyayaparīkṣā nāma prathamaṃ prakaraṇam|
+
 anirodhamanutpādamanucchedamaśāśvatam|  
 anekārthamanānārthamanāgamamanirgamam||1||
 
@@ -61,7 +99,7 @@ bhāvānāṃ niḥsvabhāvānāṃ na sattā vidyate yataḥ|
 satīdamasmin bhavatītyetannaivopapadyate||12||
 
 na ca vyastasamasteṣu pratyayeṣvasti tatphalam|  
-pratyayebhyaḥ kathaṃ  tacca bhavenna pratyayeṣu yat||13||
+pratyayebhyaḥ kathaṃ tacca bhavenna pratyayeṣu yat||13||
 
 athāsadapi tattebhyaḥ pratyayebhyaḥ pravartate|  
 apratyayebhyo'pi kasmātphalaṃ nābhipravartate||14||
@@ -74,9 +112,9 @@ saṃvidyate phalābhāvātpratyayāpratyayāḥ kutaḥ||16||
 
 ## Gatāgataparīkṣā dvitīyaṃ prakaraṇam
 
-2
+2  
+gatāgataparīkṣā dvitīyaṃ prakaraṇam|
 
-gatāgataparīkṣā dvitīyaṃ prakaraṇam|  
 gataṃ na gamyate tāvadagataṃ naiva gamyate|  
 gatāgatavinirmuktaṃ gamyamānaṃ na gamyate||1||
 
@@ -154,9 +192,9 @@ tasmādgatiśca gantā ca gantavyaṃ ca na vidyate||25||
 
 ## Cakṣurādīndriyaparīkṣā tṛtīyaṃ prakaraṇam
 
-3
+3  
+cakṣurādīndriyaparīkṣā tṛtīyaṃ prakaraṇam|
 
-cakṣurādīndriyaparīkṣā tṛtīyaṃ prakaraṇam|  
 darśanaṃ śravaṇaṃ ghrāṇaṃ rasanaṃ sparśanaṃ manaḥ|  
 indriyāṇi ṣaḍeteṣāṃ draṣṭavyādīni gocaraḥ||1||
 
@@ -186,9 +224,9 @@ darśanenaiva jānīyācchrotṛśrotavyakādi ca||9||
 
 ## Skandhaparīkṣā caturthaṃ prakaraṇam
 
-4
+4  
+skandhaparīkṣā caturthaṃ prakaraṇam|
 
-skandhaparīkṣā caturthaṃ prakaraṇam|  
 rūpakāraṇanirmuktaṃ na rūpamupalabhyate|  
 rūpeṇāpi na nirmuktaṃ dṛśyate rūpakāraṇam||1||
 
@@ -218,9 +256,9 @@ sarvaṃ tasyānupālabdhaṃ samaṃ sādhyena jāyate||9||
 
 ## Dhātuparīkṣā pañcamaṃ prakaraṇam
 
-5
+5  
+dhātuparīkṣā pañcamaṃ prakaraṇam|
 
-dhātuparīkṣā pañcamaṃ prakaraṇam|  
 nākāśaṃ vidyate kiṃcitpūrvamākāśalakṣaṇāt|  
 alakṣaṇaṃ prasajyeta syātpūrvaṃ yadi lakṣaṇāt||1||
 
@@ -247,9 +285,9 @@ bhāvānāṃ te na paśyanti draṣṭavyopaśamaṃ śivam||8||
 
 ## Rāgaraktaparīkṣā ṣaṣṭhaṃ prakaraṇam
 
-6
+6  
+rāgaraktaparīkṣā ṣaṣṭhaṃ prakaraṇam|
 
-rāgaraktaparīkṣā ṣaṣṭhaṃ prakaraṇam|  
 rāgādyadi bhavetpūrvaṃ rakto rāgatiraskṛtaḥ|  
 taṃ pratītya bhavedrāgo rakte rāgo bhavetsati||1||
 
@@ -282,9 +320,9 @@ rāgavatsarvadharmāṇāṃ siddhirna saha nāsaha||10||
 
 ## Saṃskṛtaparīkṣā saptamaṃ prakaraṇam
 
-7
+7  
+saṃskṛtaparīkṣā saptamaṃ prakaraṇam|
 
-saṃskṛtaparīkṣā saptamaṃ prakaraṇam|  
 yadi saṃskṛta utpādastatra yuktā trilakṣaṇī|  
 athāsaṃskṛta utpādaḥ kathaṃ saṃskṛtalakṣaṇam||1||
 
@@ -389,9 +427,9 @@ tathotpādastathā sthānaṃ tathā bhaṅga udāhṛtam||34||
 
 ## Karmakārakaparīkṣā aṣṭamaṃ prakaraṇam
 
-8
+8  
+karmakārakaparīkṣā aṣṭamaṃ prakaraṇam|
 
-karmakārakaparīkṣā aṣṭamaṃ prakaraṇam|  
 sadbhūtaḥ kārakaḥ karma sadbhūtaṃ na karotyayam|  
 kārako nāpyasadbhūtaḥ karmāsadbhūtamīhate||1||
 
@@ -433,9 +471,9 @@ kartuśca karmakartṛbhyāṃ śeṣān bhāvān vibhāvayet||13||
 
 ## Pūrvaparīkṣā navamaṃ prakaraṇam
 
-9
+9  
+pūrvaparīkṣā navamaṃ prakaraṇam|
 
-pūrvaparīkṣā navamaṃ prakaraṇam|  
 darśanaśravaṇādīni vedanādīni cāpyatha|  
 bhavanti yasya prāgebhyaḥ so'stītyeke vadantyuta||1||
 
@@ -474,9 +512,9 @@ na vidyate'sti nāstīti nivṛttāstatra kalpanāḥ||12||
 
 ## Agnīndhanaparīkṣā daśamaṃ prakaraṇam
 
-10
+10  
+agnīndhanaparīkṣā daśamaṃ prakaraṇam|
 
-agnīndhanaparīkṣā daśamaṃ prakaraṇam|  
 yadindhanaṃ sa cedagnirekatvaṃ kartṛkarmaṇoḥ|  
 anyaścedindhanādagnirindhanādapyṛte bhavet||1||
 
@@ -527,9 +565,9 @@ nirdiśanti na tānmanye śāsanasyārthakovidān||16||
 
 ## Pūrvāparakoṭiparīkṣā ekādaśamaṃ prakaraṇam
 
-11
+11  
+pūrvāparakoṭiparīkṣā ekādaśamaṃ prakaraṇam|
 
-pūrvāparakoṭiparīkṣā ekādaśamaṃ prakaraṇam|  
 pūrvā prajñāyate koṭirnetyuvāca mahāmuniḥ|  
 saṃsāro'navarāgro hi nāsyādirnāpi paścimam||1||
 
@@ -556,9 +594,9 @@ sarveṣāmapi bhāvānāṃ pūrvā koṭirna vidyate||8||
 
 ## Duḥkhaparīkṣā dvādaśamaṃ prakaraṇam
 
-12
+12  
+duḥkhaparīkṣā dvādaśamaṃ prakaraṇam|
 
-duḥkhaparīkṣā dvādaśamaṃ prakaraṇam|  
 svayaṃ kṛtaṃ parakṛtaṃ dvābhyāṃ kṛtamahetukam|  
 duḥkhamityeka icchanti tacca kāryaṃ na yujyate||1||
 
@@ -591,9 +629,9 @@ bāhyānāmapi bhāvānāṃ cāturvidhyaṃ na vidyate||10||
 
 ## Saṃskāraparīkṣā trayodaśamaṃ prakaraṇam
 
-13
+13  
+saṃskāraparīkṣā trayodaśamaṃ prakaraṇam|
 
-saṃskāraparīkṣā trayodaśamaṃ prakaraṇam|  
 tanmṛṣā moṣadharma yadbhagavānityabhāṣata|  
 sarve ca moṣadharmāṇaḥ saṃskārāstena te mṛṣā||1||
 
@@ -620,9 +658,9 @@ yeṣāṃ tu śūnyatā dṛṣṭistānasādhyān babhāṣire||8||
 
 ## Saṃsargaparīkṣā caturdaśamaṃ prakaraṇam
 
-14
+14  
+saṃsargaparīkṣā caturdaśamaṃ prakaraṇam|
 
-saṃsargaparīkṣā caturdaśamaṃ prakaraṇam|  
 draṣṭavyaṃ darśanaṃ draṣṭā trīṇyetāni dviśo dviśaḥ|  
 sarvaśaśca na saṃsargamanyonyena vrajantyuta||1||
 
@@ -649,9 +687,9 @@ saṃsṛjyamānaṃ saṃsṛṣṭaṃ saṃsraṣṭā ca na vidyate||8||
 
 ## Svabhāvaparīkṣā pañcadaśamaṃ prakaraṇam
 
-15
+15  
+svabhāvaparīkṣā pañcadaśamaṃ prakaraṇam|
 
-svabhāvaparīkṣā pañcadaśamaṃ prakaraṇam|  
 na saṃbhavaḥ svabhāvasya yuktaḥ pratyayahetubhiḥ|  
 hetupratyayasaṃbhūtaḥ svabhāvaḥ kṛtako bhavet||1||
 
@@ -687,9 +725,9 @@ nāstīdānīmabhūtpūrvamityucchedaḥ prasajyate||11||
 
 ## Bandhamokṣaparīkṣā ṣoḍaśamaṃ prakaraṇam
 
-16
+16  
+bandhamokṣaparīkṣā ṣoḍaśamaṃ prakaraṇam|
 
-bandhamokṣaparīkṣā ṣoḍaśamaṃ prakaraṇam|  
 saṃskārāḥ saṃsaranti cenna nityāḥ saṃsaranti te|  
 saṃsaranti ca nānityāḥ sattve'pyeṣa samaḥ kramaḥ||1||
 
@@ -722,9 +760,9 @@ yatra kastatra saṃsāro nirvāṇaṃ kiṃ vikalpyate||10||
 
 ## Karmaphalaparīkṣā saptadaśamaṃ prakaraṇam
 
-17
+17  
+karmaphalaparīkṣā saptadaśamaṃ prakaraṇam|
 
-karmaphalaparīkṣā saptadaśamaṃ prakaraṇam|  
 ātmasaṃyamakaṃ cetaḥ parānugrāhakaṃ ca yat|  
 maitraṃ sa dharmastadbījaṃ phalasya pretya ceha ca||1||
 
@@ -826,9 +864,9 @@ gandharvanagarākārā marīcisvapnasaṃnibhāḥ||33||
 
 ## Ātmaparīkṣā aṣṭādaśamaṃ prakaraṇam
 
-18
+18  
+ātmaparīkṣā aṣṭādaśamaṃ prakaraṇam|
 
-ātmaparīkṣā aṣṭādaśamaṃ prakaraṇam|  
 ātmā skandhā yadi bhavedudayavyayabhāgbhavet|  
 skandhebhyo'nyo yadi bhavedbhavedaskandhalakṣaṇaḥ||1||
 
@@ -867,9 +905,9 @@ jñānaṃ pratyekabuddhānāmasaṃsargātpravartate||12||
 
 ## Kālaparīkṣā ekonaviṃśatitamaṃ prakaraṇam
 
-19
+19  
+kālaparīkṣā ekonaviṃśatitamaṃ prakaraṇam|
 
-kālaparīkṣā ekonaviṃśatitamaṃ prakaraṇam|  
 pratyutpanno'nāgataśca yadyatītamapekṣya hi|  
 pratyutpanno'nāgataśca kāle'tīte bhaviṣyataḥ||1||
 
@@ -890,9 +928,9 @@ na ca kaścana bhāvo'sti kutaḥ kālo bhaviṣyati||6||
 
 ## Sāmagrīparīkṣā viṃśatitamaṃ prakaraṇam
 
-20
+20  
+sāmagrīparīkṣā viṃśatitamaṃ prakaraṇam|
 
-sāmagrīparīkṣā viṃśatitamaṃ prakaraṇam|  
 hetośca pratyayānāṃ ca sāmagryā jāyate yadi|  
 phalamasti ca sāmagryāṃ sāmagryā jāyate katham||1||
 
@@ -967,9 +1005,9 @@ asti pratyayasāmagrī kuta eva phalaṃ vinā||24||
 
 ## Saṃbhavavibhavaparīkṣā ekaviṃśatitamaṃ prakaraṇam
 
-21
+21  
+saṃbhavavibhavaparīkṣā ekaviṃśatitamaṃ prakaraṇam|
 
-saṃbhavavibhavaparīkṣā ekaviṃśatitamaṃ prakaraṇam|  
 vinā vā saha vā nāsti vibhavaḥ saṃbhavena vai|  
 vinā vā saha vā nāsti saṃbhavo vibhavena vai||1||
 
@@ -1035,9 +1073,9 @@ triṣu kāleṣu yā nāsti sā kathaṃ bhavasaṃtatiḥ||21||
 
 ## Tathāgataparīkṣā dvāviṃśatitamaṃ prakaraṇam
 
-22
+22  
+tathāgataparīkṣā dvāviṃśatitamaṃ prakaraṇam|
 
-tathāgataparīkṣā dvāviṃśatitamaṃ prakaraṇam|  
 skandhā na nānyaḥ skandhebhyo nāsmin skandhā na teṣu saḥ|  
 tathāgataḥ skandhavānna katamo'tra tathāgataḥ||1||
 
@@ -1088,9 +1126,9 @@ tathāgato niḥsvabhāvo niḥsvabhāvamidaṃ jagat||16||
 
 ## Viparyāsaparīkṣā trayoviṃśatitamaṃ prakaraṇam
 
-23
+23  
+viparyāsaparīkṣā trayoviṃśatitamaṃ prakaraṇam|
 
-viparyāsaparīkṣā trayoviṃśatitamaṃ prakaraṇam|  
 saṃkalpaprabhavo rāgo dveṣo mohaśca kathyate|  
 śubhāśubhaviparyāsān saṃbhavanti pratītya hi||1||
 
@@ -1168,9 +1206,9 @@ kathaṃ nāma prahīyeran ko'sadbhāvaṃ prahāsyati||25||
 
 ## Āryasatyaparīkṣā caturviṃśatitamaṃ prakaraṇam
 
-24
+24  
+āryasatyaparīkṣā caturviṃśatitamaṃ prakaraṇam|
 
-āryasatyaparīkṣā caturviṃśatitamaṃ prakaraṇam|  
 yadi śūnyamidaṃ sarvamudayo nāsti na vyayaḥ|  
 caturṇāmāryasatyānāmabhāvaste prasajyate||1||
 
@@ -1293,9 +1331,9 @@ duḥkhaṃ samudayaṃ caiva nirodhaṃ mārgameva ca||40||
 
 ## Nirvāṇaparīkṣā pañcaviṃśatitamaṃ prakaraṇam
 
-25
+25  
+nirvāṇaparīkṣā pañcaviṃśatitamaṃ prakaraṇam|
 
-nirvāṇaparīkṣā pañcaviṃśatitamaṃ prakaraṇam|  
 yadi śūnyamidaṃ sarvamudayo nāsti na vyayaḥ|  
 prahāṇādvā nirodhādvā kasya nirvāṇamiṣyate||1||
 
@@ -1370,9 +1408,9 @@ na kvacitkasyacitkaściddharmo buddhena deśitaḥ||24||
 
 ## Dvādaśāṅgaparīkṣā ṣaḍviṃśatitamaṃ prakaraṇam
 
-26
+26  
+dvādaśāṅgaparīkṣā ṣaḍviṃśatitamaṃ prakaraṇam|
 
-dvādaśāṅgaparīkṣā ṣaḍviṃśatitamaṃ prakaraṇam|  
 punarbhavāya saṃskārānavidyānivṛtastridhā|  
 abhisaṃskurute yāṃstairgatiṃ gacchati karmabhiḥ||1||
 
@@ -1411,9 +1449,9 @@ duḥkhaskandhaḥ kevalo'yamevaṃ samyaṅ nirudhyate||12||
 
 ## Dṛṣṭiparīkṣā saptaviṃśatitamaṃ prakaraṇam
 
-27
+27  
+dṛṣṭiparīkṣā saptaviṃśatitamaṃ prakaraṇam|
 
-dṛṣṭiparīkṣā saptaviṃśatitamaṃ prakaraṇam|  
 abhūmatītamadhvānaṃ nābhūmiti ca dṛṣṭayaḥ|  
 yāstāḥ śāśvatalokādyāḥ pūrvāntaṃ samupāśritāḥ||1||
 

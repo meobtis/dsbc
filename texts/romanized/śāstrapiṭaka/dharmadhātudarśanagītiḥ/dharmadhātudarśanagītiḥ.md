@@ -1,6 +1,8 @@
 ---
 title: dharmadhātudarśanagītiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/dharmadhātudarśanagītiḥ
 category_path: Romanized»śāstrapiṭaka»dharmadhātudarśanagītiḥ
 book_id: 901
@@ -25,7 +27,8 @@ technical_details:
 
 # dharmadhātudarśanagītiḥ
 
-bhārat (saskṛta-) bhāṣāyām : dharmadhātudarśanagītiḥ|  
+bhārat (saskṛta-) bhāṣāyām : dharmadhātudarśanagītiḥ|
+
 namaḥ sarvajñāya
 
 (1)
@@ -33,7 +36,7 @@ namaḥ sarvajñāya
 ajñāte sarvathā yasmin bhaveṣu triṣu vibhramaḥ|  
 niḥśritaṁ sarvasattveṣu dharmadhātuṁ praṇamya ca||
 
-dharmadhātuṁ na tadbhinnaṁ  draṣṭvā vakṣye krameṇa tam||1||
+dharmadhātuṁ na tadbhinnaṁ draṣṭvā vakṣye krameṇa tam||1||
 
 (2)
 
@@ -694,11 +697,9 @@ kāmataḥ sarvalābhācca kāmāvaśāyitocyate|| 129||
 
 (130)
 
-yaḥ sūkṣma ekaḥ prabhavan sthito vai
-
+yaḥ sūkṣma ekaḥ prabhavan sthito vai  
 sarvasya cāsau janako vināśakaḥ|  
-devaśca pūjyo varadaḥ prabhuḥ saḥ
-
+devaśca pūjyo varadaḥ prabhuḥ saḥ  
 kartā guṇānāmatiśāntimāptaḥ|| 130||
 
 (131)
@@ -708,19 +709,16 @@ ajño janturanīśo'yamātmanaḥ sukhaduḥkhayoḥ|
 
 (132)
 
-na syānmerurayaṁ na ceyamavanī naivāyamambhonidhiḥ
-
+na syānmerurayaṁ na ceyamavanī naivāyamambhonidhiḥ  
 sūryācandramasau niveśasubhagau naitau jagaccakṣuṣī|  
 īśāno na kulālavadyadi bhavedviśvasya nirmāṇakṛt|  
 sattvādīśvarakartṛkaṁ jagadidaṁ vaktīti kaścitkila||132||
 
 (133)
 
-sukṣamo'cintyatanūkaraśca  nikhilajñātā ca sarvaṅkaraḥ
-
+sukṣamo'cintyatanūkaraśca nikhilajñātā ca sarvaṅkaraḥ  
 yogābhyāsalabhaḥ sudhīśca viṣayo dhyānasya ca dhyāninām|  
-candrārkāvanivārivahnipavanāśākāśakāyastathā
-
+candrārkāvanivārivahnipavanāśākāśakāyastathā  
 śāntyānandasukhepsubhistu satataṁ sambhāvitavyo haraḥ|| 133||
 
 (134)
@@ -736,11 +734,9 @@ kālaḥ supteṣu jāgarti kālo hi duratikramaḥ|| 135||
 
 (136)
 
-durgaṁ trikūṭaḥ parikhāḥ samudraḥ
-
+durgaṁ trikūṭaḥ parikhāḥ samudraḥ  
 rakṣāṁsi yodhā dhanadaśca vittam|  
-śāstraṁ ca yasyośanasā praṇītaṁ
-
+śāstraṁ ca yasyośanasā praṇītaṁ  
 saḥ rāvaṇaḥ kālavaśād vipannaḥ|| 136||
 
 (137)
@@ -751,20 +747,16 @@ asatāṁ ca nirdayatvaṁ trayaṁ siddhaṁ svabhāvataḥ yathā|| 137||
 
 (138)
 
-kaḥ kaṇṭakānāṁ prakaroti taikṣṇyaṁ
-
+kaḥ kaṇṭakānāṁ prakaroti taikṣṇyaṁ  
 vaicitryamātraṁ mṛgapakṣiṇāṁ ca|  
-mādhuryamikṣau kaṭutā ca nimbe
-
+mādhuryamikṣau kaṭutā ca nimbe  
 svabhāvataḥ sarvamidaṁ ca siddham|| 138||
 
 (139)
 
-tāpo ravau candramasi praśaityaṁ
-
+tāpo ravau candramasi praśaityaṁ  
 rāgo nare naiva munau tathā ca|  
-saukhye sutṛptistapanaṁ ca duḥkhe
-
+saukhye sutṛptistapanaṁ ca duḥkhe  
 siddhāni cemāni svabhāvato hi|| 139||
 
 (140)
@@ -808,9 +800,8 @@ dharmadhātumato hyenaṁ paśyeyurmokṣakāṅkṣiṇaḥ|| 147||
 
 (148)
 
-dharmadhātudarśanagītiḥ mahācārya-dīpaṁkaraśrījñānakṛtā samāptā
+dharmadhātudarśanagītiḥ mahācārya-dīpaṁkaraśrījñānakṛtā samāptā  
+bhāratīyopādhyāyena tenaiva bhoṭānuvādakena bhikṣuṇā chulaṭhim  
+gyala-vā (śīlavijeyana) mahodayena cānūditā|
 
-bhāratīyopādhyāyena tenaiva bhoṭānuvādakena bhikṣuṇā chulaṭhim
-
-gyala-vā (śīlavijeyana) mahodayena cānūditā|  
 (149)

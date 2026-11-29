@@ -1,10 +1,13 @@
 ---
 title: Bodhipathapradīpaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka-yogācāra
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 260
 source_url: https://www.dsbcproject.org/canon-text/book/260
+source_edition: 'Bodhipathpradipa of Atisha. ed. Shastri, Losang Norbu, ed. India: Central Institute of Higher Tibetan Studies, 1984.'
 chapters_count: 1
 bibliography:
   Title: Bodhipathpradipa of Atisha
@@ -27,81 +30,95 @@ technical_details:
 
 bodhipathapradīpaḥ
 
-namo bodhisattvāya  mañjuśriye kumārabhūtāya|  
-kālatrayākhilajināṃśca       tadīya-dharmān
+namo bodhisattvāya mañjuśriye kumārabhūtāya|
 
-saṃghān  mahādaratayā praṇipatya  cāpi|  
-bodhiprabheṇa kathito viśadīkaromi
-
-śiṣyottamena  khalu bodhipathapradīpam||1||
+kālatrayākhilajināṃśca tadīya-dharmān  
+saṃghān mahādaratayā praṇipatya cāpi|  
+bodhiprabheṇa kathito viśadīkaromi  
+śiṣyottamena khalu bodhipathapradīpam||1||
 
 puruṣāstrividhā jñeyā uttamādhamamadhyamāḥ |  
-likhyate lakṣaṇaṃ  teṣāṃ  sphuṭaṃ   pratyekabhedataḥ ||2||
+likhyate lakṣaṇaṃ teṣāṃ sphuṭaṃ pratyekabhedataḥ ||2||
 
-upāyena tu kenāpi kevalaṃ saṃsṛteḥ  sukham |  
-svasyaivārthe   yaiheta  jñeyaḥ so puruṣo'dhamaḥ ||3||
+upāyena tu kenāpi kevalaṃ saṃsṛteḥ sukham |  
+svasyaivārthe yaiheta jñeyaḥ so puruṣo'dhamaḥ ||3||
 
-pāpakarmanivṛttātmā bhavasukhāt  parāṅmukhaḥ |  
-ātmanirvāṇamātrārthī  yo naro madhyamastu saḥ ||4||
+pāpakarmanivṛttātmā bhavasukhāt parāṅmukhaḥ |  
+ātmanirvāṇamātrārthī yo naro madhyamastu saḥ ||4||
 
-svasantānagatairduḥkhairduḥkhasyānyasya  sarvathā |  
-sarvasya yaḥ kṣayaṃ kāṅkṣeduttamaḥ puruṣastu saḥ|5|  
+svasantānagatairduḥkhairduḥkhasyānyasya sarvathā |  
+sarvasya yaḥ kṣayaṃ kāṅkṣeduttamaḥ puruṣastu saḥ|5|
+
 kāṃkṣanto hi varāṃ bodhiṃ sattvānāmuttamāstathā|  
-darśitān gurubhistebhyaḥ  sadupāyāṃ  pracakṣmahe|6|  
-saṃbuddhacitramūrtyādistūpasaddharmasaṃmukhaḥ|  
-puṣpaidhūpaiḥ padārthaiśca  yathāprāptaiḥ supūjayet|7|  
-samantabhadracaryoktā pūjā saptavidhā'pi ca|  
-bodhisārasya paryantaṃ avaivartikacittataḥ|8|  
-suśraddhayā triratnebhyaḥ  bhūmau saṃsthāpya jānunī|  
-bhūtvā kṛtāñjaliścāpi triścādau śaraṇaṃ  vrajet|9|  
-tataḥ samastasattveṣu maitrīcitta puraskṛtaḥ|  
-durgatitrayājanmādisaṃkrāntimaraṇādibhiḥ|10|  
-dṛṣṭvā'śeṣaṃ   jagaddukhaṃ  duḥkhena dukhitāyāśca|  
-duḥkhahetostathā duḥkhāt jagatāṃ muktikāṃkṣayā|11|  
-bodhicittaṃ  samutpādyamanāpāyipratijñayā|  
-evaṃ praṇidhicittānāṃ  utpādetu guṇāśca ye|12|  
-te gaṇḍavyūhasūtreṣu maitreyeṇa prabhāṣitāḥ|  
-sūtrasya tasya paṭhanācchravaṇād gurorvā
+darśitān gurubhistebhyaḥ sadupāyāṃ pracakṣmahe|6|
 
-saṃbodhicittaguṇakāni nirantakāni|13|  
+saṃbuddhacitramūrtyādistūpasaddharmasaṃmukhaḥ|  
+puṣpaidhūpaiḥ padārthaiśca yathāprāptaiḥ supūjayet|7|
+
+samantabhadracaryoktā pūjā saptavidhā'pi ca|  
+bodhisārasya paryantaṃ avaivartikacittataḥ|8|
+
+suśraddhayā triratnebhyaḥ bhūmau saṃsthāpya jānunī|  
+bhūtvā kṛtāñjaliścāpi triścādau śaraṇaṃ vrajet|9|
+
+tataḥ samastasattveṣu maitrīcitta puraskṛtaḥ|  
+durgatitrayājanmādisaṃkrāntimaraṇādibhiḥ|10|
+
+dṛṣṭvā'śeṣaṃ jagaddukhaṃ duḥkhena dukhitāyāśca|  
+duḥkhahetostathā duḥkhāt jagatāṃ muktikāṃkṣayā|11|
+
+bodhicittaṃ samutpādyamanāpāyipratijñayā|  
+evaṃ praṇidhicittānāṃ utpādetu guṇāśca ye|12|
+
+te gaṇḍavyūhasūtreṣu maitreyeṇa prabhāṣitāḥ|  
+sūtrasya tasya paṭhanācchravaṇād gurorvā  
+saṃbodhicittaguṇakāni nirantakāni|13|
+
 vijñāya tasya khalu saṃsthitirarṇāna|  
 cittaṃ tathā samudayeta muhurmuhaśca|  
-vīradattaparīpṛcchāsūtre    puṇyaṃ pradarśitam|14|  
-yattacślokatrayeṇaiva  samāsenātralikhyate|  
-bodhicittāddhi yatpuṇyaṃ tacca rupi bhavedyadi|15|  
+vīradattaparīpṛcchāsūtre puṇyaṃ pradarśitam|14|
+
+yattacślokatrayeṇaiva samāsenātralikhyate|  
+bodhicittāddhi yatpuṇyaṃ tacca rupi bhavedyadi|15|
+
 ākāśadhātuṃ saṃpūrya bhūyaścottari tadbhavet|  
-gaṅgāvālikasaṃkhyāni  buddhakṣetrāṇi yo naraḥ|16|  
+gaṅgāvālikasaṃkhyāni buddhakṣetrāṇi yo naraḥ|16|
+
 dadyātsadratna pūrṇāni lokanāthebhya eva hi|  
-yaścaikaḥ prāñjalirbhūtvā cittaṃ bodhāya nāmayet|17|  
+yaścaikaḥ prāñjalirbhūtvā cittaṃ bodhāya nāmayet|17|
+
 iyaṃ viśeṣyate pūjā yasyānto'pi na vidyate|  
-utpādyabodhipraṇidhānacittaṃ
+utpādyabodhipraṇidhānacittaṃ  
+naikaprayatnaiḥ parivardhitavyam|18|
 
-naikaprayatnaiḥ parivardhitavyam|18|  
-janmāntare'pi smaraṇārthamasya
-
+janmāntare'pi smaraṇārthamasya  
 śikṣā yathoktā paripālanīyā|  
-prasthānacitte svayamātiriktaṃ
+prasthānacitte svayamātiriktaṃ  
+samyagbhavenna praṇidhānavṛddhiḥ|19|
 
-samyagbhavenna praṇidhānavṛddhiḥ|19|  
-saṃbodhisaṃvara vivṛddhikāmaḥ
-
+saṃbodhisaṃvara vivṛddhikāmaḥ  
 tasmād dhruvaṃ cainamavāpnuyāta|  
-saptadhāprātimokṣaiśca  sadā'nyasaṃvarānvitaḥ|20|  
+saptadhāprātimokṣaiśca sadā'nyasaṃvarānvitaḥ|20|
+
 bhāgyaṃ bodhisattvānāṃ saṃvarasya na cānyathā |  
-saptadhā prātimokṣeṣu bhāṣiteṣu tathāgataiḥ|21|  
+saptadhā prātimokṣeṣu bhāṣiteṣu tathāgataiḥ|21|
+
 brahmacaryaḥ śreṣṭhāḥ bhikṣusaṃvara iṣyate|  
-śīlādhyāyoktavidhinā bodhisattvasya bhūmiṣu|22|  
+śīlādhyāyoktavidhinā bodhisattvasya bhūmiṣu|22|
+
 saṃvaraḥ sadgurorgrāhyaḥ samyaglakṣaṇayuktataḥ|  
-yaḥ saṃvaravidhau dakṣaḥ svayaṃ ca saṃvare sthitaḥ|23|  
+yaḥ saṃvaravidhau dakṣaḥ svayaṃ ca saṃvare sthitaḥ|23|
+
 kṛpāluḥ saṃvare śaktaḥ jñātavyaḥ sadgurustu saḥ|  
-tatra yatnena na prāpto guruścaitādṛśo yadi|24|  
+tatra yatnena na prāpto guruścaitādṛśo yadi|24|
+
 saṃvaragrahaṇasyānyo vidhiḥ tasmāt samucyate|  
 ambararājabhūtena pūrvaṃ manjuśriyā yathā||25||
 
 bodhicittaṃ samutpādi suspaṣṭaṃ cātra likhyate|  
 mañjuśribuddhakṣetrālaṅkārasūtroktivat tathā||26||
 
-utpādayāmi  saṃbodhau cittaṃ nāthasya saṃmukham|  
+utpādayāmi saṃbodhau cittaṃ nāthasya saṃmukham|  
 nimantraye jagatsarvaṃ dāridyānmocitāsmi tat||27||
 
 vyāpādakhilacittaṃ vā īrṣyāmātsaryameva va|  
@@ -110,13 +127,13 @@ adyāgre na kariṣyāmi bodhiṃ prāpsyāmi yāvatā||28||
 brahmacarya cariṣyāmi kāmāṃstyakṣyāmi pāpakān|  
 buddhānāmānuśikṣiṣye śīlasaṃvara saṃyame||29||
 
-nāhaṃ tvaritarupeṇa bodhiṃ  prāptumihotsahe|  
-parāntakoṭiṃ sthāsyāmi  sattvasyaikasya kāraṇāt||30||
+nāhaṃ tvaritarupeṇa bodhiṃ prāptumihotsahe|  
+parāntakoṭiṃ sthāsyāmi sattvasyaikasya kāraṇāt||30||
 
 kṣetraṃ viśodhiṣyāmi aprameyamacintim|  
 nāmadheyaṃ kariṣyāmi daśadikṣu ca viśrutam||31||
 
-kāyavāk karmaṇī cāhaṃ śodhayiṣyāmi  sarvaśaḥ|  
+kāyavāk karmaṇī cāhaṃ śodhayiṣyāmi sarvaśaḥ|  
 śodhayiṣye manaskarma kartāsmi nāśabham||32||
 
 svakāya cittaviśuddhihetu,  
@@ -125,13 +142,13 @@ triśīlaśikṣāpariśiyeta cet,
 triśīlaśikṣāsu mahādarasyāt||33||
 
 śuddhasaṃbodhisattvānāṃ tasmāt saṃvarasaṃvṛtau|  
-yatnāt saṃbodhisaṃbhāraḥ  paripūrṇo bhaviṣyati||34||
+yatnāt saṃbodhisaṃbhāraḥ paripūrṇo bhaviṣyati||34||
 
 puṇyajñānasvabhāvasya saṃbhārasya tu pūrtaye|  
 sarvabuddhamatoheturabhijñotpāda eva hi||35||
 
-pakṣavṛddhiṃ vinā pakṣī  khe  noḍaḍetuṃ yathā kṣamaḥ|  
-tathā'bhijñābalairhīnaḥ  sattvārthakaraṇe'kṣamaḥ||36||
+pakṣavṛddhiṃ vinā pakṣī khe noḍaḍetuṃ yathā kṣamaḥ|  
+tathā'bhijñābalairhīnaḥ sattvārthakaraṇe'kṣamaḥ||36||
 
 abhijñasya divārātrau yāni puṇyāni santi vai|  
 abhijñāyāśca rāhitye naiva janmaśateṣu ca||37||
@@ -142,17 +159,17 @@ nirālasyena yatnenābhijñāṃ saṃsādhayettu saḥ||38||
 śamathasiddhyabhāve'bhijñānaṃ na jāyate|  
 ataḥ śamathasiddhayarthaṃ yatitavyaṃ punaḥ punaḥ||39||
 
-śamathaṅgaprahīṇatve tadyatnairbhāvite'pi  ca|  
+śamathaṅgaprahīṇatve tadyatnairbhāvite'pi ca|  
 saṃvatsarasahasraiśca samādhirnaiva setsyati||40||
 
 ataḥ samādhisaṃbhārādhyāyoktāṅgasamāśritaḥ|  
 kasmiṃścit alambane'pi puṇye saṃsthāpayenmanaḥ||41||
 
 yoginaḥśamathe siddhe'bhijñānaṃ cāpi setsyati|  
-prajñāpāramitāyogaṃ  vinā nā''varaṇakṣayaḥ||42||
+prajñāpāramitāyogaṃ vinā nā''varaṇakṣayaḥ||42||
 
 kleśajñeyāvṛtestasmāt prahāṇārthamaśeṣataḥ|  
-prajñāpāramitāṃ yogī  sopāyaṃ bhāvayet sadā||43||
+prajñāpāramitāṃ yogī sopāyaṃ bhāvayet sadā||43||
 
 upāyarahitā prajñā'pyupāyaḥ prajñayā vinā|  
 yato bandha iti proktau praheyaṃ nobhayaṃ tataḥ||44||
@@ -160,10 +177,10 @@ yato bandha iti proktau praheyaṃ nobhayaṃ tataḥ||44||
 kā prajñā ka upāyaśca śaṅkāmiti nirāsitum|  
 upāyasya ca prajñāyāḥ bhedaḥ samyak prakāśyate||45||
 
-prajñāpāramitāṃ tyaktvā    dānapāramitādayaḥ|  
+prajñāpāramitāṃ tyaktvā dānapāramitādayaḥ|  
 sarve hi kuśalāḥ dharmāḥ upāyāḥ jinabhāṣitāḥ||46||
 
-upāyābhyāsavaśyātmā yo  hi prajñāṃ vibhāvayet|  
+upāyābhyāsavaśyātmā yo hi prajñāṃ vibhāvayet|  
 śīghraṃ sa labhate bodhiṃ na nairātmyaikabhāvanāt||47||
 
 skandhāyatanadhātūnāmanutpādāvabodhinām|  
@@ -179,7 +196,7 @@ athavā sarvadharmāṇāṃ caikānekavicāraṇe|
 svarupā'prāpyamāṇatvāt niḥsvabhāvatvaniścayaḥ||51||
 
 śūnyatāsaptau yuktau mūlamadhyamakādiṣu|  
-siddho bhāvasvabhāvastu  śūnyatāyāṃ bhāṣitaḥ||52||
+siddho bhāvasvabhāvastu śūnyatāyāṃ bhāṣitaḥ||52||
 
 granthasya gauravo yasmāt atra tasmānna vistaraḥ|  
 siddhasiddhāntamātraikaṃ bhāvanārthaṃ prabhāṣitam||53||
@@ -190,16 +207,14 @@ nairātmyabhāvanā yā hi sā prajñāyāstu bhāvanā||54||
 prajñayā sarvadharmaṇāṃ yatsvabhāvo na dṛṣṭavat|  
 yuktayā parikṣya tāṃ prajñāṃ so'vikalpena bhāvayet||55||
 
-bhavo  vikalpobhūto'yaṃ tadvikalpātmakastataḥ|  
+bhavo vikalpobhūto'yaṃ tadvikalpātmakastataḥ|  
 sarvakalpaparityāgaḥ nivārṇaḥ paramo'sti hi||56||
 
-evamapyuktaṃ bhagavatā--
-
+evamapyuktaṃ bhagavatā--  
 mahā'vidyā vikalpo hi saṃsārārṇavapātakaḥ|  
 nirvikalpasamādhisthe'vikalpo bhāsate khavat||57||
 
-avikalpapraveśadhāraṇyāmapi uttam--
-
+avikalpapraveśadhāraṇyāmapi uttam--  
 cintitenirvikalpe'smin saddharme jinaputrakaiḥ|  
 vikalpaṃ durgamaṃ tīrtvā'vikalpo prāpsyate kramāt||58||
 

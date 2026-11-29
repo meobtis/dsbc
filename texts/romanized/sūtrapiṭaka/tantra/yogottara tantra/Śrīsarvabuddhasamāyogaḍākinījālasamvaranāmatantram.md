@@ -1,6 +1,8 @@
 ---
 title: Śrīsarvabuddhasamāyogaḍākinījālasamvaranāmatantram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/tantra/yogottara tantra
 category_path: Romanized»sūtrapiṭaka»tantra»yogottara tantra
 book_id: 933
@@ -27,7 +29,8 @@ technical_details:
 
 śrīsarvabuddhasamāyogaḍākinījālasamvaranāmatantram
 
-oṁ namaḥ śrīvajrasattvāya|  
+oṁ namaḥ śrīvajrasattvāya|
+
 rahasye parame ramye sarvātmani sadā sthitaḥ|  
 sarvabuddhamayaḥ sattvo vajrasattvaḥ paraṁ sukham||1||
 
@@ -54,8 +57,6 @@ sarvabuddhasamāyogo ḍākinīti prasiddhyati|| 8||
 
 ḍe vihāyasi gamane buddhadhātuḥ vikalpitaḥ|  
 sarvato gāmino siddhiḥ sarvabuddhātmaḍākinī||9||
-
-(1)
 
 sukhaṁ samiti vikhyātaṁ sarvabauddhaṁ mahāsukham|  
 sarvamāyā prayogaistu saṁvaraṁ tena saṁvaram|| 10||
@@ -87,8 +88,6 @@ yena mudrāvidhānena kalpāsaṁkhyeya koṭibhiḥ|
 tamahaṁ kalpayiṣyāmi sarvabuddhātma-samvaram|  
 ātmasādhanamatyantaṁ sarvabuddhātma-samvaram||19||
 
-(2)
-
 anantatyāntayogānāṁ devatālambanaṁ prati|  
 pratibimbamayāyogo niṣiktādiṣu jāyate|| 20||
 
@@ -107,11 +106,8 @@ svādhidevatayogena tasmādātmaiva sādhayet||24||
 anena sarvabuddhatvaṁ sarvasauritvameva ca|  
 sarvavajradharatvañca siddhyatehaiva janmani||25||
 
-ityāha bhagavāñchrīvajrasatvaḥ sarvabuddhasamāyoga-ḍākinījālasamvarāt
-
+ityāha bhagavāñchrīvajrasatvaḥ sarvabuddhasamāyoga-ḍākinījālasamvarāt  
 paramatattvāvalokaviṣayāvatāra-jñānamudrākalpaḥ prathamaḥ||1||
-
-(3)
 
 asau hi bhagavān yogo vajrasattvastathāgataḥ|  
 sarvabuddhasamāyoga-ḍākinījālasamvaraḥ|| 1||
@@ -146,8 +142,6 @@ sarvabuddhasamāyoga-ḍākinījālasaṁvaram||10||
 vajrasattvātmasaṁyoga-yathāveśa-pravarttanaiḥ|  
 sarvato viśvamudrātmā mandapuṇyo'pi siddhyati||11||
 
-(4)
-
 anayā mudraṇādeva sarvabuddhairadhiṣṭhyate|  
 svādhiṣṭhānādbhavatyeva sarvabuddhasamāgamaḥ||12||
 
@@ -178,8 +172,6 @@ labhate sarvabuddhatmāsarvato'pi hi saṁvaram|| 20||
 sarvayogopabhogaistu siddhyante śrīcaturguṇām|  
 sarvayogo hi bhagavān vajrasattvastathāgataḥ||21||
 
-(5)
-
 tasyopabhogaṁ sarvaṁ vai traidhātukamaśeṣataḥ|  
 sarvayogopabhogaistu sevyamānai yathāsukham||22||
 
@@ -192,16 +184,13 @@ anenasarvabuddhātma-rasāyana-sukhena tu|| 24||
 siddhayecchrīvajrasattvāyuyauvanārogyato satsukham|  
 sarvatra savartaḥ sarvaṁ sarvadā siddhyate hyasau||25||
 
-sarvabuddhasamāyogaḍākinījālasaṁvaramityāha-bhagavāñchrīvajrasattvaḥ
-
-sarvabuddhasamāyogaḍākinījālasaṁvarācchrīvajra-
-
+sarvabuddhasamāyogaḍākinījālasaṁvaramityāha-bhagavāñchrīvajrasattvaḥ  
+sarvabuddhasamāyogaḍākinījālasaṁvarācchrīvajra-  
 sattvasaṁyogaḥ kalpaḥ dvitīyaḥ||2||
 
-(6)
-
 asau hi bhagavān yogo vajrasattvastathāgataḥ|  
-sarvabuddha-samāyoga-ḍakinījālasaṁvaraḥ||1|  
+sarvabuddha-samāyoga-ḍakinījālasaṁvaraḥ||1|
+
 śrīvajrasattvasaṁyogaḥ śrīmānsvasamayasukham|  
 sarvabuddha-samāyoga-yogaiśvarya-mahāsukham||2||
 
@@ -228,8 +217,6 @@ sarvapūjāḥ paraṁ rājño devyaḥ paramaśāśvataḥ||9||
 
 śrīvajrasattva saṁyogaḥ sarvadevī-samāgamaiḥ|  
 sarvato viśva-subhagaḥ sukhī pratyanusiddhyati||10||
-
-(7)
 
 anayā mudraṇādeva vajrasattvādhidevatāḥ|  
 ākaśadhātvaparyantāḥ sarvadevyo mahāsukhāḥ||11||
@@ -261,8 +248,6 @@ sarvalokeśvarapatiḥ sarvaratnādhipeśvaraḥ||19||
 tābhiḥsauramyamāṇastu pātyatyutpanatīcchataḥ|  
 sarvadevī-mahāsiddhaścakravartī prasiddhyati||20||
 
-(8)
-
 na te kecidvarodārā dharmadhātusamāsamāḥ|  
 ākāśadhātvaparyantāḥ sarvaiśvaryasukhotsavāḥ||21||
 
@@ -275,13 +260,9 @@ na te kecidvarodārā dharmadhātu-samāsamāḥ|
 yena yānāsya siddhyante janmanīhaiva sarvathā|  
 sarvabuddhasamāyoga-ḍākinījālasaṁvaraiḥ||24||
 
-ityāhabhagavāñchrīvajrasattvaḥ sarvabuddhasamāyogaḍākinījāla-
-
-saṁvarātsarvadevīsamāyogasubhagaśrīvajra-
-
+ityāhabhagavāñchrīvajrasattvaḥ sarvabuddhasamāyogaḍākinījāla-  
+saṁvarātsarvadevīsamāyogasubhagaśrīvajra-  
 samayakalpastṛtīyaḥ||3||
-
-(9)
 
 asau hi bhagavānyogo vajrasattvastathāgataḥ|  
 sarvabuddhasamāyoga-ḍākinījālasaṁvaram||1||
@@ -319,8 +300,6 @@ samākaṭyadadātyāsu kimutonyā vibhūtayaḥ||11||
 nādeyaṁ kiñcidasyāsti nākāryaṁ vidyate punaḥ|  
 sarvabuddhāna kāryāṇi dadāti ca karoti ca||12||
 
-(10)
-
 buddhatvaṁ bodhisattvamapahṛtya dadāti ca|  
 kiṁ punaḥ siddhyaścānyāḥkarmāgrāprasarāṇi ca||13||
 
@@ -357,16 +336,11 @@ amārāṁ duṣkarāṁ bodhisattvebhyaḥ pradade sthirām||23||
 aśeṣānavaśeṣāśca sarvakalpāṁ bhavetsvayam|  
 karoti sarvabuddhātmasaṁvaraiḥ buddhayogajaiḥ||24||
 
-(11)
-
 ityāha bhagavācchrīvajrasattvastathāgataḥ|  
 sarvabuddhasamāyogaḍākinījāla-saṁvarāt ||25||
 
-sarvatoviśvasubhagottamasiddhināmaśrī-
-
+sarvatoviśvasubhagottamasiddhināmaśrī-  
 samayakalpaścaturthaḥ||4||
-
-(12)
 
 asau hi bhagavān yogo vajrasattvastathāgataḥ|  
 sarvabuddhasamāyogaḍākinījālasamvaram||1||
@@ -401,8 +375,6 @@ pratyutpannaḥ sadā caiva svabhāvo duratikramaḥ|| 10||
 vicitrakarmayogena vicitravidhikāṁkṣiṇām|  
 buddhavajradharādyāstu kṛtakā vinayāḥ smṛtāḥ||11||
 
-(13)
-
 sarvabuddhādisthiracalā sarvabhāvā bhavatyasau|  
 sarvabuddhasamāyogaḍākinījālasaṁmvaram||12||
 
@@ -431,26 +403,14 @@ pratiśrutkāra-samāntato'sau dharmavāgabhūt|
 tato mahāmahāyāna-sadbhūtaguṇavistaraiḥ|  
 traiyadhvikāstrisamayā gītāḥ sarvatathāgatāḥ|| 19||
 
-asamācalāssamantasāradharmiṇaḥ| karuṇātmakā jagatiduḥkha-
+asamācalāssamantasāradharmiṇaḥ| karuṇātmakā jagatiduḥkhahāriṇaḥ asantasarvaguṇasiddhidāyino amalācalāssamavarāgra-dharmiṇaḥ|
 
-hāriṇaḥ asantasarvaguṇasiddhidāyino amalācalāssamavarāgra-dharmiṇaḥ|  
-(14)
+gagaṇasamopamakatā na vidyate guṇaleśareṇuke'pyasīmake| sphuṭāsattvādhātuvarasiddhidāyiṣu vigatopameṣu asamantasiddhiṣu| satatāmalā
 
-gagaṇasamopamakatā na vidyate guṇaleśareṇuke'pyasīmake| sphuṭāsattvā-
+karuṇāndhagatotthitā praṇidhānasiddhiranirodhadharmatā| jagato'thasādhanaparā samantinī satatamvirocati mahākṛpātmanām| na hi rodhatāṁ
 
-dhātuvarasiddhidāyiṣu vigatopameṣu asamantasiddhiṣu| satatāmalā
+karuṇācārikā'calā vrajate trilokavarasiddhidāyikā| ame(mi)tābheṣu samāptitāṁ matiṁ sugatiṁ gateṣvapi aho sudharmatā| trisamayāgrasiddhiṁ varadā dadantu me varadānatāgragatitāṁ gatāni sadā| sakalā trilokivarasiddhidāyikā nāthāḥ triyadhvagatikā abhāvyatā iti|
 
-karuṇāndhagatotthitā praṇidhānasiddhiranirodhadharmatā| jagato'thasādhana-
-
-parā samantinī satatamvirocati mahākṛpātmanām| na hi rodhatāṁ
-
-karuṇācārikā'calā vrajate trilokavarasiddhidāyikā| ame(mi)tābheṣu
-
-samāptitāṁ matiṁ sugatiṁ gateṣvapi aho sudharmatā| trisamayāgrasiddhiṁ
-
-varadā dadantu me varadānatāgragatitāṁ gatāni sadā| sakalā triloki-
-
-varasiddhidāyikā nāthāḥ triyadhvagatikā abhāvyatā iti|  
 asau hi sarvabuddhānāṁ sadbhūtaguṇavistaraḥ|  
 dadāti sarvabuddhatvaṁ sakṛdduccārito'pi hi|| 20||
 
@@ -478,8 +438,6 @@ tathaiva sarvatra sarvaṁ yathā vāparimitaṁ japet|| 27||
 sarvatra sarvataḥ sarvaṁ sarvathā sarvadā svayam|  
 sarvabuddhamayaṁ siddhaṁ prapaśyansiddhyate varaḥ||28||
 
-(15)
-
 anena sarvabuddhatvaṁ sarvasauritvameva ca|  
 sarvavajradharatvaṁ (ca) siddhyatehaiva janmani||29||
 
@@ -490,7 +448,9 @@ anena strotrarājñā vai sarvātmayamayeśvaraḥ|
 sarvato viśvavinayaḥ sarvataḥ sarvatathāgataḥ|| 31||
 
 tatastrisamayādyaistu sarvakalpaniruttaraiḥ|  
-ākāśadhātvaparyantaḥ sattvadhātuvimokṣitaḥ|| 32|| iti||
+ākāśadhātvaparyantaḥ sattvadhātuvimokṣitaḥ|| 32||
+
+iti||
 
 śrīvairocanāśvāsaḥ||
 
@@ -512,8 +472,6 @@ tatastu sendrakā devā brahmāṇamupajagmu te|| 36||
 brahmā ca sendrākā devā viṣṇave śaraṇaṁ gatāḥ|  
 brahmā viṣṇuśca devāśca mahādevamupāgatāḥ|  
 brahmā viṣṇumaheśvarāśca vajriṇaṁ śaraṇaṁ gatāḥ|| 37||
-
-(16)
 
 tatastha bhagavānvajrī vajracchaṭāmudrayā|  
 śrīvajrasattvayogena sarvabuddhānsamājayet||38||
@@ -545,8 +503,6 @@ mahāpralayakālāgraśmaśānāgnirivāparaḥ|| 46||
 dīptakeśa-mahājvāla-kapālamakuṭotkaṭaḥ|  
 mahāpralayakālāgraśmaśānamiva bhīṣaṇam||47||
 
-(17)
-
 raudrādi-rasasaṁyogavicitramukha-vibhramaiḥ|  
 savibhramabhrū-bhṛkuṭi-pradīptāloka-narttitaḥ||48||
 
@@ -566,7 +522,9 @@ atyantaduṣṭaraudrāgraṁ sattvadhātuṁ viśodhya vai|
 śuddheṣu buddhakṣetreṣu buddhaṁ bodhau niveśayet||53||
 
 śrīvajrakāmakrodhādyaiḥ sarvakalpairanuttaraiḥ|  
-ākāśadhātvaparyantaḥ sattvadhātuḥ prasādhitaḥ||54||iti||
+ākāśadhātvaparyantaḥ sattvadhātuḥ prasādhitaḥ||54||
+
+iti||
 
 śrīherukāśvāsaḥ||
 
@@ -579,8 +537,6 @@ atyantadurdṛṣṭitayā mahārauravamāpatat||56||
 sa eva bhagavān yogo bodhicitta-viśuddhaye|  
 padmarāgamayo yogo vajradharmapratiṣṭhitaḥ||57||
 
-(18)
-
 yathā raktamidaṁ rāgadoṣairna lipyate|  
 asyāvalokanādeva parameśvaratāṁ jināḥ|  
 avalokiteśvaraḥ śrīmānvajrasattvastathāgataḥ||58||
@@ -592,7 +548,9 @@ avalokiteśvaro rājā padmanarteśvaro bhavet|
 padmajālasamāyogaḍākinījālasamvaraiḥ ||60||
 
 śrīpadmanarteśvarādyaiḥ sarvakalpairanuttaraiḥ|  
-ākāśadhātvaparyantaḥ sattvadhātu-viśodhitaḥ|| 61|| iti||
+ākāśadhātvaparyantaḥ sattvadhātu-viśodhitaḥ|| 61||
+
+iti||
 
 śrīpadmanarteśvarāśvāsaḥ||
 
@@ -617,10 +575,10 @@ prajñopāyamayaḥ sūryaḥ pratāpaḥ sarvasādhakaḥ|| 67||
 karaṇairvāraṇaiścāpi haraṇaiśca viśeṣataḥ|  
 vijitya sarvārthacaryāṁ saṁhared bhuvana trayam|| 68||
 
-(19)
-
 triloka-vijayādyaistu sarvakalpairanuttaraiḥ|  
-ākāśadhātvaparyantaḥ sattvadhāturvimocitaḥ|| 69|| iti||
+ākāśadhātvaparyantaḥ sattvadhāturvimocitaḥ|| 69||
+
+iti||
 
 śrīvajrasūryaśvāsaḥ||
 
@@ -654,8 +612,6 @@ bhīmādevīṁ samākaṭyacopabhogairbhunaktyasau|| 77||
 nārāyaṇaṁ samākaṭyampaprasajya balamānaḥ|  
 rukmiṇīntu samākaṭyaśco(co)pabhogairbhunaktyasau|| 78||
 
-(20)
-
 prajāpatiṁ samākramya prasajya balamānaḥ|  
 praśāntī-devīṁ samākaṭyacopabhāgairbhunaktyasau||79||
 
@@ -684,9 +640,9 @@ aśeṣānavaśeṣāṁśca sarvakalpāṁ bhavetsvayam|
 karoti sarvasattvārthaṁ paramārthavikurvitaiḥ|| 87||
 
 tataḥ śrīparamāśvā(dyā)dyaiḥ sarvakalpairanuttaraiḥ|  
-ākāśadhātuparyantaḥ sattvadhātuḥ praśādhitaḥ|| 88|| iti||
+ākāśadhātuparyantaḥ sattvadhātuḥ praśādhitaḥ|| 88||
 
-(21)
+iti||
 
 śrīparamāśvāśvāsaḥ||
 
@@ -696,13 +652,9 @@ evamādyāstvanantāgrā dharmadhātu-samāsamāḥ|
 sarvākāśā cakāśa śrīvajrasattve pratiṣṭhatāḥ|  
 samādhi(di)sa(śa)nti sarvātma-siddhyaiśvarya-prasiddhibhiḥ||90||
 
-ityāha bhagavacchrī-vajrasattvastathāgataḥ
-
-sarvabuddhasamāyogaḍākinījālasaṁvarātkathāmudrā-
-
+ityāha bhagavacchrī-vajrasattvastathāgataḥ  
+sarvabuddhasamāyogaḍākinījālasaṁvarātkathāmudrā-  
 jñānakalpaḥ pañcamaḥ||5||
-
-(22)
 
 ataḥ paraṁ pravakṣyāmi sarvato viśvamuttamam|  
 sarvabuddhasamāyoga-ḍākinījālasaṁvaram||1||
@@ -710,8 +662,7 @@ sarvabuddhasamāyoga-ḍākinījālasaṁvaram||1||
 rahasye parame ramye sarvātmani sadāsthitiḥ|  
 sarvabuddhamayaḥ śrīmānvajrasattvodayaḥ sukham||2||
 
-tathāgatamahādivyaratnarājādyalaṁkṛte
-
+tathāgatamahādivyaratnarājādyalaṁkṛte  
 ghaṇṭāvasaktasatketu-vitāne vitatottame||3||
 
 vajragītopahārādi-nṛtyavādya-vikurvitaiḥ|  
@@ -737,8 +688,6 @@ prakṛtyaiva hitaṁ siddhaṁ prabhāveṇa svabhāvataḥ||10||
 
 vajrodakaṁ savajrantu mahārudhira-sādhitam|  
 prabhāvātsiddhatarakaṁ padmabhāṇḍe niveśayet||11||
-
-(23)
 
 mahārāgo hi bhagavān vajrasattvastathāgataḥ|  
 vajrahṛtsarvabuddhānāṁ samayo duratikramaḥ||12||
@@ -773,14 +722,11 @@ paṭṭāvatāra-yogena codayaḥ saṁprasūcyate||21||
 saṁbuddhacandrasūryārṇāṁ udayasya na tu darśanāt|  
 mucyate sarvapāpebhyaḥ sarva puṇyaiśca siddhyati||22||
 
-(24)
-
 dhruvamārgasamāyuktāṁ vinirvṛtti-vibhūṣitām|  
 utthāpanīṁ dhruvāṁ siddhāṁ sarvatotthāpanīṁ sukham||23||
 
 śūnyātiyoga-sadasatprabhavairākāśatāṁ apagataḥ|  
-samayaḥ utthāpayaṁtī sugatāḥ śrīsugataśrīvajrasattvasubhaga
-
+samayaḥ utthāpayaṁtī sugatāḥ śrīsugataśrīvajrasattvasubhaga  
 sattvamaham||24||
 
 iyaṁ hi gīyamānatve atyantaparinirvṛtām|  
@@ -810,21 +756,16 @@ tataḥ parama-tatvena sarvamokṣa-pramohitam|
 bahuvividhā tu rāgarati padmaviśuddhimahaiḥ|  
 sphuṭamanupūjitaḥ paramaśāśvatayogasukhaiḥ||33||
 
-(25)
-
 sukhamanusiddhya he paramasaukhyamayaḥ|  
 paramasukhātiyogasubhagaḥ paramasukhaḥ||34||
 
 rama ramaṇa hoḥ svasamayāṁ nirddoṣāṁ śāśvatām|  
 svasamaya tvāmparamarahasyādhipateḥ paramarahasyottamādevyaḥ||35||
 
-vividhavicitra santatijagatasphuṭavinayapaṭa| sthiracala-sarva-
+vividhavicitra santatijagatasphuṭavinayapaṭa| sthiracala-sarvabhāvabhava| sarvabhāvamayaḥ| sarvajinātmayogena sukha-ḍākinījāla,
 
-bhāvabhava| sarvabhāvamayaḥ| sarvajinātmayogena sukha-ḍākinījāla,  
-mahādarśayi siddhye he paramaśāsvatasiddhi haiḥ| jaḥ hū vaṁ hoḥ saṁvarya ho
-
-sukhoddharavikurva hū dīpeti a la la la la la hoḥ (ho) śiṣyopaviśa
-
+mahādarśayi siddhye he paramaśāsvatasiddhi haiḥ| jaḥ hū vaṁ hoḥ saṁvarya ho  
+sukhoddharavikurva hū dīpeti a la la la la la hoḥ (ho) śiṣyopaviśa  
 sarvatathāgata-vicitra-ḍākinījālaiḥ||
 
 asau hi gītarājā vai śrīvajrasattve pratisthitaḥ|  
@@ -833,22 +774,9 @@ siddhyabhyaśeṣaniḥśeṣa-sarvato jālasamvaraiḥ||36||
 anena gīyamānena sarvatoviśvamaṇḍalam|  
 dṛśyabhyaśeṣaniḥśeṣasarvabuddha-vikurvitam|| 37||
 
-bahuvidha-rāgasantatyaśeṣaniḥśeṣasattvavinayavidagdhe| sarva-
+bahuvidha-rāgasantatyaśeṣaniḥśeṣasattvavinayavidagdhe| sarvatathāgata-jālapravikurvavikurvasarvasamvarajālaiḥ tena te te hū| bahuvividhasurasantatyaśeṣaniḥśeṣasattvavinayavidagdhe||
 
-tathāgata-jālapravikurvavikurvasarvasamvarajālaiḥ tena te te hū| bahu-
-
-vividhasurasantatyaśeṣaniḥśeṣasattvavinayavidagdhe||
-
-sarvatathāgatajālapravikurvavikurvasarvasamvarajālaiḥ| hū hū hū| bahu-
-
-vividharaudrasantatyaśeṣaniḥśeṣasattvavinayavidagghaiḥ| sarvatathāgatajālaiḥ-
-
-pravikurvavikurvasarvasamvarajālaiḥ hū rulurulubhyoḥ hū bahuvividhajīva-
-
-santatyaśeṣaniḥśeṣasattvavinayavidagdhe sarvatathāgatajālaiḥ pravikurva-
-
-vikurvasarvasamvarajālaiḥ hū| śiṣyāviśa hū|  
-(26)
+sarvatathāgatajālapravikurvavikurvasarvasamvarajālaiḥ| hū hū hū| bahuvividharaudrasantatyaśeṣaniḥśeṣasattvavinayavidagghaiḥ| sarvatathāgatajālaiḥpravikurvavikurvasarvasamvarajālaiḥ hū rulurulubhyoḥ hū bahuvividhajīvasantatyaśeṣaniḥśeṣasattvavinayavidagdhe sarvatathāgatajālaiḥ pravikurvavikurvasarvasamvarajālaiḥ hū| śiṣyāviśa hū|
 
 evamādyāḥ tvanantāgrā dharmadhātu-samāsamāḥ|  
 ākāśadhātvaparyantā gītamudrā svayaṁbhuvaḥ|| 38||
@@ -881,8 +809,6 @@ buddhajālāsvadhiṣṭhānānmaṇḍale tu bhavanti hi||
 
 śrīvajrasattva-saṁyoga-prabhāvenaiva sarvataḥ||46||
 
-(27)
-
 sarvato viśva-subhagasukhenaiva prasiddhyati|  
 sarvabuddha-mahārūpasvarāmodarasaḥ sukhaiḥ|  
 śrīvajrasattvamātmānaṁ prapaśyanpūjatyasau||47||
@@ -911,8 +837,6 @@ pūjāṁ puṣpādibhiḥ kṛtvā sarvaśiṣyānpraveśayet||53||
 
 anṛtyajya puṭāścaiva yathecchāsiddhikāminaḥ|  
 vicitravastra-saṁcchanna-vadanāṁ saṁpraveśayet||54||
-
-(28)
 
 puṣpāṇi kṣepayecchiṣyān yathecchāsiddhimāvahet|  
 patanti yasyāndivyāṁ tu śā(sā)sya siddhyati devatā||55||
@@ -949,8 +873,6 @@ mā bhaiṣṭa nāsti vaḥ pāpaṁ samayoduratikramaḥ|| 64||
 ekasyaika carā siddhā sahacaryā tu cāriṇī|  
 sadā sevīsutattvena buddhabodhiranuttarā||65||
 
-(29)
-
 ityāha jñāpayati śrīmānvajrasattvastathāgataḥ|  
 ājñāpayati saṁsiddhāḥ sarvabuddhāḥ sa vajriṇaḥ|| 65||
 
@@ -960,9 +882,9 @@ sayogaṁ sarahasyañca yathāveśa-pravarttanaiḥ|| 66||
 tataḥ prabhṛti sacchiṣyā mudrājñānāntu saṁgrahān|  
 siddhyate sarvabuddhātmā vairocana ivāparaḥ||67||
 
-tato rasāhāra-sanṛtya gīta-vādyopahārādibhiḥ vījya nādhaṁ .....
+tato rasāhāra-sanṛtya gīta-vādyopahārādibhiḥ vījya nādhaṁ .....  
+niryātite vajramahāgurustaiḥ saṁpūjayetsvarucitaparāñca|
 
-niryātite vajramahāgurustaiḥ saṁpūjayetsvarucitaparāñca|  
 tatastu svayamāviśya sarvācārya-pratiṣṭhitam|  
 dharmaṁ satyañca vai kuryādyathāveśa-pravarttanaiḥ||68||
 
@@ -986,8 +908,6 @@ viśvapadma-viśuddhyarthaṁ padmajālodayo bhavet||74||
 
 punaśca bhagavān yogaḥ sarvākāśamahāmaṇiḥ|  
 paramārthaviśuddhyai śrīvajrasūryādayo bhavet||75||
-
-(30)
 
 sa eva bhagavan yogo hayagrīva-parākramaḥ|  
 haṭhayogaviśuddhyarthaṁ paramāśvodayo bhavet||76||
@@ -1025,8 +945,6 @@ evamādyairanantāgraiḥ dharmadhātusamāsamāḥ|
 sarvākāśāvakāśaśrīvajrasattvastathāgataḥ|  
 vikrīḍanti(ti) vicitraiḥ śrīratikrīḍāvikurvitaiḥ||87||
 
-(31)
-
 sarvato viśvasubhagaiḥ sarvato viśvasamvaraiḥ|  
 sarvato viśvavinayaḥ sattvadhātumprasādhayet||88||
 
@@ -1036,12 +954,11 @@ evamādyāstvanantāgrā dharmadhātusamāsamāḥ|
 sarvākāśāvakāśe śrīvajrasattva-pratisthitāḥ(ṣṭhitāḥ)|  
 samāviśanti sarvāme siddhaiśvaryaprasiddhyaḥ||90||
 
-ityāha bhagavānśrīvajrasattvastathāgataḥ|  
+ityāha bhagavānśrīvajrasattvastathāgataḥ|
+
 sarvabuddha-samāyogaḍākinījālasamvarāt||
 
 sarvabuddhasamāyogaḍākinījālamaṇḍalakalpaḥ ṣaṣṭamaḥ||
-
-(32)
 
 ataḥ paraṁ pravakṣyāmi sarvacakra-vikurvitam|  
 śrīvajrasattvadevānāṁ sarvato viśvamuttamam||1||
@@ -1074,9 +991,9 @@ buddhānāṁ padmaraktaṁ tu vicitraṁ vajrapāṇinaḥ|
 śuklavarṇaṁ tu lokeśe pītaṁ śrīvajrabhāskare||10||
 
 sarvavarṇa yathā vāhyā vitānadhvajabhūṣaṇam|  
-prasādhanaṁ hi sarvaṁ śrīparamāśvasya vajriṇa||11|| iti||
+prasādhanaṁ hi sarvaṁ śrīparamāśvasya vajriṇa||11||
 
-(33)
+iti||
 
 yathāsthāne yathācakraṁ yathāvyuhaṁ yathājagat|  
 parṣatsanniveśasyatādṛkcakrasṛjavaraḥ||12||
@@ -1110,8 +1027,6 @@ bodhicittaṁ na saṁtyājyaṁ ācāryasubhago dhruvam|
 nānāvādyaṁ sumaṁgalaṁ satyañcāpi tyajennahi|  
 daśakuśalaṁ gītaṁ ca sarvaṁ cāpi tathā punaḥ|| 21||
 
-(34)
-
 satvatoviśvasubhagaḥ subhaga svātmasādhanāt|  
 nairātmyadharmatāyuktādurbhagāḥ samayadviṣaḥ|| 22||
 
@@ -1143,8 +1058,6 @@ praveśenāpi vaktavyaṁ subhago'hamiti priyaḥ||30||
 
 guhyatattve guhyattvaṁ tu dakṣiṇena praveśayet|  
 praviṣṭamaṇḍalañcaiva tathā vai dattadakṣiṇām||31||
-
-(35)
 
 guhyatattva-vidhijñaśca siddhyate paramākṣaraḥ|  
 sarvato viśva-gurave siddhimuttama-dakṣiṇam|  
@@ -1179,8 +1092,6 @@ buddharatnābhiṣekaistu vicitraṁ kalpayed budhaḥ|| 40||
 mūrdhni caiva lalāṭe ca pārśvayoḥ pṛṣṭhatastathā|  
 sarvabuddhamahāratnamakuṭaḥ paramākṣaraḥ|| 41||
 
-(36)
-
 sarvadhātumayairvāpi(mayo vā'pi) jīvamūlmayaistathā|  
 kapālaratnamukuṭabuddhacūḍhāmaṇistathā||42||
 
@@ -1213,8 +1124,6 @@ vajraṁ triśūlamudrāgraṁ kalpavṛkṣalatāstathā||51||
 
 padmaheyocchrayagrīvaharitāśvamukhāstathā|  
 varāhadaṁṣṭrā siddhā ca candrasūryau tathaiva ca||52||
-
-(37)
 
 guhyatattva-vidhijñaśca siddhyate paramākṣaraḥ|  
 sarvato viśva-gurave siddhimuttama-dakṣiṇam|  
@@ -1249,8 +1158,6 @@ buddharatnābhiṣekaistu vicitraṁ kalpayed budhaḥ||40||
 mūrdhni caiva lalāṭe ca pārśvayoḥ pṛṣṭhatastathā|  
 sarvabuddhamahāratnamakuṭaḥ paramākṣaraḥ||41||
 
-(38)
-
 sarvadhātumayairvāpi(mayo vā'pi) jīvamūlmayaistathā|  
 kapālaratnamakuṭabuddhacūḍhāmaṇistathā||42||
 
@@ -1283,8 +1190,6 @@ vajraṁ triśūlamudrāgraṁ kalpavṛkṣalatāstathā||51||
 
 padmaheyocchrayagrīvaharitāśvamukhāstathā|  
 varāhadaṁṣṭrā siddhā ca candrasūryau tathaiva ca|| 52||
-
-(39)
 
 viśvapadmamahābhāṇḍe buddhabimbarasāyanam|  
 sarvātmāsvādasubhagaṁ cihnamudrāgaṇaḥ paraḥ||53||
@@ -1319,8 +1224,6 @@ cihnamudrāgaṇaḥ siddho yoga-siddhi-prasādhakaḥ||62||
 viśvapadmaṁ ca raktañca haritañca tathā sitam|  
 nīlaṁ pītañca mañjiṣṭha-padmacihnāgra-saptakam||63||
 
-(40)
-
 padma śūcī nārīmudrā dharmacakraṁ tathaiva ca|  
 śūlaṁ śriyāvahaṁ vajraṁ padmacihnagaṇaḥ param||64||
 
@@ -1337,8 +1240,6 @@ ityāha bhagavācchrīvajrasattvastathāgataḥ|
 sarvabuddha-samāyogaḍākinījālasamvarāt||
 
 sarvamaṇḍalamudrājñānakalpaḥ saptamaḥ||
-
-(41)
 
 ataḥ paraṁ pravakṣyāmi sarvapūjāvikurvitam|  
 śrīvajrasattvadevīnāṁ sarvatoviśvamuttamam||1||
@@ -1373,8 +1274,6 @@ iti pramāṇamudrājñānam||
 
 yāvantyānṛtya śāstreṣu karaṇābhinayāstathā|  
 śrīvajrasattvamudrāstā svārthasiddhi-prasādhikāḥ||10||
-
-(42)
 
 salīlā gatayaḥ sarvāḥ sarvāveśa-pravarttanaiḥ|  
 viśvamaṇḍalikā-nṛtyaiḥ sarvapūjāṁ nivedayet||11||
@@ -1411,8 +1310,6 @@ vajrāṁgahāsa-subhagaḥ sarvapūjānnivedayeta||
 
 śrīherukavajra-kapālāñjaliḥ sarvapūjā-balividhiḥ||19||
 
-(43)
-
 vāmadakṣiṇapāṇibhyāṁ śarīrāgrānta-narttitaiḥ|  
 savyāva(pa)savya-tālaistu sarvapūjāṁ nivedayet||20||
 
@@ -1446,8 +1343,6 @@ sarvabuddhasamāyogaḍākinījālasamvarāt||28||
 
 sarvapūjāsamāyogasubhagaśrīsamayakalpo'ṣṭamaḥ||
 
-(44)
-
 ataḥ paraṁ pravakṣyāmi sarvabuddhavikurvitam|  
 śrīvajrasattvadevānāṁ sarvatoviśvamuttamam||1||
 
@@ -1477,8 +1372,6 @@ mudrā pramohya votthāpya sarvakarmasu yojayet||9||
 
 anayā mudrayāmudryapātayetyutpatatīcchataḥ|  
 sarvadevīvaraḥ śrīmān vajrasattvaḥ prasiddhyati||10||
-
-(45)
 
 paramatātiyoga subhagaḥ śrīvajrasattvasamvarakelikilānāmamudrā||
 
@@ -1512,13 +1405,10 @@ paramaratātiyogasubhagaḥ śrīvajrasamvarakelīkilānāmamudrā||
 vicitra-samayāsaktasukhāveśa-pravarttanaiḥ|  
 svapariṣvaṁga-mudrāgramadhyotkṛṣṭādhidevatā||
 
-(46)
-
 anayā mudrayā yogī pātyetyutpatīcchataḥ|  
 mahāsukheśvaraḥ śrīmānvajrasattvaḥ prasiddhyati||18||
 
-paramaratātiyoga-subhagaḥ śrīvajrasattvasamayasamvarakelīkilā-
-
+paramaratātiyoga-subhagaḥ śrīvajrasattvasamayasamvarakelīkilā-  
 nāmamudrā||
 
 yajñopavītayogena vajrakhaṭvāṅgasaṁgrahaḥ|  
@@ -1527,8 +1417,7 @@ sapadmaviśvavajrāgrasvapariṣvaṅgamudrayā||19||
 anayā mudrāyā mudrayā(drya) pātyetyutpatatīsthitaḥ|  
 sarvayogīśvaro rājā vajrasattvaḥ prasiddhyati||20||
 
-paramaratātiyoga-subhagaḥ śrīvajrasattva-yogasaṁvarakelīkilā-
-
+paramaratātiyoga-subhagaḥ śrīvajrasattva-yogasaṁvarakelīkilā-  
 nāmamudrā||
 
 sarvabuddha-siddha-caṣakaḥ supariṣvaṁgamudrayā|  
@@ -1542,7 +1431,9 @@ evamādyāstvanantāgrā dharmadhātu-samāsamāḥ|
 ākāśadhātvaparyantā viśvamudrā svayambhuvaḥ ||23||
 
 sarvākāśāvakāśe śrīvajrasattva-pratiṣṭhitāḥ|  
-samāviśanti sarvātma-siddhyaiśvarya-prasiddhibhiḥ||24||iti||
+samāviśanti sarvātma-siddhyaiśvarya-prasiddhibhiḥ||24||
+
+iti||
 
 sarvabuddha-samāyoga-ḍākinījālasamvarātmūlamudrāgaṇaḥ||
 
@@ -1553,8 +1444,6 @@ mahābrahmaśiraḥ śrīvajrasāyakānāmamudrā||
 
 pādāvakṣeparikṣepa-saṁkṣepokṣepa-vikramaiḥ|  
 cakramudrā samutkṣepātsiddhaṁ trailokyalaṁghanam||26||
-
-(47)
 
 śrīvajranārāyaṇīnāmamudrā||
 
@@ -1590,8 +1479,6 @@ sarvātmāsvādanatayā bhasmamapi jīvayeta||32||
 
 vaṁśābhinayayogena yathāveśaprava(na)rttanaiḥ|  
 sabrahmopendrarudraṁ tu vaśīkuryājjagattrayam||33||
-
-(48)
 
 śrīvajravaṁśavaśaṁkarīnāmamudrā||
 
@@ -1630,18 +1517,10 @@ gītairatyantasaṁsiddhaiḥ prāptā siddhiranuttarā|
 athāsya mudrājñānasya sarvakarma-prasādhakam|  
 śrīvajrasattva saṁgītaṁ atyantabhavasādhakam||42||
 
-(49)
+śrīmukhavajrasattva subhagastvāmahaṁ pratipadye, buddha he vividhavicitrasantati jagaddhitāyottamasiddhi siddhya mām| sarvatathāgatātma-sukhaḍākinījālavicitrasamvara| a la la la la hoḥ|
 
-śrīmukhavajrasattva subhagastvāmahaṁ pratipadye, buddha he vividha-
+pradarśaya vicitra-tathāgatayoga-nāṭakam| jaḥ hū va hoḥ samaya ho sukhoddhara vikurva hū dīpeti| a la la la la hoḥ śiṣyāviśa sarvatathāgatavicitraḍākinījālaḥ sarvatra sarvataḥ sarvaṁ anena suprasiddhyati|
 
-vicitrasantati jagaddhitāyottamasiddhi siddhya mām| sarva-
-
-tathāgatātma-sukhaḍākinījālavicitrasamvara| a la la la la hoḥ|  
-pradarśaya vicitra-tathāgatayoga-nāṭakam| jaḥ hū va hoḥ samaya ho
-
-sukhoddhara vikurva hū dīpeti| a la la la la hoḥ śiṣyāviśa sarva-
-
-tathāgatavicitraḍākinījālaḥ sarvatra sarvataḥ sarvaṁ anena suprasiddhyati|  
 sarvabuddhasamāyogaḍākinīyogamaṇḍalamudrājñānam||
 
 sa eva bhagavān yogo vajrasattvastathāgataḥ|  
@@ -1660,8 +1539,6 @@ bodhicitta-mahotpāda-dharmacakrapravarttanī||46||
 
 anayā mudrayāmudraya prajñāpāramitānayam|  
 ākāśadhātvaparyantaṁ bhavatyevaṁ pravarttitam||47||
-
-(50)
 
 bodhicittamahotpāda-dharmacakra-pravarttakaḥ|  
 buddha eva hi boddhavyo buddhaḥ paramaśāśvataḥ|  
@@ -1697,8 +1574,6 @@ siddhyatyaśeṣaniḥśeṣa-sarvasiddhyāsusiddhibhiḥ||55||
 śrīparamāśvamuṣṭistu saṁcchannā vāmapāṇinā|  
 siddhyatyaśeṣaniḥśeṣa-sarvakarma prasiddhibhiḥ||56||
 
-(51)
-
 śrīsiddhalocanāmuṣṭiḥ saṁcchannā vāmapāṇinā|  
 siddhyatyaśeṣaniḥśeṣa-sarvāloka-prasiddhibhiḥ||57||
 
@@ -1728,8 +1603,6 @@ atyantabhava-mahāsukha-sarvatathāgata-vikurvitavividhaḥ|
 
 asau hi gīyamānastu siddhyate nātra saṁśayaḥ|  
 sarvākāśa-samāyoga-ḍākinījālasamvaraḥ||65||
-
-(52)
 
 tataḥ svaguhyatattvena yoṣidbhiścacatasṛbhiḥ|  
 pūjāṁ puṣpādibhiḥ kṛtvā yathāvidhivadvistaraḥ||66||
@@ -1764,8 +1637,6 @@ mudrya pramohya bhuktvā taṁ sa bhasmapi jīvayet||74||
 
 śrīhetukamahāvajrāveśavikurvā padmanarteśvarīnāmamudrā||
 
-(53)
-
 yajñopavītayogena khaṭvāṅgā pārśvayoḥ śritā|  
 kapālavāmahaste tu dakṣiṇe tripatākayā||75||
 
@@ -1778,8 +1649,7 @@ khago nipātya vai sarvaṁ svopabhogairbhunaktatyasau||77||
 sarudropendrasacandrārkaḍākinīgaṇamakṣayam|  
 khago nipātya māyābhiḥ niḥśeṣaṁ bhakṣayatyasau||78||
 
-sarvākāśasamatāsamāyogasubhagaśrīvajraḍākinīsamvarā-
-
+sarvākāśasamatāsamāyogasubhagaśrīvajraḍākinīsamvarā-  
 nāmamudrā||
 
 savyāvasavyayogena sukhāveśa-prava(na)rttanaiḥ|  
@@ -1798,8 +1668,6 @@ sarvasukhasparśasamāyogasubhaga-śrīvajraraudrāsamānāmamudrā||
 
 ataḥ paraṁ pravakṣāmi viśvamudrā pratisthitāḥ|  
 śrīheruka-samāveśa-buddhaḍākinimaṇḍale||83||
-
-(54)
 
 saumyaraudra-pramohāgraharṣanṛtyasavibhramāḥ|  
 mṛta va vaṇa(mṛtotthānana)yāścaivasukhamudrā pratiṣṭhitāḥ|  
@@ -1828,8 +1696,6 @@ pañcamī nartanī mudrā ṣaṣṭhī caiva tu māraṇī|
 saptamī bhakṣaṇīmudrā karmamudrā tathāṣṭamī|  
 athāsāṁ sarvamudrāṇāṁ pratimudrāṁ niruttarām||91||
 
-(55)
-
 pravakṣyāmi viśeṣeṇa sarvamudrātmabhedikām|  
 śrīvajrapadmāntiṣṭhāṁ samādhāya vajragīta prava(nṛ)rnattanaiḥ||92||
 
@@ -1849,15 +1715,15 @@ pa i sa du sa a lu sa ma ha sarvā ā su jo u|
 bha kṣa du sa a lu santā ā sa jo u|| 96||
 
 anena gīyamānena siddhyati nātrasaṁśayaḥ|  
-sarvavajra-samāyoga-ḍākinījālasamvaram||97|| iti||
+sarvavajra-samāyoga-ḍākinījālasamvaram||97||
+
+iti||
 
 śrīherukavajramudrājñānamiti||
 
 sa eva bhagavān yogo vajrasattvastathāgataḥ|  
 sarva rāgaviśuddhyai śrīpadmamudrā pratiṣṭhitā|  
 paramākṣara-siddhatvācchuddhasphaṭika-sannibhaḥ||98||
-
-(56)
 
 sarvarāganirākarttuṁ nānājvālākula prabhaḥ|  
 buddho yaḥ ratnapratyupta-vicitrābharaṇāmvaraiḥ|  
@@ -1888,8 +1754,6 @@ vajramudrāṁ samādhāya dharmacakraṁ pravarttayet||105||
 garvayāgṛhya vāmena nīlapadmaṁ yathāsukham|  
 dikṣiṇena pranarttena vāmena tripatākayā||106||
 
-(57)
-
 garvayāgṛhya vāmena pītapadmaṁ yathāsukham|  
 dakṣiṇena pranarttena makārābhinayocchrayā||107||
 
@@ -1898,7 +1762,9 @@ svahṛdyutkarṣayogena vajramudrāṁ samudvahet||108||
 
 vilokinyā viśuddhaśrīsabhāryā bodhimuttamā|  
 bhūriṇyā cakravarttitvaṁ bhṛkuṭyā pratimudraṇam|  
-mahāśrīpadmavāsinyā kāmaiśvaryā jagattrayam||109||iti||
+mahāśrīpadmavāsinyā kāmaiśvaryā jagattrayam||109||
+
+iti||
 
 śrīpadmarāgavidyādevatāḥ||
 
@@ -1914,12 +1780,9 @@ a la la la la hoḥ pranartteśvara mokṣaratim||112||
 buddhohaṁ vajradharohaṁ brahmāviṣṇumaheśvaraścāham|  
 candrasūryaścāhaṁ a la la la la hoḥ padmajālaśrīḥ||113||
 
-bahu viha viṇa akaraṇa vihṇahyāṇa suddhaṇahyā-i a la la la la hoḥ
-
-pa u ma sa ma ṇa hyā sa ru buddha| rāya vivāhaṇa aḥ su pu lu sa ha ma
-
-vimohaṇa aḥ suṇa hyā haṇa hyāṇaḥ aḥ| su sasi agra iya umaharasma|  
-(58)
+bahu viha viṇa akaraṇa vihṇahyāṇa suddhaṇahyā-i a la la la la hoḥ  
+pa u ma sa ma ṇa hyā sa ru buddha| rāya vivāhaṇa aḥ su pu lu sa ha ma  
+vimohaṇa aḥ suṇa hyā haṇa hyāṇaḥ aḥ| su sasi agra iya umaharasma|
 
 anena gīyamānena siddhyate nātra saṁśayaḥ|  
 viśvapadma-samāyogaḍākinījālasamvaram||114||
@@ -1954,8 +1817,6 @@ vajraparyaṅkamābhujya sarvavighnaṁ vināśayet||121||
 abhiṣekonive(dhe)ścaiva dhvajāṅgī ca mahāmahā|  
 yathābhinamato(tā)kṣepātsvārthasiddhi-prasādhikā||122||
 
-(59)
-
 athāsya mudrājñānasya sarvakarma-prasādhakam|  
 rājamāyā-mahāgītaṁ pravakṣyāmi viśeṣataḥ||123||
 
@@ -1966,13 +1827,11 @@ vividhavicitramoha-virūpottama-hetuvatīm|
 darśaya vajrasūryanṛpa-samvarajāla-tayā|  
 saṁbodhisattva-meghāṁ pradāna-saṁbhāraviśva-varṣavatīm||125||
 
-sarvāśāmeva sādhayet a la la la la hoḥ darśaya āśu| ati se
+sarvāśāmeva sādhayet a la la la la hoḥ darśaya āśu| ati se  
+uṇi hāṇu akku-u vimudrama hū| a se su mahilāvara ra-aṇaḥ sukāraṇe su  
+vu i mu visesu sarvacchu ra a la sa rantā| takkara aṇu vidhamahilā vara ra  
+aṇu suddha bhujaḥ| su i mu mullusa thu|
 
-uṇi hāṇu akku-u vimudrama hū| a se su mahilāvara ra-aṇaḥ sukāraṇe su
-
-vu i mu visesu sarvacchu ra a la sa rantā| takkara aṇu vidhamahilā vara ra
-
-aṇu suddha bhujaḥ| su i mu mullusa thu|  
 anena gīyamānena siddhyate nātrasaṁśayaḥ|  
 sarvarājya-samāyoga-ḍākinījāla-samvaram|| 126||
 
@@ -1983,8 +1842,6 @@ haṭhayoga-viśuddhyai śrīsaptimudrā pratiṣṭhitā||127||
 
 sarvaśuddhya-vimokṣaṇa-prasajya-vaśamānaḥ|  
 parākramākramaṇataḥ sarvalokānpramarddayet||128||
-
-(60)
 
 kāminīṣu bhavetkāmaṁ duṣṭo duṣṭeṣu vai tataḥ|  
 saumyaḥ saumyeṣu bhavet haṭhayogrāhaṭheṣu ca||129||
@@ -2017,8 +1874,6 @@ sarvottamamaṇḍale tu siddhyanti me sarvatathāgataḥ||136||
 sarvaśuddhyadhimokṣaiḥ prasajyabalasāparākramaṇaiḥ|  
 hīḥ hi hi hi hi hīḥ pramardda 2 parameśvara ! sarvān||137||
 
-(61)
-
 parameśvaramākramya prasajyabalasāparākramākramaṇaiḥ|  
 tryakṣānti siddhimākaṭyākaṭyā hulu 2 mahāyogaḥ||138||
 
@@ -2031,24 +1886,21 @@ adhimuktairmuktimākaṭyakaṭya smara-samāyogaḥ||
 surateśvaramākramya prasajyabalasāparākramākramaṇaiḥ|  
 sarvātmano ratiṁ kaṭyākaṭya a la la la la hoḥ|| 140||
 
-samāyogaḥ atyantaduṣṭaraudrapracaṇḍasattvāsamuddhara hetoḥ| a la la
+samāyogaḥ atyantaduṣṭaraudrapracaṇḍasattvāsamuddhara hetoḥ| a la la  
+la la hoḥ sidhyādhiśāstram| oṁ śumbhaniśumbha hū phaṭ| kapyākapya  
+parikhaṇḍa ujāhi priyamāṇḍa(ṇu) sujā-u| taṁ puṇḍaṇa hu vilalima oṁ  
+kotha tahi priyavādu| kajjākajjāparikhaṇḍajaḍi prārambha ujā-u| taṁ  
+prārambha ujā-u| taṁ prārambha vilalima tu kotha tahi sudravīṣu|
 
-la la hoḥ sidhyādhiśāstram| oṁ śumbhaniśumbha hū phaṭ| kapyākapya
-
-parikhaṇḍa ujāhi priyamāṇḍa(ṇu) sujā-u| taṁ puṇḍaṇa hu vilalima oṁ
-
-kotha tahi priyavādu| kajjākajjāparikhaṇḍajaḍi prārambha ujā-u| taṁ
-
-prārambha ujā-u| taṁ prārambha vilalima tu kotha tahi sudravīṣu|  
 anena gīyamānena siddhyate nātra saṁśayaḥ|  
-śrīparamāśva-samāyoga-ḍākinījāla-samvaram||141|| iti||
+śrīparamāśva-samāyoga-ḍākinījāla-samvaram||141||
+
+iti||
 
 sarvodayamudrājñānam||
 
 tarjanyaṅguṣṭhamāveṣṭya svāṅguṣṭhena ca tarjanī|  
 śrīsiddharo(lo)canā mudrā tarjanī-supratākakām||142||
-
-(62)
 
 vajrāñjali samādhāya vajranetradvayena tu|  
 saṁpuṭā tu nibaddhā ca siddhā śrīvajralocanā||143||
@@ -2083,8 +1935,6 @@ senāpatitvaṁ yakṣāṇāmanayā siddhyate laghu||150||
 vajrājaliṁ samādhāya samamadhyā prasiddhyati|  
 dvayaṅguṣṭhamasya catuḥpatra protphula kamalāmalā||151||
 
-(63)
-
 anayā śuddhyate pāpaiḥ pāpaśuddhyā prabuddhyate|  
 buddhabodhyabhisaṁbuddho vajrasattvatvamāpnute||152||
 
@@ -2100,7 +1950,8 @@ vajrāṁjaliṁ samādhāya sāmātyānāmavibhramāḥ|| 154||
 samāgrā-kuṁcitaśrī vā paramāśveti siddhyati|  
 anayā mudrayāmudrya buddhabodhiṁ pradarśayet||155||
 
-kiṁ punaḥ sarvarājāḥ śrīsubhagāṁ divyamānuṣām|  
+kiṁ punaḥ sarvarājāḥ śrīsubhagāṁ divyamānuṣām|
+
 samayamudrājñānam||
 
 kāyavākcittavajrastu cihnamudrā-samanvitā|  
@@ -2113,15 +1964,14 @@ natā kāṁcidvarodārā dharmadhātu-samāsamā|
 ākāśadhātu-paryantā sarvabuddhātma-siddhayaḥ|| 158||
 
 yā na siddhyantu cābhīṣṭaṁ na samṛddhyati caiva hi|  
-sarvabuddhasamāyogaḍākinījālasamvaraḥ ||159|| iti|  
-mahāsamayamudrājñānam||
+sarvabuddhasamāyogaḍākinījālasamvaraḥ ||159||
 
-(64)
+iti|
+
+mahāsamayamudrājñānam||
 
 śrīvajrasattva-saṁyogayathāsaṁsthānamutthitam|  
 sarvātmānaṁ sukhenaiva sarvātmani niveśayet||160||
 
 anayā mudrayā yogī pātyetyutpatatīcchataḥ|  
 sarvabuddhamayo rājā vajrasattvaḥ prasiddhyati|| 161||
-
-(65)

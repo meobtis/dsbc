@@ -1,10 +1,13 @@
 ---
 title: Guhyeśvarīstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/nairātmā
 category_path: Romanized»śāstrapiṭaka»stotra»nairātmā
 book_id: 162
 source_url: https://www.dsbcproject.org/canon-text/book/162
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,55 +30,40 @@ technical_details:
 
 guhyeśvarīstotram
 
-bhagavati bahurūpe nirvikāre nirañje
-
+bhagavati bahurūpe nirvikāre nirañje  
 nimitanikhilarūpe niścayātītarūpe|  
-akhilanigamapāre nityanityasvabhāve
-
+akhilanigamapāre nityanityasvabhāve  
 caraṇakamalayugmaṃ naumi devi tvadīyam|| 1||
 
-hasitamukhaśaśāṅkaṃ jyotsnayā rātribhūtaṃ
-
+hasitamukhaśaśāṅkaṃ jyotsnayā rātribhūtaṃ  
 daśaśatakiraṇodyadvaktramādhyandinaṃ te|  
-aruṇavadanaśobhā audayī cāstakāle
-
+aruṇavadanaśobhā audayī cāstakāle  
 caraṇakamalayugmaṃ naumi devi tvadīyam|| 2||
 
-galajaṭharapadeṣu svargamartyāhilokāḥ
-
+galajaṭharapadeṣu svargamartyāhilokāḥ  
 sakalabhagaṇadantā romarājī drumāste|  
-giraya iva nitambā raktaśuklāḥ samudrā-
-
+giraya iva nitambā raktaśuklāḥ samudrā-  
 ścaraṇakamalayugmaṃ naumi devi tvadīyam|| 3||
 
-pavanadahanavegāḥ śvāsapraśvāsa eva
-
+pavanadahanavegāḥ śvāsapraśvāsa eva  
 pralayaprabhavakālo mīlanonmīlanābhyām|  
-dvidaśatapanabhūtā bhīmavaktrāstvadīyā-
-
+dvidaśatapanabhūtā bhīmavaktrāstvadīyā-  
 ścaraṇakamalayugmaṃ naumi devi tvadīyam|| 4||
 
-anupamatanudehaṃ vyāpyamānaṃ samantā-
-
+anupamatanudehaṃ vyāpyamānaṃ samantā-  
 nnikhilanigamasāraṃ darśayan devi divyam|  
-tribhuvanamakhilaṃ te darśitumeti buddhi-
-
+tribhuvanamakhilaṃ te darśitumeti buddhi-  
 ścaraṇakamalayugmaṃ naumi devi tvadīyam|| 5||
 
-vidhimukhavibudhāste kiṃkarāḥ pādasaṃsthā
-
+vidhimukhavibudhāste kiṃkarāḥ pādasaṃsthā  
 mukuṭavidhṛtabuddhe sarvamārgā hi śuddhe|  
-kimu tava mahimānaṃ varṇaye guhyadevi
-
+kimu tava mahimānaṃ varṇaye guhyadevi  
 caraṇakamalayugmaṃ naumi devi tvadīyam|| 6||
 
-anupaṭhati samāptau pūjane bhaktimān yo
-
+anupaṭhati samāptau pūjane bhaktimān yo  
 nutimati vitagoti spaṣṭamevāsya buddhiḥ|  
-sakalajanajananyā bhaktisampattimuccaiḥ
-
+sakalajanajananyā bhaktisampattimuccaiḥ  
 karatalavaśagāstāḥ siddhipuṣṭayau labhante|| 7||
 
-śrī svayaṃbhūpurāṇoddhṛtaṃ mañjunāthakṛtaṃ
-
+śrī svayaṃbhūpurāṇoddhṛtaṃ mañjunāthakṛtaṃ  
 guhyeśvarīstotraṃ samāptam|

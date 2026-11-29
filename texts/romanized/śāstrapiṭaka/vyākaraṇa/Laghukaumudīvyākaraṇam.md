@@ -1,10 +1,12 @@
 ---
 title: Laghukaumudīvyākaraṇam
-script: romanized
+script: iast
+language: sa
 category: śāstrapiṭaka/vyākaraṇa
 category_path: Romanized»śāstrapiṭaka»vyākaraṇa
 book_id: 881
 source_url: https://www.dsbcproject.org/canon-text/book/881
+source_edition: 'Laghukaumudīvyākaraṇam. ed. James R. Ballantyne. Delhi, India: Motilal Banarsidass, 1976 [reprint].'
 chapters_count: 1
 bibliography:
   Title: Laghukaumudīvyākaraṇam
@@ -27,7 +29,8 @@ technical_details:
 
 Laghukaumudīvyākaraṇam||
 
-| śrīgaṇeśāya namaḥ|  
+| śrīgaṇeśāya namaḥ|
+
 natvā sarasvatīṁ devīṁ śuddhāṁ guṇyāṁ karomyaham|  
 pāṇinīyapraveśāya laghusiddhāntakaumudīm||
 
@@ -35,1509 +38,1499 @@ pāṇinīyapraveśāya laghusiddhāntakaumudīm||
 
 || saṁjñāprakaraṇam||
 
-a i uṇ |1| ṛ lṛk |2| e oṅ |3| ai
+a i uṇ |1| ṛ lṛk |2| e oṅ |3| ai  
+auc |4| ha ya va raṭ |5| laṇ |6| ña ma ṅa ṇa  
+nam |7| jha bhañ |8| gha ḍha dhaṣ |9| ja ba ga ḍa  
+daś |10| kha pha cha ṭha tha ca ṭa tav |11| ka pay|| 12|
 
-auc |4| ha ya va raṭ |5| laṇ |6| ña ma ṅa ṇa
-
-nam |7| jha bhañ |8| gha ḍha dhaṣ |9| ja ba ga ḍa
-
-daś |10| kha pha cha ṭha tha ca ṭa tav |11| ka pay|| 12|  
 śa ṣa sar |13| hal |14|  
-iti māheśvarāṇi sūtrāṇyaṇādisaṁjñārthāni|  
-eṣāmantyā itaḥ|  
-hakārādiṣvakāra uccāraṇārthaḥ|  
-(1)
+iti māheśvarāṇi sūtrāṇyaṇādisaṁjñārthāni|
 
-laṇ-madhye tvitsaṁjñakaḥ|  
-halantyam |1| 3| 3|  
-upadeśe'ntyaṁ halit syāt| upadeśa ādhoccāraṇam| suceṣvadṛṣṭaṁ
+eṣāmantyā itaḥ|
 
-padaṁ sūtrāntarādanuvarttanīyaṁ sarvaca|  
+hakārādiṣvakāra uccāraṇārthaḥ|
+
+laṇ-madhye tvitsaṁjñakaḥ|
+
+halantyam |1| 3| 3|
+
+upadeśe'ntyaṁ halit syāt| upadeśa ādhoccāraṇam| suceṣvadṛṣṭaṁ  
+padaṁ sūtrāntarādanuvarttanīyaṁ sarvaca|
+
 adarśanaṁ lopaḥ |1|1|6|  
-prasaktasyādarśanaṁ lopasaṁjñaṁ syāt|  
-(2)
+prasaktasyādarśanaṁ lopasaṁjñaṁ syāt|
 
 tasya lopaḥ | 1|3|9|  
-tasyeto lopaḥ syāt| ṇādayo'ṇādyarthāḥ|  
-ādirantyena sahetā| 1|1|71|  
-antyenetā sahita ādirmadhyagānāṁ svasya ca saṁjñā syāt| ya-
+tasyeto lopaḥ syāt| ṇādayo'ṇādyarthāḥ|
 
-thā'ṇiti a i u varṇānāṁ saṁjñā| evamac halityādayaḥ|  
-ūkālo'jjhrasvadīrghaplutaḥ |1|2|27|  
-uśca ūśca ū-iśca vaḥ kāla iva kālo yasya so'c kramād-
+ādirantyena sahetā| 1|1|71|
 
-hrasvadīrghapluptasaṁjñaḥ syāt| sa pratyekamudāttādibhedena tridhā|  
-uccairudāttaḥ |1|2|29|  
-(3)
+antyenetā sahita ādirmadhyagānāṁ svasya ca saṁjñā syāt| yathā'ṇiti a i u varṇānāṁ saṁjñā| evamac halityādayaḥ|
 
-nocairanudāttaḥ |1|2|30|  
-samāhāraḥ svaritaḥ| 1|2|31|  
-sa navavidho'pi pratyekamanunāsikānanunāsikatvābhyāṁ dvidhā|  
-mukhanāsikāvacano'nunāsikaḥ |1|1|8|  
-mukhasahitanāsikayoccāryamaṇo varṇo'nunāsikasaṁjñaḥ syāt|  
-tadittham| a i u ṛ eṣāṁ varṇānāṁ pratyekamaṣṭādaśa bhedāḥ| lṛ-
+ūkālo'jjhrasvadīrghaplutaḥ |1|2|27|
 
-varṇasya dvādaśa tasya dīrghābhāvāt| ecāmapi dvādaśa teṣāṁ hrasvābhā-
+uśca ūśca ū-iśca vaḥ kāla iva kālo yasya so'c kramādhrasvadīrghapluptasaṁjñaḥ syāt| sa pratyekamudāttādibhedena tridhā|
 
-vāt|  
-tulyāsyaprayatnaṁ savarṇam| 1|1|9|  
-tālvādisthānamābhyantaraprayatnaścetyetaddvayaṁ yasya yena tulyaṁ ta-
+uccairudāttaḥ |1|2|29|
 
-nmithaḥ savarṇasaṁjñaṁ syāt| ṛlṛvarṇayormithaḥ sāvarṇyaṁ vācyam|  
-(4)
+nocairanudāttaḥ |1|2|30|
 
-akuhavisarjanīyānāṁ kaṇṭhaḥ| icuyaśānāṁ tālu| ṛṭuraṣāṇāṁ
+samāhāraḥ svaritaḥ| 1|2|31|
 
-mūrdhā| lṛtulasānāṁ dantāḥ| upūpadhmānīyānāmoṣṭhau| ñamaṅṇanānāṁ
+sa navavidho'pi pratyekamanunāsikānanunāsikatvābhyāṁ dvidhā|
 
-nāsikā ca| edautoḥ kaṇḍatālu| odautoḥ kaṇṭhoṣṭham| vakārasya
+mukhanāsikāvacano'nunāsikaḥ |1|1|8|
 
-dantoṣṭham| jihvāmūlīyasya jihvāmūlam| nāsikānusvārasya|  
-yatno dvidhā| ābhyantaro bāhyaśca| ādyaḥ pañcadhā| spṛṣṭeṣatspṛṣṭe-
+mukhasahitanāsikayoccāryamaṇo varṇo'nunāsikasaṁjñaḥ syāt| tadittham| a i u ṛ eṣāṁ varṇānāṁ pratyekamaṣṭādaśa bhedāḥ| lṛvarṇasya dvādaśa tasya dīrghābhāvāt| ecāmapi dvādaśa teṣāṁ hrasvābhāvāt|
 
-ṣadvivṛtavivṛtasaṁvṛtabhedāt| tatra spṛṣṭaprayatnaṁ sparśānām| īṣatspṛṣṭa-
+tulyāsyaprayatnaṁ savarṇam| 1|1|9|
 
-mantaḥsthānām| īṣadvivṛtamūṣmaṇām| vivṛtaṁ svarāṇām| hrasvasyāva-
+tālvādisthānamābhyantaraprayatnaścetyetaddvayaṁ yasya yena tulyaṁ tanmithaḥ savarṇasaṁjñaṁ syāt| ṛlṛvarṇayormithaḥ sāvarṇyaṁ vācyam|
 
-rṇasya prayoge saṁvṛtam| prakriyādaśāyāṁ tu vivṛtameva| bāhyastvekāda-
+akuhavisarjanīyānāṁ kaṇṭhaḥ| icuyaśānāṁ tālu| ṛṭuraṣāṇāṁ  
+mūrdhā| lṛtulasānāṁ dantāḥ| upūpadhmānīyānāmoṣṭhau| ñamaṅṇanānāṁ  
+nāsikā ca| edautoḥ kaṇḍatālu| odautoḥ kaṇṭhoṣṭham| vakārasya  
+dantoṣṭham| jihvāmūlīyasya jihvāmūlam| nāsikānusvārasya|
 
-śadhā| vivāraḥ saṁvāraḥ svāso nādo ghoṣo'ghoṣo'lpaprāṇo mahāprāṇa
+yatno dvidhā| ābhyantaro bāhyaśca| ādyaḥ pañcadhā| spṛṣṭeṣatspṛṣṭeṣadvivṛtavivṛtasaṁvṛtabhedāt| tatra spṛṣṭaprayatnaṁ sparśānām| īṣatspṛṣṭamantaḥsthānām| īṣadvivṛtamūṣmaṇām| vivṛtaṁ svarāṇām| hrasvasyāvarṇasya prayoge saṁvṛtam| prakriyādaśāyāṁ tu vivṛtameva| bāhyastvekādaśadhā| vivāraḥ saṁvāraḥ svāso nādo ghoṣo'ghoṣo'lpaprāṇo mahāprāṇa
 
-udātto'nudāttaḥ svaritaśceti| kharo vivārāḥ śvāsā aghoṣāśca|  
-(5)
+udātto'nudāttaḥ svaritaśceti| kharo vivārāḥ śvāsā aghoṣāśca|
 
-haśaḥ saṁvārā nādā ghoṣāśca| vargāṇāṁ prathamatṛtīyapañcamā yaṇaścā-
-
-lpaṣrāṇāḥ| vargāṇāṁ dvitīyacaturtho śalaśca mahāprāṇāḥ| kādayo
+haśaḥ saṁvārā nādā ghoṣāśca| vargāṇāṁ prathamatṛtīyapañcamā yaṇaścālpaṣrāṇāḥ| vargāṇāṁ dvitīyacaturtho śalaśca mahāprāṇāḥ| kādayo
 
 māvasānāḥ sparśāḥ| yaṇo'ntaḥsthāḥ| śala ūṣmāṇaḥ| acaḥ svarāḥ|  
 ka kha iti kakhābhyāṁ prāgardhavisargasadṛśo jihvāmūlīyaḥ|  
-pa pha iti paphābhyāṁ prāgardhavisargasadṛśa upadhmānīyaḥ| aṁ aḥ
+pa pha iti paphābhyāṁ prāgardhavisargasadṛśa upadhmānīyaḥ| aṁ aḥ  
+ityacaḥ parāvanusvāravisargau|
 
-ityacaḥ parāvanusvāravisargau|  
-(6)
+aṇudit savarṇasya cāpratyayaḥ|1|1|69|
 
-aṇudit savarṇasya cāpratyayaḥ|1|1|69|  
-avidhīyamano'ṇudicca savarṇasya saṁjñā syāt| atraivāṇ pareṇa
+avidhīyamano'ṇudicca savarṇasya saṁjñā syāt| atraivāṇ pareṇa ṇakāreṇa| ku cu ṭu tu pu ete uditaḥ| tadevam ityaṣṭādaśānāṁ saṁjñā| taṣdekārokārau| ṛkārastriṁśataḥ| evaṁ lṛkāro'pi| eco
 
-ṇakāreṇa| ku cu ṭu tu pu ete uditaḥ| tadevam ityaṣṭādaśānāṁ saṁ-
+dvādaśānām| anunāsikānanunāsikabhedena yavalā dvidhā| tenānanunāsikāste dvayordvayoḥ saṁjñā|
 
-jñā| taṣdekārokārau| ṛkārastriṁśataḥ| evaṁ lṛkāro'pi| eco
-
-(7)
-
-dvādaśānām| anunāsikānanunāsikabhedena yavalā dvidhā| tenā-
-
-nanunāsikāste dvayordvayoḥ saṁjñā|  
 paraḥ saṁnikarṣaḥ saṁhitā|1|1|109|  
-varṇānāmatiśayitaḥ saṁnidhiḥ saṁhitāsaṁjñaḥ syāt|  
+varṇānāmatiśayitaḥ saṁnidhiḥ saṁhitāsaṁjñaḥ syāt|
+
 halo'nantarāḥ saṁyogaḥ|1|1|7|  
-ajbhiravyavahitā halaḥ saṁyogasaṁjñāḥ syuḥ|  
+ajbhiravyavahitā halaḥ saṁyogasaṁjñāḥ syuḥ|
+
 suptiṅantaṁ padam| 1|4|14|  
 subantaṁ tiṅantaṁ ca padasaṁjñaṁ syāt| iti saṁjñāprakaraṇam||
 
-(8)
+acsandhiḥ|
 
-acsandhiḥ|  
-iko yaṇaci| 6|1|77|  
-ikaḥ sthāne yaṇ syādaci saṁhitāyāṁ viṣaye| sudhī upāsya iti
+iko yaṇaci| 6|1|77|
 
-sthite|  
+ikaḥ sthāne yaṇ syādaci saṁhitāyāṁ viṣaye| sudhī upāsya iti  
+sthite|
+
 tasminniti nirdiṣṭe pūrvasya| 1|1|66|  
-saptamīnirdeśena vidhīyamānaṁ kāryaṁ varṇāntareṇāvyavahitasya pūrvasya
+saptamīnirdeśena vidhīyamānaṁ kāryaṁ varṇāntareṇāvyavahitasya pūrvasya  
+bodhyam|
 
-bodhyam|  
-(9)
+sthāne'ntaratamaḥ|1|1|50|
 
-sthāne'ntaratamaḥ|1|1|50|  
-prasaṅgesati sadṛśatama ādeśaḥ syāt| su dh y upāsya iti jāte|  
+prasaṅgesati sadṛśatama ādeśaḥ syāt| su dh y upāsya iti jāte|
+
 anaci ca| 8|4|47|  
-acaḥ parasya yaro dve vā sto na tvaci|  
+acaḥ parasya yaro dve vā sto na tvaci|
+
 jhalāṁ jaś jhaśi|8|4|53|  
-spaṣṭham| iti dhakārasya dakāraḥ|  
-(10)
+spaṣṭham| iti dhakārasya dakāraḥ|
 
 saṁyogāntasya lopaḥ|8|2|23|  
-saṁyogāntaṁ yat padaṁ tadantasya lopaḥ syāt|  
+saṁyogāntaṁ yat padaṁ tadantasya lopaḥ syāt|
+
 alo'ntyasya| 1| 1|52|  
-ṣaṣṭhīnirdiṣṭāntyasyādeśaḥ syāt| iti prāpte|  
+ṣaṣṭhīnirdiṣṭāntyasyādeśaḥ syāt| iti prāpte|
+
 yaṇaḥ pratiṣedho vācyaḥ| suddhyupāsyaḥ| maddhyariḥ| dhāttraṁśa|  
-lākṛtiḥ|  
-(11)
+lākṛtiḥ|
 
 eco'yavāyāvaḥ|6|1|78|  
-ecaḥ kramāday av āy āv ete syuraci|  
+ecaḥ kramāday av āy āv ete syuraci|
+
 yathāsaṁkhyamanudeśaḥ samānām|1|3|10|  
 samasambandhī vidhiryathāsaṁkhyaṁ syāt| haraye| viṣṇave| nāyakaḥ|  
-pāvakaḥ|  
-vānto yi pratyaye| 6|1|79|  
-(12)
+pāvakaḥ|
 
-yakārādau pratyaye pare odautorav āv etau staḥ| gavyam| nāvyam|  
-adhvaparimāṇe ca| gavyūtiḥ|  
+vānto yi pratyaye| 6|1|79|
+
+yakārādau pratyaye pare odautorav āv etau staḥ| gavyam| nāvyam|
+
+adhvaparimāṇe ca| gavyūtiḥ|
+
 adeṅguṇaḥ|1|1|2|  
-at eṅ ca guṇasaṁjñaḥ syāt|  
+at eṅ ca guṇasaṁjñaḥ syāt|
+
 taparastatkālasya|1|1|70|  
-taḥ paro yasmāt sa ca tātparaścoccāryamāṇaḥ samakālasyaiva saṁjñā syāt|  
+taḥ paro yasmāt sa ca tātparaścoccāryamāṇaḥ samakālasyaiva saṁjñā syāt|
+
 ādguṇaḥ 6|1|87|  
-avarṇādaci pare pūrvaparayoreko guṇādeśaḥ syāt| upendraḥ| gaṅgodakam|  
-(13)
+avarṇādaci pare pūrvaparayoreko guṇādeśaḥ syāt| upendraḥ| gaṅgodakam|
 
-upadeśe'janunāsika it| 1|3|2|  
-upadeśe'nunāsiko'jit-saṁjñaḥ syāt| pratijñānunāsikyāḥ pāṇi-
+upadeśe'janunāsika it| 1|3|2| upadeśe'nunāsiko'jit-saṁjñaḥ syāt| pratijñānunāsikyāḥ pāṇinīyāḥ| laṇsūtrasthāvarṇena sahoccāryamāṇo repho ralayoḥ saṁjñā|
 
-nīyāḥ| laṇsūtrasthāvarṇena sahoccāryamāṇo repho ralayoḥ saṁjñā|  
 uraṇ raparaḥ| 1|1|51|  
 ṛ iti triṁśataḥ saṁjñettyuktaṁ tatsthāne yo'ṇ sa raparaḥ sanneva pravarttete|  
-kṛṣṇardhiḥ| tavalkāraḥ|  
-(14)
+kṛṣṇardhiḥ| tavalkāraḥ|
 
 lopaḥ śākalyasya|8|3|19|  
-avarṇapūrvayoḥ padāntayoryavayorvā lopo'śi pare|  
-pūrvatrāsiddham| 8|2|1|  
-sapādasaptādhyāyīṁ prati tripādyasiddhā tripādyāmapi pūrvaṁ prati paraṁ
+avarṇapūrvayoḥ padāntayoryavayorvā lopo'śi pare|
 
-śāstramasiddham| hara iha| harayiha| viṣṇa iha| viṣṇaviha|  
-(15)
+pūrvatrāsiddham| 8|2|1|  
+sapādasaptādhyāyīṁ prati tripādyasiddhā tripādyāmapi pūrvaṁ prati paraṁ  
+śāstramasiddham| hara iha| harayiha| viṣṇa iha| viṣṇaviha|
 
 vṛddhirādaic| 1|1|1|  
-ādaicca vṛddhisaṁjñaḥ syāt|  
+ādaicca vṛddhisaṁjñaḥ syāt|
+
 vṛddhireci|6|1|88|  
 ādeci pare vṛddhirekādeśaḥ syāt| guṇāpavādaḥ| kṛṣṇaikatvam|  
-gaṅgaughaḥ| devaiśvaryam| kṛṣṇautkaṇṭhyam|  
-(16)
+gaṅgaughaḥ| devaiśvaryam| kṛṣṇautkaṇṭhyam|
 
 etyedhatyūṭhsu| 6|1|89|  
 avarṇādejādyāretyedhatyorūṭhi ca pare vṛddhirekādeśaḥ syāt| upaiti|  
-upaidhate| praṣṭhauhaḥ| ejādyoḥ kim| upetaḥ| mā bhavān predidhat|  
-akṣādūhinyāmupasaṁkhyānam| akṣauhiṇī senā|  
-prādūhoḍhoḍhyeṣaiṣyeṣu| prauhaḥ| prauḍhaḥ| prauḍhiḥ| praiṣaḥ| praiṣyaḥ|  
+upaidhate| praṣṭhauhaḥ| ejādyoḥ kim| upetaḥ| mā bhavān predidhat|
+
+akṣādūhinyāmupasaṁkhyānam| akṣauhiṇī senā|
+
+prādūhoḍhoḍhyeṣaiṣyeṣu| prauhaḥ| prauḍhaḥ| prauḍhiḥ| praiṣaḥ| praiṣyaḥ|
+
 ṛte ca tṛtīyāsamāse| sukhena ṛtaḥ sukhārtaḥ| tṛtīyeti kim|  
-paramartaḥ|  
-(17)
+paramartaḥ|
 
 pravatsatarakambalavasanārṇadaśānāmṛṇe| prārṇam| vatsatarārṇam|  
-ityādi|  
+ityādi|
+
 upasargāḥ kriyāyoge| 1|4|59|  
-prādayaḥ kriyāyoge upasargasaṁjñāḥ syuḥ|  
+prādayaḥ kriyāyoge upasargasaṁjñāḥ syuḥ|
+
 pra| parā| apa| sam| anu| ava| nis| nir| dus|  
 dur| vi| āṅ| ni| adhi| api| ati| su| ud|  
-abhi| prati| pari| upa| ete prādayaḥ|  
+abhi| prati| pari| upa| ete prādayaḥ|
+
 bhūvādayo dhātavaḥ |1|3|1|  
-kriyāvācino bhvādayo dhātusaṁjñāḥ syuḥ|  
-(18)
+kriyāvācino bhvādayo dhātusaṁjñāḥ syuḥ|
 
 upasargādṛti dhātau|6|1|91|  
 avarṇāntādupasargādṛkārādau dhātau pare vṛddhirekādeśaḥ syātt|  
-prācchati|  
+prācchati|
+
 eṅi pararūpam| 6|1|94|  
-ādupasargādeṅādau dhātau pararūpamekādeśaḥ syāt| prejate| upoṣati|  
+ādupasargādeṅādau dhātau pararūpamekādeśaḥ syāt| prejate| upoṣati|
+
 aco'ntyādi ṭi |1|1|64|  
-acāṁ madhye yo'ntyaḥ sa ādiryasya taṭṭisaṁjñaṁ syāt|  
+acāṁ madhye yo'ntyaḥ sa ādiryasya taṭṭisaṁjñaṁ syāt|
+
 śakandhvādiṣu pararūpaṁ vācyam| tacca ṭeḥ| śakandhuḥ| karkandhuḥ|  
-manīṣā| lāṅgalīṣā| ākṛtigaṇo'yam| mārtaṇḍaḥ|  
-(19)
+manīṣā| lāṅgalīṣā| ākṛtigaṇo'yam| mārtaṇḍaḥ|
 
 omāṅośca| 6|1|95|  
-omi āṅi cāt pararūpamekādeśaḥ syāt| śivāyoṁnamaḥ| śivehi|  
+omi āṅi cāt pararūpamekādeśaḥ syāt| śivāyoṁnamaḥ| śivehi|
+
 akaḥ savarṇe dīrghaḥ|6|1|101|  
 akaḥ savarṇe'ci pare pūrvaparayordīrgha ekādeśaḥ syāt| daityāriḥ|  
-śrīśaḥ| viṣṇūdayaḥ| hotṝkāraḥ|  
+śrīśaḥ| viṣṇūdayaḥ| hotṝkāraḥ|
+
 eṅaḥ padāntādati| 6|1|109|  
-padāntādeṅo'ti pare pūrvarūpamekādeśaḥ syāt| hare'va| viṣṇo'va|  
+padāntādeṅo'ti pare pūrvarūpamekādeśaḥ syāt| hare'va| viṣṇo'va|
+
 sarvatra vibhāṣā goḥ| 6|1|122|  
 loke vede caiṅantasya gorati vā prakṛtibhāvaḥ padānte| go agram|  
-go'gram| eṅantasya kim| citragvagram| padānte kim| goḥ|  
-(20)
+go'gram| eṅantasya kim| citragvagram| padānte kim| goḥ|
 
 anekāl śit sarvasya|1|1|55|  
-iti prāpte|  
-ṅicca| 1|1|53|  
-ṅidanekālapyantyasyaiva syāt|  
-avaṅ sphoṭāyanasya|6|1|123|  
-padānte eṅantasya goravaṅ vā'ci| go'gram| gavāgram| padānte
+iti prāpte|
 
-kim| gavi|  
-(21)
+ṅicca| 1|1|53|  
+ṅidanekālapyantyasyaiva syāt|
+
+avaṅ sphoṭāyanasya|6|1|123|  
+padānte eṅantasya goravaṅ vā'ci| go'gram| gavāgram| padānte  
+kim| gavi|
 
 indre ca |6|1|124|  
-goravaṅ syādindre| gavendraḥ|  
+goravaṅ syādindre| gavendraḥ|
+
 dūrāddhūte ca| 8|2|84|  
-dūrāt saṁbodhane vākyasya ṭeḥ pluto vā|  
+dūrāt saṁbodhane vākyasya ṭeḥ pluto vā|
+
 plutapragṛhyā aci nityam| 6|1|125|  
-ete'ci prakṛtyā syuḥ| āgaccha kṛṣṇa 3 atra gauścarati|  
+ete'ci prakṛtyā syuḥ| āgaccha kṛṣṇa 3 atra gauścarati|
+
 īdūdedvivacanaṁ pragṛhyam|1|1|11|  
 īdūdedantaṁ dvivacanaṁ pragṛhyaṁ syāt| harī etau| viṣṇū imau|  
-gaṅge amū|  
-adaso māt| 1|1|12|  
-asmāt parāvīdūtau pragṛhyau staḥ| amī īśāḥ| rāmakṛṣṇāvamū
+gaṅge amū|
 
-āsāte| māt kim| amuke'tra|  
-(22)
+adaso māt| 1|1|12|  
+asmāt parāvīdūtau pragṛhyau staḥ| amī īśāḥ| rāmakṛṣṇāvamū  
+āsāte| māt kim| amuke'tra|
 
 cādayo'sattve| 1|4|57|  
-adravyārthāścādayo nipātāḥ syuḥ|  
+adravyārthāścādayo nipātāḥ syuḥ|
+
 prādayaḥ |1|4|58|  
-ete'pi tathā|  
-nipāta ekājanāṅ| 1|1|14|  
-eko'j nipāta āṅvarjaḥ pragṛhyaḥ| i indraḥ| u umeśaḥ| vā-
+ete'pi tathā|
 
-kyasmaraṇayoraṅit| ā evaṁ nu manyase| ā evaṁ kila tat| anyatra
+nipāta ekājanāṅ| 1|1|14| eko'j nipāta āṅvarjaḥ pragṛhyaḥ| i indraḥ| u umeśaḥ| vākyasmaraṇayoraṅit| ā evaṁ nu manyase| ā evaṁ kila tat| anyatra
 
-ṅit| īṣaduṣṇam| oṣṇam|  
-(23)
+ṅit| īṣaduṣṇam| oṣṇam|
 
 ot| 1|1|15|  
-odanto nipātaḥ pragṛhyaḥ| aho īśāḥ|  
+odanto nipātaḥ pragṛhyaḥ| aho īśāḥ|
+
 saṁbuddhau śākalyasyetāvanārṣe|1|1|16|  
-saṁbuddhinimitaka okāro va pragṛhyo'vaidika itau pare| viṣṇo
+saṁbuddhinimitaka okāro va pragṛhyo'vaidika itau pare| viṣṇo  
+iti| viṣṇaviti|
 
-iti| viṣṇaviti|  
 maya uño vo vā| 8|3|33|  
-mayaḥ parasyoño vo vā'ci| kimvuktam| kimu uktam|  
-iko'savarṇe śākalyasya hrasvaśva|6|1|127|  
-padāntā iko hrasvā va syurasavarṇe'ci| hrasvavidhisāmarthyānna
+mayaḥ parasyoño vo vā'ci| kimvuktam| kimu uktam|
 
-svarasaṁdhiḥ| cakri atra| cakryatra| padāntā iti kim| gauryau|  
-(24)
+iko'savarṇe śākalyasya hrasvaśva|6|1|127|  
+padāntā iko hrasvā va syurasavarṇe'ci| hrasvavidhisāmarthyānna  
+svarasaṁdhiḥ| cakri atra| cakryatra| padāntā iti kim| gauryau|
 
 aco rahābhyāṁ dve| 8|4|46|  
-acaḥ parābhyāṁ rephahakārābhyāṁ parasya yaro dve vā staḥ| gauryyau|  
-na samāse| vāpyaśvaḥ|  
+acaḥ parābhyāṁ rephahakārābhyāṁ parasya yaro dve vā staḥ| gauryyau|
+
+na samāse| vāpyaśvaḥ|
+
 ṛtyakaḥ| 6|1|128|  
 ṛti pare padānta akaḥ prāgvadvā| brahma ṛṣiḥ| brahmārṣiḥ|  
-padāntāḥ kim| ārcchat|  
-(25)
+padāntāḥ kim| ārcchat|
 
 stoḥ ścunā ścuḥ|8|4|40|  
 sakāratavargayoḥ śakāracavargābhyāṁ yoge śakāracavargau staḥ|  
-rāmaśśete| rāmaścinoti| saccit| śārṅgiñjaya|  
+rāmaśśete| rāmaścinoti| saccit| śārṅgiñjaya|
+
 śāt| 8|4|44|  
-śāt parasyoktaṁ na| viśnaḥ| praśnaḥ|  
-ṣṭunā ṣṭuḥ |8|4|41|  
-stoḥ ṣṭunā yoge ṣṭuḥ| rāmaṣṣaṣṭhaḥ| rāmaṣṭīkate| peṣṭā| taṭṭī-
+śāt parasyoktaṁ na| viśnaḥ| praśnaḥ|
 
-kā| cakriṇḍhaukase|  
+ṣṭunā ṣṭuḥ |8|4|41| stoḥ ṣṭunā yoge ṣṭuḥ| rāmaṣṣaṣṭhaḥ| rāmaṣṭīkate| peṣṭā| taṭṭīkā| cakriṇḍhaukase|
+
 na padāntāṭṭhoranām| 8|4|42|  
-padāntāṭṭavargāt parasyānāmaḥ stoḥ ṣṭurna syāt| ṣaṭ santaḥ| ṣaṭ
+padāntāṭṭavargāt parasyānāmaḥ stoḥ ṣṭurna syāt| ṣaṭ santaḥ| ṣaṭ  
+te| padāntāt kim īdṭe| ṭoḥ kim| sarpiṣṭamam|
 
-te| padāntāt kim īdṭe| ṭoḥ kim| sarpiṣṭamam|  
-(26)
+anāmnavatinagarīṇāmiti vācyam| ṣaṇṇām| ṣaṇṇavatiḥ  
+ṣaṇṇagaryaḥ|
 
-anāmnavatinagarīṇāmiti vācyam| ṣaṇṇām| ṣaṇṇavatiḥ
-
-ṣaṇṇagaryaḥ|  
 toḥ ṣi| 8|4|43|  
-na ṣṭutvam| sanṣaṣṭhaḥ|  
+na ṣṭutvam| sanṣaṣṭhaḥ|
+
 jhalāṁ jaśo'nte| 8|2|39|  
-padānte jhalāṁ jaśaḥ syuḥ| vāgīśaḥ|  
-yaro'nunāsike'nunāsiko vā|8|4|45|  
-(27)
+padānte jhalāṁ jaśaḥ syuḥ| vāgīśaḥ|
 
-yaraḥ padāntasyānunāsike pare'nunāsiko vā syāt| eta-
+yaro'nunāsike'nunāsiko vā|8|4|45|
 
-nmurāriḥ| etadmurāriḥ|  
-pratyaye bhāṣāyāṁ nityam| tanmātram| cinmayam|  
+yaraḥ padāntasyānunāsike pare'nunāsiko vā syāt| etanmurāriḥ| etadmurāriḥ|
+
+pratyaye bhāṣāyāṁ nityam| tanmātram| cinmayam|
+
 torli|8|4|60|  
-parasavarṇaḥ| tallayaḥ| vidvāl-likhati| nasyānunāsiko laḥ|  
+parasavarṇaḥ| tallayaḥ| vidvāl-likhati| nasyānunāsiko laḥ|
+
 udaḥ sthāstambhoḥ pūrvasya| 8|4|61|  
-udaḥ parayoḥ sthāstambhoḥ pūrvasavarṇaḥ|  
-(28)
+udaḥ parayoḥ sthāstambhoḥ pūrvasavarṇaḥ|
 
 tasmādityuttarasya|1|1|67|  
-pañcamīnirdeśena kriyamāṇaṁ kāryaṁ varṇāntareṇāvyavahitasya parasya
+pañcamīnirdeśena kriyamāṇaṁ kāryaṁ varṇāntareṇāvyavahitasya parasya  
+jñeyam|
 
-jñeyam|  
 ādeḥ parasya|1|1|54|  
-parasya yadvihitaṁ tat tasyāderbodhyam| iti sasya thaḥ|  
+parasya yadvihitaṁ tat tasyāderbodhyam| iti sasya thaḥ|
+
 jharo jhari savarṇe| 8|4|65|  
-halaḥ parasya jharo vā lopaḥ savarṇe jhari|  
+halaḥ parasya jharo vā lopaḥ savarṇe jhari|
+
 khari ca| 8|4|55|  
-khari jhalāṁ caraḥ syuḥ| ityudo dasya taḥ| utthānam| uttambhanam|  
-(29)
+khari jhalāṁ caraḥ syuḥ| ityudo dasya taḥ| utthānam| uttambhanam|
 
-jhayo ho'nyatarasyām| 8|4|62|  
-jhayaḥ parasya hasya vā pūrvaṁsavarṇaḥ| nādasya ghoṣasya saṁvārasya ma-
+jhayo ho'nyatarasyām| 8|4|62| jhayaḥ parasya hasya vā pūrvaṁsavarṇaḥ| nādasya ghoṣasya saṁvārasya mahāprāṇasya tādṛśo vargacaturthaḥ| vāgghariḥ| vāg-hariḥ|
 
-hāprāṇasya tādṛśo vargacaturthaḥ| vāgghariḥ| vāg-hariḥ|  
 śaścho'ṭi|8|4|63|  
-jhayaḥ parasya śasya cho vā'ṭi| tad śiva ityatra dasya cutvena
+jhayaḥ parasya śasya cho vā'ṭi| tad śiva ityatra dasya cutvena  
+jakāre kṛte khari ceti jakārasya cakāraḥ| tacchivaḥ| tadśivaḥ|
 
-jakāre kṛte khari ceti jakārasya cakāraḥ| tacchivaḥ| tadśivaḥ|  
-chatvamamīti vācyam| tacchlokena|  
+chatvamamīti vācyam| tacchlokena|
+
 mo'nusvāraḥ|8|3|23|  
-māntasya padasyānusvāro hali| hariṁ vande|  
-(30)
+māntasya padasyānusvāro hali| hariṁ vande|
 
 naścāpadāntasya jhali|8|3|24|  
-nasya masya cāpadāntasya jhalyanusvāraḥ| yaśāṁsi| ākraṁsyate|  
+nasya masya cāpadāntasya jhalyanusvāraḥ| yaśāṁsi| ākraṁsyate|
+
 anusvārasya yayi parasavarṇaḥ| 8|4|58|  
-śāntaḥ|  
+śāntaḥ|
+
 vā padāntasya|8|4|59|  
-tvaṅkaroṣi| tvaṁ karoṣi|  
+tvaṅkaroṣi| tvaṁ karoṣi|
+
 mo rāji samaḥ kvau| 8|3|25|  
-kvibante rājatau pare samo masya ma eva syāt| samrāṭ|  
+kvibante rājatau pare samo masya ma eva syāt| samrāṭ|
+
 he mapare vā| 8|3|26|  
-mapare hakāre pare masya mo vā| kimhmalayati| kiṁ hmalayati|  
-(31)
+mapare hakāre pare masya mo vā| kimhmalayati| kiṁ hmalayati|
 
 yavalapare yavalā vā| kiyhyaḥ| kiṁ hyaḥ| kivhvalayati|  
-kiṁ hvalayati| kil-hlādayati| kiṁ hlādayati|  
-napare naḥ| 8|3|27|  
-napare hakāre masya no vā| kin-hnute| kiṁ hnute|  
-ḍaḥ si dhuṭ| 8|3|29|  
-ḍāt parasya sasā yuḍdhā|  
-ādyantau ṭakitau| 1|1|46|  
-ṭitkitau yasyoktau tasya kramādādyantau staḥ| ṣaṭ santaḥ| ṣaṭ
+kiṁ hvalayati| kil-hlādayati| kiṁ hlādayati|
 
-tsantaḥ|  
-(32)
+napare naḥ| 8|3|27|  
+napare hakāre masya no vā| kin-hnute| kiṁ hnute|
+
+ḍaḥ si dhuṭ| 8|3|29|  
+ḍāt parasya sasā yuḍdhā|
+
+ādyantau ṭakitau| 1|1|46|  
+ṭitkitau yasyoktau tasya kramādādyantau staḥ| ṣaṭ santaḥ| ṣaṭ  
+tsantaḥ|
 
 ṅṇoḥ kuk ṭuk śari |8|3|28|  
-vā staḥ| prāṅ ṣaṣṭhaḥ| prāṅkṣaṣṭhaḥ| sugaṇ ṣaṣṭhaḥ| sugaṇṭ ṣaṣṭhaḥ|  
+vā staḥ| prāṅ ṣaṣṭhaḥ| prāṅkṣaṣṭhaḥ| sugaṇ ṣaṣṭhaḥ| sugaṇṭ ṣaṣṭhaḥ|
+
 naśca| 8|3|30|  
-nāntāt parasya sasya dhuḍvā| san tsaḥ| san saḥ|  
+nāntāt parasya sasya dhuḍvā| san tsaḥ| san saḥ|
+
 śi tuk| 8|3|31|  
 padāntasya nasya śe pare tugvā| sañcchambhuḥ| sañchambhuḥ|  
-sañcśambhuḥ| sañśambhuḥ|  
-ṅamo hrasvādaci ṅamuṇ-nityam| 8|3|32|  
-hrasvāt paro yo ṅam tadantaṁ yat padaṁ tasmāt parasyāco nityaṁ
+sañcśambhuḥ| sañśambhuḥ|
 
-ṅamuṭ syāt| pratyaṅṅātmā| sugaṇṇīśaḥ| sannacyutaḥ|  
-(33)
+ṅamo hrasvādaci ṅamuṇ-nityam| 8|3|32|  
+hrasvāt paro yo ṅam tadantaṁ yat padaṁ tasmāt parasyāco nityaṁ  
+ṅamuṭ syāt| pratyaṅṅātmā| sugaṇṇīśaḥ| sannacyutaḥ|
 
 samaḥ suṭi |8|3|5|  
-samo ruḥ suṭi|  
+samo ruḥ suṭi|
+
 atrānunāsikaḥ pūrvasya tu vā| 8|3|2|  
-atra ruprakaraṇe roḥ pūrvasyānunāsiko vā|  
+atra ruprakaraṇe roḥ pūrvasyānunāsiko vā|
+
 anunāsikāt paro'nusvāraḥ| 8|3|4|  
-anunāsikaṁ vihāya roḥ pūrvasmāt paro'nusvārāgamaḥ|  
+anunāsikaṁ vihāya roḥ pūrvasmāt paro'nusvārāgamaḥ|
+
 kharavasānayorvisarjanīyaḥ |8|3|15|  
-kharyavasāne ca padāntasya rasya visargaḥ|  
-(34)
+kharyavasāne ca padāntasya rasya visargaḥ|
 
-sampuṅkānāṁ so vaktavyaḥ| sasskartā| saṁsskartā|  
+sampuṅkānāṁ so vaktavyaḥ| sasskartā| saṁsskartā|
+
 pumaḥ khayyampare| 8|3|6|  
-ampare khayi pumo ruḥ| puskokilaḥ| puṁskokilaḥ|  
+ampare khayi pumo ruḥ| puskokilaḥ| puṁskokilaḥ|
+
 naśchavyapraśān| 8|3|7|  
-ampare chavi nāntasya padasya ruḥ|  
-visarjanīyasya saḥ| 8|3|34|  
-(35)
+ampare chavi nāntasya padasya ruḥ|
 
-kari| cakristrāyasva| cakriṁstrāyasva| apraśān kim| praśān
+visarjanīyasya saḥ| 8|3|34|
 
-tanoti| padasyeti kim| hanti|  
+kari| cakristrāyasva| cakriṁstrāyasva| apraśān kim| praśān  
+tanoti| padasyeti kim| hanti|
+
 nṝn pe| 8|3|10|  
-nṝnityasya rurvā pe|  
+nṝnityasya rurvā pe|
+
 kughoḥ ka pau ca|8|3|37|  
 kavarge pavarge ca visargasya ka pau staḥ| cādvisargaḥ|  
-nṝ pāhi| nṝṁ pāhi| nṝḥ pāhi| nṛḥ pāhi| nṝn pāhi|  
-tasya paramāmreḍitam|8|1|2|  
-dviruktasya paramāmreḍitaṁ syāt|  
-kānāmreḍite| 8|3|12|  
-(36)
+nṝ pāhi| nṝṁ pāhi| nṝḥ pāhi| nṛḥ pāhi| nṝn pāhi|
 
-kānnakārasya rurāmreḍite| kāskān| kāṁskān|  
+tasya paramāmreḍitam|8|1|2|  
+dviruktasya paramāmreḍitaṁ syāt|
+
+kānāmreḍite| 8|3|12|
+
+kānnakārasya rurāmreḍite| kāskān| kāṁskān|
+
 che ca| 6|1|73|  
-hrasvasya che tuk| śivacchāyā|  
+hrasvasya che tuk| śivacchāyā|
+
 padāntādvā|6|1|76|  
-dīrghāt padāntācche tugvā| lakṣmīcchāyā| lakṣmīchāyā|  
+dīrghāt padāntācche tugvā| lakṣmīcchāyā| lakṣmīchāyā|
+
 visarjanīyasya saḥ| 8|3|34|  
-viṣṇustrātā|  
+viṣṇustrātā|
+
 vā śari|8|3|36|  
-śari visargasya visargo vā| hariḥ śete| hariśśete|  
-(37)
+śari visargasya visargo vā| hariḥ śete| hariśśete|
 
 sasajuṣo ruḥ|8|2|66|  
-padāntasya sasya sajuṣaśca ruḥ syāt|  
-ato roraplutādaplute|6|1|113|  
-aplutādataḥ parasya roruḥ syādaplute'ti| śivo'rcyaḥ|  
-haśi ca| 6|1|114|  
-tathā| śivo vandyaḥ|  
-bhobhago-agho-apūrvasya yo'śi|8|3|17|  
-etatpūrvasya roryādeśo'śi| devā iha| devāyiha| bhos bhagos
+padāntasya sasya sajuṣaśca ruḥ syāt|
 
-aghos iti sāntā nipātāḥ| teṣāṁ roryatve kṛte|  
-(38)
+ato roraplutādaplute|6|1|113|  
+aplutādataḥ parasya roruḥ syādaplute'ti| śivo'rcyaḥ|
+
+haśi ca| 6|1|114|  
+tathā| śivo vandyaḥ|
+
+bhobhago-agho-apūrvasya yo'śi|8|3|17|  
+etatpūrvasya roryādeśo'śi| devā iha| devāyiha| bhos bhagos  
+aghos iti sāntā nipātāḥ| teṣāṁ roryatve kṛte|
 
 hali sarveṣām| 8|3|22|  
-bhobhago-agho-apūrvasya yasya lopaḥ syāddhali| bho devāḥ| bhago
+bhobhago-agho-apūrvasya yasya lopaḥ syāddhali| bho devāḥ| bhago  
+namaste| agho yāhi|
 
-namaste| agho yāhi|  
 ro'supi|8|2|69|  
-aho rephādeśo na tu supi| aharahaḥ| ahargaṇaḥ|  
+aho rephādeśo na tu supi| aharahaḥ| ahargaṇaḥ|
+
 ro ri|8|3|14|  
-rephasya rephe pare lopaḥ|  
+rephasya rephe pare lopaḥ|
+
 ḍhralope pūrvasya dīrgho'ṇaḥ |6|3|111|  
 ḍharephayorlopanimittayoḥ pūrvasyāṇo dīrghaḥ| punā ramate| harī ramyaḥ|  
-śambhū rājate| aṇaḥ kim| tṛḍhaḥ| vṛḍhaḥ| manasratha ityatra rutve
-
-kṛte haśi cetyutve ro rīti lope ca prāpte|  
-(39)
+śambhū rājate| aṇaḥ kim| tṛḍhaḥ| vṛḍhaḥ| manasratha ityatra rutve  
+kṛte haśi cetyutve ro rīti lope ca prāpte|
 
 vipratiṣedhe paraṁ kāryam| 1|4|2|  
-tulyabalavirodhe paraṁ kāryaṁ syāt| iti prāpte pūrvatrāsiddhamiti
+tulyabalavirodhe paraṁ kāryaṁ syāt| iti prāpte pūrvatrāsiddhamiti  
+ro rītyasyāsiddhatvādutvameva| manorathaḥ|
 
-ro rītyasyāsiddhatvādutvameva| manorathaḥ|  
 etattadoḥ su lopo'koranañsamāse hali| 6|1|132|  
-akakārayoretattadoryaḥ sustasya lopo hali natu nañsamāse| eṣa
+akakārayoretattadoryaḥ sustasya lopo hali natu nañsamāse| eṣa  
+viṣṇuḥ| sa śambhuḥ| akoḥ kim| eṣako rudraḥ| anañsamāse  
+kim| asaśśivaḥ| hali kim| eṣo'tra|
 
-viṣṇuḥ| sa śambhuḥ| akoḥ kim| eṣako rudraḥ| anañsamāse
+so'ci lope cet pādapūraṇam|6|1|134| sa ityasya sorlopaḥ syādaci pādaścellope satyeva pūryeta| semāmaviḍḍhi prabhṛtim| saiṣa dāśarathī rāmaḥ|
 
-kim| asaśśivaḥ| hali kim| eṣo'tra|  
-(40)
-
-so'ci lope cet pādapūraṇam|6|1|134|  
-sa ityasya sorlopaḥ syādaci pādaścellope satyeva pūryeta| semā-
-
-maviḍḍhi prabhṛtim| saiṣa dāśarathī rāmaḥ|  
 || ajantapuṁliṅgāḥ||
 
 arthavadadhāturapratyayaḥ prātipadikam| 1|2|45|  
-dhātuṁ pratyayaṁ pratyayāntaṁ ca varjayitvārthavacchabdasvarūpaṁ prātipadi-
+dhātuṁ pratyayaṁ pratyayāntaṁ ca varjayitvārthavacchabdasvarūpaṁ prātipadi-  
+kasaṁjñaṁ syāt|
 
-kasaṁjñaṁ syāt|  
 kṛttaddhitasamāsāśca| 1|2|46|  
-kṛttaddhitāntau samāsaśca tathā syuḥ|  
-svaujasamauṭchaṣṭābhyāmbhis ṅebhyāmbhyas ṅasibhyāmbhyas
+kṛttaddhitāntau samāsaśca tathā syuḥ|
 
-ṅasosām ṅyossup|4|1|2|  
-(41)
+svaujasamauṭchaṣṭābhyāmbhis ṅebhyāmbhyas ṅasibhyāmbhyas  
+ṅasosām ṅyossup|4|1|2|
 
-su au jas iti prathamā| am auṭ śas iti dvitīyā| ṭā
+su au jas iti prathamā| am auṭ śas iti dvitīyā| ṭā  
+bhyām bhis iti tṛtīyā| ṅe bhyām bhyas iti caturthī| ṅasi  
+bhyām bhyas iti pañcamī| ṅas os ām iti ṣaṣṭhī| ṅi os  
+sup iti saptamī|
 
-bhyām bhis iti tṛtīyā| ṅe bhyām bhyas iti caturthī| ṅasi
+ṅyāpprātipadikāt| 4|1|1|
 
-bhyām bhyas iti pañcamī| ṅas os ām iti ṣaṣṭhī| ṅi os
+pratyayaḥ| 3|1|1|
 
-sup iti saptamī|  
-(42)
+paraśca| 3|1|2|
 
-ṅyāpprātipadikāt| 4|1|1|  
-(43)
+ityadhikṛtya| ṅyantādābantāt prātipadikācca pare svādayaḥ pratyayāḥ  
+syuḥ|
 
-pratyayaḥ| 3|1|1|  
-paraśca| 3|1|2|  
-ityadhikṛtya| ṅyantādābantāt prātipadikācca pare svādayaḥ pratyayāḥ
-
-syuḥ|  
 supaḥ|1|4|103|  
-supastrīṇi trīṇi vacanānyekaśa ekavacanadvivacanabahuvacanasaṁjñāni
+supastrīṇi trīṇi vacanānyekaśa ekavacanadvivacanabahuvacanasaṁjñāni  
+syuḥ|
 
-syuḥ|  
 dvyekayordvivacanaikavacane| 1|4|22|  
-dvitvaikatvayorete staḥ|  
-(44)
+dvitvaikatvayorete staḥ|
 
 bahuṣu bahuvacanam| 1|4|21|  
-bahutvavivakṣāyāṁ bahuvacanaṁ syāt|  
+bahutvavivakṣāyāṁ bahuvacanaṁ syāt|
+
 virāmo'vasānam|1|4|110|  
-varṇānāmabhāvo'vasānasaṁjñaḥ syāt| rutvavisargau| rāmaḥ|  
+varṇānāmabhāvo'vasānasaṁjñaḥ syāt| rutvavisargau| rāmaḥ|
+
 sarūpāṇāmekaśeṣa ekavibhaktau|1|2|64|  
-ekavibhaktau yāni sarūpāṇyeva dṛṣṭāni teṣāmeka eva śiṣyate|  
-(45)
+ekavibhaktau yāni sarūpāṇyeva dṛṣṭāni teṣāmeka eva śiṣyate|
 
 prathamayoḥ pūrvasavarṇaḥ| 6|1|102|  
-akaḥ prathamādvitīyayoraci pūrvasavarṇadīrgha ekādeśaḥ syāt| iti
+akaḥ prathamādvitīyayoraci pūrvasavarṇadīrgha ekādeśaḥ syāt| iti  
+prāpte|
 
-prāpte|  
 nādici|6|1|104|  
-ādici na pūrvasavarṇadīrghaḥ| vṛddhireci| rāmau|  
+ādici na pūrvasavarṇadīrghaḥ| vṛddhireci| rāmau|
+
 cuṭū| 1|3|7|  
-pratyayādyau cuṭū itau staḥ|  
+pratyayādyau cuṭū itau staḥ|
+
 vibhaktiśca| 1|4|104|  
-suptiṅau vibhaktisaṁjñau staḥ|  
+suptiṅau vibhaktisaṁjñau staḥ|
+
 na vibhaktau tusmāḥ| 1|3|4|  
-vibhaktisthāstavargasamā netaḥ| iti sasya nettvam| rāmāḥ|  
-(46)
+vibhaktisthāstavargasamā netaḥ| iti sasya nettvam| rāmāḥ|
 
 ekavacanaṁ sambuddhiḥ|2|3|49|  
-saṁbodhane prathamāyā ekavacanaṁ sambuddhisaṁjñaṁ syāt|  
-yasmāt pratyayavidhistadādi pratyaye'ṅgam|1|4|13|  
-yaḥ pratyayo yasmāt kriyate tadādi śabdasvarūpaṁ tasmin pratyaye
+saṁbodhane prathamāyā ekavacanaṁ sambuddhisaṁjñaṁ syāt|
 
-pare'ṅgaṁ syāt|  
+yasmāt pratyayavidhistadādi pratyaye'ṅgam|1|4|13|  
+yaḥ pratyayo yasmāt kriyate tadādi śabdasvarūpaṁ tasmin pratyaye  
+pare'ṅgaṁ syāt|
+
 eṅhrasvāt sambuddheḥ|6|1|69|  
 eṅantāddhrasvāntāccāṅgāddhallupyate sambuddheścet| he rāma| he rāmau|  
-he rāmāḥ|  
+he rāmāḥ|
+
 ami pūrva|6|1|107|  
-ako'myaci pūrvarūpamekādeśaḥ| rāmam| rāmau|  
-(47)
+ako'myaci pūrvarūpamekādeśaḥ| rāmam| rāmau|
 
 laśakvataddhite| 1|3|8|  
-taddhitavarjapratyayādyā laśakavargā itaḥ syuḥ|  
-taṁsmācchaso naḥ puṁsi| 6|1|103|  
-pūrvasavarṇadīrghāt paro yaḥ śasassastasya naḥ syāt puṁsi|  
-aṭkughāṅnumvyavāye'pi| 8|4|2|  
-aṭ kavargaḥ pavarga āṅ num etairvyastairyathāsaṁbhavamilitaiśca
+taddhitavarjapratyayādyā laśakavargā itaḥ syuḥ|
 
-vyavadhāne'pi raṣābhyāṁ parasya nasya ṇaḥ samānapade| iti prāpte|  
+taṁsmācchaso naḥ puṁsi| 6|1|103|  
+pūrvasavarṇadīrghāt paro yaḥ śasassastasya naḥ syāt puṁsi|
+
+aṭkughāṅnumvyavāye'pi| 8|4|2|  
+aṭ kavargaḥ pavarga āṅ num etairvyastairyathāsaṁbhavamilitaiśca  
+vyavadhāne'pi raṣābhyāṁ parasya nasya ṇaḥ samānapade| iti prāpte|
+
 padāntasya| 8|4|37|  
-nasya ṇo na| rāmān|  
-(48)
+nasya ṇo na| rāmān|
 
 ṭāṅasiṅasāminātsyāḥ|7|1|12|  
-adantāṭṭādināminādayaḥ syuḥ| ṇatvam| rāmeṇa|  
+adantāṭṭādināminādayaḥ syuḥ| ṇatvam| rāmeṇa|
+
 supi ca| 7|3|102|  
-yañādau supyato'ṅgasya dīrghaḥ| rāmābhyām|  
+yañādau supyato'ṅgasya dīrghaḥ| rāmābhyām|
+
 ato bhisa ais| 7|1|9|  
-anekāl śit sarvasya| rāmaiḥ|  
-(49)
+anekāl śit sarvasya| rāmaiḥ|
 
 ṅeryaḥ| 7|1|13|  
-ato'ṅgāt parasya ṅeryādeśaḥ|  
-sthānivadādeśo'nalvidhau|1|1|56|  
-ādeśaḥ sthānivat syānna tu sthānyalāśrayavidhau| iti sthāni-
+ato'ṅgāt parasya ṅeryādeśaḥ|
 
-vattvāt supi ceti dīrghaḥ| rāmāya| rāmābhyām|  
+sthānivadādeśo'nalvidhau|1|1|56| ādeśaḥ sthānivat syānna tu sthānyalāśrayavidhau| iti sthānivattvāt supi ceti dīrghaḥ| rāmāya| rāmābhyām|
+
 bahuvacane jhalyet| 7|3|103|  
 jhalādau bahuvacane supyato'ṅgasyaikāraḥ| rāmebhyaḥ| supi kim|  
-pacadhvam|  
-(50)
+pacadhvam|
 
-vāvasāne|8|4|56|  
-avasāne jhalāṁ caro vā| rāmāt| rāmād| rāmābhyām| rāme-
+vāvasāne|8|4|56| avasāne jhalāṁ caro vā| rāmāt| rāmād| rāmābhyām| rāmebhyaḥ| rāmasya|
 
-bhyaḥ| rāmasya|  
 osi ca| 7|3|104|  
-ato'ṅgasyaikāraḥ| rāmayoḥ|  
+ato'ṅgasyaikāraḥ| rāmayoḥ|
+
 hrasvanadyāpo nuṭ| 7|1|54|  
-hrasvāntānnadyantādābantāccāṅgāt parasyāmo nuḍāgamaḥ|  
-nāmi |6|4|3|  
-(51)
+hrasvāntānnadyantādābantāccāṅgāt parasyāmo nuḍāgamaḥ|
 
-ajantāṅgasya dīrghaḥ| rāmāṇām| rāme| rāmayoḥ| etve kṛte|  
-ādeśapratyayayoḥ| 8|3|59|  
-iṇkubhyāṁ parasyāpadāntasyādeśaḥ pratyayāvayavaśya yaḥ sastasya
+nāmi |6|4|3|
 
-mūrdhanyādeśaḥ| īṣadvivṛtasya sasya tādṛśa eva ṣaḥ| rāmeṣu| evaṁ
+ajantāṅgasya dīrghaḥ| rāmāṇām| rāme| rāmayoḥ| etve kṛte|
 
-kṛṣṇādayo'pyadantāḥ|  
-sarvādīni sarvanāmāni| 1|1|27|  
-sarva viśva ubha ubhaya ḍatara ḍatama anya anyatara itara tvat
+ādeśapratyayayoḥ| 8|3|59|
 
-tva nema sama sima| pūrvaparāvaradakṣiṇottarāparādharāṇi vyavasthāyāma-
+iṇkubhyāṁ parasyāpadāntasyādeśaḥ pratyayāvayavaśya yaḥ sastasya  
+mūrdhanyādeśaḥ| īṣadvivṛtasya sasya tādṛśa eva ṣaḥ| rāmeṣu| evaṁ  
+kṛṣṇādayo'pyadantāḥ|
 
-saṁjñāyām| svamajñātidhanākhyāyām| antaraṁ bahiryogopasaṁvyānayoḥ|  
-tyad tad yad etad idam adas eka dvi yuṣmad asmad bhavatu
+sarvādīni sarvanāmāni| 1|1|27|
 
-kim|  
-(52)
+sarva viśva ubha ubhaya ḍatara ḍatama anya anyatara itara tvat tva nema sama sima| pūrvaparāvaradakṣiṇottarāparādharāṇi vyavasthāyāmasaṁjñāyām| svamajñātidhanākhyāyām| antaraṁ bahiryogopasaṁvyānayoḥ|
+
+tyad tad yad etad idam adas eka dvi yuṣmad asmad bhavatu  
+kim|
 
 jasaḥ śī|7|1|17|  
 adantāt sarvanāmno jasaḥ śī syāt| anekāltvāt sarvādeśaḥ|  
-sarve|  
+sarve|
+
 sarvanāmnaḥ smai| 7|1|14|  
-ataḥ sarvanāmno ṅeḥ smai| sarvasmai|  
+ataḥ sarvanāmno ṅeḥ smai| sarvasmai|
+
 ṅasiṅmoḥ smātsminau| 7|1|15|  
-ataḥ sarvanāmna etayoretau staḥ| sarvasmāt|  
-(53)
+ataḥ sarvanāmna etayoretau staḥ| sarvasmāt|
 
-āmi sarvanāmnaḥ suṭ| 7|1|52|  
-avarṇāntāt parasya sarvanāmno vihitasyāmaḥ suḍāgamaḥ| etve
+āmi sarvanāmnaḥ suṭ| 7|1|52|
 
-ṣatve| sarveṣām| sarvasmin| śeṣaṁ rāmavat| evaṁ viśvādayo'pya-
+avarṇāntāt parasya sarvanāmno vihitasyāmaḥ suḍāgamaḥ| etve ṣatve| sarveṣām| sarvasmin| śeṣaṁ rāmavat| evaṁ viśvādayo'pyadantāḥ| ubhaśabdo nityaṁ dvivacanāntaḥ| ubhau 2| ubhābhyām 3|
 
-dantāḥ| ubhaśabdo nityaṁ dvivacanāntaḥ| ubhau 2| ubhābhyām 3|  
-ubhayoḥ 2| tasyeha pāṭho'kajarthaḥ| ḍataraḍatamau pratyayau| pratya-
+ubhayoḥ 2| tasyeha pāṭho'kajarthaḥ| ḍataraḍatamau pratyayau| pratyayagrahaṇe tadantagrahaṇamiti tadantā grāhyāḥ| nema ityardhe| samaḥ
 
-yagrahaṇe tadantagrahaṇamiti tadantā grāhyāḥ| nema ityardhe| samaḥ
+sarvaparyāyastulyaryāyastu na samānāmiti jñāpakāt|
 
-sarvaparyāyastulyaryāyastu na samānāmiti jñāpakāt|  
-pūrvaparāvaradakṣiṇottarāparādharāṇi vyavasthāyāmasaṁ-
+pūrvaparāvaradakṣiṇottarāparādharāṇi vyavasthāyāmasaṁ-  
+jñāyām| 1|1|34|
 
-jñāyām| 1|1|34|  
-eteṣāṁ vyavasthāyāmasaṁjñāyāṁ sarvanāmasaṁjñā gaṇasūcāt sarvatra yā
-
-prāptā sā jasi vā| pūrve| pūrvāḥ| asaṁjñāyāṁ kim| utarāḥ kura-
-
-vaḥ| svābhidheyāpekṣāvadhiniyamo vyavasthā| vyavasthāyāṁ kim| da-
-
-kṣiṇā gāthakāḥ| kuśalā ityarthaḥ|  
-(54)
+eteṣāṁ vyavasthāyāmasaṁjñāyāṁ sarvanāmasaṁjñā gaṇasūcāt sarvatra yā prāptā sā jasi vā| pūrve| pūrvāḥ| asaṁjñāyāṁ kim| utarāḥ kuravaḥ| svābhidheyāpekṣāvadhiniyamo vyavasthā| vyavasthāyāṁ kim| dakṣiṇā gāthakāḥ| kuśalā ityarthaḥ|
 
 svamajñātidhanākhyāyām| 1|1|35|  
 jñātidhanānyavācinaḥ svaśabdasya prāptā saṁjñā jasi vā| sve|  
 svāḥ| ātmīyā ātmāna iti vā| jñātidhanavācinastu svāḥ|  
-jñātayo'rthā vā|  
-(55)
+jñātayo'rthā vā|
 
-antaraṁ bahiryogopasaṁvyānayoḥ |1|1|36|  
-bāhye paridhānīye cārthe'ntaraśabdasya prāptā saṁjñā jasi vā| a-
+antaraṁ bahiryogopasaṁvyānayoḥ |1|1|36|
 
-ntare antarā vā gṛhāḥ| bāhyā ityarthaḥ| antare antarā vā śāṭa-
+bāhye paridhānīye cārthe'ntaraśabdasya prāptā saṁjñā jasi vā| antare antarā vā gṛhāḥ| bāhyā ityarthaḥ| antare antarā vā śāṭakāḥ| paridhānīyā ityarthaḥ|
 
-kāḥ| paridhānīyā ityarthaḥ|  
 pūrvādibhyo navabhyo vā|7|1|16|  
 ebhyo ṅasiṅyoḥ smātsminau vā staḥ| pūrvasmāt| pūrvāt|  
-pūrvasmin| pūrve| evaṁ parādīnām| śeṣaṁ sarvavat|  
+pūrvasmin| pūrve| evaṁ parādīnām| śeṣaṁ sarvavat|
+
 prathamacaramatayālpārdhakatipayanemāśca| 1|1|33|  
 ete jasyuktasaṁjñā vā syuḥ| prathame| prathamāḥ| tayaḥ pratyayaḥ|  
-dvitaye| dvitayāḥ| śeṣaṁ rāmavat| neme| nemāḥ| śeṣaṁ sarvavat|  
-(56)
+dvitaye| dvitayāḥ| śeṣaṁ rāmavat| neme| nemāḥ| śeṣaṁ sarvavat|
 
-tīyasya ṅitsu vā| dvitīyasmai| dvitīyāyetyādi| evaṁ tṛtī-
+tīyasya ṅitsu vā| dvitīyasmai| dvitīyāyetyādi| evaṁ tṛtīyaḥ| nirjaraḥ|
 
-yaḥ| nirjaraḥ|  
-jarāyā jarasanyatarasyām| 7|2|101|  
-ajādau vibhaktau| padāṅgādhikāre tasya tadantasya ca| nirdi-
+jarāyā jarasanyatarasyām| 7|2|101|
 
-śyamānasyādeśā bhavanti| ekadeśavikṛtamananyavaditi jaraśabdasya
+ajādau vibhaktau| padāṅgādhikāre tasya tadantasya ca| nirdiśyamānasyādeśā bhavanti| ekadeśavikṛtamananyavaditi jaraśabdasya
 
 jaras| nirjarasau| nirjarasa ityādi| pakṣe halādau ca rāmavat|  
-viśvapāḥ|  
-(57)
+viśvapāḥ|
 
 dīrghājjasi ca| 6|1|105|  
-viśvapau| viśvapāḥ| he viśvapāḥ| viśvapām| viśvapau|  
+viśvapau| viśvapāḥ| he viśvapāḥ| viśvapām| viśvapau|
+
 suḍanapuṁsakasya| 1|1|43|  
-svādipañcavacanāni sarvanāmasthānasaṁjñāni syuraklībasya|  
+svādipañcavacanāni sarvanāmasthānasaṁjñāni syuraklībasya|
+
 svādiṣvasarvanāmasthāne |1|4|17|  
-kapratyayāvadhiṣu svādiṣvasarvanāmasthāneṣu pūrvaṁ padaṁ syāt|  
-(58)
+kapratyayāvadhiṣu svādiṣvasarvanāmasthāneṣu pūrvaṁ padaṁ syāt|
 
 yaci bham| 1|4|18|  
-yādiṣvajādiṣu ca kapratyayāvadhiṣu svādiṣvasarvanāmasthāneṣu pūrvaṁ
+yādiṣvajādiṣu ca kapratyayāvadhiṣu svādiṣvasarvanāmasthāneṣu pūrvaṁ  
+bhasaṁjñaṁ syāt|
 
-bhasaṁjñaṁ syāt|  
 ā kaḍārādekā saṁjñā|1|4|1|  
 ita ūrdhvaṁ kaḍārāḥ karmadhāraya ityataḥ prāgekasyaikaiva saṁjñā jñeyā|  
-yā parānavakāśā ca|  
-āto dhātoḥ| 6|4|140|  
-ākārānto yo dhātustadantasya bhasyāṅgasya lopaḥ| alo'ntya-
+yā parānavakāśā ca|
 
-sya| viśvapaḥ| viśvapā| viśvapābhyāmityādi| evaṁ śaṅkhadhmā-
+āto dhātoḥ| 6|4|140|
 
-dayaḥ| dhātoḥ kim| hāhān| hariḥ| harī|  
-(59)
+ākārānto yo dhātustadantasya bhasyāṅgasya lopaḥ| alo'ntyasya| viśvapaḥ| viśvapā| viśvapābhyāmityādi| evaṁ śaṅkhadhmādayaḥ| dhātoḥ kim| hāhān| hariḥ| harī|
 
 jasi ca| 7|3|109|  
-hrasvāntasyāṅgasya guṇaḥ| harayaḥ|  
-hrasvasya guṇaḥ |7|3|108|  
-sambuddhau| he hare| harim| harī| harīn|  
-śeṣo ghyasakhi| 1|4|7|  
-śeṣa iti spaṣṭārtham| hrasvau yāvidutau tadantaṁ sakhivarjaṁ ghisaṁ-
+hrasvāntasyāṅgasya guṇaḥ| harayaḥ|
 
-jñam|  
-(60)
+hrasvasya guṇaḥ |7|3|108|  
+sambuddhau| he hare| harim| harī| harīn|
+
+śeṣo ghyasakhi| 1|4|7| śeṣa iti spaṣṭārtham| hrasvau yāvidutau tadantaṁ sakhivarjaṁ ghisaṁjñam|
 
 āṅo nāstriyām| 7|3|120|  
 gheḥ parasyāṅo nā syādastriyām| āṅiti ṭāsaṁjñā| hariṇā|  
-haribhyām| haribhiḥ|  
-gherṅiti|7|3|111|  
-ghisaṁjñasya ṅiti supi guṇaḥ| haraye|  
-ṅasiṅasośca| 6|1|110|  
-eṅo ṅasiṅasorati pūrvarūpamekādeśaḥ| hareḥ| haryoḥ| harī-
+haribhyām| haribhiḥ|
 
-ṇām|  
+gherṅiti|7|3|111|  
+ghisaṁjñasya ṅiti supi guṇaḥ| haraye|
+
+ṅasiṅasośca| 6|1|110| eṅo ṅasiṅasorati pūrvarūpamekādeśaḥ| hareḥ| haryoḥ| harīṇām|
+
 acca gheḥ| 7|3|119|  
-idudbhyāmuttarasya ṅeraudgharat| harau| hariṣu| evaṁ kavyādayaḥ|  
+idudbhyāmuttarasya ṅeraudgharat| harau| hariṣu| evaṁ kavyādayaḥ|
+
 anaṅ sau| 7|1|93|  
-sakhyuraṅgasyānaṅādeśau'sambuddhau sau|  
-(61)
+sakhyuraṅgasyānaṅādeśau'sambuddhau sau|
 
 alo'ntyāt pūrva upadhā| 1|1|65|  
-antyādalaḥ pūrvo yo varṇaḥ sa upadhāsaṁjñaḥ syāt|  
-sarvanāmasthāne cāsambuddhau| 6|4|8|  
-nāntasyopadhāyā dīrgho'sambuddhau sarvanāmasthāne|  
-apṛkta ekāl pratyayaḥ|1|2|41|  
-halṅyābbhyo dīrghāt sutisyapṛktaṁ hal| 6|1|68|  
-halantāt paraṁ dīrghau yau ṅyāpau tadantācca paraṁ sutisītyetadapṛktaṁ
+antyādalaḥ pūrvo yo varṇaḥ sa upadhāsaṁjñaḥ syāt|
 
-hallupyate|  
+sarvanāmasthāne cāsambuddhau| 6|4|8|  
+nāntasyopadhāyā dīrgho'sambuddhau sarvanāmasthāne|
+
+apṛkta ekāl pratyayaḥ|1|2|41|
+
+halṅyābbhyo dīrghāt sutisyapṛktaṁ hal| 6|1|68|  
+halantāt paraṁ dīrghau yau ṅyāpau tadantācca paraṁ sutisītyetadapṛktaṁ  
+hallupyate|
+
 na lopaḥ prātipadikāntasya| 8|2|7|  
-prātipadikasaṁjñakaṁ yat padaṁ tadantasya nasya lopaḥ| sakhā|  
-(62)
+prātipadikasaṁjñakaṁ yat padaṁ tadantasya nasya lopaḥ| sakhā|
 
 sakhyurasambuddhau| 7|1|92|  
-sakhyuraṅgāt paraṁ sambuddhivarjaṁ sarvanāmasthānaṁ ṇidvat syāt|  
+sakhyuraṅgāt paraṁ sambuddhivarjaṁ sarvanāmasthānaṁ ṇidvat syāt|
+
 aco ñṇiti| 7|2|115|  
-ajantāṅgasya vṛddhirñiti ṇiti ca pare| sakhāyau| sakhāyaḥ| he
+ajantāṅgasya vṛddhirñiti ṇiti ca pare| sakhāyau| sakhāyaḥ| he  
+sakhe| sakhāyam| sakhāyau| sakhīn| sakhyā| sakhye|
 
-sakhe| sakhāyam| sakhāyau| sakhīn| sakhyā| sakhye|  
-khyatyāt parasya| 6|1|112|  
-khitiśabdābhyāṁ khītīśabdābhyāṁ katayaṇādeśābhyāṁ parasya ṅasiṅa-
-
-sorata uḥ| sakhyuḥ|  
-(63)
+khyatyāt parasya| 6|1|112| khitiśabdābhyāṁ khītīśabdābhyāṁ katayaṇādeśābhyāṁ parasya ṅasiṅasorata uḥ| sakhyuḥ|
 
 aut| 7|3|118|  
-itaḥ parasya ṅeraut| sakhyau| śeṣaṁ harivat|  
-patiḥ samāsa eva| 1|4|8|  
-ghisaṁjñaḥ| patye| patyuḥ 2| patyau| śeṣaṁ harivat| samāse tu
+itaḥ parasya ṅeraut| sakhyau| śeṣaṁ harivat|
 
-bhūpataye| katiśabdo nityaṁ bahuvacanāntaḥ|  
-bahugaṇavatuḍati saṁkhyā| 1|1|23|  
+patiḥ samāsa eva| 1|4|8|  
+ghisaṁjñaḥ| patye| patyuḥ 2| patyau| śeṣaṁ harivat| samāse tu  
+bhūpataye| katiśabdo nityaṁ bahuvacanāntaḥ|
+
+bahugaṇavatuḍati saṁkhyā| 1|1|23|
+
 ḍati ca |1|1|25|  
-ḍatyantā saṁkhyā ṣaṭsaṁjñā syāt|  
-(64)
+ḍatyantā saṁkhyā ṣaṭsaṁjñā syāt|
 
 ṣaḍbhyo luk| 7|1|22|  
-jaśśasoḥ|  
-pratyayasya lukślulupaḥ |1|1|61|  
-lukślulupśabdaiḥ kṛtaṁ pratyayādarśanaṁ kramāt tattatsaṁjñaṁ syāt|  
-pratyayalope pratyayalakṣaṇam| 1|1|62|  
-pratyaye lupte'pi tadāśritaṁ kāryaṁ syāt| iti jasi ceti guṇe prāpte|  
-na lumatāṅgasya|1|1|63|  
-lumatā śabdena lupte tannimittamaṅgakāryaṁ na syāt| kati 2|  
-katibhiḥ| katibhyaḥ 2| katīnām| katiṣu| yuṣmadasmadṣaṭsaṁjña-
+jaśśasoḥ|
 
-kāstriṣu sarūpāḥ| triśabdo nityaṁ bahuvacanāntaḥ| trayaḥ| trīn|  
-tribhiḥ| tribhyaḥ 2|  
-(65)
+pratyayasya lukślulupaḥ |1|1|61|  
+lukślulupśabdaiḥ kṛtaṁ pratyayādarśanaṁ kramāt tattatsaṁjñaṁ syāt|
+
+pratyayalope pratyayalakṣaṇam| 1|1|62|  
+pratyaye lupte'pi tadāśritaṁ kāryaṁ syāt| iti jasi ceti guṇe prāpte|
+
+na lumatāṅgasya|1|1|63|
+
+lumatā śabdena lupte tannimittamaṅgakāryaṁ na syāt| kati 2| katibhiḥ| katibhyaḥ 2| katīnām| katiṣu| yuṣmadasmadṣaṭsaṁjñakāstriṣu sarūpāḥ| triśabdo nityaṁ bahuvacanāntaḥ| trayaḥ| trīn|
+
+tribhiḥ| tribhyaḥ 2|
 
 trestrayaḥ| 7|1|53|  
-āmi| trayāṇām| triṣu| gauṇatve'pi| priyatrayāṇām|  
+āmi| trayāṇām| triṣu| gauṇatve'pi| priyatrayāṇām|
+
 tyadādīnāmaḥ| 7|2|102|  
 eṣāmakāro vibhaktau| dviparyantānāmeveṣṭiḥ| dvau 2| dvābhyām 3|  
-dvayoḥ 2| pāti lokamiti papīḥ sūryaḥ|  
-(66)
+dvayoḥ 2| pāti lokamiti papīḥ sūryaḥ|
 
-dīrghājjasi ca| 6|1|105|  
-dīrghājjasi ici ca pare na pūrvasavarṇadīrghaḥ| papyau| papyaḥ| he
+dīrghājjasi ca| 6|1|105|
 
+dīrghājjasi ici ca pare na pūrvasavarṇadīrghaḥ| papyau| papyaḥ| he  
 papīḥ| papīm| papīn| papyā| papībhyām| papībhiḥ| papye|  
-papībhyaḥ 2| papyaḥ 2| papyoḥ 2| dīrghatvānna nuṭ| papyām| ṅau
+papībhyaḥ 2| papyaḥ 2| papyoḥ 2| dīrghatvānna nuṭ| papyām| ṅau  
+tu savarṇadīrghaḥ| papīpapīṣu| evaṁ vātapramyādayaḥ| bahyūḥ śreyasyo  
+yasya sa bahuśreyasī|
 
-tu savarṇadīrghaḥ| papīpapīṣu| evaṁ vātapramyādayaḥ| bahyūḥ śreyasyo
-
-yasya sa bahuśreyasī|  
-yūstryākhyau nadī| 1|4|3|  
-(67)
+yūstryākhyau nadī| 1|4|3|
 
 īdūdantau nityastrīliṅgau nadīsaṁjñau staḥ| prathamaliṅgagrahaṇaṁ ca|  
-pūrvaṁ stryākhyasyopasarjanatve'pi nadītvaṁ vaktavyamityarthaḥ|  
+pūrvaṁ stryākhyasyopasarjanatve'pi nadītvaṁ vaktavyamityarthaḥ|
+
 amvārthanadyorhrasvaḥ| 7|3|107|  
-sambuddhau| he bahuśreyasi|  
+sambuddhau| he bahuśreyasi|
+
 āṇnadyāḥ| 7|3|112|  
-nadyantāt pareṣāṁ ṅitāmāḍāgamaḥ|  
+nadyantāt pareṣāṁ ṅitāmāḍāgamaḥ|
+
 āṭaśca| 6|1|90|  
 āṭo'ci pare vṛddhirekādeśaḥ| bahuśreyasyai| bahuśreyasyāḥ 2|  
-bahuśreyasīnām|  
+bahuśreyasīnām|
+
 ṅerām nadyāmnībhyaḥ| 7|3|116|  
 nadyantādābantānnīśabdāt parasya ṅerām| bahuśreyasyām| śeṣaṁ
 
-(68)
+papīvat| aṅyantatvānna sulopaḥ| atilakṣmīḥ| śeṣaṁ bahuśreyasīvat| pradhīḥ|
 
-papīvat| aṅyantatvānna sulopaḥ| atilakṣmīḥ| śeṣaṁ bahuśreyasī-
+aci śrnudhātubhruvāṁ yvoriyaṅuvaṅau|6|4|77|
 
-vat| pradhīḥ|  
-aci śrnudhātubhruvāṁ yvoriyaṅuvaṅau|6|4|77|  
-śnupratyayāntasyevarṇovarṇāntasya dhātorbhrū ityasya cāṅgasyeyaṅuvaṅau
+śnupratyayāntasyevarṇovarṇāntasya dhātorbhrū ityasya cāṅgasyeyaṅuvaṅau  
+sto'jādau pratyaye pare| iti prāpte|
 
-sto'jādau pratyaye pare| iti prāpte|  
-eranekāco'saṁyogapūrvasya| 6|4|82|  
-dhātvavayavasaṁyogapūrvo na bhavati ya ivarṇastadanto yo dhātusta-
+eranekāco'saṁyogapūrvasya| 6|4|82|
 
-dantasyānekoco'ṅgasya yaṇajādau pratyaye| pradhyau 2| pradhyam|  
-pradhyaḥ| pradhyi| śeṣaṁ papīvat| evaṁ grāmaṇīḥ| ṅau tu| grāmaṇyām|  
-anekācaḥ kim| nīḥ| niyau| niyaḥ| ami śasi ca paratvādi-
+dhātvavayavasaṁyogapūrvo na bhavati ya ivarṇastadanto yo dhātustadantasyānekoco'ṅgasya yaṇajādau pratyaye| pradhyau 2| pradhyam|
 
-yaṅ| niyam| niyaḥ| ṅerām| niyām| asaṁyogapūrvasya kim|  
-suśriyau| yavakriyau|  
-(69)
+pradhyaḥ| pradhyi| śeṣaṁ papīvat| evaṁ grāmaṇīḥ| ṅau tu| grāmaṇyām| anekācaḥ kim| nīḥ| niyau| niyaḥ| ami śasi ca paratvādiyaṅ| niyam| niyaḥ| ṅerām| niyām| asaṁyogapūrvasya kim|
 
-gatiśca| 1|4|60|  
-(70)
+suśriyau| yavakriyau|
 
-prādayaḥ kriyāyoge gatisaṁjñāḥ syuḥ| gatikāraketarapūrvapadasya yaṇ
+gatiśca| 1|4|60|
 
-neṣyate| | śuddhadhiyau|  
-na bhūsudhiyoḥ| 6|4|85|  
-etayoraci supi yaṇ na| sudhiyau| sudhiya ityādi| sukhami-
+prādayaḥ kriyāyoge gatisaṁjñāḥ syuḥ| gatikāraketarapūrvapadasya yaṇ  
+neṣyate| | śuddhadhiyau|
 
-cchatīti sukhīḥ| sutīḥ| sukhyau| sutyau| sukhyuḥ 2| sutyuḥ 2|  
-śeṣaṁ pradhīvat| śambhurharivat| evaṁ bhānvādayaḥ|  
+na bhūsudhiyoḥ| 6|4|85| etayoraci supi yaṇ na| sudhiyau| sudhiya ityādi| sukhamicchatīti sukhīḥ| sutīḥ| sukhyau| sutyau| sukhyuḥ 2| sutyuḥ 2|
+
+śeṣaṁ pradhīvat| śambhurharivat| evaṁ bhānvādayaḥ|
+
 tṛjvat kroṣṭuḥ| 7|1|95|  
-asambuddhau sarvanāmasthāne| kroṣṭuśabdasya kroṣṭṛ prayoktavya ityarthaḥ|  
-(71)
+asambuddhau sarvanāmasthāne| kroṣṭuśabdasya kroṣṭṛ prayoktavya ityarthaḥ|
 
 ṛto ṅisarvanāmasthānayoḥ|7|3|110|  
-ṛto'ṅgasya guṇo ṅau sarvanāmasthāne ca| iti prāpte|  
+ṛto'ṅgasya guṇo ṅau sarvanāmasthāne ca| iti prāpte|
+
 ṛduśanaspurudaṁśo'nehasāṁ ca| 7|1|94|  
-ṛdantānāmuśanasādīnāṁ cānaṅ syādasambdhau sau|  
+ṛdantānāmuśanasādīnāṁ cānaṅ syādasambdhau sau|
+
 aptṛntṛcasvasṛnaptṛneṣṭṛtvaṣṭṛkṣattṛhotṛpotṛpraśāstṝṇām| 6|4|11|  
 abādīnāmupadhāyā dīrgho'sambuddhau sarvanāmasthāne| kroṣṭā|  
-kroṣṭārau| kroṣṭāraḥ| kroṣṭūn|  
-(72)
+kroṣṭārau| kroṣṭāraḥ| kroṣṭūn|
 
 vibhāṣā tṛtīyādiṣvaci| 7|1|97|  
-ajādiṣu kroṣṭurvā tṛjvat| kroṣṭrā| kroṣṭre|  
+ajādiṣu kroṣṭurvā tṛjvat| kroṣṭrā| kroṣṭre|
+
 ṛta ut| 6|1|111|  
-ṛto ṅasiṅasoratyudekādeśaḥ| raparaḥ|  
+ṛto ṅasiṅasoratyudekādeśaḥ| raparaḥ|
+
 rāt sasya| 8|2|24|  
 rephāt saṁyogāntasasyaiva lopo nānyasya| rasya visargaḥ| kroṣṭuḥ|  
-kroṣṭroḥ 2|  
+kroṣṭroḥ 2|
+
 numaciratṛjvadbhāvebhyo nuṭ pūrvavipratiṣedhena| kroṣṭūnām| kroṣṭari|  
 pakṣe halādau ca śambhuvat| hūhūḥ| hūhvau| hūhūmityādi|  
 aticamūśabde tu nadīkāryaṁ viśeṣaḥ| he aticamu| aticamvai|  
-aticamvāḥ 2| aticamūnām| khalapūḥ|  
-(73)
+aticamvāḥ 2| aticamūnām| khalapūḥ|
 
-oḥ supi| 6|4|83|  
-dhātvavayavasaṁyogapūrvo na bhavati ya uvarṇastadanto yo dhātustada-
+oḥ supi| 6|4|83|
 
-ntaṁsyānekāco'ṅgasya yaṇ syādaci supi| khalapvau| khalapvaḥ| evaṁ
+dhātvavayavasaṁyogapūrvo na bhavati ya uvarṇastadanto yo dhātustadantaṁsyānekāco'ṅgasya yaṇ syādaci supi| khalapvau| khalapvaḥ| evaṁ
 
-sulvādayaḥ| svabhūḥ| svabhuvau| svabhuvaḥ| varṣābhūḥ|  
+sulvādayaḥ| svabhūḥ| svabhuvau| svabhuvaḥ| varṣābhūḥ|
+
 varṣābhvaśca| 6|4|84|  
 asya yaṇ syādaci supi| varṣābhvāvityādi| dṛnbhūḥ
 
 dṛnkarapunaḥ pūrvasya bhūvo yaṇ vaktavyaḥ| dṛnbhvau| evaṁ karabhūḥ|  
-dhātā| he dhātaḥ| dhātārau| dhātāraḥ|  
-(74)
+dhātā| he dhātaḥ| dhātārau| dhātāraḥ|
 
-ṛvarṇānnasya ṇatvaṁ vācyam| dhātṝṇām| evaṁ naptrādayaḥ| naptrādi-
+ṛvarṇānnasya ṇatvaṁ vācyam| dhātṝṇām| evaṁ naptrādayaḥ| naptrādigrahaṇaṁ vyutpattipakṣe niyamārtham| teneha na| pitā| pitarau|
 
-grahaṇaṁ vyutpattipakṣe niyamārtham| teneha na| pitā| pitarau|  
-pitaraḥ| pitaram| śeṣaṁ dhātṛvat| evaṁ jāmātrādayaḥ| nā| narau|  
+pitaraḥ| pitaram| śeṣaṁ dhātṛvat| evaṁ jāmātrādayaḥ| nā| narau|
+
 nṛ ca| 6|4|6|  
-asya nāmi vā dīrghaḥ| nṝṇām| nṛṇām|  
+asya nāmi vā dīrghaḥ| nṝṇām| nṛṇām|
+
 goto ṇit| 7|1|90|  
-okārāntādvihitaṁ sarvanāmasthānaṁ ṇidvat| gauḥ| gāvau| gāvaḥ|  
-(75)
+okārāntādvihitaṁ sarvanāmasthānaṁ ṇidvat| gauḥ| gāvau| gāvaḥ|
 
-auto'mśasoḥ| 6|1|93|  
+auto'mśasoḥ| 6|1|93|
+
 oto'mśasoracyākāra ekādeśaḥ| gām| gāvau| gāḥ| gavā|  
-gave| goḥ 2| ityādi|  
-rāyo hali| 7|2|85|  
-asyākārādeśo hali vibhaktau| rāḥ| rāyau| rāyaḥ| rābhyā-
+gave| goḥ 2| ityādi|
 
-mityādi| glauḥ| glāvau| glāvaḥ| glaubhyāmityādi|  
-ityajantāḥ puṁliṅgāḥ|  
+rāyo hali| 7|2|85| asyākārādeśo hali vibhaktau| rāḥ| rāyau| rāyaḥ| rābhyāmityādi| glauḥ| glāvau| glāvaḥ| glaubhyāmityādi|
+
+ityajantāḥ puṁliṅgāḥ|
+
 | ajantastrīliṅgāḥ|  
 ramā|  
 auṅa āpaḥ |7|1|18|  
 ābantādaṅgāt parasyauṅaḥ śī syāt| auṅityaukāravibhakteḥ saṁjñā|  
-rame| ramāḥ|  
-(76)
+rame| ramāḥ|
 
 sambuddhau ca| 7|3|106|  
-āpa ekāraḥ syāt sambuddhau| eṅhrasvāditi sambuddhilopaḥ| he
+āpa ekāraḥ syāt sambuddhau| eṅhrasvāditi sambuddhilopaḥ| he  
+rame| he rame| he ramāḥ| ramām| rame| ramāḥ|
 
-rame| he rame| he ramāḥ| ramām| rame| ramāḥ|  
 āṅi cāpaḥ| 7|3|105|  
-āṅyosi cāpa ekāraḥ| ramayā| ramābhyām 3| ramābhiḥ|  
+āṅyosi cāpa ekāraḥ| ramayā| ramābhyām 3| ramābhiḥ|
+
 yāḍāpaḥ| 7|3|113|  
 āpo ṅito yāṭ| vṛddhiḥ| ramāyai| ramābhyaḥ 2| ramāyāḥ 2|  
-ramayoḥ| ramāṇām| ramāyām| ramāsu| evaṁ durgāmbikādayaḥ|  
-sarvanāmnaḥ syāḍḍhrasvaśca| 7|3|114|  
-ābantāt sarvanāmno ṅitaḥ syāḍāpaśca hrasvaḥ| sarvasyai| sarva-
+ramayoḥ| ramāṇām| ramāyām| ramāsu| evaṁ durgāmbikādayaḥ|
 
-syāḥ 2| sarvāsām| sarvasyām| śeṣaṁ ramāvat| evaṁ viśvādaya
+sarvanāmnaḥ syāḍḍhrasvaśca| 7|3|114| ābantāt sarvanāmno ṅitaḥ syāḍāpaśca hrasvaḥ| sarvasyai| sarvasyāḥ 2| sarvāsām| sarvasyām| śeṣaṁ ramāvat| evaṁ viśvādaya
 
-ābantāḥ|  
-(77)
+ābantāḥ|
 
-vibhāṣā diksamāse bahuvrīhau| 1|1|28|  
-sarvanāmatā vā| uttarapūrvasyai| uttarapūrvāyai| tīyasyeti vā
+vibhāṣā diksamāse bahuvrīhau| 1|1|28|
 
+sarvanāmatā vā| uttarapūrvasyai| uttarapūrvāyai| tīyasyeti vā  
 saṁjñā| dvitīyasyai| dvitīyāyai| evaṁ tṛtīyā| ambārtheti hrasvaḥ|  
 he amba| he akka| he alla| jarā| jarasau| jare| ityādi|  
-pakṣe ramāvat| gopā viśvapāvat| matiḥ| matīḥ| matyā|  
-ṅiti hrasvaśca| 1|4|6|  
-iyaṅuvaṅsthānau strīśabdabhinnau nityastrīliṅgāvīdūtau hrasvau ce-
+pakṣe ramāvat| gopā viśvapāvat| matiḥ| matīḥ| matyā|
 
-(78)
+ṅiti hrasvaśca| 1|4|6| iyaṅuvaṅsthānau strīśabdabhinnau nityastrīliṅgāvīdūtau hrasvau cevarṇovarṇau striyāṁ vā nadīsaṁjñau sto ṅiti| matyai| mataye| matyāḥ 2| mateḥ 2|
 
-varṇovarṇau striyāṁ vā nadīsaṁjñau sto ṅiti| matyai| mataye| ma-
-
-tyāḥ 2| mateḥ 2|  
 idudbhyām| 7|3|117|  
 nadīsaṁjñakābhyāṁ parasya ṅerām| matyām| matau| śeṣaṁ harivat|  
-evaṁ buddhyādayaḥ|  
+evaṁ buddhyādayaḥ|
+
 tricaturoḥ striyāṁ tisṛ catasṛ| 7|2|99|  
-striliṅgayoretau sto vibhaktau|  
-aci ra ṛtaḥ| 7|2|100|  
-tisṛ catasṛ etayo rṛkārasya rephādeśaḥ syādaci| guṇadīrghotvā-
+striliṅgayoretau sto vibhaktau|
 
-nāmabhāvaḥ| tisraḥ 2| tisṛbhiḥ| tisṛbhyaḥ 2| āmi nuṭ|  
-(79)
+aci ra ṛtaḥ| 7|2|100|
 
-na tisṛcatasṛ|6|4|4|  
+tisṛ catasṛ etayo rṛkārasya rephādeśaḥ syādaci| guṇadīrghotvānāmabhāvaḥ| tisraḥ 2| tisṛbhiḥ| tisṛbhyaḥ 2| āmi nuṭ|
+
+na tisṛcatasṛ|6|4|4|
+
 etayornāmi dīrgho na| tisṛṇām| tisṛṣu| dve 2| dvābhyām 3|  
 dvayoḥ 2| gaurī| gauryau| gauryaḥ| he gauri| gauryāvityādi|  
 evaṁ nadyādayaḥ lakṣmīḥ| śeṣaṁ gaurīvat| evaṁ tarītantryādayaḥ|  
-strī| he stri|  
+strī| he stri|
+
 striyāḥ| 6|4|79|  
-asyeyaṅajādau pratyaye pare| striyau| striyaḥ|  
-vāmśasoḥ| 6|4|80|  
+asyeyaṅajādau pratyaye pare| striyau| striyaḥ|
+
+vāmśasoḥ| 6|4|80|
+
 striyā iyaṅ| striyam| strīm| striyaḥ| strīḥ| striyā|  
 striyai| striyāḥ 2| paratvānnuṭ| strīṇām| strīṣu| śrīḥ| śriyau|  
-śriyaḥ|  
-(80)
+śriyaḥ|
 
-neyaṅuvaṅsthānāvastrī| 1|4|4|  
+neyaṅuvaṅsthānāvastrī| 1|4|4|
+
 iyaṅuvaṅoḥ sthitiryayostāvīdūtau nadīsaṁjñau na sto na tu strī|  
-he śrīḥ| śriyai| śriye| śriyāḥ| śriyaḥ|  
+he śrīḥ| śriyai| śriye| śriyāḥ| śriyaḥ|
+
 vāmi|1|4|5|  
 iyaṅuvaṅsthānau stryākhyau yū āmi vā nadīsaṁjñau sto na tu strī|  
-śrīṇām| śriyām| śriyi| śriyām| dhenurmativat|  
+śrīṇām| śriyām| śriyi| śriyām| dhenurmativat|
+
 striyāṁ ca| 7|1|96|  
-strīvācī kroṣṭustṛjantavaṭrūpaṁ labhate|  
-ṛnnebhyo ṅīp|4|1|5|  
-(81)
+strīvācī kroṣṭustṛjantavaṭrūpaṁ labhate|
 
-ṛdantebhyo nāntebhyaśca striyāṁ ṅīp| kroṣṭrī gaurīvat| bhrūḥ
+ṛnnebhyo ṅīp|4|1|5|
 
-śrīvat| svayaṁbhūḥ puṁvat|  
+ṛdantebhyo nāntebhyaśca striyāṁ ṅīp| kroṣṭrī gaurīvat| bhrūḥ  
+śrīvat| svayaṁbhūḥ puṁvat|
+
 na ṣaṭsvasrādibhyaḥ|4|1|10|  
 ṅīpṭāpau na|  
 svasā tisraścatasraśca nanāndā duhitā tathā|  
 yātā māteti saptaite svasrādaya udāhṛtāḥ||
 
 svasā svasārau| mātā pitṛvat| śasi mātṝḥ| dyaurgovat|  
-rāḥ puṁvat| naurglauvat|  
-| ityajantastrīliṅgāḥ|  
-(82)
+rāḥ puṁvat| naurglauvat|
 
-| ajantanapuṁsakaliṅgāḥ|  
-ato'm| 7|1|24|  
-ato'ṅgāt klībāt svamoram| jñānam| eṅhrasvāditi hallopaḥ| he
+| ityajantastrīliṅgāḥ|
 
-jñāna|  
+| ajantanapuṁsakaliṅgāḥ|
+
+ato'm| 7|1|24|
+
+ato'ṅgāt klībāt svamoram| jñānam| eṅhrasvāditi hallopaḥ| he  
+jñāna|
+
 napuṁsakācca |7|1|19|  
-klībādauṅaḥ śī| bhasaṁjñāyām|  
+klībādauṅaḥ śī| bhasaṁjñāyām|
+
 yasyeti ca |6|4|148|  
-īkāre taddhite ca bhasyevarṇāvarṇayorlopaḥ| ityalope prāpte|  
-auṅaḥ śyāṁ pratiṣedho vācyaḥ| jñāne|  
+īkāre taddhite ca bhasyevarṇāvarṇayorlopaḥ| ityalope prāpte|
+
+auṅaḥ śyāṁ pratiṣedho vācyaḥ| jñāne|
+
 jaśśasoḥ śiḥ 7|1|20|  
-klībāt|  
-śi sarvanāmasthānam| 1|1|42|  
-(83)
+klībāt|
+
+śi sarvanāmasthānam| 1|1|42|
 
 napuṁsakasya jhalacaḥ |7|1|72|  
-jhalantasyājantasya ca klībasya num syāt sarvanāmasthāne|  
-midaco'ntyāt paraṁḥ |1|1|47|  
-acāṁ madhye yo'ntyastasmāt parastasyaivāntāvayavo mit syāt|  
-upadhādīrghaḥ| jñānāni| punastadvat| śeṣaṁ puṁvat| evaṁ dhana-
+jhalantasyājantasya ca klībasya num syāt sarvanāmasthāne|
 
-vanaphalādayaḥ|  
+midaco'ntyāt paraṁḥ |1|1|47|
+
+acāṁ madhye yo'ntyastasmāt parastasyaivāntāvayavo mit syāt| upadhādīrghaḥ| jñānāni| punastadvat| śeṣaṁ puṁvat| evaṁ dhanavanaphalādayaḥ|
+
 adḍḍatarādibhyaḥ pañcabhyaḥ| 7|1|25|  
-ebhyaḥ klībebhyaḥ svamoradḍādeśaḥ syāt|  
-ṭeḥ| 6|4|143|  
-ḍiti bhasya ṭelopaḥ| katarat| katarad| katare| katarāṇi| he
+ebhyaḥ klībebhyaḥ svamoradḍādeśaḥ syāt|
 
-katarat| śeṣaṁ puṁvat| evaṁ katamat| itarat| anyat| anyata-
+ṭeḥ| 6|4|143|
 
-rat| anyatamasya tvanyatamamityeva|  
-(84)
+ḍiti bhasya ṭelopaḥ| katarat| katarad| katare| katarāṇi| he katarat| śeṣaṁ puṁvat| evaṁ katamat| itarat| anyat| anyatarat| anyatamasya tvanyatamamityeva|
 
-ekatarāt pratiṣedhaḥ| ekataram|  
+ekatarāt pratiṣedhaḥ| ekataram|
+
 hrasvo napuṁsake pratipadikasya| 1|2|47|  
-ajantasyetyeva| śrīpaṁ jñānavat|  
+ajantasyetyeva| śrīpaṁ jñānavat|
+
 svamornapuṁsakāt| 7|1|23|  
-luk syāt| vāri|  
-iko'ci vibhaktau| 7|1|73|  
-igantasya klībasya numaci vibhaktau| vāriṇī| vārīṇi| na lumate-
+luk syāt| vāri|
 
-tyasyānityatvāt pakṣe sambuddhinimitto guṇaḥ| he vāri| he vāre|  
-gherṅitīti guṇe prāpte| vṛddhyautvatṛjvadbhāvaguṇobhyo num pūrvavipratiṣe-
+iko'ci vibhaktau| 7|1|73|
 
-dhena vāriṇe| vāriṇaḥ 2| vāriṇoḥ 2| numacireti nuṭ|  
-vārīṇām| vāriṇi| halādau harivat|  
-(85)
+igantasya klībasya numaci vibhaktau| vāriṇī| vārīṇi| na lumatetyasyānityatvāt pakṣe sambuddhinimitto guṇaḥ| he vāri| he vāre|
 
-asthidadhisakthyakṣṇamanaṅudāttaḥ|7|1|75|  
-ṭādāvaci|  
-allopo'naḥ |6|4|134|  
-aṅgāvayavo'sarvanāmasthānayajādisvādiparo yo'n tasyākārasya
+gherṅitīti guṇe prāpte| vṛddhyautvatṛjvadbhāvaguṇobhyo num pūrvavipratiṣedhena vāriṇe| vāriṇaḥ 2| vāriṇoḥ 2| numacireti nuṭ|
 
-lopaḥ| dadhnā| dadhne| dadhnaḥ 2| dadhnoḥ 2|  
-vibhāṣā ṅiśyoḥ| 6|4|136|  
-aṅgāvayavo'sarvanāmasthānaparo yo'n tasyākārasya lopo vā syā-
+vārīṇām| vāriṇi| halādau harivat|
 
-nṅiśyoḥ parayoḥ| dadhni| dadhani| śeṣaṁ vārivat| evamasthisakthyakṣi|  
-(86)
+asthidadhisakthyakṣṇamanaṅudāttaḥ|7|1|75|
 
-sudhi| sudhinī| sudhīni| he sudhe| he sudhi| sudhinetyādi| madhu|  
-madhunī| madhūni| he madho| he madhu| sulu| sulunī| sulūni| sulune-
+ṭādāvaci|
 
-tyādi| dhātṛ| dhātṛṇī| dhātṝṇi| dhātṝṇām| he dhātaḥ| evaṁ
+allopo'naḥ |6|4|134|
 
-jñātrādayaḥ|  
+aṅgāvayavo'sarvanāmasthānayajādisvādiparo yo'n tasyākārasya  
+lopaḥ| dadhnā| dadhne| dadhnaḥ 2| dadhnoḥ 2|
+
+vibhāṣā ṅiśyoḥ| 6|4|136|
+
+aṅgāvayavo'sarvanāmasthānaparo yo'n tasyākārasya lopo vā syānṅiśyoḥ parayoḥ| dadhni| dadhani| śeṣaṁ vārivat| evamasthisakthyakṣi|
+
+sudhi| sudhinī| sudhīni| he sudhe| he sudhi| sudhinetyādi| madhu| madhunī| madhūni| he madho| he madhu| sulu| sulunī| sulūni| sulunetyādi| dhātṛ| dhātṛṇī| dhātṝṇi| dhātṝṇām| he dhātaḥ| evaṁ
+
+jñātrādayaḥ|
+
 eca igghrasvādeśe| 1|1|48|  
 pradyu| pradyunī| pradyūni| pradyunetyādi| prari| prariṇī| prarīṇi|  
 prariṇā| ekadeśavikṛtamananyavat| prarābhyām| prarīṇām| sunu|  
 sununī| sunūni| sununetyādi|  
-| ityajantanapuṁsakaliṅgāḥ|  
-(87)
+| ityajantanapuṁsakaliṅgāḥ|
 
-| halantapuṁliṅgāḥ|  
-ho ḍhaḥ |8|2|31|  
+| halantapuṁliṅgāḥ|
+
+ho ḍhaḥ |8|2|31|
+
 jhali padānte ca| liṭ| liḍ| lihau| lihaḥ| liḍbhyām|  
 liṭsu| liṭtsu
 
 dāderdhātorghaḥ |8|2|32|  
-jhali padānte copadeśe dāderdhātorhasya ghaḥ|  
-ekāco baśo bhaṣ jhaṣantasya sdhvoḥ| 8|2|27|  
+jhali padānte copadeśe dāderdhātorhasya ghaḥ|
+
+ekāco baśo bhaṣ jhaṣantasya sdhvoḥ| 8|2|27|
+
 dhātvavayavasyaikāco jhaṣantasya baśo bhaṣ se dhvepadānte ca| dhuk|  
-dhug| duhau| duhaḥ| dhugbhyām| dhukṣu|  
-vā druhamuhaṣṇuhaṣṇihām| 8|2|33|  
-(88)
+dhug| duhau| duhaḥ| dhugbhyām| dhukṣu|
+
+vā druhamuhaṣṇuhaṣṇihām| 8|2|33|
 
 eṣāṁ hasya vā gho jhali padānte ca| dhruk| dhrug| dhruṭ| dhruḍ|  
 druhau| druhaḥ| dhrugbhyām| dhruḍbhyām| dhrukṣu| dhruṭsu| dhruṭtsu|  
-evaṁ muh|  
+evaṁ muh|
+
 dhātvādeḥ ṣaḥ saḥ| 6|1|64|  
-snuṭ| snuḍ| snuk| snug| evaṁ snih|  
-igyaṇaḥ saṁprasāraṇam| 1|1|45|  
+snuṭ| snuḍ| snuk| snug| evaṁ snih|
+
+igyaṇaḥ saṁprasāraṇam| 1|1|45|
+
 vāha uṭha |6|4|132|  
-bhasya vāhaḥ saṁprasāraṇamūṭh|  
-saṁprasāraṇācca | 6|1|108|  
-saṁprasāraṇādaci pūrvarūpamekādeśaḥ| vṛddhiḥ| viśvauhaḥ| ityādi|  
-(89)
+bhasya vāhaḥ saṁprasāraṇamūṭh|
 
-caturanaḍuhorāmudāttaḥ| 7|1|98|  
+saṁprasāraṇācca | 6|1|108|
+
+saṁprasāraṇādaci pūrvarūpamekādeśaḥ| vṛddhiḥ| viśvauhaḥ| ityādi|
+
+caturanaḍuhorāmudāttaḥ| 7|1|98|
+
 sāvanaḍuhaḥ |7|1|82|  
-num| anaḍvān|  
-am sambuddhau| 7|1|99|  
-he anaḍvan| anaḍvāhau 2| anaḍuhaḥ|  
-vasusraṁsudhvaṁsvanaḍuhāṁ daḥ |8|2|72|  
-sāntasya vasvantasya sraṁsādeśca daḥ syāt padānte| anaḍudbhyāmi-
+num| anaḍvān|
 
-tyādi| sānteti kim| vidvān| padānteti kim| srastam| dhvastam|  
+am sambuddhau| 7|1|99|
+
+he anaḍvan| anaḍvāhau 2| anaḍuhaḥ|
+
+vasusraṁsudhvaṁsvanaḍuhāṁ daḥ |8|2|72|
+
+sāntasya vasvantasya sraṁsādeśca daḥ syāt padānte| anaḍudbhyāmityādi| sānteti kim| vidvān| padānteti kim| srastam| dhvastam|
+
 saheḥ sāḍaḥ saḥ| 8|3|56|  
 sāḍ-rūpasya saheḥ sasya mūrddhanyādeśaḥ| turāṣāṭ| turāṣāḍ|  
-turāsāhau| turāsāhaḥ| turāṣāḍbhyāmityādi|  
-(90)
+turāsāhau| turāsāhaḥ| turāṣāḍbhyāmityādi|
 
 diva aut| 7|1|84|  
-diviti prātipadikasyaut syāt sau| sudyauḥ| sudivau|  
+diviti prātipadikasyaut syāt sau| sudyauḥ| sudivau|
+
 diva ut| 6|1|131|  
-padānte sudyubhyāmityādi| catvāraḥ| caturaḥ| caturbhiḥ| caturbhyaḥ|  
+padānte sudyubhyāmityādi| catvāraḥ| caturaḥ| caturbhiḥ| caturbhyaḥ|
+
 ṣaṭcaturbhyaśca| 7|1|55|  
-ebhya āmo nuḍāgamaḥ|  
-raṣābhyāṁ no ṇaḥ samānapade| 8|4|1|  
-aco rahābhyāṁ dve |8|4|46|  
-caturṇṇām|  
-(91)
+ebhya āmo nuḍāgamaḥ|
+
+raṣābhyāṁ no ṇaḥ samānapade| 8|4|1|
+
+aco rahābhyāṁ dve |8|4|46|
+
+caturṇṇām|
 
 roḥ supi| 8|3|16|  
-roreva visargaḥ supi| ṣatvam| ṣasya dvitve prāpte|  
+roreva visargaḥ supi| ṣatvam| ṣasya dvitve prāpte|
+
 śaro'ci |8|4|49|  
-aci pare śaro na dve staḥ| caturṣu|  
+aci pare śaro na dve staḥ| caturṣu|
+
 mo no dhātoḥ |8|2|64|  
-padānte| praśān|  
+padānte| praśān|
+
 kimaḥ kaḥ |7|2|103|  
-vibhaktau| kaḥ| kau| ke| ityādi| sarvavat|  
+vibhaktau| kaḥ| kau| ke| ityādi| sarvavat|
+
 idamo maḥ |7|2|108|  
-sau| tyadādyatvāpavādaḥ|  
-ido'y puṁsi| 7|2|111|  
-(92)
+sau| tyadādyatvāpavādaḥ|
 
-idama ido'y sau puṁsi| ayam| tyadādyatve|  
+ido'y puṁsi| 7|2|111|
+
+idama ido'y sau puṁsi| ayam| tyadādyatve|
+
 ato guṇe |6|1|97|  
-apadāntādato guṇe pararūpamekādeśaḥ|  
-daśca |7|2|109|  
-idamo dasya maḥ syādvibhaktau| imau| ime| tyadādeḥ sambodhanaṁ
+apadāntādato guṇe pararūpamekādeśaḥ|
 
-nāstītyutsargaḥ|  
+daśca |7|2|109|
+
+idamo dasya maḥ syādvibhaktau| imau| ime| tyadādeḥ sambodhanaṁ  
+nāstītyutsargaḥ|
+
 anāpyakaḥ| 7|2|112|  
-akakārasyedama ido'nāpi vibhaktau| ābiti pratyāhāraḥ| anena|  
-hali lopaḥ| 7|2|113|  
-akakārasyedama ido lopa āpi halādau| nānarthake'lo'ntya-
+akakārasyedama ido'nāpi vibhaktau| ābiti pratyāhāraḥ| anena|
 
-vidhiranabhyāsavikāre|  
-(93)
+hali lopaḥ| 7|2|113|
+
+akakārasyedama ido lopa āpi halādau| nānarthake'lo'ntyavidhiranabhyāsavikāre|
 
 ādyantavadekasmin| 1|1|21|  
-ekasmin kriyamāṇaṁ kāryamādāvivānta iva syāt| supi ceti
+ekasmin kriyamāṇaṁ kāryamādāvivānta iva syāt| supi ceti  
+dīrghaḥ| ābhyām|
 
-dīrghaḥ| ābhyām|  
 nedamadasorakoḥ| 7|1|11|  
 akakārayoridamadasorbhisa ais na| ebhiḥ| asmai| ebhyaḥ|  
-asmāt| asya| anayoḥ 2| eṣām| asmin| eṣu|  
-dvitīyāṭaussvenaḥ| 2|4|34|  
-idametadoranvādeśe| kiṁcit kāryaṁ vidhātumupātasya kāryāntaraṁ
+asmāt| asya| anayoḥ 2| eṣām| asmin| eṣu|
 
-vidhātuṁ punarupādānamanvādeśaḥ| yathā| anena vyākaraṇamadhītamenaṁ
+dvitīyāṭaussvenaḥ| 2|4|34|
 
+idametadoranvādeśe| kiṁcit kāryaṁ vidhātumupātasya kāryāntaraṁ  
+vidhātuṁ punarupādānamanvādeśaḥ| yathā| anena vyākaraṇamadhītamenaṁ  
 chando'dhyāpayeti| anayoḥ pavitraṁ kulamenayoḥ prabhūtaṁ svamiti|  
-enam| enau| enān| enena| enayoḥ 2| rājā|  
-(94)
+enam| enau| enān| enena| enayoḥ 2| rājā|
 
 na ṅisambuddhyoḥ| 8|2|8|  
-nasya lopo na ṅau sambuddhau ca| he rājan|  
-ṅāvuttarapade pratiṣedhaḥ| brahmaniṣṭhaḥ| rājānau| rājānaḥ| rājñaḥ|  
+nasya lopo na ṅau sambuddhau ca| he rājan|
+
+ṅāvuttarapade pratiṣedhaḥ| brahmaniṣṭhaḥ| rājānau| rājānaḥ| rājñaḥ|
+
 nalopaḥ supsvarasaṁjñātugvidhiṣu kṛti| 8|2|2|  
 subvidhau svaravidhau saṁjñāvidhau kṛti tugvidhau nalopo'siddho nānyatra|  
 rājāśva ityādāvityasiddhatvādātvametvamaistvaṁ ca na| rājabhyām|  
-yajvā| yajvānau| yajvānaḥ|  
-(95)
+yajvā| yajvānau| yajvānaḥ|
 
-na saṁyogādvamantāt| 6|4|137|  
-vamāntasaṁyogādano'kārasya lopo na| yajvanaḥ| yajvanā| yajvabhyā-
+na saṁyogādvamantāt| 6|4|137| vamāntasaṁyogādano'kārasya lopo na| yajvanaḥ| yajvanā| yajvabhyām| brahmaṇaḥ| brahmaṇā|
 
-m| brahmaṇaḥ| brahmaṇā|  
 inhanpūṣāryamṇāṁ śau| 6|4|12|  
-eṣāṁ śāvevopadhāyā dīrgho nānyatra| iti niṣedhe prāpte|  
+eṣāṁ śāvevopadhāyā dīrgho nānyatra| iti niṣedhe prāpte|
+
 sau ca| 6|4|13|  
-innādīnāmupadhāyā dīrgho'sambuddhau sau| vṛtrahā| he vṛtrahan|  
-ekājuttarapade ṇaḥ| 8|4|12|  
-(96)
+innādīnāmupadhāyā dīrgho'sambuddhau sau| vṛtrahā| he vṛtrahan|
 
-ekājuttarapadaṁ yasya tasmin samāse pūrvapadasthānnimittāt parasya
+ekājuttarapade ṇaḥ| 8|4|12|
 
-prātipadikāntanum-vibhaktisthasya nasya ṇaḥ| vṛtrahaṇau|  
+ekājuttarapadaṁ yasya tasmin samāse pūrvapadasthānnimittāt parasya  
+prātipadikāntanum-vibhaktisthasya nasya ṇaḥ| vṛtrahaṇau|
+
 ho interñṇinneṣu| 7|3|54|  
 ñiti ṇiti pratyaye nakāre ca pare hanterhakārasya kutvam| vṛtraghnaḥ|  
-ityādi| evaṁ śārṅgin yaśasvinnaryaman pūṣan|  
-maghavā bahulam| 6|4|128|  
-maghavanśabdasya vā tṛ ityantādeśaḥ| ṛ it|  
-ugidacāṁ sarvanāmasthāne'dhātoḥ |7|1|70|  
-adhātorugito nalopino'ñcateśca num syāt sarvanāmasthāne| magha-
+ityādi| evaṁ śārṅgin yaśasvinnaryaman pūṣan|
 
-vān| maghavantau| maghavantaḥ| he maghavan| maghavadbhyām| tṛtvābhāve|  
-maghavā| suṭi rājavat|  
-(97)
+maghavā bahulam| 6|4|128|  
+maghavanśabdasya vā tṛ ityantādeśaḥ| ṛ it|
+
+ugidacāṁ sarvanāmasthāne'dhātoḥ |7|1|70| adhātorugito nalopino'ñcateśca num syāt sarvanāmasthāne| maghavān| maghavantau| maghavantaḥ| he maghavan| maghavadbhyām| tṛtvābhāve|
+
+maghavā| suṭi rājavat|
 
 śvayuvamadhonāmataddhite| 6|4|133|  
 annantānāṁ bhānāmeṣāmataddhite saṁprasāraṇam| maghonaḥ| maghavabhyām|  
-evaṁ śvan yuvan|  
+evaṁ śvan yuvan|
+
 na saṁprasāraṇe saṁprasāraṇam| 6|1|37|  
-yūnaḥ| yūnā| yuvabhyāmityādi| arvā| he arvan|  
+yūnaḥ| yūnā| yuvabhyāmityādi| arvā| he arvan|
+
 arvaṇastrasāvanañaḥ| 6|4|127|  
 nañā rahitasyārvannantasyāṅgasya tṛ ityantādeśo na tu sau| arvantau|  
-arvantaḥ| arvadbhyāmityādi|  
+arvantaḥ| arvadbhyāmityādi|
+
 pathimathyṛbhukṣāmāt| 7|1|85|  
-sau|  
-(98)
+sau|
 
 ito't sarvanāmasthāne| 7|1|86|  
 pathyādeḥ|  
-tho nthaḥ| 7|1|87|  
-pathimathosthasya nthādeśaḥ sarvanāmasthāne| panthāḥ| panthānau| panthānaḥ|  
+tho nthaḥ| 7|1|87|
+
+pathimathosthasya nthādeśaḥ sarvanāmasthāne| panthāḥ| panthānau| panthānaḥ|
+
 bhasya ṭerlopaḥ| 7|1|88|  
-bhasya pathyādeṣṭilopaḥ| pathaḥ| pathā| pathibhyām| evaṁ mathin
+bhasya pathyādeṣṭilopaḥ| pathaḥ| pathā| pathibhyām| evaṁ mathin  
+ṛbhukṣin|
 
-ṛbhukṣin|  
-ṣṇāntā ṣaṭ| 1|1|24|  
-ṣāntā nāntā ca saṁkhyā ṣaṭsaṁjñā syāt| pañcanśabdo nityaṁ bahu-
+ṣṇāntā ṣaṭ| 1|1|24|
 
-vacanāntaḥ| pañca| pañca| pañcabhiḥ| pañcabhyaḥ 2| nuṭ|  
+ṣāntā nāntā ca saṁkhyā ṣaṭsaṁjñā syāt| pañcanśabdo nityaṁ bahuvacanāntaḥ| pañca| pañca| pañcabhiḥ| pañcabhyaḥ 2| nuṭ|
+
 nopadhāyāḥ| 6|4|7|  
-nāntasyopadhāyā dīrgho nāmi| pañcānām| pañcasu|  
-(99)
+nāntasyopadhāyā dīrgho nāmi| pañcānām| pañcasu|
 
 aṣṭana ā vibhaktau| 7|2|84|  
-halādau vā syāt|  
+halādau vā syāt|
+
 aṣṭābhya auś| 7|1|21|  
-kṛtākārādaṣṭano jaśśasorauś| aṣṭabhya iti vaktavye kṛtātvanirdeśo
-
+kṛtākārādaṣṭano jaśśasorauś| aṣṭabhya iti vaktavye kṛtātvanirdeśo  
 jaśśasorviṣaya ātvaṁ jñāpayati| aṣṭau 2| aṣṭābhyaḥ 2| aṣṭānām|  
-aṣṭāsu| ātvābhāve| aṣṭa pañcavat|  
-ṛtvigdadhṛksragdiguṣṇigañcuyujikruñcāṁ ca| 3|2|59|  
-ebhyaḥ kvinnañceḥ supyupapade| yujikruñcoḥ kevalayoḥ| kruñcernalo-
+aṣṭāsu| ātvābhāve| aṣṭa pañcavat|
 
-pābhāvaśca nipātyate| kanāvitau|  
-(100)
+ṛtvigdadhṛksragdiguṣṇigañcuyujikruñcāṁ ca| 3|2|59| ebhyaḥ kvinnañceḥ supyupapade| yujikruñcoḥ kevalayoḥ| kruñcernalopābhāvaśca nipātyate| kanāvitau|
 
 kṛdatiṅ |3|1|93|  
-aca dhātvadhikāre tiṅbhinnaḥ pratyayaḥ kṛtsaṁjñaḥ syāt|  
-verapṛktasya |6|1|67|  
-lopaḥ|  
-kvinpratyayasya kuḥ| 8|2|62|  
-kvin pratyayo yasmāt tasya kavargo'ntādeśaḥ padānte| ityasyāsi-
+aca dhātvadhikāre tiṅbhinnaḥ pratyayaḥ kṛtsaṁjñaḥ syāt|
 
-ddhatvāccoḥ kuriti kutvam| ṛtvig| ṛtvik| ṛtvijau|  
-ṛtvimbhyām|  
+verapṛktasya |6|1|67|
+
+lopaḥ|
+
+kvinpratyayasya kuḥ| 8|2|62| kvin pratyayo yasmāt tasya kavargo'ntādeśaḥ padānte| ityasyāsiddhatvāccoḥ kuriti kutvam| ṛtvig| ṛtvik| ṛtvijau|
+
+ṛtvimbhyām|
+
 yujerasamāse| 7|1|71|  
 yujeḥ sarvanāmasthane num syādasamāse| sulopaḥ| saṁyogāntalopaḥ|  
-kutvena nasya ṅaḥ| yuṅ| yuñjau| yuñjaḥ| yugbhyām|  
-(101)
+kutvena nasya ṅaḥ| yuṅ| yuñjau| yuñjaḥ| yugbhyām|
 
 coḥ kuḥ| 8|2|30|  
 cavargasya kavargaḥ syājjhali padānte ca| suyuk| suyujau|  
-suyugbhyām| khan| khañjau| khanbhyām|  
+suyugbhyām| khan| khañjau| khanbhyām|
+
 vraścabhrasjasṛjamṛjayajarājabhrājacchaśāṁ ṣaḥ| 8|2|36|  
 jhali padānte ca| jaśtvacartve| rāṭ| rāḍ| rājau| rājaḥ|  
-rāḍbhyām| evaṁ vibhrāṭ deveṭ viśvasṛṭ|  
-parau vrajeḥ ṣaḥ padānte| parāvupapade vrajeḥ kvip syāddīrghaśca
+rāḍbhyām| evaṁ vibhrāṭ deveṭ viśvasṛṭ|
 
-padānte ṣatvamapi| parivrāṭ| parivrājau|  
-(102)
+parau vrajeḥ ṣaḥ padānte| parāvupapade vrajeḥ kvip syāddīrghaśca  
+padānte ṣatvamapi| parivrāṭ| parivrājau|
 
 viśvasya vasurāṭoḥ| 6|3|128|  
-dīrghaḥ| viśvārāṭ| viśvārāḍ| viśvarājau| viśvārāḍbhyām|  
-skoḥ saṁyogādyorante ca| 8|2|29|  
-padānte jhali ca yaḥ saṁyogastadādyoḥ skorlopaḥ| bhṛṭ| sasya
+dīrghaḥ| viśvārāṭ| viśvārāḍ| viśvarājau| viśvārāḍbhyām|
 
+skoḥ saṁyogādyorante ca| 8|2|29|  
+padānte jhali ca yaḥ saṁyogastadādyoḥ skorlopaḥ| bhṛṭ| sasya  
 ścutvena śaḥ| jhalāṁ jaś jhaśīti śasya jaḥ| bhṛjjau| bhṛḍbhyām|  
-tyadādyatvaṁ pararūpatvam|  
+tyadādyatvaṁ pararūpatvam|
+
 tadoḥ saḥ sāvanantyayoḥ| 7|2|106|  
 tyadādīnāṁ tadayoranantyayoḥ saḥ syāt sau| syaḥ| tyau| tye|  
-saḥ| tau| te| yaḥ| yau| ye| eṣaḥ| etau| ete|  
-(103)
+saḥ| tau| te| yaḥ| yau| ye| eṣaḥ| etau| ete|
 
 ṅe prathamayoram| 7|1|28|  
-yuṣmadasmadbhyāṁ parasya ṅe ityetasya prathamādvitīyayoścāmādeśaḥ|  
+yuṣmadasmadbhyāṁ parasya ṅe ityetasya prathamādvitīyayoścāmādeśaḥ|
+
 tvāhau sau| 7|2|94|  
-anayormaparyantasya tvāhāvādeśau staḥ|  
+anayormaparyantasya tvāhāvādeśau staḥ|
+
 śeṣe lopaḥ |7|2|90|  
-etayoṣṭilopaḥ| tvam| aham|  
+etayoṣṭilopaḥ| tvam| aham|
+
 yuvāvau dvivacane| 7|2|92|  
-dvayoruktāvanayormaparyantasya yuvāvau sto vibhaktau|  
-prathamāyāśca dvivacane bhāṣāyām| 7|2|88|  
-(104)
+dvayoruktāvanayormaparyantasya yuvāvau sto vibhaktau|
 
-auṅyetayorātvaṁ loke| yuvām| āvām|  
+prathamāyāśca dvivacane bhāṣāyām| 7|2|88|
+
+auṅyetayorātvaṁ loke| yuvām| āvām|
+
 yūyavayau jasi| |7|2|93|  
-anayormaparyantasya| yūyam| vayam|  
-tvamāvekavacane| 7|2|97|  
-ekasyoktāvanayormaparyantasya tvamau sto vibhaktau|  
-dvitīyāyāṁ ca |7|2|89|  
-anayorāt syāt| tvām| mām|  
-śaso na |7|1|29|  
-ābhyāṁ śaso naḥ syādamo'pavādaḥ| ādeḥ parasya| saṁyogānta-
+anayormaparyantasya| yūyam| vayam|
 
-lopaḥ| yuṣmān| asmān|  
-(105)
+tvamāvekavacane| 7|2|97|  
+ekasyoktāvanayormaparyantasya tvamau sto vibhaktau|
+
+dvitīyāyāṁ ca |7|2|89|  
+anayorāt syāt| tvām| mām|
+
+śaso na |7|1|29| ābhyāṁ śaso naḥ syādamo'pavādaḥ| ādeḥ parasya| saṁyogāntalopaḥ| yuṣmān| asmān|
 
 yo'ci |7|2|89|  
-anayoryakārādeśaḥ syādanādeśe'jādau parataḥ| tvayā| mayā|  
+anayoryakārādeśaḥ syādanādeśe'jādau parataḥ| tvayā| mayā|
+
 yuṣmadasmadoranādeśe| 7|2|86|  
 anayorāt syādanādeśe halādau| yuvābhyām| āvābhyām|  
-yuṣmābhiḥ| asmābhiḥ|  
+yuṣmābhiḥ| asmābhiḥ|
+
 tubhyamahyau ṅayi| 7|2|95|  
-anayormaparyantasya| ṭilopaḥ| tubhyam| mahyam|  
+anayormaparyantasya| ṭilopaḥ| tubhyam| mahyam|
+
 bhyaso'bhyam| 7|1|30|  
-ābhyāṁ parasya| yuṣmabhyam| asmabhyam|  
+ābhyāṁ parasya| yuṣmabhyam| asmabhyam|
+
 ekavacanasya ca| 7|1|32|  
-ābhyāṁ ṅaserat| tvat| mat|  
-(106)
+ābhyāṁ ṅaserat| tvat| mat|
 
 pañcabhyā at| 7|1|31|  
-ābhyāṁ pañcabhyā bhyaso't syāt| yuṣmat| asmat|  
+ābhyāṁ pañcabhyā bhyaso't syāt| yuṣmat| asmat|
+
 tavamamau ṅasi| 7|2|96|  
-anayormaparyantasya|  
+anayormaparyantasya|
+
 yuṣmadasmadbhyāṁ ṅaso'ś |7|1|27|  
-tava| mama| yuvayoḥ| āvayoḥ|  
+tava| mama| yuvayoḥ| āvayoḥ|
+
 sāma ākam| 7|1|33|  
 ābhyāṁ sāma ākam| yuṣmākam| asmākam| tvayi| mayi|  
-yuvayoḥ| āvayoḥ| yuṣmāsu| asmāsu|  
-yuṣmadasmadoḥ ṣaṣṭhīcaturthīdvitīyāsthayorvāṁnāvau| 8|1|20|  
-padāt parayorapādādau sthitayoḥ ṣaṣṭhyādiviśiṣṭayorvāṁnāvāvityā-
+yuvayoḥ| āvayoḥ| yuṣmāsu| asmāsu|
 
-deśau staḥ|  
-(107)
+yuṣmadasmadoḥ ṣaṣṭhīcaturthīdvitīyāsthayorvāṁnāvau| 8|1|20|
+
+padāt parayorapādādau sthitayoḥ ṣaṣṭhyādiviśiṣṭayorvāṁnāvāvityā-  
+deśau staḥ|
 
 bahuvacanasya vasnasau| 8|1|21|  
-uktavidhayoranayoḥ ṣaṣṭhyādibahuvacanāntayorvasnasau staḥ|  
+uktavidhayoranayoḥ ṣaṣṭhyādibahuvacanāntayorvasnasau staḥ|
+
 temayāvekavacanasya| 8|1|22|  
-uktavidhayoranayoḥ ṣaṣṭhīcaturthyekavacanāntayoste me etau staḥ|  
-tvāmau dvitīyāyāḥ |8|1|23|  
+uktavidhayoranayoḥ ṣaṣṭhīcaturthyekavacanāntayoste me etau staḥ|
+
+tvāmau dvitīyāyāḥ |8|1|23|
+
 dvitīyaikavacanāntayostvā mā ityādeśau staḥ|  
 śrīśastvāvatu māpīha dattāt te me'pi śarma saḥ|  
 svāmī te me'pi sa hariḥ pātu vāmapi nau vibhuḥ||
 
 sukhaṁ vāṁ nau dadātvīśaḥ patirvāmapi nau hariḥ|  
-so'vyādvo naḥ śivaṁ vo no dadyāt sevyo'ca  vaḥ sa naḥ||
+so'vyādvo naḥ śivaṁ vo no dadyāt sevyo'ca vaḥ sa naḥ||
 
-(108)
-
-ekavākye yuṣmadasmadādeśā ekatiṅ vākyam| teneha na| odanaṁ paca
-
+ekavākye yuṣmadasmadādeśā ekatiṅ vākyam| teneha na| odanaṁ paca  
 tava bhaviṣyati| ete vāṁnāvādaya ādeśā ananvādeśe vā vaktavyāḥ|  
 anvādeśe tu nityaṁ syuḥ| dhātā te bhakto'sti dhātā tava bhakto'sti|  
-tasmai te nama ityeva| supāt| supād| supādau|  
+tasmai te nama ityeva| supāt| supād| supādau|
+
 pādaḥ pat| 6|4|130|  
 pācchabdāntaṁ yadaṅgaṁ bhaṁ tadavayavasya pācchabdasya padādeśaḥ| supadaḥ|  
-supadā| supādbhyām| agnimat| agnimathau| agnimatham|  
+supadā| supādbhyām| agnimat| agnimathau| agnimatham|
+
 aniditāṁ hala upadhāyāḥ kṅiti| 6|4|24|  
 halantānāmaniditāmaṅgānāmupadhāyā nasya lopaḥ kiti ṅiti|  
 num| saṁyogāntasya lopaḥ| nasya kutvena ṅaḥ| prāṅ| prāñcau|  
-prāñcaḥ|  
-(109)
+prāñcaḥ|
 
 acaḥ | 6|4|138|  
-luptanakārasyāñcaterbhasyākārasya lopaḥ|  
+luptanakārasyāñcaterbhasyākārasya lopaḥ|
+
 cau| 6|3|138|  
 luptākāranakārāñcatau pare pūrvasyāṇo dīrghaḥ| prācaḥ| prāgbhyām|  
-pratyaṅ| pratyañcau| pratīcaḥ| pratyagbhyām| udaṅ| udañcau|  
+pratyaṅ| pratyañcau| pratīcaḥ| pratyagbhyām| udaṅ| udañcau|
+
 uda īt| 6|4|139|  
 ucchabdāt parasya luptanakārāñcaterbhasyākārasya īt| udīcaḥ|  
-udagbhyām|  
-samaḥ sami| 6|3|93|  
-(110)
+udagbhyām|
 
-apratyayānte'ñcatau| samyaṅ| samyañcau| samīcaḥ| samyagbhyām|  
+samaḥ sami| 6|3|93|
+
+apratyayānte'ñcatau| samyaṅ| samyañcau| samīcaḥ| samyagbhyām|
+
 sahasya sadhriḥ| 6|3|95|  
-tathā| sadhryaṅ|  
+tathā| sadhryaṅ|
+
 tirasastiryalope| 6|3|94|  
 aluptākāre'ñcatāvapratyayānte tirasastiryādeśaḥ| tiryaṅ|  
-tiryañcau| tiraścaḥ| tiryagbhyām|  
-nāñceḥ pūjāyām| 6|4|30|  
-pūjārthasyāñcaterupadhāyā nasya lopo na| prāṅ| prāñcau| nalopā-
+tiryañcau| tiraścaḥ| tiryagbhyām|
 
-bhāvādalopo na| prāñcaḥ| prāṅbhyām| prāṅkṣu| evaṁ pūjārthe pratyaṅṅādayaḥ|  
-kruṅ| kruñcau| kruṅbhyām| payomuk| payomug| payomucau| payo-
+nāñceḥ pūjāyām| 6|4|30| pūjārthasyāñcaterupadhāyā nasya lopo na| prāṅ| prāñcau| nalopābhāvādalopo na| prāñcaḥ| prāṅbhyām| prāṅkṣu| evaṁ pūjārthe pratyaṅṅādayaḥ|
 
-mugbhyām| ugittvānnum|  
-(111)
+kruṅ| kruñcau| kruṅbhyām| payomuk| payomug| payomucau| payomugbhyām| ugittvānnum|
 
 sāntamahataḥ saṁyogasya| 6|4|10|  
-sāntasaṁyogasya mahataśca yo nakārastasyopadhāyā dīrgho'sambuddhau
+sāntasaṁyogasya mahataśca yo nakārastasyopadhāyā dīrgho'sambuddhau  
+sarvanāmasthāne| mahān| mahāntau| mahāntaḥ| he mahan| mahadbhyām|
 
-sarvanāmasthāne| mahān| mahāntau| mahāntaḥ| he mahan| mahadbhyām|  
-atvasantasya cādhātoḥ| 6|4|14|  
+atvasantasya cādhātoḥ| 6|4|14|
+
 atvantasyopadhāyā dīrgho dhātubhinnāsantasya cāsambuddhau| dhīmān|  
 dhīmantau| dhīmantaḥ| he dhīman| śasādau mahadvat| bhāterḍavatuḥ|  
-ḍittvasāmarthyādabhasyāpi ṭerlopaḥ| bhavān| bhavantau| śatrantasya tu
-
-bhavan|  
-(112)
+ḍittvasāmarthyādabhasyāpi ṭerlopaḥ| bhavān| bhavantau| śatrantasya tu  
+bhavan|
 
 ubhe abhyastam| 6|1|5|  
-ṣāṣṭhadvitvaprakaraṇe ye dve vihite te ubhe samudite abhyastasaṁjñe staḥ|  
+ṣāṣṭhadvitvaprakaraṇe ye dve vihite te ubhe samudite abhyastasaṁjñe staḥ|
+
 nābhyastācchatuḥ| 7|1|78|  
-abhyastācchaturnum na| dadat| dadatau|  
+abhyastācchaturnum na| dadat| dadatau|
+
 jakṣityādayaḥ ṣaṭ| 6|1|6|  
 ṣaḍdhātavo'nye jakṣitiśca saptama ete abhyastasaṁjñāḥ syuḥ|  
 jakṣat| jakṣatau| jakṣataḥ| evam| jāgrat| daridrat| śāsat|  
-cakāsat| gup| gupau| gupaḥ| gubbhyām|  
-tyadādiṣu dṛśo'nālocane kañ ca |3|2|60|  
-(113)
+cakāsat| gup| gupau| gupaḥ| gubbhyām|
 
-tyadādiṣupapadeṣvajñānārthadṛśeḥ kañ| cāt kvin|  
-ā sarvanāmnaḥ |6|3|91|  
-dṛgṭṭaśavatuṣu| tādṛk| tādṛśau| tādṛśaḥ| tādṛgbhyām| vraśceti
+tyadādiṣu dṛśo'nālocane kañ ca |3|2|60|
 
-ṣaḥ| jaśtvacartve| viḍ| viṭ| viśau| viśaḥ| viḍbhyām|  
-naśervā| 8|2|63|  
+tyadādiṣupapadeṣvajñānārthadṛśeḥ kañ| cāt kvin|
+
+ā sarvanāmnaḥ |6|3|91|
+
+dṛgṭṭaśavatuṣu| tādṛk| tādṛśau| tādṛśaḥ| tādṛgbhyām| vraśceti  
+ṣaḥ| jaśtvacartve| viḍ| viṭ| viśau| viśaḥ| viḍbhyām|
+
+naśervā| 8|2|63|
+
 naśeḥ kavargo'ntādeśo vā padānte| nak| naṭ| naśau| naśaḥ|  
-nagbhyām| naḍbhyām|  
-spṛśo'nudake kvin| 3|2|58|  
-canudake supyupapade spṛśeḥ kvin| ghṛtaspṛk| ghṛtaspṛśau| ghṛta-
+nagbhyām| naḍbhyām|
 
-spṛśaḥ| dathak| dadhṛṣau| daghṛgbhyām| ratnamuṭ| ratnamuṣau| ratna-
+spṛśo'nudake kvin| 3|2|58|
 
-muḍbhyām| ṣaṭṁ| ṣaḍbhiḥ| ṣaḍbhyaḥ 2| ṣaṇṇām| ṣaṭsu| rutvaṁ prati
+canudake supyupapade spṛśeḥ kvin| ghṛtaspṛk| ghṛtaspṛśau| ghṛtaspṛśaḥ| dathak| dadhṛṣau| daghṛgbhyām| ratnamuṭ| ratnamuṣau| ratnamuḍbhyām| ṣaṭṁ| ṣaḍbhiḥ| ṣaḍbhyaḥ 2| ṣaṇṇām| ṣaṭsu| rutvaṁ prati
 
-ṣatvasyāsiddhatvāt sasajuṣoriti rutvam|  
-(114)
+ṣatvasyāsiddhatvāt sasajuṣoriti rutvam|
 
 rvorupadhāyā dīrgha ikaḥ |8|2|76|  
 rephavāntayorupadhāyā iko dīrghaḥ padānte| pipaṭhīḥ| pipaṭhiṣau|  
-pipaṭhīrbhyām|  
-numvisarjanīyaśarvyavāye'pi|8|3|58|  
-etaiḥ pratyekaṁ vyavadhāne'pi iṇkubhyāṁ parasya mūrdhanyādeśaḥ| ṣṭutvena
+pipaṭhīrbhyām|
 
-pūrvasya ṣaḥ| pipaṭhīṣṣu| pipaṭhīḥṣu| cikīḥ| cikīrṣau| cikī-
+numvisarjanīyaśarvyavāye'pi|8|3|58|
 
-rbhyām| cikīrṣu| vidvān| vidvāṁsau| he vidvan|  
-(115)
+etaiḥ pratyekaṁ vyavadhāne'pi iṇkubhyāṁ parasya mūrdhanyādeśaḥ| ṣṭutvena pūrvasya ṣaḥ| pipaṭhīṣṣu| pipaṭhīḥṣu| cikīḥ| cikīrṣau| cikīrbhyām| cikīrṣu| vidvān| vidvāṁsau| he vidvan|
 
 vasoḥ saṁprasāraṇam| 6|4|131|  
 vasvantasya bhasya saṁprasāraṇaṁ syāt| viduṣaḥ| vasusraṁsviti daḥ|  
-vidvadbhyām|  
+vidvadbhyām|
+
 puṁso'suṅ| 7|1|89|  
 sarvanāmasthāne| pumān| he puman| pumāṁsau| puṁsaḥ| pumbhyām|  
-puṁsu| ṛduśanetyanaṅ| uśanā| uśanasau|  
-(116)
+puṁsu| ṛduśanetyanaṅ| uśanā| uśanasau|
 
-asya sambuddhau vā'naṅ nalopaśca vā vācyaḥ| he uśana| he
-
+asya sambuddhau vā'naṅ nalopaśca vā vācyaḥ| he uśana| he  
 uśanan| he uśanaḥ| he uśanasau| uśanobhyām| uśanassu| anehā|  
-anehasau| he anehaḥ| vedhāḥ| vedhasau| he vedhaḥ| vedhobhyām|  
-adasa au sulopaśca| 7|2|107|  
-aṁdasa aut syāt sau sulopaśca| tadoriti saḥ| asau| tyadā-
+anehasau| he anehaḥ| vedhāḥ| vedhasau| he vedhaḥ| vedhobhyām|
 
-dyatvam| pararūpatvam| vṛddhiḥ|  
-adaso'serdādu do maḥ| 8|2|80|  
-adaso'sāntasya dāt parasya udūtau dasya maśca| āntaratamyā-
+adasa au sulopaśca| 7|2|107| aṁdasa aut syāt sau sulopaśca| tadoriti saḥ| asau| tyadādyatvam| pararūpatvam| vṛddhiḥ|
 
-ddhasvasya urdīrghasya ūḥ| amū| jasaḥ śī| guṇaḥ|  
-(117)
+adaso'serdādu do maḥ| 8|2|80| adaso'sāntasya dāt parasya udūtau dasya maśca| āntaratamyāddhasvasya urdīrghasya ūḥ| amū| jasaḥ śī| guṇaḥ|
 
-eta īdbahuvacane| 8|2|81|  
-adaso dāt parasyaita īddasya mo bahbarthoktau| amī| pūrvatrāsiddha-
+eta īdbahuvacane| 8|2|81| adaso dāt parasyaita īddasya mo bahbarthoktau| amī| pūrvatrāsiddhamiti bibhaktikāryaṁ prāk paścādutvamatve| amum| amū| amūn|
 
-miti bibhaktikāryaṁ prāk paścādutvamatve| amum| amū| amūn|  
-mutve kṛte ghisaṁjñāyāṁ nābhāvaḥ|  
+mutve kṛte ghisaṁjñāyāṁ nābhāvaḥ|
+
 na mu ne| 8|2|3|  
 nābhāve kartavye kṛte ca mubhāvo nāsiddhaḥ| amunā| amūbhyām|  
 amībhiḥ| amuṣmai| amībhyaḥ| amuṣmāt| amuṣya| amuyoḥ|  
-amīṣām| amuṣmin| amīṣu|  
-iti halantāḥ puṁliṅgāḥ|  
-(118)
+amīṣām| amuṣmin| amīṣu|
 
-| halantāḥ strīliṅgāḥ|  
+iti halantāḥ puṁliṅgāḥ|
+
+| halantāḥ strīliṅgāḥ|
+
 naho dhaḥ |8|2|34|  
-jhali padānte ca|  
-nahivṛtivṛṣivyadhirucisahitaniṣu kvau| 6|3|116|  
+jhali padānte ca|
+
+nahivṛtivṛṣivyadhirucisahitaniṣu kvau| 6|3|116|
+
 kvibanteṣu pūrvapadasya dīrghaḥ| upānat| upānahau| upānatsu|  
 kvinnantatvāt kutvena ghaḥ| uṣṇik| uṣṇihau| uṣṇigbhyām|  
 dyauḥ| divau| divaḥ| dyubhyām| gīḥ| girau| giraḥ| evaṁ pūḥ|  
-catasraḥ| catasṛṇām| kā| ke| kāḥ| sarvāvat|  
-(119)
+catasraḥ| catasṛṇām| kā| ke| kāḥ| sarvāvat|
 
-yaḥ sau| 7|2|110|  
+yaḥ sau| 7|2|110|
+
 idamo dasya yaḥ| iyam| tyadādyatvam| pararūpatvam| ṭāp|  
 daśceti maḥ| ime| imāḥ| imām| anayā| hali lopaḥ|  
 ābhyām| ābhiḥ| asyai| asyāḥ 2| anayoḥ| āsām|  
 asyām| āsu| srak| srajaḥ| sragbhyām| tyadādyatvam| ṭāp|  
 syā| tye| tyāḥ| evam| tad| etad| vāk| vācau| vāgbhyām|  
-vākṣu| ap śabdo nityaṁ bahuvacanāntaḥ| aptanniti dīrghaḥ| āpaḥ|  
-(120)
+vākṣu| ap śabdo nityaṁ bahuvacanāntaḥ| aptanniti dīrghaḥ| āpaḥ|
 
-apo bhi| 7|4|48|  
-apastakāro bhādau pratyaye| adbhiḥ| adbhyaḥ| apām| apsu|  
-dik| dig| diśaḥ| digbhyām| tyadādiṣviti dṛśeḥ kvin-
+apo bhi| 7|4|48|
 
-vidhānādanyatrāpi kutvam| dṛk| dṛg| dṛśo| dṛgbhyām| tviṭ|  
+apastakāro bhādau pratyaye| adbhiḥ| adbhyaḥ| apām| apsu| dik| dig| diśaḥ| digbhyām| tyadādiṣviti dṛśeḥ kvinvidhānādanyatrāpi kutvam| dṛk| dṛg| dṛśo| dṛgbhyām| tviṭ|
+
 tviṣau| tvidbhyām| sasajuṣoriti rutvam| sajūḥ| sajuṣau|  
 sajūrbhyām| āśīḥ| āśiṣau| āśīrbhyām| asau| utvamatve|  
 amū| amūḥ| amuyā| amūbhyām| amūbhiḥ| amuṣyai| amūbhyaḥ|  
-amuṣyāḥ 2| amuyoḥ 2| amūṣām| amuṣyām| amūṣu|  
-iti halantāḥ striliṅgāḥ|  
-(121)
+amuṣyāḥ 2| amuyoḥ 2| amūṣām| amuṣyām| amūṣu|
 
-| halantā napuṁsakaliṅgāḥ|  
+iti halantāḥ striliṅgāḥ|
+
+| halantā napuṁsakaliṅgāḥ|
+
 svamorluk| datvam| svanaḍut| svanaḍuhī| caturanaḍuhorityām|  
 svanaḍvāṁhi| punastadvat| śeṣaṁ puṁvat| vāḥ| vārī| vāri| vārā|  
-vārbhyām| catvāri| kim| ke| kāni| idam| ime| imāni|  
-(122)
+vārbhyām| catvāri| kim| ke| kāni| idam| ime| imāni|
 
 anevādeśe napuṁsake enadvaktavyaḥ| enat| ene| enāni| enena|  
-enayoḥ| brahma| vibhāṣā ṅiśyoḥ| ahnī| ahanī| ahāni|  
-ahan 8|2|68|  
+enayoḥ| brahma| vibhāṣā ṅiśyoḥ| ahnī| ahanī| ahāni|
+
+ahan 8|2|68|
+
 ahannityasya ruḥ padānte| ahobhyām| daṇḍi| daṇḍinī|  
 daṇḍīni| daṇḍinā| daṇḍibhyām| supathi| ṭilopaḥ| supathī|  
 supanthāni| ūrk| ūrjī| ūn-rji| narajānāṁ saṁyogaḥ| tat|  
 te| tāni| yat| ye| yāni| etat| ete| etāni| gavāk|  
 gocī| gavāñcī| punastadvat| gocā| gavāgbhyām| śakṛt|  
-śakṛtī| śakṛnti| dadat|  
-(123)
+śakṛtī| śakṛnti| dadat|
 
-vā napuṁsakasya| 7|1|79|  
+vā napuṁsakasya| 7|1|79|
+
 abhyastāt parasya vā num sarvanāmasthāne| dadanti| dadati|  
-tudat|  
+tudat|
+
 ācchīnadyornum| 7|1|80|  
 avarṇāntāt paro yaḥ śaturavayavastadantasya num vā śīnadyoḥ|  
 tudantī| tudatī| tudanti| bhāt| bhāntī| bhātī| bhānti|  
-pacat|  
-(124)
+pacat|
 
-śapśyanornityam| 7|1|81|  
-śapśyanorāt paro yaḥ śaturavayavastadantasya num śīnadyoḥ| pacantī|  
-pacanti| dīvyat| dīvyantī| dīvyanti| dhanuḥ| dhanuṣī|  
-sānteti dīrghaḥ| numvisarjanīyeti ṣaḥ| dhanūṁṣi| dhanuṣā| dhanu-
+śapśyanornityam| 7|1|81|
 
-rbhyām| evaṁ cakṣurhavirādayaḥ| payaḥ| payasī| payāṁsi| payasā|  
+śapśyanorāt paro yaḥ śaturavayavastadantasya num śīnadyoḥ| pacantī| pacanti| dīvyat| dīvyantī| dīvyanti| dhanuḥ| dhanuṣī| sānteti dīrghaḥ| numvisarjanīyeti ṣaḥ| dhanūṁṣi| dhanuṣā| dhanurbhyām| evaṁ cakṣurhavirādayaḥ| payaḥ| payasī| payāṁsi| payasā|
+
 payobhyām| supum| supuṁsī| supumāṁsi| adaḥ| vibhaktikāryam|  
-utvamatve| amū| amūni| śeṣaṁ puṁvat|  
-iti halantā napuṁsakaliṅgāḥ|  
-(125)
+utvamatve| amū| amūni| śeṣaṁ puṁvat|
+
+iti halantā napuṁsakaliṅgāḥ|
 
 || avyayāni||
 
-svarādinipātamavyayam| 1|1|37|  
-svar| antar| prātar| punar| sanutar| uccais| nīcais|  
-śanais| ṛdhak| ṛte| yugapat| ārāt| pṛthak| hyas|  
-svas| divā| rātrau| sāyam| ciram| manāk| īṣat| joṣa-
+svarādinipātamavyayam| 1|1|37|
 
-m| tūṣṇīm| bahis| avas| samayā| nikaṣā| svayam|  
+svar| antar| prātar| punar| sanutar| uccais| nīcais| śanais| ṛdhak| ṛte| yugapat| ārāt| pṛthak| hyas| svas| divā| rātrau| sāyam| ciram| manāk| īṣat| joṣam| tūṣṇīm| bahis| avas| samayā| nikaṣā| svayam|
+
 vṛthā| naktam| nañ| hetau| iddhā| addhā| sāmi| vat|  
 brāhmaṇavat| kṣatriyavat| sanā| upadhā| tiras| sanat|  
 sanāt| antarā| antareṇa| jyok| kam| śam| sahasā|  
@@ -1550,35 +1543,28 @@ pratān| mā| māṅ| ākṛtigaṇo'yam| ca| vā| ha| aha|
 eva| evam| nūnam| śaśvat| yugapat| bhūyas| kūpat| sūpat|  
 kuvit| net| cet| caṇ| yaca| tatra| kaccit| naha| hanta|  
 mākim| mākīm| nakiḥ| ākīm| māṅ| nañ| yāvat|  
-tāvat| tvai| nvai| dvai| rai| śrauṣaṭ| vauṣaṭ| svāhā| svadhā|  
-(126)
+tāvat| tvai| nvai| dvai| rai| śrauṣaṭ| vauṣaṭ| svāhā| svadhā|
 
-vaṣaṭ| om| tum| tathāhi| khalu| kila| atha| suṣṭhu|  
-sma| ādaha| upasargavibhaktisvarapratirūpakāśca| avadattam|  
-ahaṁyuḥ| astikṣīrā| a| ā| i| ī| u| ū| e| ai| o|  
-au| paśu| śukam| yathā| kathāca| pāṭ| pyāṭ| aṅga| hai|  
-he| bhoḥ| aye| gha| viṣu| ekapade| put| ātaḥ| cādira-
+vaṣaṭ| om| tum| tathāhi| khalu| kila| atha| suṣṭhu| sma| ādaha| upasargavibhaktisvarapratirūpakāśca| avadattam| ahaṁyuḥ| astikṣīrā| a| ā| i| ī| u| ū| e| ai| o| au| paśu| śukam| yathā| kathāca| pāṭ| pyāṭ| aṅga| hai| he| bhoḥ| aye| gha| viṣu| ekapade| put| ātaḥ| cādirapyākṛtigaṇaḥ| tasilādayaḥ prāk pāśapaḥ| śasprabhṛtayaḥ prāk samāsāntebhyaḥ| am| ām| kṛtvo'rthāḥ| tasivatī| nānāñau|
 
-pyākṛtigaṇaḥ| tasilādayaḥ prāk pāśapaḥ| śasprabhṛtayaḥ prāk samā-
+etadantamavyayam| ata ityādi|
 
-sāntebhyaḥ| am| ām| kṛtvo'rthāḥ| tasivatī| nānāñau|  
-etadantamavyayam| ata ityādi|  
-(127)
+\--
 
---
+kṛnmejantaḥ| 1|1|39|
 
-(128)
-
-kṛnmejantaḥ| 1|1|39|  
 kṛdyomānta ejantaśca tadantamavyayam| smāraṁsmāram| jīvase|  
-pibadhyai|  
-ktvātosunkasunaḥ|1|1|40|  
-etadantamavyayam| kṛtvā| udetoḥ| visṛpaḥ|  
-avyayobhāvaśca| 1|1|41|  
-(129)
+pibadhyai|
 
-adhihari|  
-avyayādāpsupaḥ| 2|4|82|  
+ktvātosunkasunaḥ|1|1|40|  
+etadantamavyayam| kṛtvā| udetoḥ| visṛpaḥ|
+
+avyayobhāvaśca| 1|1|41|
+
+adhihari|
+
+avyayādāpsupaḥ| 2|4|82|
+
 avyayādāpaḥ supaśca luk| tatra śālāyām| atha|  
 sadṛśaṁ triṣu liṅgeṣu sarvāsu ca vibhaktiṣu|  
 vacaneṣu ca sarveṣu yanna vyeti tadavyayam||
@@ -1590,411 +1576,436 @@ avagāhaḥ| vagāhaḥ| apidhānam| pidhānam||
 
 ityavyayāni||
 
-(130)
-
-||bhvādayaḥ||
+|| bhvādayaḥ||
 
 laṭ| liṭ| luṭ| lṛṭ| leṭ| loṭ| laṅ| liṅ|  
-luṅ| lṛṅ| eṣu pañcamo lakāraśchandomātragocaraḥ|  
+luṅ| lṛṅ| eṣu pañcamo lakāraśchandomātragocaraḥ|
+
 laḥ karmaṇi ca bhāve cākarmakebhyaḥ| 3|4|69|  
-lakārāḥ sakarmakebhyaḥ karmaṇi kartari ca syurakarmakebhyo bhāve
+lakārāḥ sakarmakebhyaḥ karmaṇi kartari ca syurakarmakebhyo bhāve  
+kartari ca|
 
-kartari ca|  
-vartamāne laṭ| 3|2|123|  
-vartamānakriyāvṛtterdhātorlaṭ syāṭ| aṭāvitau| uccāraṇasāmarthyā-
+vartamāne laṭ| 3|2|123| vartamānakriyāvṛtterdhātorlaṭ syāṭ| aṭāvitau| uccāraṇasāmarthyāllasya nettvam| bhū satāyām| kartṛvivakṣāyāṁ bhū la iti sthite|
 
-llasya nettvam| bhū satāyām| kartṛvivakṣāyāṁ bhū la iti sthite|  
-(131)
+tiptasjhi sipthastha mibvasmas tātāñjhu thāsāthā-  
+ndhvamiddhahimahiṅ| 3|4|78|
 
-tiptasjhi sipthastha mibvasmas tātāñjhu thāsāthā-
+ete'ṣṭādaśa lādeśāḥ syuḥ|
 
-ndhvamiddhahimahiṅ| 3|4|78|  
-ete'ṣṭādaśa lādeśāḥ syuḥ|  
 laḥ parasmaipadam| 1|4|99|  
-lādeśāḥ parasmaipadasaṁjñāḥ syuḥ|  
+lādeśāḥ parasmaipadasaṁjñāḥ syuḥ|
+
 taṅānāvātmanepadam| 1|4|100|  
-taṅ pratyāhāraḥ śānackānacau caitatsaṁjñāḥ syuḥ| pūrvasaṁjñāpavādaḥ|  
-(132)
+taṅ pratyāhāraḥ śānackānacau caitatsaṁjñāḥ syuḥ| pūrvasaṁjñāpavādaḥ|
 
 anudāttaṅita ātmanepadam| 1|3|12|  
-anudātteto ṅitaśca dhātorātmanepadaṁ syāt|  
+anudātteto ṅitaśca dhātorātmanepadaṁ syāt|
+
 svaritañitaḥ kartrabhiprāye kriyāphale| 1|3|72|  
-svariteto jitaśca dhātorātmanepadaṁ syāt kartṛgāmini kriyāphale|  
+svariteto jitaśca dhātorātmanepadaṁ syāt kartṛgāmini kriyāphale|
+
 śeṣāt kartari parasmaipadam| 1|3|78|  
-ātmanepadanimittahīnāddhātoḥ kartari parasmaipadaṁ syāt|  
+ātmanepadanimittahīnāddhātoḥ kartari parasmaipadaṁ syāt|
+
 tiṅastrīṇi trīṇi prathamamadhyamottamāḥ |1|4|101|  
-tiṅa ubhayoḥ padayostrayastikāḥ kramādetatsaṁjñāḥ syuḥ|  
-tānyekavacanadvivacanabahuvacanānyekaśaḥ| 1|4|102|  
-(133)
+tiṅa ubhayoḥ padayostrayastikāḥ kramādetatsaṁjñāḥ syuḥ|
 
-labdhaprathamādisaṁjñāni tiṅastrīṇi trīṇi pratyekamekavacanādisaṁ-
+tānyekavacanadvivacanabahuvacanānyekaśaḥ| 1|4|102|
 
-jñāni syuḥ|  
+labdhaprathamādisaṁjñāni tiṅastrīṇi trīṇi pratyekamekavacanādisaṁ-  
+jñāni syuḥ|
+
 yuṣmadyupapade samānādhikaraṇe sthāninyapi madhyamaḥ|  
 1|4|105|  
-tiṅvācyakārakavācini yuṣmadyaprayujyamāne prayujyamāne ca madhyamaḥ|  
+tiṅvācyakārakavācini yuṣmadyaprayujyamāne prayujyamāne ca madhyamaḥ|
+
 asmadyuttamaḥ |1|4|107|  
-tathābhūte'smadyuttamaḥ|  
+tathābhūte'smadyuttamaḥ|
+
 śeṣe prathamaḥ 1|4|108|  
-bhū ti iti jāte|  
+bhū ti iti jāte|
+
 tiṅ śit sārvadhātukam| 3|4|113|  
-tiṅaḥ śitaśca dhātvadhikāroktā etatsaṁjñāḥ syuḥ|  
-(134)
+tiṅaḥ śitaśca dhātvadhikāroktā etatsaṁjñāḥ syuḥ|
 
 kartari śap| 3|1|68|  
-kartrarthe sārvadhātuke pare dhātoḥ śap|  
+kartrarthe sārvadhātuke pare dhātoḥ śap|
+
 sārvadhātukārdhadhātukayoḥ| 7|3|84|  
-anayoḥ parayorigantāṅgasya guṇaḥ| avādeśaḥ| bhavati| bhavataḥ|  
+anayoḥ parayorigantāṅgasya guṇaḥ| avādeśaḥ| bhavati| bhavataḥ|
+
 jho'ntaḥ 7|1|3|  
 pratyayāvayavasya jhasyāntādeśaḥ| ato guṇe| bhavanti| bhavasi|  
-bhavathaḥ| bhavatha|  
-ato dīrgho yañi| 7|3|101|  
-ato'ṅgasya dirgho yañādau sārvadhātuke| bhavāmi| bhavāvaḥ| bhavā-
+bhavathaḥ| bhavatha|
 
-maḥ| sa bhavati| tau bhavataḥ| te bhavanti| tvaṁ bhavasi| yuvāṁ
+ato dīrgho yañi| 7|3|101|
 
-bhavathaḥ| yūyaṁ bhavatha| ahaṁ bhavāmi| āvāṁ bhavāvaḥ| vayaṁ bhavāmaḥ|  
-(135)
+ato'ṅgasya dirgho yañādau sārvadhātuke| bhavāmi| bhavāvaḥ| bhavāmaḥ| sa bhavati| tau bhavataḥ| te bhavanti| tvaṁ bhavasi| yuvāṁ
+
+bhavathaḥ| yūyaṁ bhavatha| ahaṁ bhavāmi| āvāṁ bhavāvaḥ| vayaṁ bhavāmaḥ|
 
 parokṣe liṭ| 3|2|115|  
-bhūtānadyatanaparokṣārthavṛtterdhātorliṭ syāt| lasya tibādayaḥ|  
+bhūtānadyatanaparokṣārthavṛtterdhātorliṭ syāt| lasya tibādayaḥ|
+
 parasmaipadānāṁ ṇalatususthalathusaṇalvamāḥ |3|4|82|  
-liṭastibādīnāṁ ṇalādayaḥ syuḥ| bhū a iti sthite|  
+liṭastibādīnāṁ ṇalādayaḥ syuḥ| bhū a iti sthite|
+
 bhuvo vuglaṅ-liṭoḥ |6|4|88|  
-aci|  
-(136)
+aci|
 
-liṭi dhātoranabhyāsasya| 6|1|8|  
-liṭi pare'nabhyāsadhātvavayavasyaikācaḥ prathamasya dve sta ādi-
+liṭi dhātoranabhyāsasya| 6|1|8| liṭi pare'nabhyāsadhātvavayavasyaikācaḥ prathamasya dve sta ādibhūtādacaḥ parasya tu dvitīyasya| bhūv bhūv a iti sthite|
 
-bhūtādacaḥ parasya tu dvitīyasya| bhūv bhūv a iti sthite|  
 pūrvo'bhyāsaḥ |6|1|4|  
-atra ye dve tayoḥ|  
+atra ye dve tayoḥ|
+
 halādiḥ śeṣaḥ |7|4|60|  
-abhyāsasyādirhal śiṣyate'nye halo lupyanta|  
+abhyāsasyādirhal śiṣyate'nye halo lupyanta|
+
 hrasvaḥ |7|4|59|  
-abhyāsasyācaḥ|  
+abhyāsasyācaḥ|
+
 bhavateraḥ |7|4|73|  
-bhavaterabhyāsasyokārasya aḥ syālliṭi|  
-(137)
+bhavaterabhyāsasyokārasya aḥ syālliṭi|
 
 abhyāse car ca| 8|4|54|  
-abhyāse jhalāṁ caraḥ syurjaśaśca| jhaśāṁ jaśaḥ khayāṁ cara iti
+abhyāse jhalāṁ caraḥ syurjaśaśca| jhaśāṁ jaśaḥ khayāṁ cara iti  
+vivekaḥ| babhūva| babhūvatuḥ| babhūvuḥ|
 
-vivekaḥ| babhūva| babhūvatuḥ| babhūvuḥ|  
 liṭ ca| 3|4|115|  
-liḍādeśastiṅārdhadhātukasaṁjñaḥ|  
-ārdhadhātukasyeddhalādeḥ |7|2|35|  
-babhūvitha| babhūvathuḥ| babhūva| babhūva| babhūviva| babhūvima|  
-anadyatane luṭ| 3|3|15|  
-bhaviṣyatyanadyatane'rthe dhātoluṭ|  
-syatāsī lṛluṭoḥ |3|1|33|  
-dhāteretau sto lṛlutoḥ parataḥ| śabādyapavādaḥ| lṛ iti
+liḍādeśastiṅārdhadhātukasaṁjñaḥ|
 
-lṛṅlṛtorgrahaṇam|  
-(138)
+ārdhadhātukasyeddhalādeḥ |7|2|35|  
+babhūvitha| babhūvathuḥ| babhūva| babhūva| babhūviva| babhūvima|
+
+anadyatane luṭ| 3|3|15|  
+bhaviṣyatyanadyatane'rthe dhātoluṭ|
+
+syatāsī lṛluṭoḥ |3|1|33|  
+dhāteretau sto lṛlutoḥ parataḥ| śabādyapavādaḥ| lṛ iti  
+lṛṅlṛtorgrahaṇam|
 
 ārdhadhātukaṁ śeṣaḥ| 3|4|114|  
 tiṅ-śidbhyo'nyo dhātoriti vihitaḥ pratyaya etatsaṁjñaḥ syāt|  
-iṭ|  
+iṭ|
+
 luṭaḥ prathamasya ḍāraurasaḥ| 2|4|85|  
-ḍittvasāmarthyādabhasyāpi ṭerlopaḥ| bhavitā|  
+ḍittvasāmarthyādabhasyāpi ṭerlopaḥ| bhavitā|
+
 tāsastyorlopaḥ |7|4|50|  
-sādau pratyaye|  
+sādau pratyaye|
+
 ri ca |7|4|51|  
 rādau pratyaye tathā| bhavitārau| bhavitāraḥ| bhavitāsi|  
-bhavitāsthaḥ| bhavitāstha| bhavitāsmi| bhavitāsvaḥ| vitāsmaḥ|  
-(139)
+bhavitāsthaḥ| bhavitāstha| bhavitāsmi| bhavitāsvaḥ| vitāsmaḥ|
 
-lṛṭ śeṣe ca| 3|3|13|  
+lṛṭ śeṣe ca| 3|3|13|
+
 bhaviṣyadarthāddhātorlṛṭ kriyārthāyāṁ kriyāyāṁ satyāmasatyāṁ vā|  
 syaḥ| iṭ| bhaviṣyati| bhaviṣyataḥ| bhaviṣyanti| bhaviṣyasi|  
-bhaviṣyathaḥ| bhaviṣyatha| bhaviṣyāmi| bhaviṣyāvaḥ| bhaviṣyāmaḥ|  
+bhaviṣyathaḥ| bhaviṣyatha| bhaviṣyāmi| bhaviṣyāvaḥ| bhaviṣyāmaḥ|
+
 loṭ ca| 3|3|162|  
-vidhyādyartheṣu dhātorloṭ|  
-āśiṣi liṅloṭau| 3|3|173|  
+vidhyādyartheṣu dhātorloṭ|
+
+āśiṣi liṅloṭau| 3|3|173|
+
 eruḥ |3|4|86|  
-loṭa ikārasya uḥ| bhavatu|  
-(140)
+loṭa ikārasya uḥ| bhavatu|
 
 tuhyostātaṅāśiṣyanyatarasyām| 7|1|35|  
-āśiṣi tuhyostātaṅ vā| paratvāt sarvādeśaḥ| bhavatāt|  
+āśiṣi tuhyostātaṅ vā| paratvāt sarvādeśaḥ| bhavatāt|
+
 loṭo laṅvat|3|4|85|  
-loṭastāmādayaḥ salopaḥ|  
+loṭastāmādayaḥ salopaḥ|
+
 tasthasthamipāṁ tāntantāmaḥ |3|4|101|  
-ṅitaścaturṇāṁ tāmādayaḥ| bhavatām| bhavantu|  
+ṅitaścaturṇāṁ tāmādayaḥ| bhavatām| bhavantu|
+
 serhyapicca| 3|4|87|  
-loṭaḥ serhiḥ so'picca|  
+loṭaḥ serhiḥ so'picca|
+
 ato heḥ| 6|4|105|  
-luk| bhava| bhavatāt| bhavatam| bhavata|  
-(141)
+luk| bhava| bhavatāt| bhavatam| bhavata|
 
 merniḥ |3|4|89|  
-loṭaḥ|  
+loṭaḥ|
+
 āḍuttamasya picca| 3|4|92|  
 loḍuttamasyāṭ picca| hinyorutvaṁ na| ikāroccāraṇasāmarthyāt|  
-bhavāni|  
-te prāgdhātoḥ |1|4|80|  
-te gutyupasargasaṁjñakā dhātoḥ prāgeva prayoktavyāḥ|  
-āni loṭ|8|4|16|  
-upasargasthānnimittāt parasya loḍādeśasyānīti nasya ṇaḥ syāt|  
-prabhavāṇi|  
-duraḥ ṣatvaṇatvayorupasargatvapratiṣedho vaktavyaḥ| duḥsthitiḥ| durbhavāni|  
-(142)
+bhavāni|
 
-antaḥ śabdasyāṅ-kividhiṇatveṣupasargatvaṁ vācyam| antarbhavāṇi|  
-nityaṁ ṅitaḥ |3|4|99|  
+te prāgdhātoḥ |1|4|80|  
+te gutyupasargasaṁjñakā dhātoḥ prāgeva prayoktavyāḥ|
+
+āni loṭ|8|4|16|
+
+upasargasthānnimittāt parasya loḍādeśasyānīti nasya ṇaḥ syāt|  
+prabhavāṇi|
+
+duraḥ ṣatvaṇatvayorupasargatvapratiṣedho vaktavyaḥ| duḥsthitiḥ| durbhavāni|
+
+antaḥ śabdasyāṅ-kividhiṇatveṣupasargatvaṁ vācyam| antarbhavāṇi|
+
+nityaṁ ṅitaḥ |3|4|99|
+
 sakārāntasya ṅiduttamasya nityaṁ lopaḥ| alo'ntyasyeti salopaḥ|  
-bhavāva| bhavāma|  
+bhavāva| bhavāma|
+
 anadyatane laṅ| 3|2|111|  
-anadyatanabhūtārthavṛtterdhātorlaṅ|  
+anadyatanabhūtārthavṛtterdhātorlaṅ|
+
 luṅlaṅlṛṅkṣvaḍudāttraḥ|6|4|71|  
-eṣvaṅgasyāṭ|  
-(143)
+eṣvaṅgasyāṭ|
 
 ityaśca |3|4|100|  
 ṅito lasya parasmaipadamikārāntaṁ yat tasya lopaḥ| abhavat|  
 abhavatām| abhavan| abhavaḥ| abhavatam| abhavata| abhavam|  
-abhavāva| abhavāma|  
+abhavāva| abhavāma|
+
 vidhinimantraṇāmantraṇādhīṣṭasaṁpraśnaprārthaneṣu liṅ 3|3|161|  
-eṣvartheṣu dhātorliṅ|  
+eṣvartheṣu dhātorliṅ|
+
 yāsuṭ parasmaipadeṣūdātto ṅicca| 3|4|103|  
-liṅaḥ parasmaipadānāṁ yāsuḍāgamo ṅicca|  
+liṅaḥ parasmaipadānāṁ yāsuḍāgamo ṅicca|
+
 liṅaḥ sa lopo'nantyasya| 7|2|79|  
-sārvadhātukaliṅo'nantyasya sasya lopaḥ| iti prāpte|  
+sārvadhātukaliṅo'nantyasya sasya lopaḥ| iti prāpte|
+
 ato yeyaḥ| 7|2|80|  
-ataḥ parasya sārvadhātukāvayavasya yās ityasyey| guṇaḥ|  
-(144)
+ataḥ parasya sārvadhātukāvayavasya yās ityasyey| guṇaḥ|
 
 lopo vyorvali| 6|1|66|  
-bhavet| bhavetām|  
+bhavet| bhavetām|
+
 jherjus| 3|4|108|  
 liṅaḥ| bhaveyuḥ| bhaveḥ| bhavetam| bhaveta| bhaveyam| bhaveva|  
-bhavema|  
+bhavema|
+
 liṅāśiṣi |3|4|116|  
-āśiṣi liṅastiṅārdhadhātukasaṁjñaḥ syāt|  
+āśiṣi liṅastiṅārdhadhātukasaṁjñaḥ syāt|
+
 kidāśiṣi| 3|4|104|  
-āśiṣi liṅo yāsuṭ kit| skoḥ saṁyogādyoriti salopaḥ|  
-kṅiti ca| 1|1|5|  
-(145)
+āśiṣi liṅo yāsuṭ kit| skoḥ saṁyogādyoriti salopaḥ|
 
-gitkinṅinnimitte iglakṣaṇe guṇavṛddhī na staḥ| bhūyāt| bhūyā-
+kṅiti ca| 1|1|5|
 
-stām| bhūyāsuḥ| bhūyāḥ| bhūyāstam| bhūyāsta| bhūyāsam|  
-bhūyāsva| bhūyāsma|  
+gitkinṅinnimitte iglakṣaṇe guṇavṛddhī na staḥ| bhūyāt| bhūyāstām| bhūyāsuḥ| bhūyāḥ| bhūyāstam| bhūyāsta| bhūyāsam|
+
+bhūyāsva| bhūyāsma|
+
 luṅ| 3|2|110|  
-bhūtārthe dhātorluṅ syāt|  
+bhūtārthe dhātorluṅ syāt|
+
 māṅi luṅ |3|3|175|  
-sarvalakārāpavādaḥ|  
+sarvalakārāpavādaḥ|
+
 smottare laṅ ca 3|3|176|  
-smottare māṅi laṅ syāccālluṅ|  
-cli luṅi|3|1|43|  
-(146)
+smottare māṅi laṅ syāccālluṅ|
 
-śabādyapavādaḥ|  
+cli luṅi|3|1|43|
+
+śabādyapavādaḥ|
+
 cleḥ sic| 3|1|44|  
-icāvitau|  
+icāvitau|
+
 gātisthāghupābhūbhyaḥ sicaḥ parasmaipadeṣu| 2|4|77|  
-luk| gāpāviheṇādeśapibatī gṛhyete|  
-bhūsuvostiṅi| 7|3|88|  
+luk| gāpāviheṇādeśapibatī gṛhyete|
+
+bhūsuvostiṅi| 7|3|88|
+
 bhūsū etayoḥ sārvadhātuke tiṅi guṇo na| abhūt| abhūtām|  
-abhūvan| abhūḥ| abhūtam| abhūta| abhūvam| abhūva| abhūma|  
+abhūvan| abhūḥ| abhūtam| abhūta| abhūvam| abhūva| abhūma|
+
 na māṅyoge| 6|4|74|  
-aḍāṭau na staḥ| mā bhavān bhūt| mā sma bhavat| mā sma bhūt|  
-(147)
+aḍāṭau na staḥ| mā bhavān bhūt| mā sma bhavat| mā sma bhūt|
 
-liṅ-nimitte lṛṅ kriyātipattau| 3|3| 139|  
-hetuhetumadbhāvādi liṅ-nimittaṁ tatra bhaviṣyatyarthe lṛṅ kriyāyā
+liṅ-nimitte lṛṅ kriyātipattau| 3|3| 139|
 
-aniṣpattau gamyamānāyām| abhaviṣyat| abhaviṣyatām| abhavi-
+hetuhetumadbhāvādi liṅ-nimittaṁ tatra bhaviṣyatyarthe lṛṅ kriyāyā aniṣpattau gamyamānāyām| abhaviṣyat| abhaviṣyatām| abhaviṣyan| abhaviṣyaḥ| abhaviṣyatam| abhaviṣyata| abhaviṣyam|
 
-ṣyan| abhaviṣyaḥ| abhaviṣyatam| abhaviṣyata| abhaviṣyam|  
-abhaviṣyāva| abhaviṣyāma| suvṛṣṭiścedabhaviṣyat tadā subhikṣamabha-
+abhaviṣyāva| abhaviṣyāma| suvṛṣṭiścedabhaviṣyat tadā subhikṣamabhaviṣyat| ityādi jñeyam| ata sātatyagamane| 2| atati|
 
-viṣyat| ityādi jñeyam| ata sātatyagamane| 2| atati|  
 ata ādeḥ| 7|4|70|  
-abhyāsasyāderato dīrghaḥ syāt| āta| ātatuḥ| ātuḥ|  
-(148)
+abhyāsasyāderato dīrghaḥ syāt| āta| ātatuḥ| ātuḥ|
 
 ātitha| ātathuḥ| āta| āta| ātiva| ātima| atitā|  
-atiṣyati| atatu|  
+atiṣyati| atatu|
+
 āḍajādīnām| 6|4|72|  
 ajāderaṅgasyāḍluṅlaṅlṛṅkṣu| ātat| atet| atyāt|  
-atyāstām| luṅi sici iḍāgame kṛte|  
+atyāstām| luṅi sici iḍāgame kṛte|
+
 astisico'pṛkte| 7|3|96|  
-vidyamānāt sico'steśca parasyāpṛktasya hala īḍāgamaḥ|  
-iṭa īṭi| 8|2|28|  
-iṭaḥ parasya sasya lopaḥ syādīṭi| sijlopa ekādeśe siddho
+vidyamānāt sico'steśca parasyāpṛktasya hala īḍāgamaḥ|
 
-vācyaḥ| ātīt| ātiṣṭām|  
-(149)
+iṭa īṭi| 8|2|28|
 
-sijabhyastavidibhyaśca| 3|4|109|  
+iṭaḥ parasya sasya lopaḥ syādīṭi| sijlopa ekādeśe siddho  
+vācyaḥ| ātīt| ātiṣṭām|
+
+sijabhyastavidibhyaśca| 3|4|109|
+
 sico'bhyastādvideśca parasya ṅitsaṁbandhino jherjus| ātiṣuḥ|  
 ātīḥ| ātiṣṭam| ātiṣṭa| ātiṣam| ātiṣva| ātiṣma|  
-ātiṣyat| ṣidhu gatyām| 3|  
-hrasvaṁ laghu| 1|4|10|  
-saṁyoge guru| 1|4|11|  
-saṁyoge pare hrasvaṁ guru|  
+ātiṣyat| ṣidhu gatyām| 3|
+
+hrasvaṁ laghu| 1|4|10|
+
+saṁyoge guru| 1|4|11|
+
+saṁyoge pare hrasvaṁ guru|
+
 dīrghaṁ ca| 1|4|12|  
-guru syāt|  
-pugantalaghupadhasya ca| 7|3|86|  
-(150)
+guru syāt|
+
+pugantalaghupadhasya ca| 7|3|86|
 
 pugantasya ladhūpadhasya cāṅgasyeko guṇaḥ sārvadhātukārdhadhātukayoḥ|  
-dhātvāderiti saḥ| sedhati| ṣatvam| siṣedha|  
+dhātvāderiti saḥ| sedhati| ṣatvam| siṣedha|
+
 asaṁyogālliṭ kit| 1|2|5|  
 asaṁyogāt paro'pilliṭ kit syāt| siṣidhatuḥ| siṣidhuḥ|  
 siṣedhitha| siṣidhathuḥ| siṣidha| siṣedha| siṣidhiva| siṣidhima|  
 sedhitā| sedhiṣyati| sedhatu| asedhat| sedhet| sidhyāt|  
 asedhīt| asedhiṣyat| evaṁ citī saṁjñāne| 4| śuca śoke| 5|  
-gada vyaktāyāṁ vāci| 6| gadati|  
-(151)
+gada vyaktāyāṁ vāci| 6| gadati|
 
-nergadnadpatpaddhumāsyatihantiyātivātidrātipsā-
-
+nergadnadpatpaddhumāsyatihantiyātivātidrātipsā-  
 tivapativahatiśāmyaticinotidegdhiṣu ca| 8|4|17|  
-upasargasthānnimittāt parasya nerṇo gadādiṣu pareṣu| praṇigadati|  
+upasargasthānnimittāt parasya nerṇo gadādiṣu pareṣu| praṇigadati|
+
 kuhoścuḥ| 7|4|62|  
-abhyāsakavargahakārayoścavargādeśaḥ|  
+abhyāsakavargahakārayoścavargādeśaḥ|
+
 ata upadhāyāḥ |7|2|116|  
 vṛddhiḥ syāññiti ṇiti ca pratyaye| jagāda| jagadatuḥ| jagaduḥ|  
-jagaditha| jagadathuḥ| jagada|  
+jagaditha| jagadathuḥ| jagada|
+
 ṇaluttamo vā| 7|1|91|  
 ṇit syāt| jagāda| jagada| jagadiva| jagadima| gaditā|  
-gadiṣyati| gadatu| agadat| gadet| gadyāt|  
-(152)
+gadiṣyati| gadatu| agadat| gadet| gadyāt|
 
 ato halāderladhoḥ| 7|2|7|  
 halāderlaghorvṛddhirveḍādau parasmaipade sici| agādīt| agadīt|  
-agadiṣyat| ṇada avyakte śabde| 7 |  
-ṇo naḥ |6|1|65|  
-dhātvāderṇasya naḥ| ṇopadeśāstvanardanāṭināthnādhnandanakkanṝnṛtaḥ|  
+agadiṣyat| ṇada avyakte śabde| 7 |
+
+ṇo naḥ |6|1|65|
+
+dhātvāderṇasya naḥ| ṇopadeśāstvanardanāṭināthnādhnandanakkanṝnṛtaḥ|
+
 upasarvādasamāse'pi ṇopadeśasya| 8|4|14|  
 upasargasthānnimittāt parasya ṇopadeśasya dhātornasya ṇaḥ| praṇadati|  
-praṇinadati| nadati| nanāda|  
-(153)
+praṇinadati| nadati| nanāda|
 
 ata ekahalmadhye'nādeśāderliṭi| 6|4|120|  
-liṇnimittādeśādikaṁ na bhavati yadaṅgaṁ tadavayavasyāsaṁyuktahalma-
+liṇnimittādeśādikaṁ na bhavati yadaṅgaṁ tadavayavasyāsaṁyuktahalma-  
+dhyasthasyāta etvamabhyāsalopaśca kiti liṭi|
 
-dhyasthasyāta etvamabhyāsalopaśca kiti liṭi|  
-thali ca seṭi| 6|4|121|  
+thali ca seṭi| 6|4|121|
+
 prāguktaṁ syāt| neditha| nedathuḥ| neda| nanāda| nanada|  
 nediva| nedima| naditā| nadiṣyati| nadatu| anadat| nadet|  
-nadyāt| anādīt| anadīt| anadiṣyat| ṭunadi samṛddhau| 8|  
+nadyāt| anādīt| anadīt| anadiṣyat| ṭunadi samṛddhau| 8|
+
 ādirñiṭuḍavaḥ| 1|3|5|  
 upadeśe dhātorādyā ete itaḥ syuḥ
 
-(154)
+idoto num dhātoḥ| 7|1|58|
 
-idoto num dhātoḥ| 7|1|58|  
 nandati| nananda| nanditā| nandiṣyati| nandatu| anandat|  
 nandet| nandyāt| anandīt| anandiṣyat| arca pūjāyām|9|  
-arcati|  
+arcati|
+
 tasmānnuḍdvihalaḥ| 7|4|71|  
 dvihalo dhātordordhobhūtāt parasya nuṭ syāt| ānarca| ānarcatuḥ|  
 arcitā| arciṣyati| arcatu| ārcat| arcet| arcyāt|  
 ārcīt| ārciṣyat| vraja gatau| 10| vrajati| vavrāja|  
-vrajitā| vrajiṣyati| vrajatu| avrajat| vrajet| vrajyāt|  
-(155)
+vrajitā| vrajiṣyati| vrajatu| avrajat| vrajet| vrajyāt|
 
 vadavrajahalantasyācaḥ| 7|2|3|  
 eṣāmaco vṛddhiḥ sici paramaipadeṣu| avrājīt| avrajiṣyat|  
 kaṭe varṣāvaraṇayoḥ| 11| kaṭati| cakāṭa| kaṭitā| kaṭiṣyati|  
-kaṭatu| akaṭat| kaṭet| kaṭyāt|  
+kaṭatu| akaṭat| kaṭet| kaṭyāt|
+
 hmyantakṣaṇaśvasajāgṛṇiśvyeditām| 7|2|5|  
 hamayāntasya kṣaṇāderṇyantasya śvayatereditaśca vṛddhirneḍādau sici|  
-akaṭīt| akaṭiṣyat| gupū rakṣaṇe| 12|  
+akaṭīt| akaṭiṣyat| gupū rakṣaṇe| 12|
+
 gupūdhūpavicchipaṇipanibhya āyaḥ| 3|1|28|  
-svārthe|  
-(156)
+svārthe|
 
 sanādyantā dhātavaḥ| 3|1|32|  
 sanādayaḥ karmorṇaṅantāḥ pratyayā ante yeṣāṁ te dhātusaṁjñakāḥ|  
-dhātutvāllaḍādayaḥ| gopāyati|  
+dhātutvāllaḍādayaḥ| gopāyati|
+
 āyādaya ārdhadhātuke vā| 3|1|31|  
-ārdhadhātukavivakṣāyāmāyādayo vā syuḥ|  
-kāsyanekāca ām vaktavyaḥ| liṭi| āskāsorāmvidhānānmasya
+ārdhadhātukavivakṣāyāmāyādayo vā syuḥ|
 
-nettvam|  
+kāsyanekāca ām vaktavyaḥ| liṭi| āskāsorāmvidhānānmasya  
+nettvam|
+
 ato lopaḥ| 6|4|48|  
-ārdhadhātukopadeśe yadadantaṁ tasyāto lopa ārdhadhātuke|  
-āmaḥ| 2|4|81|  
-(157)
+ārdhadhātukopadeśe yadadantaṁ tasyāto lopa ārdhadhātuke|
 
-āmaḥ parasya luk|  
+āmaḥ| 2|4|81|
+
+āmaḥ parasya luk|
+
 kṛñ cānuprayujyate liṭi| 3|1|40|  
-āmantālliṭparāḥ kṛbhvastayo'nuprayujyante| teṣāṁ dvitvādi|  
-urat| 7|4|66|  
-abhyāsaṛvarṇasyāt| vṛddhiḥ| gopāyāṁcakāra| dvitvāt paratvā-
+āmantālliṭparāḥ kṛbhvastayo'nuprayujyante| teṣāṁ dvitvādi|
 
-dyaṇi prāpte|  
+urat| 7|4|66|
+
+abhyāsaṛvarṇasyāt| vṛddhiḥ| gopāyāṁcakāra| dvitvāt paratvādyaṇi prāpte|
+
 dvirvacane'ci |1|1|59|  
-dvitvanimitte'ci aca ādeśo na dvitve kartavye| gopāyāṁcakratuḥ|  
-(158)
+dvitvanimitte'ci aca ādeśo na dvitve kartavye| gopāyāṁcakratuḥ|
 
-ekāca upadeśe'nudāttāt| 7|2|10|  
+ekāca upadeśe'nudāttāt| 7|2|10|
+
 upadeśe yo dhāturekājanudāttaśca tata ārdhadhātukasyeṇna|  
 udṝdantairyautirukṣṇuśīsnunukṣuśviḍīṅśribhiḥ|  
 vṛṅvṛñbhyāṁ ca vinaikāco'janteṣu nihatāḥ smṛtāḥ||
 
-kānteṣu śalkekaḥ| cānteṣu pacmucricvacvicsicaḥ ṣaṭ| chānteṣu
+kānteṣu śalkekaḥ| cānteṣu pacmucricvacvicsicaḥ ṣaṭ| chānteṣu pracchekaḥ| jānteṣu tyajnijbhajbhañjabhujbhrasjmasjyajyujrujrañjvijirsvañjsañjsṛjaḥ pañcadaśa| dānteṣu ad kṣud khid chid tud
 
-pracchekaḥ| jānteṣu tyajnijbhajbhañjabhujbhrasjmasjyajyujrujra-
+nud padya bhid vidya vinad vind śad sad svidya skandihadī ṣoḍaśa| dhānteṣu krudh kṣudh budhya bandh yudh rudh rādh vyadh śudh sādh sidhya ekādaśa| nānteṣu manyahanau dvau| pānteṣu āp kṣip chup tap tip tṛpya dṛpya lip lup vapśapsvapsṛpastrayodaśa| bhānteṣu yabhrabhlabhastrayaḥ| mānteṣu gamnamyamramaścatvāraḥ| śānteṣu kruś daṁś diś dṛś mṛś riś ruś liśviśspṛśo daśa| ṣānteṣu kṛṣ tviṣ tuṣ dviṣ duṣ puṣya piṣ viṣ śiṣ śuṣ śliṣ ekādaśaṁ| sānteṣu ghasvasatī dvau| hānteṣu d-h dih duh nah mih ruhlihvaho'ṣṭau|
 
-ñjvijirsvañjsañjsṛjaḥ pañcadaśa| dānteṣu ad kṣud khid chid tud
-
-nud padya bhid vidya vinad vind śad sad svidya skandihadī ṣoḍaśa|  
-dhānteṣu krudh kṣudh budhya bandh yudh rudh rādh vyadh śudh sādh sidhya
-
-ekādaśa| nānteṣu manyahanau dvau| pānteṣu āp kṣip chup tap
-
-tip tṛpya dṛpya lip lup vapśapsvapsṛpastrayodaśa| bhānteṣu
-
-yabhrabhlabhastrayaḥ| mānteṣu gamnamyamramaścatvāraḥ| śānteṣu
-
-kruś daṁś diś dṛś mṛś riś ruś liśviśspṛśo daśa| ṣānteṣu
-
-kṛṣ tviṣ tuṣ dviṣ duṣ puṣya piṣ viṣ śiṣ śuṣ śliṣ ekādaśaṁ|  
-sānteṣu ghasvasatī dvau| hānteṣu d-h dih duh nah mih ruh-
-
-lihvaho'ṣṭau|  
 anudātā halanteṣu dhātavastryadhikaṁ śatam|  
 gopāyāṁcakartha| gopāyāṁcakrathuḥ| gopāyāṁcakra| gopāyācakāra|  
 gopāyāṁcakṛva| gopāyāṁcakṛma| gopāyāṁbabhūva gopāyāmāsa| jugopa|  
-jugupatuḥ| jugupuḥ|  
-(159)
+jugupatuḥ| jugupuḥ|
 
--
+\-  
+svaratisūtisūyatidhūñūdito vā| 7|2|44|
 
-(160)
+svaratyāderūditaśca parasya valāderārdhadhātukasyeḍvā syāt| jugopitha| jugoptha| gopāyitā| gopitā| goptā| gopāyiṣyati|
 
-svaratisūtisūyatidhūñūdito vā| 7|2|44|  
-svaratyāderūditaśca parasya valāderārdhadhātukasyeḍvā syāt| jugo-
+gopiṣyati| gopsyati| gopāyatu| agopāyat| gopāyet|
 
-pitha| jugoptha| gopāyitā| gopitā| goptā| gopāyiṣyati|  
-gopiṣyati| gopsyati| gopāyatu| agopāyat| gopāyet|  
-neṭi| 7|2|4|  
-(161)
+neṭi| 7|2|4|
 
 iḍādau sici halantasya vṛddhirna| agopāyīt| agopīt|  
-agaupsīt|  
-jhalo jhali| 8|2|26|  
+agaupsīt|
+
+jhalo jhali| 8|2|26|
+
 jhalaḥ parasya sasya lopo jhali| agauptām| agaupsuḥ| agaupsīḥ|  
 agauptam| agaupta| agaupsam| agaupsva| agaupsma| agopāyiṣyat|  
 agopiṣyat| agopsyat| kṣi kṣaye| 13| kṣayati| cikṣāya|  
-cikṣiyatuḥ| cikṣiyuḥ| ekāca iti niṣedhe prāpte|  
+cikṣiyatuḥ| cikṣiyuḥ| ekāca iti niṣedhe prāpte|
+
 kṛsṛbhṛstudrusruśruvo liṭi| 7|2|13|  
-krādibhya eva liṭa iṇna syādanyasmādaniṭo'pi syāt|  
-(162)
+krādibhya eva liṭa iṇna syādanyasmādaniṭo'pi syāt|
 
 acastāsvat thalyaniṭo nityam| 7|2|61|  
-upadeśe'janto yo dhātustāsau nityāniṭ tatasthala iṇna|  
-upadeśe'tvataḥ| 7|2|62|  
-upadeśe'kāravān yastāsau nityāniṭ tataḥ parasya thala iṇna
+upadeśe'janto yo dhātustāsau nityāniṭ tatasthala iṇna|
 
-syāt|  
+upadeśe'tvataḥ| 7|2|62|  
+upadeśe'kāravān yastāsau nityāniṭ tataḥ parasya thala iṇna  
+syāt|
+
 ṛto bhāradvājasya|7|2|63|  
 tāsau nityāniṭa ṛdantādeva thalo neḍbhyāradvājasya mate|  
 tenānyasya syādeva| ayamatra saṁgrahaḥ|  
@@ -2002,258 +2013,270 @@ ajanto'kāravān vā yastāsyaniṭ thali veḍayam|
 ṛdanta īṭṭaṅnityāniṭ krādyanyo liṭi seḍbhavet||
 
 cikṣayitha| cikṣetha| cikṣiyathuḥ| cikṣiya| cikṣāya| cikṣaya|  
-cikṣiyiva| cikṣiyima| kṣetā| kṣeṣyati| kṣayatu| akṣayat| kṣayet|  
-(163)
+cikṣiyiva| cikṣiyima| kṣetā| kṣeṣyati| kṣayatu| akṣayat| kṣayet|
 
 akṛtsārvadhātukayordīrghaḥ| 7|4|25|  
-ajantāṅgasya dīrgho yādau pratyaye na tu kṛtsārvadhātukayoḥ| kṣīyāt|  
-sici vṛddhiḥ parasmaipadeṣu| 7|2|1|  
+ajantāṅgasya dīrgho yādau pratyaye na tu kṛtsārvadhātukayoḥ| kṣīyāt|
+
+sici vṛddhiḥ parasmaipadeṣu| 7|2|1|
+
 igantāṅgasya vṛddhiḥ syāt parasmaipade sici| akṣaiṣīt| akṣeṣyat|  
 tapa saṁtāpe| 14| tapati| tatāpa| tepatuḥ| tepuḥ| tepitha|  
 tataptha| taptā| tapsyati| tapatu| atapat| tapet| tapyāt|  
-atāpsīt| atāptām| atapsyat| kramu pādavikṣepe| 15|  
-(164)
+atāpsīt| atāptām| atapsyat| kramu pādavikṣepe| 15|
 
 vā bhrāśabhlāśabhramukramuklamutrasitruṭila-- |3|1|70|  
-ebhyaḥ śyan vā kartrarthe sārvadhātuke pare| pakṣe śap|  
+ebhyaḥ śyan vā kartrarthe sārvadhātuke pare| pakṣe śap|
+
 kramaḥ parasmaipadeṣu| 7|3|76|  
 kramo dīrghaḥ parasmaipade śiti| krāmyati| krāmati| cakrāma|  
 krimitā| krimiṣyati| krāmyatu| krāmatu| akrāmyat| akrāmat|  
-krāmyet| krāmet| kramyāt| akramīt| akramiṣyat| pā pāne| 16|  
-pādhrādhmāsthāmnādāṇdṛśyartisartiśadasadāṁ pipajighra-
+krāmyet| krāmet| kramyāt| akramīt| akramiṣyat| pā pāne| 16|
 
-dhamatiṣṭhamanayacchapaśyarcchadhauśīyasīdāḥ| 7|3|78|  
-pādīnāṁ pibādayaḥ syuritsaṁjñakaśādau pratyaye| pibādeśo'dantastena na guṇaḥ| pibati|  
-(165)
+pādhrādhmāsthāmnādāṇdṛśyartisartiśadasadāṁ pipajighra-  
+dhamatiṣṭhamanayacchapaśyarcchadhauśīyasīdāḥ| 7|3|78|
+
+pādīnāṁ pibādayaḥ syuritsaṁjñakaśādau pratyaye| pibādeśo'dantastena na guṇaḥ| pibati|
 
 āta au ṇalaḥ |7|1|34|  
-papau|  
-āto lopa iṭi ca| 6|4|64|  
+papau|
+
+āto lopa iṭi ca| 6|4|64|
+
 ajādyorārdhadhātukayoḥ kṅidiṭoḥ parayorāto lopaḥ| papatuḥ|  
 papuḥ| papitha| papātha| papathuḥ| papa| papau| papiva| papima|  
-pātā| pāsyati| pibatu| apibat| pibet|  
-erliṅi |6|4|67|  
+pātā| pāsyati| pibatu| apibat| pibet|
+
+erliṅi |6|4|67|
+
 dhusaṁjñakānāṁ māsthādīnāṁ ca etvaṁ syādhārdhadhātuke kitri liṅi|  
-peyāt| gātistheti sico luk| apāt| apātām|  
+peyāt| gātistheti sico luk| apāt| apātām|
+
 ātaḥ| 3|4|110|  
-sijluki ādantādeva jherjus|  
-(166)
+sijluki ādantādeva jherjus|
 
 usyapadāntāt| 6|1|96|  
 apadāntādakārādusi pararūpamekādeśaḥ| apuḥ| apāsyat|  
-glai harṣakṣaye| 17| glāyati|  
-ādeca upadeśe'śiti| 6|1|45|  
-upadeśe ejantasya dhātorātvaṁ na tu śiti| jaglau| glātā| glā-
+glai harṣakṣaye| 17| glāyati|
 
-syati| glāyatu| aglāyat| glāyet|  
-vānyasya saṁyogādeḥ| 6|4|68|  
-dhumāsthāderanyasya saṁyogāderdhātorāta etvaṁ vārdhadhātuke kiti
+ādeca upadeśe'śiti| 6|1|45| upadeśe ejantasya dhātorātvaṁ na tu śiti| jaglau| glātā| glāsyati| glāyatu| aglāyat| glāyet|
 
-liṅi| gleyāt| glāyāt|  
-(167)
+vānyasya saṁyogādeḥ| 6|4|68|
+
+dhumāsthāderanyasya saṁyogāderdhātorāta etvaṁ vārdhadhātuke kiti  
+liṅi| gleyāt| glāyāt|
 
 yamaramanamātāṁ sak ca | 7|2|73|  
 eṣāṁ sak syādebhyaḥ sica iṭ syāt parasmaipadeṣu| aglāsīt|  
-aglāsyat| hvṛ kauṭilye| 18| hvarati|  
+aglāsyat| hvṛ kauṭilye| 18| hvarati|
+
 ṛtaśca saṁyogāderguṇaḥ| 7|4|10|  
 ṛdantasya saṁyogāderaṅgasya guṇo liṭi| upadhāyā vṛddhiḥ|  
 jahvāra| jahvaratuḥ| jahvaruḥ| jahvartha| jahvarathuḥ| jahvara| jahvāra|  
-jahvara| jahvariva| jahvarima| hvartā|  
+jahvara| jahvariva| jahvarima| hvartā|
+
 ṛddhanoḥ sye| 7|2|70|  
-ṛto hanteśca syasyeṭ| hvariṣyati| hvaratu| ahvarat| hvaret|  
-guṇo'rtisaṁyogādyoḥ| 7|4|29|  
-(168)
+ṛto hanteśca syasyeṭ| hvariṣyati| hvaratu| ahvarat| hvaret|
 
-arteḥ saṁyogāderṛdantasya ca guṇo yaki yādāvārdhadhātuke li-
+guṇo'rtisaṁyogādyoḥ| 7|4|29|
 
-ṅi ca| hvaryāt| ahvārṣīt| ahvariṣyat| śru śravaṇe| 19|  
+arteḥ saṁyogāderṛdantasya ca guṇo yaki yādāvārdhadhātuke liṅi ca| hvaryāt| ahvārṣīt| ahvariṣyat| śru śravaṇe| 19|
+
 śruvaḥ śṛ ca| 3|1|74|  
-śruvaḥ śṛ ityādeśaḥ syāt| śnupratyayaśca| śṛṇoti|  
+śruvaḥ śṛ ityādeśaḥ syāt| śnupratyayaśca| śṛṇoti|
+
 sārvadhātukamapit| 1|2|4|  
-apit sārvadhātukaṁ ṅidvat| śṛṇutaḥ|  
+apit sārvadhātukaṁ ṅidvat| śṛṇutaḥ|
+
 huśnuvoḥ sārvadhātuke| 6|4|87|  
 huśnuvoranekāco'saṁyogapūrvasyovarṇasya yaṇ syādaci sārvadhātuke|  
-śṛṇvanti| śṛṇoṣi| śṛṇuthaḥ| śṛṇutha| śṛṇomi|  
+śṛṇvanti| śṛṇoṣi| śṛṇuthaḥ| śṛṇutha| śṛṇomi|
+
 lopaścāsyānyatarasyāṁ mvoḥ | 6|4|107|  
-asaṁyogapūrvasya pratyayokārasya lopo vā mvoḥ parayoḥ| śṛṇvaḥ|  
-(169)
+asaṁyogapūrvasya pratyayokārasya lopo vā mvoḥ parayoḥ| śṛṇvaḥ|
 
 śṛṇuvaḥ| śṛṇmaḥ| śṛṇumaḥ| śuśrāva| śuśruvatuḥ| śuśruvuḥ|  
 śuśrotha| śuśruvathuḥ| śuśruva| śuśrāva| śuśruva| śuśruma| śrotā|  
-śroṣyati| śṛṇotu| śṛṇutām| śṛṇvantu|  
-utaśca pratyayādasaṁyogapūrvāt| 6|4|106|  
+śroṣyati| śṛṇotu| śṛṇutām| śṛṇvantu|
+
+utaśca pratyayādasaṁyogapūrvāt| 6|4|106|
+
 asaṁyogapūrvāat pratyayoto herluk| śṛṇu| śṛṇutāt| śṛṇutamṁ|  
 śṛṇuta| guṇāvādeśau| śṛṇavāni| śṛṇavāva| śṛṇavāma| aśṛṇot|  
 aśṛṇutām| aśṛṇvan| aśṛṇoḥ| aśṛṇutam| aśṛṇuta|  
 aśṛṇavam| aśṛṇva| aśṛṇuva| aśṛṇma| aśṛṇuma| śṛṇuyāt|  
 śṛṇuyātām| śṛṇuyuḥ| śṛṇuyāḥ| śṛṇuyātam| śṛṇuyāta| śṛṇuyām|  
-śṛṇuyāva| śṛṇuyāma| śrūyāt| aśrauṣīt| aśroṣyat| gamlṛ gatau| 20|  
-(170)
+śṛṇuyāva| śṛṇuyāma| śrūyāt| aśrauṣīt| aśroṣyat| gamlṛ gatau| 20|
 
 iṣugamiyamāṁ chaḥ| 7|3|77|  
-esāṁ chaḥ śiti| gacchati| jagāma|  
+esāṁ chaḥ śiti| gacchati| jagāma|
+
 gamahanajanakhanadhasāṁ lopaḥ kṅityanaṅi| 6|4|98|  
 eṣāmupadhāyā lopo'jādau kṅiti na tvaṅi| jagmatuḥ| jagmuḥ|  
 jagamitha| jagantha| jagmathuḥ| jagma| jagāma| jagama| jagmiva|  
-jagmima| gantā|  
+jagmima| gantā|
+
 gameriṭ parasmaipadeṣu| 7|2|58|  
 gameḥ sāderārdhadhātukasyeṭ parasmaipadeṣu| gamiṣyati| gacchatu|  
-agacchat| gacchet| gamyāt|  
-(171)
+agacchat| gacchet| gamyāt|
 
-puṣādidyutādlṛditaḥ parasmaipadeṣu| 3|1|55|  
+puṣādidyutādlṛditaḥ parasmaipadeṣu| 3|1|55|
+
 śyanvikaraṇaṣupāderdyutāderlṛditaśca parasya cleraṅ parasmaipadeṣu|  
-agamat| agamiṣyat|  
+agamat| agamiṣyat|
+
 iti parasmaipadaprakriyā||
 
-edha vṛddhau|1|  
+edha vṛddhau|1|
+
 ṭita ātmanepadānāṁ ṭere| 3|4|79|  
-ṭito lasyātmanepadānāṁ ṭeretvam| edhate|  
-ātau ṅitaḥ| 7|2|81|  
-ataḥ parasya ṅitāmākārasya iy syāt| edhete| edhante|  
-(172)
+ṭito lasyātmanepadānāṁ ṭeretvam| edhate|
 
-thāsaḥ se |3|4|80|  
-ṭito lasya thāsaḥ se syāt| edhase| edhethe| edhadhye| ato
+ātau ṅitaḥ| 7|2|81|
 
-guṇe| edhe| edhāvahe| edhāmahe|  
+ataḥ parasya ṅitāmākārasya iy syāt| edhete| edhante|
+
+thāsaḥ se |3|4|80|
+
+ṭito lasya thāsaḥ se syāt| edhase| edhethe| edhadhye| ato  
+guṇe| edhe| edhāvahe| edhāmahe|
+
 ijādeśca gurumato'nṛcchaḥ |3|1|36|  
-ijādiryodhāturgurumānṛcchatyanyastata ām syālliṭi|  
+ijādiryodhāturgurumānṛcchatyanyastata ām syālliṭi|
+
 āmpratyayavat kṛño'nuprayogasya |1|3|63|  
-ām pratyayo yasmādityatadguṇasaṁvijñāno bahuvrīhiḥ| āmprakṛtyā
+ām pratyayo yasmādityatadguṇasaṁvijñāno bahuvrīhiḥ| āmprakṛtyā  
+tulyamanuprayujyamānāt kṛño'pyātmanepadam|
 
-tulyamanuprayujyamānāt kṛño'pyātmanepadam|  
-(173)
+liṭastajhayoreśirec| 3|4|81| liḍādeśayostajhayoreśirecau staḥ| edhāṁcakre| edhāṁcakrāte| edhāṁcakrire| edhāṁcakṛṣe| edhāṁcakrāthe|
 
-liṭastajhayoreśirec| 3|4|81|  
-liḍādeśayostajhayoreśirecau staḥ| edhāṁcakre| edhāṁcakrāte| edhāṁ-
+iṇaḥ ṣīdhvaṁluṅliṭāṁ dho'ṅgāt| 8|3|78|
 
-cakrire| edhāṁcakṛṣe| edhāṁcakrāthe|  
-iṇaḥ ṣīdhvaṁluṅliṭāṁ dho'ṅgāt| 8|3|78|  
-iṇantādaṅgāt pareṣāṁ ṣīdhvaṁluṅliṭāṁ dhasya ḍhaḥ| edhāṁcakṛḍhve| edhāṁ-
-
-cakre| edhāṁcakṛvahe| edhāṁcakṛmahe| edhāṁbabhūva| edhāmāsa| edhitā| edhitārau| edhitāraḥ| edhitāse| edhitāsāthe|  
-(174)
+iṇantādaṅgāt pareṣāṁ ṣīdhvaṁluṅliṭāṁ dhasya ḍhaḥ| edhāṁcakṛḍhve| edhāṁcakre| edhāṁcakṛvahe| edhāṁcakṛmahe| edhāṁbabhūva| edhāmāsa| edhitā| edhitārau| edhitāraḥ| edhitāse| edhitāsāthe|
 
 dhi ca| 8|2|25|  
-dhādau pratyaye sasya lopaḥ| edhitādhve|  
-ha eti| 7|4|52|  
-tāsastyoḥ sasya haḥ syādeti pare| edhitāhe| edhitāsvahe| e-
+dhādau pratyaye sasya lopaḥ| edhitādhve|
 
-dhitāsmahe| edhiṣyate| edhiṣyete| edhiṣyante| edhiṣyase| edhi-
+ha eti| 7|4|52| tāsastyoḥ sasya haḥ syādeti pare| edhitāhe| edhitāsvahe| edhitāsmahe| edhiṣyate| edhiṣyete| edhiṣyante| edhiṣyase| edhiṣyethe| edhiṣyadhve| edhiṣye| edhiṣyāvahe| edhiṣyāmahe|
 
-ṣyethe| edhiṣyadhve| edhiṣye| edhiṣyāvahe| edhiṣyāmahe|  
 āmetaḥ| 3|4|90|  
-loṭa eta ām| edhatām| edhetām| edhantām|  
+loṭa eta ām| edhatām| edhetām| edhantām|
+
 savābhyāṁ vāmau| 3|4|91|  
 savābhyāṁ parasya loḍetaḥ kramādvāmau staḥ| edhasva| edhethām|  
-edhadhvam|  
-(175)
+edhadhvam|
 
-eta ai| 3|4|93|  
-loḍutamasya| edhai| edhāvahai| edhāmahai| āṭaśca| aidhata|  
-aidhetām| aidhanta| aidhathāḥ| aidhethām| aidhadhvam| aidhe| aidhā-
+eta ai| 3|4|93|
 
-vahi| edhāmahi|  
+loḍutamasya| edhai| edhāvahai| edhāmahai| āṭaśca| aidhata| aidhetām| aidhanta| aidhathāḥ| aidhethām| aidhadhvam| aidhe| aidhāvahi| edhāmahi|
+
 liṅaḥ sīyuṭ| 3|4|102|  
-salopaḥ| edheta| edheyātām|  
+salopaḥ| edheta| edheyātām|
+
 jhasva ran| 3|4|105|  
-liṅaḥ| edheran| edhethāḥ| edheyāthām| edhedhvan|  
+liṅaḥ| edheran| edhethāḥ| edheyāthām| edhedhvan|
+
 iṭo't| 3|4|106|  
-liṅādeśasya| edheya| edhevahi| edhemahi|  
-suṭtithoḥ |3|4|107|  
-(176)
+liṅādeśasya| edheya| edhevahi| edhemahi|
+
+suṭtithoḥ |3|4|107|
 
 liṅastathoḥ suṭ| yalopaḥ| ārdhadhātukatvāt salopo na| edhiṣīṣṭa|  
 edhiṣīyāstām| edhiṣīran| edhiṣīṣṭhāḥ| edhiṣīyāsthām|  
 edhiṣīdhvam| edhiṣīya| edhiṣīvahi| edhiṣīmahi| aidhiṣṭa|  
-aidhiṣātām|  
-ātmanepadeṣvanataḥ| 7|1|5|  
+aidhiṣātām|
+
+ātmanepadeṣvanataḥ| 7|1|5|
+
 anakārāt parasyātmanepadeṣu jhasyāt syāt| aidhiṣata| aidhiṣṭhāḥ|  
 aidhiṣāthām| aidhiḍhvam| aidhiṣi| aidhiṣvahi| aidhiṣmahi|  
 aidhiṣyata| aidhiṣyetām| aidhiṣyanta| aidhiṣyathāḥ| aidhiṣyethām|  
-aidhiṣyadhvam| aidhiṣye| aidhiṣyāvahi| aidhiṣyāmahi| kamu
-
-kāntau| 2|  
-(177)
+aidhiṣyadhvam| aidhiṣye| aidhiṣyāvahi| aidhiṣyāmahi| kamu  
+kāntau| 2|
 
 kamerṇiṅ |3|1|30|  
-svārthe| ṅittvāt taṅ| kāmayate|  
-ayāmantālvāyyetnviṣṇuṣu| 6|4|55|  
+svārthe| ṅittvāt taṅ| kāmayate|
+
+ayāmantālvāyyetnviṣṇuṣu| 6|4|55|
+
 eṣu ṇeray| kāmayāṁcakre| āyādaya iti ṇiṅ vā| cakame|  
 cakamāte| cakamire| cakamiṣe| cakamāthe| cakamidhve| cakame|  
 cakamivahe| cakamimahe| kāmayitā| kāmayitāse| kamitā|  
 kāmayiṣyate| kamiṣyate| kāmayatām| akāmayata| kāmayeta|  
-kāmayiṣīṣṭa| kamiṣīṣṭa|  
-(178)
+kāmayiṣīṣṭa| kamiṣīṣṭa|
 
 ṇiśridrasrubhyaḥ kartari caṅ| 3|1|48|  
-ṇyantāt syādibhyaśca cleścaṅ kartrarthe luṅi| kāmi ata iti sthite|  
-ṇeraniṭi| 6|4|51|  
-aniḍādāvārdhadhātuke ṇerlopaḥ|  
-ṇau caṅyupadhāyā hrasvaḥ| 7|4|1|  
-caṅpare ṇau yadaṅgaṁ tasyopadhāyā hrasvaḥ|  
-caṅi| 6|1|11|  
-anabhyāsadhātvavayavasyaikācaḥ prathamasya dve sto'jāderdvitīyasya|  
-sanvalladhuni caṅpare'naglope| 7|4|93|  
-caṅpare ṇau yadaṅgaṁ tasya yo'bhyāso ladhuparastasya sanīva kāryaṁ
+ṇyantāt syādibhyaśca cleścaṅ kartrarthe luṅi| kāmi ata iti sthite|
 
-syāṇṇāvaglope'sati|  
-(179)
+ṇeraniṭi| 6|4|51|  
+aniḍādāvārdhadhātuke ṇerlopaḥ|
+
+ṇau caṅyupadhāyā hrasvaḥ| 7|4|1|  
+caṅpare ṇau yadaṅgaṁ tasyopadhāyā hrasvaḥ|
+
+caṅi| 6|1|11|  
+anabhyāsadhātvavayavasyaikācaḥ prathamasya dve sto'jāderdvitīyasya|
+
+sanvalladhuni caṅpare'naglope| 7|4|93|  
+caṅpare ṇau yadaṅgaṁ tasya yo'bhyāso ladhuparastasya sanīva kāryaṁ  
+syāṇṇāvaglope'sati|
 
 sanyataḥ| 7|4|79|  
-abhyāsasyāta it sani|  
-dīrdho ladhoḥ| 7|4|94|  
-ladhorabhyāsasya dīrghaḥ sanvadbhāvaviṣaye| acīkamata| ṇiṅabhā-
+abhyāsasyāta it sani|
 
-vapakṣe|  
+dīrdho ladhoḥ| 7|4|94| ladhorabhyāsasya dīrghaḥ sanvadbhāvaviṣaye| acīkamata| ṇiṅabhāvapakṣe|
+
 kameścleścaṅ vācyaḥ| acakamata| akāmayiṣyata| akamiṣyata|  
-aya gatau| 3| ayate|  
+aya gatau| 3| ayate|
+
 upasargasyāyatau| 8|2|19|  
-ayatāvupasargastharephasya latvam| plāyate| palāyate|  
+ayatāvupasargastharephasya latvam| plāyate| palāyate|
+
 dayāyāsaśca| 3|1|37|  
 ebhya ām liṭi| ayāṁcakre| ayitā| ayiṣyate| ayatām|  
-āyata| ayeta| ayiṣīṣṭa|  
-(180)
+āyata| ayeta| ayiṣīṣṭa|
 
-vibhāṣeṭaḥ| 8|3|79|  
+vibhāṣeṭaḥ| 8|3|79|
+
 iṇaḥ paro ya iṭ tataḥ pareṣāṁ ṣīdhvaṁluṅliṭāṁ dhasya vā ḍhaḥ|  
 ayiṣīdhvam| ayiṣīḍhvam| āyiṣṭa| āyidhvam| āyiḍhvam|  
-āyiṣyata| dyuta dīptau| 4| dyotate|  
-dyutisvāpyoḥ saṁprasāraṇam| 7|4|67|  
-anayorabhyāsasya saṁprasāraṇaṁ syāt| didyute|  
-dhyudbhyo luṅi| 1|3|91|  
-dyutādibhyaḥ parasmaipadaṁ vā luṅi| puṣādītyaṅ| adyutat|  
-adyotiṣṭa| adyotiṣyata| evaṁ śvitā varṇe| 5| ñimidā
+āyiṣyata| dyuta dīptau| 4| dyotate|
 
+dyutisvāpyoḥ saṁprasāraṇam| 7|4|67|  
+anayorabhyāsasya saṁprasāraṇaṁ syāt| didyute|
+
+dhyudbhyo luṅi| 1|3|91|
+
+dyutādibhyaḥ parasmaipadaṁ vā luṅi| puṣādītyaṅ| adyutat|  
+adyotiṣṭa| adyotiṣyata| evaṁ śvitā varṇe| 5| ñimidā  
 snehane| 6| ñiṣvidā snehanamocanayoḥ| 7| - mohanayorityeke|  
 ñikṣvidā cetyeke| ruca dīptāvabhiprītau ca| 8| ghuṭa parivartane| 9|  
 śubha dīptau| 10| kṣubha saṁcalane| 11| ṇabha tubha hiṁsāyām| 12|  
 13| sraṁsu bhraṁsu dhvaṁsu avasraṁsane| 14| 15| 16| dhvaṁsu gatau| 17|  
-sraṁbhu viśvāse| 18| vṛtu vartane| 19| vartate| vavṛte| vartitā|  
-(181)
+sraṁbhu viśvāse| 18| vṛtu vartane| 19| vartate| vavṛte| vartitā|
 
 vṛdbhyaḥ syasanoḥ |1|3|92|  
-vṛtādibhyaḥ pañcabhyo vā parasmaipadaṁ sye sani ca|  
-na vṛdbhyaścaturbhyaḥ |7|2|59|  
+vṛtādibhyaḥ pañcabhyo vā parasmaipadaṁ sye sani ca|
+
+na vṛdbhyaścaturbhyaḥ |7|2|59|
+
 vṛtuvṛdhuśṛdhusyandūbhyaḥ sāderārdhadhātukasyeṇna taṅānayorabhāve|  
 vartsyati| vartiṣyate| vartatām| avartata| varteta| vartiṣīṣṭa|  
-avartiṣṭa| avartsyat| avartiṣyata| dada dāne| 20| dadate|  
-(182)
+avartiṣṭa| avartsyat| avartiṣyata| dada dāne| 20| dadate|
 
-na śasadadavādiguṇānām| 6|4|126|  
-śaserdadervakārādīnāṁ guṇaśabdena vihito yo'kārastasya etvābhyā-
+na śasadadavādiguṇānām| 6|4|126|
 
-salopau na| dadade| dadadāte| dadadire| daditā| dadiṣyate|  
+śaserdadervakārādīnāṁ guṇaśabdena vihito yo'kārastasya etvābhyāsalopau na| dadade| dadadāte| dadadire| daditā| dadiṣyate|
+
 dadatām| adadata| dadeta| dadiṣīṣṭa| adadiṣṭa| adadiṣyata|  
-trapūṣ lajjāyām| 21| trapate|  
+trapūṣ lajjāyām| 21| trapate|
+
 tṝphalabhajatrapaśca| 6|4|122|  
 eṣāmata etvamabhyāsalopaśca kiti liṭi seṭi thali ca| trepe|  
 trapitā| traptā| trapiṣyate| trapsyate| trapatām| atrapata| trapeta|  
-trapiṣīṣṭa| trapsīṣṭa| atrapiṣṭa| atrapta| atrapiṣyata| atrapsyata|  
-ityātmanepadaprakriyā||
+trapiṣīṣṭa| trapsīṣṭa| atrapiṣṭa| atrapta| atrapiṣyata| atrapsyata|
 
-(183)
+ityātmanepadaprakriyā||
 
 śriñ sevāyām| 1|śrayati| śrayate| śiśrāya| śiśriye|  
 śrayitā| śrayiṣyati| śrayiṣyate| śrayatu| śrayatām| aśrayat|  
@@ -2261,244 +2284,235 @@ aśrayata| śrayet| śrayeta| śrīyāt| śrayiṣīṣṭa| caṅ| aśiśriyat|
 aśiśriyata| aśrayiṣyat| aśrayiṣyata| bhṛñ bharaṇe| 2| bharati|  
 bharate| babhāra| babhratuḥ| babhruḥ| babhartha| babhṛva| babhṛma| babhre|  
 babhṛṣe| bhartāsi| bhartāse| bhariṣyati| bhariṣyate| bharatu|  
-bharatām| abharat| abharata| bharet| bhareta|  
-(184)
+bharatām| abharat| abharata| bharet| bhareta|
 
-riṅ śayagliṅkṣu |7|4|28|  
-śe yaki yādāvārdhadhātuke liṅi ṛto riṅ| rīṅi prakṛte riṅ-
+riṅ śayagliṅkṣu |7|4|28| śe yaki yādāvārdhadhātuke liṅi ṛto riṅ| rīṅi prakṛte riṅvidhānasāmarthyāddīrgho na| bhriyāt|
 
-vidhānasāmarthyāddīrgho na| bhriyāt|  
-uśca| 1|2|12|  
-ṛvarṇāntāt parau jhalādī liṅsicau kitau stastaṅi| bhṛṣīṣṭa| bhūṣīyā-
+uśca| 1|2|12|
 
-stām| abhārṣīt|  
-hrasvādaṅgāt| 8|2|27|  
-sico lopo jhali| abhṛta| abhariṣyat| abhariṣyata| hṛñ
+ṛvarṇāntāt parau jhalādī liṅsicau kitau stastaṅi| bhṛṣīṣṭa| bhūṣīyāstām| abhārṣīt|
 
+hrasvādaṅgāt| 8|2|27|
+
+sico lopo jhali| abhṛta| abhariṣyat| abhariṣyata| hṛñ  
 haraṇe| 3| harati| harate| jahāra| jahre| jahartha| jahriva|  
 jahrima| jahriṣe| hartā| hariṣyati| hariṣyate| haratu| haratām|  
 aharat| aharata| haret| hareta| hriyāt| hṛṣīṣṭa| hṛṣīyāstām|  
 ahārṣīt| ahṛta| ahariṣyat| ahariṣyata| dhṛñ dhāraṇe| 4|  
-dharati| dharate| ṇīñ prāpaṇe| 5| nayati| nayate| ḍupacaṣ pāke|  
-(185)
+dharati| dharate| ṇīñ prāpaṇe| 5| nayati| nayate| ḍupacaṣ pāke|
 
-6| pacati| pacate| papāca| pecitha| papaktha| pece| paktā|  
-bhaja sevāyām| 7| bhajati| bhajate| babhāja| bheje| bhaktā|  
-bhakṣyati| bhakṣyate| abhākṣīt| abhakta| abhakṣātām| yaja devapūjā-
+6| pacati| pacate| papāca| pecitha| papaktha| pece| paktā| bhaja sevāyām| 7| bhajati| bhajate| babhāja| bheje| bhaktā| bhakṣyati| bhakṣyate| abhākṣīt| abhakta| abhakṣātām| yaja devapūjāsaṁgatikaraṇadāneṣu| 8| yajati| yajate|
 
-saṁgatikaraṇadāneṣu| 8| yajati| yajate|  
 liṭyabhyāsasyobhayeṣām| 6|1|17|  
-vacyādīnāṁ grahyādīnāṁ cābhyāsasya saṁprasāraṇaṁ liṭi| iyāja|  
-(186)
+vacyādīnāṁ grahyādīnāṁ cābhyāsasya saṁprasāraṇaṁ liṭi| iyāja|
 
 vacisvapiyajādīnāṁ kiti| 6|1|15|  
 vacisvapyoryajādīnāṁ ca saṁprasāraṇaṁ kiti| ījatuḥ| ījuḥ| iyajitha|  
-iyaṣṭha| īje| yaṣṭā|  
+iyaṣṭha| īje| yaṣṭā|
+
 ṣaḍhoḥ kaḥ si| 8|2|41|  
 ṣasya ḍhasya ca kaḥ syāt sakāre pare| yakṣyati| yakṣyate|  
 ijyāt| yakṣīṣṭa| ayākṣīt| ayaṣṭa| vaha prāpaṇe| 9| vahati|  
-vahate| uvāha| ūhatuḥ| ūhuḥ| uvahitha|  
-jhaṣastathordho'dhaḥ |8|2|40|  
-jhaṣaḥ parayostathordhaḥ syānna tu dadhāteḥ|  
-(187)
+vahate| uvāha| ūhatuḥ| ūhuḥ| uvahitha|
 
-ḍho ḍhe lopaḥ| 8|3|13|  
+jhaṣastathordho'dhaḥ |8|2|40|  
+jhaṣaḥ parayostathordhaḥ syānna tu dadhāteḥ|
+
+ḍho ḍhe lopaḥ| 8|3|13|
+
 sahivahorodavarṇasya| 6|3|112|  
 ḍhalopaḥ| uvoḍha| uhe| voḍhā| vakṣyati| avākṣīt| avoḍhām|  
 avākṣuḥ| avākṣīḥ| avoḍham| avoḍha| avākṣam| avākṣva|  
 avākṣma| avoḍha| avakṣātām| avakṣata| avoḍhāḥ| avakṣāthām|  
-avoḍhvam| avakṣi| avakṣvahi| avakṣmahi|  
+avoḍhvam| avakṣi| avakṣvahi| avakṣmahi|
+
 iti bhvādayaḥ||
 
-| adādayaḥ|  
-ada bhakṣaṇe| 1|  
+| adādayaḥ|
+
+ada bhakṣaṇe| 1|
+
 adiprabhṛtibhyaḥ śapaḥ| 2|4|72|  
 luk syāt| atti| attaḥ| adanti| atsi| atthaḥ| attha|  
-admi| advaḥ| admaḥ|  
-(188)
+admi| advaḥ| admaḥ|
 
 liṭyanyatarasyām| 2|4|40|  
-ado ghaslṛ syāt| jadhāsa| upadhālopaḥ| ghasya cartvam|  
-śāsivasidhasīnāṁ ca |8|3|60|  
-iṇkubhyāmeṣāṁ sasya ṣaḥ| jakṣatuḥ| jakṣuḥ| jaghasitha| jakṣathuḥ|  
-jakṣa| jaghāsa| jakṣiva| jakṣima| āda| ādatuḥ| āduḥ|  
-iḍattyartivyayatīnām| 7|2|66|  
-ad ṛ vyeñ ebhyasthalo nityamiṭ syāt| āditha| attā|  
-atsyati| attu| attāt| atām| adantu|  
-hujhalabhyo herdhiḥ| 6|4|101|  
-(189)
+ado ghaslṛ syāt| jadhāsa| upadhālopaḥ| ghasya cartvam|
 
-addhi| attāt| attam| atta| adāni| adāva| adāma|  
-adaḥ sarveṣām| 7|3|100|  
+śāsivasidhasīnāṁ ca |8|3|60|
+
+iṇkubhyāmeṣāṁ sasya ṣaḥ| jakṣatuḥ| jakṣuḥ| jaghasitha| jakṣathuḥ|  
+jakṣa| jaghāsa| jakṣiva| jakṣima| āda| ādatuḥ| āduḥ|
+
+iḍattyartivyayatīnām| 7|2|66|
+
+ad ṛ vyeñ ebhyasthalo nityamiṭ syāt| āditha| attā|  
+atsyati| attu| attāt| atām| adantu|
+
+hujhalabhyo herdhiḥ| 6|4|101|
+
+addhi| attāt| attam| atta| adāni| adāva| adāma|
+
+adaḥ sarveṣām| 7|3|100|
+
 ado'pṛktasārvadhātukasyāṭ syāt| ādat| āttām| ādan|  
 ādaḥ| āttam| ātta| ādam| ādva| ādma| adyāt| adyātām|  
-adyuḥ| adyāt| adyāstām| adyāsuḥ|  
+adyuḥ| adyāt| adyāstām| adyāsuḥ|
+
 luṅsanorghaslṛ| 2|4|37|  
 adaḥ| aṅ| aghasat| ātsyat| hana hiṁsāgatyoḥ| 2|  
-hanti|  
-anudāttopadeśavanatitanotyādīnāmanunāsikalopo
+hanti|
 
-jhali kṅiti| 6|4|37|  
-anunāsikāntānāmeṣāṁ lopaḥ kiti ṅiti| yamiraminamigamihani-
+anudāttopadeśavanatitanotyādīnāmanunāsikalopo  
+jhali kṅiti| 6|4|37|
 
-manyatayo'nudāttopadeśāḥ| tanu kṣaṇu kṣiṇu ṛṇu tṛṇu ghṛṇu vanu manu
-
-(190)
+anunāsikāntānāmeṣāṁ lopaḥ kiti ṅiti| yamiraminamigamihanimanyatayo'nudāttopadeśāḥ| tanu kṣaṇu kṣiṇu ṛṇu tṛṇu ghṛṇu vanu manu
 
 tanotyādayaḥ| hataḥ| dhnanti| haṁsi| hathaḥ| hatha| hanmi|  
-hanvaḥ| hanmaḥ| jaghāna| jaghnatuḥ| jaghnuḥ|  
+hanvaḥ| hanmaḥ| jaghāna| jaghnatuḥ| jaghnuḥ|
+
 abhyāsācca| 7|3|55|  
 hanterhasya kutvam| jaghanitha| jaghantha| jaghnathuḥ| jaghna|  
 jaghāna| jaghana| jaghniva| jaghnima| hantā| haniṣyati| hantu|  
-hatāt| hatām| ghnantu|  
-(191)
+hatāt| hatām| ghnantu|
 
 hanterjaḥ| 6|4|36|  
-hau|  
-asiddhavadatrābhāt| 6|4|22|  
-ita ūrdhvamāpādasamāpterābhīyam| samānāśraye tasmin kartavye
+hau|
 
+asiddhavadatrābhāt| 6|4|22|
+
+ita ūrdhvamāpādasamāpterābhīyam| samānāśraye tasmin kartavye  
 tadasiddham| iti jasyāsiddhatvānna herluk| jahi| hatāt|  
 hatam| hata| hanāni| hanāva| hanāma| ahan| ahatām| adhnan|  
-ahan| ahatam| ahata| ahanam| ahanva| ahanma| hanyāt|  
-ārdhadhātuke| 2|4|35|  
-(192)
+ahan| ahatam| ahata| ahanam| ahanva| ahanma| hanyāt|
 
-ityadhikṛtya|  
-hano vadha liṅi| 2|4|42|  
-luṅi ca| 2|4|43|  
-vadhyāt| vadhyāstām| avadhīt| ahaniṣyat| yu miśraṇāmi-
+ārdhadhātuke| 2|4|35|
 
-śraṇayoḥ| 3|  
-uto vṛddhirluki hali| 7|3|89|  
+ityadhikṛtya|
+
+hano vadha liṅi| 2|4|42|
+
+luṅi ca| 2|4|43| vadhyāt| vadhyāstām| avadhīt| ahaniṣyat| yu miśraṇāmiśraṇayoḥ| 3|
+
+uto vṛddhirluki hali| 7|3|89|
+
 lugviṣaya uto vṛddhiḥ piti halādau sārvadhātuke na tvabhyastasya|  
 yauti| yutaḥ| yuvanti| yauṣi| yuthaḥ| yutha| yaumi| yuvaḥ| yusaḥ|  
 yuyāva| yavitā| yaviṣyati| yautu| yutāt| ayaut| ayutām|  
-ayuvan| yuyāta| iha vṛddhirna bhāṣye picca ṅinna ṅicca pinneti
-
+ayuvan| yuyāta| iha vṛddhirna bhāṣye picca ṅinna ṅicca pinneti  
 vyākhyānāt| yuyātām| yuyuḥ| yūyāt| yūyāstām| yūyāsuḥ|  
 ayāvīt| ayaviṣyat| yā prāpaṇe| 4| yāti| yātaḥ| yānti|  
-yayau| yātā| yāsyati| yātu| ayāt| ayātām|  
-(193)
+yayau| yātā| yāsyati| yātu| ayāt| ayātām|
 
-laṅaḥ śākaṭāyanasyaiva| 3|4|111|  
+laṅaḥ śākaṭāyanasyaiva| 3|4|111|
+
 ādantāllaṅo jherjus vā| ayuḥ| ayān| yāyāt| yāyātām|  
 yāyuḥ| yāyāt| yāyāstām| yāyāsuḥ| ayāsīt| ayāsyat|  
-evaṁ vā gatigandhanayoḥ| 5| bhā dīptau| 6| ṣṇā śauce| 7| śrā
-
+evaṁ vā gatigandhanayoḥ| 5| bhā dīptau| 6| ṣṇā śauce| 7| śrā  
 pāke| 8| drā kutsāyāṁ gatau| 9| psā bhakṣaṇe| 10| rā dāne|  
 11| lā ādāne| 12| dāp lavane| 13| khyā prakathane| 14|  
-ayaṁ sārvadhātuka eva prayoktavyaḥ| vida jñāne| 15|  
-(194)
+ayaṁ sārvadhātuka eva prayoktavyaḥ| vida jñāne| 15|
 
-vido laṭo vā| 3|4|83|  
+vido laṭo vā| 3|4|83|
+
 vetterlaṭaḥ parasmaipadānāṁ ṇalādayo vā| veda| vidatuḥ| viduḥ|  
-vettha| vidathuḥ| vida| veda| vidva| vidma| pakṣe| vetti| vittaḥ| vidanti|  
+vettha| vidathuḥ| vida| veda| vidva| vidma| pakṣe| vetti| vittaḥ| vidanti|
+
 uṣavidajāgṛbhyo'nyatarasyām| 3|1|38|  
 ebhyo liṭyām vā| videradantatvapratijñānādāmi na guṇaḥ|  
-vidāṁcakāra| viveda| veditā| vediṣyati|  
-(195)
+vidāṁcakāra| viveda| veditā| vediṣyati|
 
-vidāṁkurvantvityanyatarasyām| 3|1|41|  
-vetterloṭyām guṇābhāvo loṭo lugloḍantakarotyanuprayogaśca nipā-
+vidāṁkurvantvityanyatarasyām| 3|1|41|
 
-tyate| puruṣavacane na vivakṣyete| vidāṁkarotu|  
+vetterloṭyām guṇābhāvo loṭo lugloḍantakarotyanuprayogaśca nipātyate| puruṣavacane na vivakṣyete| vidāṁkarotu|
+
 tanādikṛñbhya uḥ| 3|1|79|  
-śapo'pavādaḥ|  
-ata ut sārvadhātuke| 6|4|110|  
-upratyayāntasya kṛño'ta ut sārvadhātuke kṅiti| vidāṁkuru-
+śapo'pavādaḥ|
 
-tāt| vidāṁkurutām| vidāṁkurvantu| vidāṁkuru| vidāṁkaravāṇi|  
-avet| avittām| aviduḥ|  
-daśca| 8|2|75|  
-(196)
+ata ut sārvadhātuke| 6|4|110|
+
+upratyayāntasya kṛño'ta ut sārvadhātuke kṅiti| vidāṁkurutāt| vidāṁkurutām| vidāṁkurvantu| vidāṁkuru| vidāṁkaravāṇi|
+
+avet| avittām| aviduḥ|
+
+daśca| 8|2|75|
 
 dhātordasya padāntasya sipi rurvā| aveḥ| avet| vidyāt|  
-vidyāstām| avedīt| avediṣyat| asa bhuvi| 16| asti|  
+vidyāstām| avedīt| avediṣyat| asa bhuvi| 16| asti|
+
 śnasorallopaḥ| 6|4|111|  
 snasyāsteścāto lopaḥ sārvadhātuke kṅiti| staḥ| santi|  
-asi| sthaḥ| stha| asmi| svaḥ| smaḥ|  
-upasarvaprādurbhyāmastiryacparaḥ| 8|3|87|  
+asi| sthaḥ| stha| asmi| svaḥ| smaḥ|
+
+upasarvaprādurbhyāmastiryacparaḥ| 8|3|87|
+
 upasargeṇaḥ prādusaścāsteḥ sasya ṣo yakāre'ci ca pare| niṣyāt|  
-praniṣanti| prāduḥṣanti| yacparaḥ kim| abhistaḥ|  
-asterbhūḥ| 2|4|52|  
-(197)
+praniṣanti| prāduḥṣanti| yacparaḥ kim| abhistaḥ|
+
+asterbhūḥ| 2|4|52|
 
 ārdhadhātuke| babhūva| bhavitā| bhaviṣyati| astu| stāt|  
-stām| santu|  
-dhvasoreddhāvabhyāsalopaśca| 6|4|119|  
+stām| santu|
+
+dhvasoreddhāvabhyāsalopaśca| 6|4|119|
+
 ghorasteścaitvaṁ syāddhāvabhyāsalopaśca edhi| stāt| stam|  
 sta| asāni| asāva| asāma| āsīt| āstām| āsan|  
-syāt| syātām| syuḥ| bhūyāt| abhūt| abhaviṣyat| iṇ
+syāt| syātām| syuḥ| bhūyāt| abhūt| abhaviṣyat| iṇ  
+gatau| 17| eti| itaḥ|
 
-gatau| 17| eti| itaḥ|  
 iṇo yaṇ| 6|4|81|  
-ajādau pratyaye pare| yanti|  
-abhyāsasyāsavarṇe| 6|4|78|  
-i-uvarṇayoriyaṅuvaṅau sto'savarṇe'ci| iyāya|  
-(198)
+ajādau pratyaye pare| yanti|
 
-dīrgha iṇaḥ kmiti| 7|4|69|  
+abhyāsasyāsavarṇe| 6|4|78|  
+i-uvarṇayoriyaṅuvaṅau sto'savarṇe'ci| iyāya|
+
+dīrgha iṇaḥ kmiti| 7|4|69|
+
 iṇo'bhyāsasya dīrghaḥ kiti liṭi| īyatuḥ| īyuḥ| iyayitha|  
 iyetha| etā| eṣyati| etu| et| etām| āyan| iyāt|  
-īyāt|  
-eterliṅi| 7|4|24|  
-upasargāt parasya iṇo'ṇo hrasva ārdhadhātuke kiti liṅi|  
-niriyāt| ubhayat āśrayaṇe nāntādivat| abhiyāt| aṇaḥ
+īyāt|
 
-kim| sameyāt|  
-(199)
+eterliṅi| 7|4|24|
+
+upasargāt parasya iṇo'ṇo hrasva ārdhadhātuke kiti liṅi|  
+niriyāt| ubhayat āśrayaṇe nāntādivat| abhiyāt| aṇaḥ  
+kim| sameyāt|
 
 iṇo gā luṅi |2|4|45|  
-gātistheti sico luk| agāt| aiṣyat| śīṅ svapte| 18|  
+gātistheti sico luk| agāt| aiṣyat| śīṅ svapte| 18|
+
 śīṅaḥ sārvadhātuke guṇaḥ |7|4|21|  
-śete| śayāte|  
-śīṅo ruṭ| 7|1|6|  
-śīṅo jhādeśasyāto ruṭ| śerate| śeṣe| śayāthe| śedhve|  
-śaye| śevahe| śemahe| śiśye| śiśyāte| śiśyire| śayitā|  
-śayiṣyate| śetām| śayātām| śeratām| aśeta| aśayātām|  
-aśerata| śayīta| śayīyātām| śayīren| śayiṣīṣṭa| aśayiṣṭa|  
-aśayiṣyata| iṅ adhyayane| 19| iṅikāvadhyupasargato na vyabhi-
+śete| śayāte|
 
-carataḥ| adhīte| adhīyāte| adhīyate|  
-(200)
+śīṅo ruṭ| 7|1|6|
 
-gāṅ liṭi| 2|4|49|  
-iṅaḥ| adhijage| adhyetā| adhyeṣyate| adhītām| adhīyā-
+śīṅo jhādeśasyāto ruṭ| śerate| śeṣe| śayāthe| śedhve| śaye| śevahe| śemahe| śiśye| śiśyāte| śiśyire| śayitā| śayiṣyate| śetām| śayātām| śeratām| aśeta| aśayātām| aśerata| śayīta| śayīyātām| śayīren| śayiṣīṣṭa| aśayiṣṭa| aśayiṣyata| iṅ adhyayane| 19| iṅikāvadhyupasargato na vyabhicarataḥ| adhīte| adhīyāte| adhīyate|
 
-tām| adhīyatām| adhīṣva| adhīyāthām| adhīdhvam| adhya-
+gāṅ liṭi| 2|4|49|
 
-yai| adhyayāvahai| adhyayāmahai| adhyaita| adhyaiyātām| adhyai-
+iṅaḥ| adhijage| adhyetā| adhyeṣyate| adhītām| adhīyātām| adhīyatām| adhīṣva| adhīyāthām| adhīdhvam| adhyayai| adhyayāvahai| adhyayāmahai| adhyaita| adhyaiyātām| adhyaiyata| adhyaithāḥ| adhyaiyāthām| adhyaidhvam| adhyaiyi| adhyaivahi| adhyaimahi| adhīyīta| adhīyīyātām| adhīyīran| adhyeṣīṣṭa|
 
-yata| adhyaithāḥ| adhyaiyāthām| adhyaidhvam| adhyaiyi| adhyaiva-
+vibhāṣā luṅlṛṅoḥ |2|4|50|
 
-hi| adhyaimahi| adhīyīta| adhīyīyātām| adhīyīran| adhyeṣīṣṭa|  
-vibhāṣā luṅlṛṅoḥ |2|4|50|  
-(201)
+iṅo gāṅ|
 
-iṅo gāṅ|  
 gāṅkuṭādibhyo'ñṇinṅit| 1|2|1|  
-gāṅādeśāt kuṭādibhyaścāñṇitaḥ pratyayā ṅitaḥ syuḥ|  
-ghumāsthāgāpājahātisāṁ hali| 6|4|66|  
-eṣāmāta īt syāddhalādau kṅityārdhadhātuke| adhyagīṣṭa| adhyai-
+gāṅādeśāt kuṭādibhyaścāñṇitaḥ pratyayā ṅitaḥ syuḥ|
 
-ṣṭa| adhyagīṣyata| adhyaiṣyata| duha prapūraṇe| 20| dogdhi| du-
+ghumāsthāgāpājahātisāṁ hali| 6|4|66| eṣāmāta īt syāddhalādau kṅityārdhadhātuke| adhyagīṣṭa| adhyaiṣṭa| adhyagīṣyata| adhyaiṣyata| duha prapūraṇe| 20| dogdhi| dugdhaḥ| duhanti| dhokṣi| dugdhe| duhāte| duhate| dhukṣe| duhāthe| dhugdhve| duhe| duhvahe| duhmahe| dudoha| duduhe| dogdhā|
 
-gdhaḥ| duhanti| dhokṣi| dugdhe| duhāte| duhate| dhukṣe| duhā-
-
-the| dhugdhve| duhe| duhvahe| duhmahe| dudoha| duduhe| dogdhā|  
 dhokṣyati| dhokṣyate| dogdhu| dugdhāt| dugdhām| duhantu| dugdhi|  
 dugdhāt| dugdham| dugdha| dohāni| dugdhām| duhātām| duhatām|  
 dhukṣva| duhāthām| dhugdhvam| dohai| dohāvahai| dohāmahai|  
 adhok| adugdhām| aduhan| adoham| adugdha| aduhātām|  
-aduhata| adhugdhvam| duhyāt| duhīta|  
-(202)
+aduhata| adhugdhvam| duhyāt| duhīta|
 
 liṅsicāvātmanepadeṣu| 1|2|11|  
-iksamīpāddhalaḥ parau jhalādī liṅsicau kitau stastaṅi| dhukṣīṣṭa|  
+iksamīpāddhalaḥ parau jhalādī liṅsicau kitau stastaṅi| dhukṣīṣṭa|
+
 śala igupadhādaniṭaḥ ksaḥ| 3|1|45|  
-igupadho yaḥ śalantastasmādaniṭaścleḥ ksādeśaḥ| adhukṣat|  
-(203)
+igupadho yaḥ śalantastasmādaniṭaścleḥ ksādeśaḥ| adhukṣat|
 
 lugvā duhadihalihaguhāmātmanepade dantye| 7|3|73|  
 eṣāṁ ksasya lugvā dantye taṅi| adugdha| adhukṣata|  
@@ -2510,474 +2524,422 @@ liha| āsvādane| 22| leḍhi| līḍhaḥ| lihanti| lekṣi| līḍhe|
 lihāte| lihate| likṣe| lihāthe| līḍhve| lileha| lilihe|  
 leḍhāsi| leḍhāse| lekṣyati| lekṣyate| leḍhu| līḍhāt| līḍhām|  
 lihantu| līḍhi| lehāni| līḍhām| aleṭ| aleḍ| alikṣat|  
-alikṣata| alīḍha| alekṣyat| alekṣyata| brūñ vyaktāyāṁ
+alikṣata| alīḍha| alekṣyat| alekṣyata| brūñ vyaktāyāṁ  
+vāci| 23|
 
-vāci| 23|  
-(204)
+bruvaḥ pañcānāmādita āho bruvaḥ| 3|4|84| bruvo la-ustibādīvāṁ pañcānāṁ ṇalādayaḥ pañca vā syurbruvaścāhādeśaḥ| āha| āhatuḥ| āhuḥ|
 
-bruvaḥ pañcānāmādita āho bruvaḥ| 3|4|84|  
-bruvo la-ustibādīvāṁ pañcānāṁ ṇalādayaḥ pañca vā syurbruvaścāhā-
-
-deśaḥ| āha| āhatuḥ| āhuḥ|  
 āhasthaḥ |8|2|35|  
-jhali| cartvam| āttha| āhathuḥ|  
+jhali| cartvam| āttha| āhathuḥ|
+
 bruva īṭ| 7|3|93|  
 bruvo halādeḥ pita īṭ| bravīti| brūtaḥ| bruvanti| brūte|  
-bruvāte| bravate|  
-(205)
+bruvāte| bravate|
 
 bruvo vaciḥ| 2|4|53|  
 ārdhadhātuke| uvāca| ūcatuḥ| ūcuḥ| uvacitha| uvaktha|  
 ūce| vaktā| vakṣyati| vakṣyate| bravītu| brūtāt| brūtām| bruvantu|  
 brūhi| bravāṇi| brūtām| bravai| abravīt| aṁbrūta| brūyāt|  
-bruvīta| ucyāt| vakṣīṣṭa|  
-asyativaktikhyātibhyo'ṅ| 3|1|52|  
-cleḥ|  
-vaca um| 7|4|20|  
-aṅi pare| avocat| avakṣyat| avakṣyata|  
-carkarītaṁ ca| carkarītamiti yaṅlugantaṁ tadadādau bodhyam| ūrṇuñ
+bruvīta| ucyāt| vakṣīṣṭa|
 
-ācchādane |24|  
-(206)
+asyativaktikhyātibhyo'ṅ| 3|1|52|  
+cleḥ|
+
+vaca um| 7|4|20|  
+aṅi pare| avocat| avakṣyat| avakṣyata|
+
+carkarītaṁ ca| carkarītamiti yaṅlugantaṁ tadadādau bodhyam| ūrṇuñ  
+ācchādane |24|
 
 ūrṇotervibhāṣā| 7|3|90|  
 vṛddhirhalādau piti sārvadhātuke| ūrṇauti| urṇoti| ūrṇutaḥ|  
-ūrṇuvanti| ūrṇute| ūrṇuvāte| ūrṇuvate|  
-ūrṇoterām neti vācyam|  
+ūrṇuvanti| ūrṇute| ūrṇuvāte| ūrṇuvate|
+
+ūrṇoterām neti vācyam|
+
 na ndrāḥ saṁyogādayaḥ| 6|1|3|  
 acaḥ parāḥ saṁyogādayo nadarā dvirna bhavanti| nuśabdasya dvitvam|  
-ūrṇunāva| ūrṇunuvatuḥ| ūrṇunuvuḥ|  
-vibhāṣorṇoḥ| 1|2|3|  
-iḍādipratyayo ṅit syāt| ūrṇunuvitha| ūrṇunavitha| ūrṇuvi-
+ūrṇunāva| ūrṇunuvatuḥ| ūrṇunuvuḥ|
 
-tā| ūrṇavitā| ūrṇuviṣyati| ūrṇaviṣyati| ūrṇautu| ūrṇotu|  
-ūrṇavāni| ūrṇavai|  
-(207)
+vibhāṣorṇoḥ| 1|2|3| iḍādipratyayo ṅit syāt| ūrṇunuvitha| ūrṇunavitha| ūrṇuvitā| ūrṇavitā| ūrṇuviṣyati| ūrṇaviṣyati| ūrṇautu| ūrṇotu|
 
-guṇo'pṛkte| 7|3|91|  
+ūrṇavāni| ūrṇavai|
+
+guṇo'pṛkte| 7|3|91|
+
 ūrṇoterguṇo'pṛktahalādau piti sārvadhātuke| aurṇot| aurṇoḥ|  
-ūrṇuyāt| ūrṇuyāḥ| ūrṇuvīta| ūrṇūyāt| ūrṇuviṣīṣṭa| ūrṇaviṣīṣṭa|  
-ūrṇotervibhāṣā| 7|2|6|  
-iḍādau parasmaipade sici vṛddhiḥ| pakṣe guṇaḥ| aurṇāvīt| au-
+ūrṇuyāt| ūrṇuyāḥ| ūrṇuvīta| ūrṇūyāt| ūrṇuviṣīṣṭa| ūrṇaviṣīṣṭa|
 
-rṇavīt| aurṇuvīt| aurṇāviṣṭām| aurṇaviṣṭām| aurṇuviṣṭām|  
-aurṇuviṣṭa| aurṇaviṣṭa| aurṇuviṣyata| aurṇaviṣyata|  
+ūrṇotervibhāṣā| 7|2|6| iḍādau parasmaipade sici vṛddhiḥ| pakṣe guṇaḥ| aurṇāvīt| aurṇavīt| aurṇuvīt| aurṇāviṣṭām| aurṇaviṣṭām| aurṇuviṣṭām|
+
+aurṇuviṣṭa| aurṇaviṣṭa| aurṇuviṣyata| aurṇaviṣyata|
+
 ityadādayaḥ||
 
-(208)
+| juhotyādayaḥ|
 
-| juhotyādayaḥ|  
 hu dānādanayoḥ| 1|  
 juhotyādibhyaḥ śluḥ| 2|4|75|  
-śapaḥ|  
+śapaḥ|
+
 ślau | 6|1|10|  
-dhātordve staḥ| juhoti| juhutaḥ|  
+dhātordve staḥ| juhoti| juhutaḥ|
+
 adabhyastāt| 7|1|4|  
-jhasya| huśnuvoriti yaṇ| juhvati|  
-bhīhrībhṛhuvāṁ śluvacca| 3|1|39|  
+jhasya| huśnuvoriti yaṇ| juhvati|
+
+bhīhrībhṛhuvāṁ śluvacca| 3|1|39|
+
 ebhyo liṭyām vā syādāmi ślāviva kāryaṁ ca| juhavāṁcakāra|  
 juhāva| hotā| hoṣyati| juhotu| juhutāt| juhutām| juhvatu|  
-juhudhi| juhavāni| ajuhot| ajuhutām|  
-(209)
+juhudhi| juhavāni| ajuhot| ajuhutām|
 
 jusi ca |7|3|83|  
 igantāṅgasya guṇo'jādau jusi| ajuhavuḥ| juhuyāt| hūyāt|  
-ahauṣīt| ahoṣyat| ñibhī bhaye| 2| bibheti|  
-bhiyo'nyatarasyām| 6|4|115|  
-iḥ syāddhalādau kṅiti sārvadhātuke| bibhitaḥ| bibhītaḥ|  
-bibhyati|  bibhayāṁcakāra| bibhāya| bhetā| bheṣyati| bibhetu|  
-bibhitāt| bibhītāt| abibhet| bibhiyāt| vibhīyāt| bhīyāt|  
-abhaiṣīt| abheṣyat| hrī lajjāyām| 3| jihreti| jihrītaḥ|  
-jihriyati| jihrayāṁcakāra| jihrāya| hretā| hreṣyati| jihretu|  
-ajihret| jihrīyāt| hrīyāt| ahraiṣīt| ahreṣyat| pṝ pālanapūra-
+ahauṣīt| ahoṣyat| ñibhī bhaye| 2| bibheti|
 
-ṇayoḥ| 4|  
-(210)
+bhiyo'nyatarasyām| 6|4|115| iḥ syāddhalādau kṅiti sārvadhātuke| bibhitaḥ| bibhītaḥ| bibhyati| bibhayāṁcakāra| bibhāya| bhetā| bheṣyati| bibhetu| bibhitāt| bibhītāt| abibhet| bibhiyāt| vibhīyāt| bhīyāt| abhaiṣīt| abheṣyat| hrī lajjāyām| 3| jihreti| jihrītaḥ| jihriyati| jihrayāṁcakāra| jihrāya| hretā| hreṣyati| jihretu| ajihret| jihrīyāt| hrīyāt| ahraiṣīt| ahreṣyat| pṝ pālanapūraṇayoḥ| 4|
 
 artipipartyośca| 7|4|77|  
-abhyāsasya iḥ syācchlau| piparti|  
-udoṣṭhyapūrvasya| 7|1|102|  
-aṅgāvayavauṣṭhyapūrvo ya ṛt tadantasyāṅgasya uḥ|  
-hali ca| 8|2|77|  
-rephavāntasya dhātorupadhāyā iko dīrgho hali| pipūrtaḥ| pipura-
+abhyāsasya iḥ syācchlau| piparti|
 
-ti| papāra|  
+udoṣṭhyapūrvasya| 7|1|102|  
+aṅgāvayavauṣṭhyapūrvo ya ṛt tadantasyāṅgasya uḥ|
+
+hali ca| 8|2|77| rephavāntasya dhātorupadhāyā iko dīrgho hali| pipūrtaḥ| pipurati| papāra|
+
 śṝdṝprāṁ hrasvo vā| 7|4|12|  
-kiti liṭi| papratuḥ|  
-(211)
+kiti liṭi| papratuḥ|
 
 ṛcchatyṝtām| 7|4|11|  
 taudādika ṛccherṛdhātorṛdantānāṁ ca guṇo liṭi| paparatuḥ|  
-paparuḥ|  
+paparuḥ|
+
 vṝto vā| 7|2|38|  
 vṛṅvṛñbhyāmṝdantācceṭo dīrgho vā syānna tu liṭi| parītā|  
 paritā| parīṣyati| pariṣyati| pipartu| apipaḥ| apipūrtām|  
-apiparuḥ| pipūryāt| pūryāt| apārīt|  
+apiparuḥ| pipūryāt| pūryāt| apārīt|
+
 sici ca parasmaipadeṣu| 7|2|40|  
 atreṭo na dīrghaḥ| apāriṣṭām| aparīṣyat| apariṣyat|  
-ohāk tyāge| 5| jahāti|  
-(212)
+ohāk tyāge| 5| jahāti|
 
 jahāteśca| 6|4|116|  
-idvā syāddhalādau kṅiti sārvadhātuke| jahitaḥ|  
+idvā syāddhalādau kṅiti sārvadhātuke| jahitaḥ|
+
 ī halyaghoḥ| 6|4|113|  
-śnābhyastayorāta īt sārvadhātuke kṅiti hali| jahitaḥ|  
+śnābhyastayorāta īt sārvadhātuke kṅiti hali| jahitaḥ|
+
 śnābhyastayorātaḥ| 6|4|112|  
 lopaḥ kṅiti| jahati| jahau| hātā| hāsyati| jahātu|  
-jahitāt| jahītāt|  
+jahitāt| jahītāt|
+
 ā ca hau| 6|4|117|  
 jahāteḥ| cādidītau| jahāhi| jahihi| jahīhi| ajahāt|  
-ajahuḥ|  
-lopo yi| 6|4|118|  
-(213)
+ajahuḥ|
+
+lopo yi| 6|4|118|
 
 jahāterālopo yādau sārvadhātuke| jahyāt| erliṅi| heyāt|  
-ahāsīt| ahāsyat| māṅ māne śabde ca| 6|  
-bhṛñāmit| 7|4|76|  
-bhṛñ māṅ ohāṅ eṣāmabhyāsasyet syācchlau| mimīte| mi-
+ahāsīt| ahāsyat| māṅ māne śabde ca| 6|
 
-māte| mimate| mame| mātā| māsyate| mimītām| amimīta|  
-mimīta| māsīṣṭa| amāsta| amāsyata| ohāṅ gatau| 7|  
-jihīte| jihāte| jihate| jahe| hātā| hāsyate| jihītām|  
-ajihīta| jihīta| hāsīṣṭa| ahāsta| ahāsyata| ḍubhṛñ
+bhṛñāmit| 7|4|76| bhṛñ māṅ ohāṅ eṣāmabhyāsasyet syācchlau| mimīte| mimāte| mimate| mame| mātā| māsyate| mimītām| amimīta|
 
-dhāraṇapoṣaṇayoḥ| 8| bibharti| bibhṛtaḥ| bibhrati| bibhṛte|  
-bibhrāte| bibhrate| bibharāṁcakāra| babhāra| babhartha| babhṛva| bibha-
+mimīta| māsīṣṭa| amāsta| amāsyata| ohāṅ gatau| 7| jihīte| jihāte| jihate| jahe| hātā| hāsyate| jihītām| ajihīta| jihīta| hāsīṣṭa| ahāsta| ahāsyata| ḍubhṛñ dhāraṇapoṣaṇayoḥ| 8| bibharti| bibhṛtaḥ| bibhrati| bibhṛte| bibhrāte| bibhrate| bibharāṁcakāra| babhāra| babhartha| babhṛva| bibharāṁcakre| babhre| bhartā| bhariṣyati| bhariṣyate| bibhartu| bibharāṇi|
 
-rāṁcakre| babhre| bhartā| bhariṣyati| bhariṣyate| bibhartu| bibharāṇi|  
-vibhṛtām| abibhaḥ| abibhṛtām| abibharuḥ| bibhṛyāt| bibhrī-
+vibhṛtām| abibhaḥ| abibhṛtām| abibharuḥ| bibhṛyāt| bibhrīta| bhriyāt| bhṛṣīṣṭa| abhārṣīt| abhṛta| abhariṣyat| abhariṣyata| ḍudāñ dāne| 9| dadāti| dattaḥ| dadati| datte| dadāte| dadate| dadau| dade| dātā| dāsyati| dāsyate| dadātu|
 
-ta| bhriyāt| bhṛṣīṣṭa| abhārṣīt| abhṛta| abhariṣyat| abhari-
+dādhā dhvadāp| 1|1|20| dārūpā dhārūpāśca dhātavo dhusaṁjñāḥ syurdāpdaipau vinā| dhvasorityetvam| dehi| dattam| adadāt| adatta| dadyāt| dadīta|
 
-ṣyata| ḍudāñ dāne| 9| dadāti| dattaḥ| dadati| datte| dadā-
-
-te| dadate| dadau| dade| dātā| dāsyati| dāsyate| dadātu|  
-(214)
-
-dādhā dhvadāp| 1|1|20|  
-dārūpā dhārūpāśca dhātavo dhusaṁjñāḥ syurdāpdaipau vinā| dhvaso-
-
-rityetvam| dehi| dattam| adadāt| adatta| dadyāt| dadīta|  
-deyāt| dāsīṣṭa| adāt| adātām| aduḥ|  
-(215)
+deyāt| dāsīṣṭa| adāt| adātām| aduḥ|
 
 sthādhvoricca| 1|2|17|  
 anayoridantādeśaḥ sicca kidātmanepade| adita| adāsyat|  
-adāsyata| ḍudhāñ dhāraṇapoṣaṇayoḥ| 10| dadhāti|  
-dadhastathośca| 8|2|38|  
-dviruktasya jhaṣantasya dhāño baśo bhaṣ tathoḥ sdhvośca parataḥ|  
-dhattaḥ| dadhati| dadhāsi| dhatthaḥ| dhatte| dadhāte| dadhate|  
-dhatse| dhaddhve| dhvasoreddhāvabhyāsalopaśca| dhehi| adadhāt|  
-adhatta| dadhyāt| dadhīta| dheyāt| dhāsīṣṭa| adhāt| adhi-
+adāsyata| ḍudhāñ dhāraṇapoṣaṇayoḥ| 10| dadhāti|
 
-ta| adhāsyat| adhāsyata| ṇijir śaucapoṣaṇayoḥ|11|  
-(216)
+dadhastathośca| 8|2|38|
 
-ira itsaṁjñā vācyā|  
-nijāṁ trayāṇāṁ guṇaḥ ślau| 7|4|75|  
-nijvijviṣāmabhyāsasya guṇaḥ ślau| nenekti| neniktaḥ| neni-
+dviruktasya jhaṣantasya dhāño baśo bhaṣ tathoḥ sdhvośca parataḥ| dhattaḥ| dadhati| dadhāsi| dhatthaḥ| dhatte| dadhāte| dadhate| dhatse| dhaddhve| dhvasoreddhāvabhyāsalopaśca| dhehi| adadhāt| adhatta| dadhyāt| dadhīta| dheyāt| dhāsīṣṭa| adhāt| adhita| adhāsyat| adhāsyata| ṇijir śaucapoṣaṇayoḥ|11|
 
-jati| nenikte| nineja| ninije| nektā| nekṣyati| nekṣyate|  
-nenektu| nenigdhi|  
+ira itsaṁjñā vācyā|
+
+nijāṁ trayāṇāṁ guṇaḥ ślau| 7|4|75|
+
+nijvijviṣāmabhyāsasya guṇaḥ ślau| nenekti| neniktaḥ| nenijati| nenikte| nineja| ninije| nektā| nekṣyati| nekṣyate|
+
+nenektu| nenigdhi|
+
 nābhyastasyāci piti sārvadhātuke| 7|3|87|  
 ladhūpadhaguṇo na| nenijāni neniktām| anenek| aneniktām|  
 anenijuḥ| anenijam| anenikta| nenijyāt| nijyāt|  
-nenijīta| nikṣīṣṭa|  
-(217)
+nenijīta| nikṣīṣṭa|
 
 irito vā| 3|1|57|  
 irito dhātoścleraṅ vā parasmaipadeṣu| anijat| anaikṣīt|  
-anikta| anekṣyat| anekṣyata|  
+anikta| anekṣyat| anekṣyata|
+
 iti juhotyādayaḥ||
 
 | divādayaḥ|  
-divu krīḍāvijigīṣāvyavahāradyutistutimodamadasvapnakāntigatiṣu |1|  
+divu krīḍāvijigīṣāvyavahāradyutistutimodamadasvapnakāntigatiṣu |1|
+
 divādibhyaḥ śyan| 3|1|69|  
 śapo'pavādaḥ| hali citi dīrghaḥ| dīvyati| dideva| devitā|  
 deviṣyati| dīvyatu| adīvyat| dīvyet| dīvyāt| adevīt|  
 adeviṣyat| evaṁ ṣivu tantusaṁtāne| 2| nṛtī gātravikṣepe| 3|  
-nṛtyati| nanarta| nartitā|  
-(218)
+nṛtyati| nanarta| nartitā|
 
-se'sici kṛtacṛtacchṛdatṛdanṛtaḥ| 7|2|57|  
-ebhyaḥ sijbhinnasya sāderārdhadhātukasyeḍvā| nartiṣyati| nartsyati|  
-nṛtyatu| anṛtyat| nṛtyet| nṛtyāt| anartīt| ana-
+se'sici kṛtacṛtacchṛdatṛdanṛtaḥ| 7|2|57|
 
-rtiṣyat| anartsyat| trasī udvege| 4| vā bhrāśeti śyan vā|  
-trasyati| trasati| tatrāsa|  
-vā jṝbhramutrasām| 6|4|124|  
+ebhyaḥ sijbhinnasya sāderārdhadhātukasyeḍvā| nartiṣyati| nartsyati| nṛtyatu| anṛtyat| nṛtyet| nṛtyāt| anartīt| anartiṣyat| anartsyat| trasī udvege| 4| vā bhrāśeti śyan vā|
+
+trasyati| trasati| tatrāsa|
+
+vā jṝbhramutrasām| 6|4|124|
+
 eṣāṁ kiti liṭi seṭi thali ca etvābhyāsalopau vā| tresatuḥ|  
-tatrasatuḥ| tresitha| tatrasitha| trasitā| śo tanūkaraṇe| 5|  
-(219)
+tatrasatuḥ| tresitha| tatrasitha| trasitā| śo tanūkaraṇe| 5|
 
-otaḥ śyani| 7|3|71|  
-lopaḥ syāt śyani| śyati| śyataḥ| śyanti| śaśau| śaśa-
+otaḥ śyani| 7|3|71|
 
-tuḥ| śaśuḥ| śātā| śāsyati|  
+lopaḥ syāt śyani| śyati| śyataḥ| śyanti| śaśau| śaśatuḥ| śaśuḥ| śātā| śāsyati|
+
 vibhāṣā ghrādheṭśācchāsaḥ| 2|4|78|  
-ebhyaḥ sico lugvā parasmaipadeṣu| aśāt| aśātām| aśuḥ|  
+ebhyaḥ sico lugvā parasmaipadeṣu| aśāt| aśātām| aśuḥ|
+
 yamaramanamātāṁ sak ca| 7|2|73|  
 eṣāṁ sagebhyaḥ sica iṭ parasmaipadeṣu| iṭsakau| aśāsīt|  
 aśāsiṣṭām| cho chedane| 6| chyati| ṣo antakarmaṇi| 7| syati|  
 sasau| do avakhaṇḍane| 8| dyati| dadau| deyāt| adāt|  
-vyadha tāḍane| 9|  
-(220)
+vyadha tāḍane| 9|
 
-grahijyāvayivyadhivaṣṭivicativṛścatipṛcchatibhṛjjatīnāṁ
+grahijyāvayivyadhivaṣṭivicativṛścatipṛcchatibhṛjjatīnāṁ  
+ṅiti ca| 6|1|16|
 
-ṅiti ca| 6|1|16|  
 eṣāṁ saṁprasāraṇaṁ syāt kiti ṅiti ca| vidhyati| vivyādha|  
 vividhatuḥ| vividhuḥ| vivyadhitha| vivyaddha| vyaddhā| vyatsyati|  
 vidhyet| vidhyāt| avyātsīt| puṣa puṣṭau| 10| puṣyati| pupoṣa|  
-pupoṣitha| poṣṭā| pokṣyati| puṣādītyaṅ| apuṣat| śuṣa
-
+pupoṣitha| poṣṭā| pokṣyati| puṣādītyaṅ| apuṣat| śuṣa  
 śoṣaṇe| 11| śuṣyati| śuśoṣa| aśuṣat| ṇaśa adarśane| 12|  
-naśyati| nanāśa| neśatuḥ|  
-(221)
+naśyati| nanāśa| neśatuḥ|
 
 radhādibhyaśca| 7|2|45|  
-valādyārdhadhātukasya vet| neśitha|  
+valādyārdhadhātukasya vet| neśitha|
+
 masjinaśorjhali| 7|1|60|  
 num| nanaṁṣṭha| neśiva| neśima| naśitā| naṁṣṭā| naśiṣyati|  
-naṁkṣyati| naśyatu| anaśyat| naśyet| naśyāt| anaśat| ṣūṅ
-
+naṁkṣyati| naśyatu| anaśyat| naśyet| naśyāt| anaśat| ṣūṅ  
 prāṇiprasave| 13| sūyate| suṣuve| krādiniyamādiṭ| suṣuviṣe|  
 suṣuvivahe| suṣuvimahe| sotā| savitā| dūṅ paritāpe| 14|  
-dūyate| dīṅ kṣaye| 15| dīyate|  
-(222)
+dūyate| dīṅ kṣaye| 15| dīyate|
 
 doṅo yuḍaci kṅiti| 6|4|63|  
-dīṅaḥ parasyājādeḥ kṅidārdhadhātukasya yuṭ|  
-vugyuṭāvuvaṅyaṇoḥ siddhau vaktavyau| didīye|  
-mīnātiminotidīṅāṁ lyapi ca| 6|1|50|  
+dīṅaḥ parasyājādeḥ kṅidārdhadhātukasya yuṭ|
+
+vugyuṭāvuvaṅyaṇoḥ siddhau vaktavyau| didīye|
+
+mīnātiminotidīṅāṁ lyapi ca| 6|1|50|
+
 eṣāmātvaṁ lyapi| cādaśityejnimitte| dātā| dāsyati|  
 adāsta| ḍīṅ vihāyasā gatau| 16| ḍīyate| ḍiḍye| ḍayitā|  
 pīṅ pāne| 17| pīyate| petā| apeṣṭa| māṅ māne| 18|  
-māyate| mame| janī prādurbhāve| 19|  
-(223)
+māyate| mame| janī prādurbhāve| 19|
 
 jñājanorjā| 7|3|79|  
-śiti| jāyate| jajñe| janitā| janiṣyate|  
-dīpajanabudhapūritāyipyāyibhyo'nyatarasyām| 3|1|61|  
-ebhyaścleściṇvā ekavacane taśabde pare|  
+śiti| jāyate| jajñe| janitā| janiṣyate|
+
+dīpajanabudhapūritāyipyāyibhyo'nyatarasyām| 3|1|61|
+
+ebhyaścleściṇvā ekavacane taśabde pare|
+
 ciṇo luk| 6|4|104|  
-ciṇaḥ parasya luk|  
-janivadhyośca| 7|3|35|  
+ciṇaḥ parasya luk|
+
+janivadhyośca| 7|3|35|
+
 anayorna vṛddhiściṇi jṇiti kṛti ca| ajani| ajaniṣṭa|  
-dīpī dīptau| 20| dīpyate| didīpe| adīpi| adīpiṣṭa| pada
+dīpī dīptau| 20| dīpyate| didīpe| adīpi| adīpiṣṭa| pada  
+gatau| 21| padyate| pede| pattā| patsīṣṭa|
 
-gatau| 21| padyate| pede| pattā| patsīṣṭa|  
-(224)
+ciṇ te padaḥ| 3|1|60|
 
-ciṇ te padaḥ| 3|1|60|  
-padaścleściṇ te pare| apādi| apatsātām| apatsata| vida
+padaścleściṇ te pare| apādi| apatsātām| apatsata| vida sattāyām| 22| vidyate| vettā| avitta| budha avagamane| 23| budhyate| boddhā| bhotsyate| bhutsīṣṭa| abodhi| abuddha| abhutsātām| yudha saṁprahāre| 24| yudhyate| yuyudhe| yoddhā| ayuddha| sṛja visarge| 25| sṛjyate| sasṛje| sasṛjiṣe|
 
-sattāyām| 22| vidyate| vettā| avitta| budha avagamane| 23|  
-budhyate| boddhā| bhotsyate| bhutsīṣṭa| abodhi| abuddha| abhu-
+sṛjidṛśorjhalyamakiti| 6|1|58|
 
-tsātām| yudha saṁprahāre| 24| yudhyate| yuyudhe| yoddhā| ayu-
-
-ddha| sṛja visarge| 25| sṛjyate| sasṛje| sasṛjiṣe|  
-sṛjidṛśorjhalyamakiti| 6|1|58|  
-anayoram jhalādāvakiti| sraṣṭā| srakṣyati| sṛkṣīṣṭa| asṛṣṭa|  
-asṛkṣātām| mṛṣa titikṣāyām| 26| mṛṣyati| mṛṣyate| mamarṣa|  
-mamarṣitha| mamṛṣiṣe| marṣitāsi| marṣitāse| marṣiṣyati| marṣiṣya-
-
-te| ṇaha bandhane| 27| nahyati| nahyate| nanāha| nanaddha| ne-
-
-hitha| nehe| naddhā| natsyati| anātsīt| anaddha|  
-(225)
+anayoram jhalādāvakiti| sraṣṭā| srakṣyati| sṛkṣīṣṭa| asṛṣṭa| asṛkṣātām| mṛṣa titikṣāyām| 26| mṛṣyati| mṛṣyate| mamarṣa| mamarṣitha| mamṛṣiṣe| marṣitāsi| marṣitāse| marṣiṣyati| marṣiṣyate| ṇaha bandhane| 27| nahyati| nahyate| nanāha| nanaddha| nehitha| nehe| naddhā| natsyati| anātsīt| anaddha|
 
 iti divādayaḥ||
 
 | svādayaḥ|  
 ṣuñ abhiṣave| 1|  
-svādibhyaḥ śnuḥ| 3|1|73|  
-śapo'pavādaḥ| sunoti| sunutaḥ| huśnuvoriti yaṇ| sunva-
+svādibhyaḥ śnuḥ| 3|1|73|
 
-nti| sunvaḥ| sunuvaḥ| sunute| sunvāte| sunvate| sunvahe|  
+śapo'pavādaḥ| sunoti| sunutaḥ| huśnuvoriti yaṇ| sunvanti| sunvaḥ| sunuvaḥ| sunute| sunvāte| sunvate| sunvahe|
+
 sunuvahe| suṣāva| suṣuve| sotā| sunu| sunavāni| sunavai| sunuyāt|  
-sūyāt|  
-(226)
+sūyāt|
 
 stusudhūñbhyaḥ parasmaipadeṣu| 7|2|72|  
 ebhyaḥ sica iṭ| asāvīt| asoṣṭa| ciñ cayane| 2|  
-cinoti| cinute|  
-vibhāṣā ceḥ| 7|3|58|  
+cinoti| cinute|
+
+vibhāṣā ceḥ| 7|3|58|
+
 abhyāsācceḥ kutvaṁ vā sani liṭi ca| cikāya| cicāya|  
 cikye| cicye| acaiṣīt| aceṣṭa| stṛñ ācchādane| 3|  
-stṛṇoti| stṛṇute|  
+stṛṇoti| stṛṇute|
+
 śarpūrvāḥ khayaḥ| 7|4|61|  
 abhyāsasya śapūrvāḥ khayaḥ śiṣyante'nye halo lupyante| tastāra|  
-tastaratuḥ| tastare| guṇortīti guṇaḥ| staryāt|  
-(227)
+tastaratuḥ| tastare| guṇortīti guṇaḥ| staryāt|
 
-ṛtaśca saṁyogādeḥ |7|2|43|  
-ṛdantāt saṁyogāderliṅsicoriḍvā| stariṣīṣṭa| stṛṣīṣṭa| asta-
+ṛtaśca saṁyogādeḥ |7|2|43|
 
-riṣṭa| astṛta| dhūñ kampane| 4| dhūnoti| dhūnute| dudhāva|  
-svaratīti vet| dudhavitha| dudhotha|  
-śyukaḥ kiti| 7|2|11|  
-śriña ekāca ugantācca gitkitoriṇna| iti prāpte| kādini-
+ṛdantāt saṁyogāderliṅsicoriḍvā| stariṣīṣṭa| stṛṣīṣṭa| astariṣṭa| astṛta| dhūñ kampane| 4| dhūnoti| dhūnute| dudhāva|
 
-yamānnityamiṭ| dudhuviva| dudhuve| adhāvīt| adhaviṣṭa| adhoṣṭa|  
+svaratīti vet| dudhavitha| dudhotha|
+
+śyukaḥ kiti| 7|2|11|
+
+śriña ekāca ugantācca gitkitoriṇna| iti prāpte| kādiniyamānnityamiṭ| dudhuviva| dudhuve| adhāvīt| adhaviṣṭa| adhoṣṭa|
+
 adhavipyat| adhoṣyat| adhaviṣyatām| adhoṣyatām| adhaviṣyata|  
-adhoṣyata|  
+adhoṣyata|
+
 iti svādayaḥ||
 
-(228)
-
 | tudādayaḥ|  
-tuda vyathane| 1|  
+tuda vyathane| 1|
+
 tudādibhyaḥ śaḥ |3|1|77|  
 śapo'pavādaḥ| tudati| tudate| tutoda| tutoditha| tutude|  
 tottā| atautsīt| atutta| ṇuda preraṇe| 2| nudati| nudate|  
-nunoda| nottā| bhrasja pāke| 3| grahijyeti saṁprasāraṇam| sasya
+nunoda| nottā| bhrasja pāke| 3| grahijyeti saṁprasāraṇam| sasya  
+ścutvena śaḥ| śasya jaśtvena jaḥ| bhṛjjati| bhṛjjate|
 
-ścutvena śaḥ| śasya jaśtvena jaḥ| bhṛjjati| bhṛjjate|  
-bhrasjo ropadhayo ramanyatarasyām| 6|4|47|  
-bhrasjo rephasyopadhāyāśca sthāne ramāgamo vārdhadhātuke| mittvā-
+bhrasjo ropadhayo ramanyatarasyām| 6|4|47|
 
-dantyādacaḥ paraḥ| sthānaṣaṣṭhīnirdeśādropadhayornivṛttiḥ| babharja|  
-babharjatuḥ| babharjitha| babharṣṭha| babhrajja| babhrajjatuḥ| babhrajjitha|  
-skoriti salopaḥ| vraśceti ṣaḥ| babhraṣṭha| babharje| babhrajje| bharṣṭā|  
-bhraṣṭā| bharkṣyati| bhrakṣyati| kṅiti ramāgamaṁ bādhitvā saṁprasāraṇaṁ
+bhrasjo rephasyopadhāyāśca sthāne ramāgamo vārdhadhātuke| mittvādantyādacaḥ paraḥ| sthānaṣaṣṭhīnirdeśādropadhayornivṛttiḥ| babharja|
 
-pūrvavipratiṣedhena| bhṛjyāt| bhṛjyāstām| bhṛjyāsuḥ| bharkṣīṣṭa| bhra-
+babharjatuḥ| babharjitha| babharṣṭha| babhrajja| babhrajjatuḥ| babhrajjitha| skoriti salopaḥ| vraśceti ṣaḥ| babhraṣṭha| babharje| babhrajje| bharṣṭā| bhraṣṭā| bharkṣyati| bhrakṣyati| kṅiti ramāgamaṁ bādhitvā saṁprasāraṇaṁ pūrvavipratiṣedhena| bhṛjyāt| bhṛjyāstām| bhṛjyāsuḥ| bharkṣīṣṭa| bhrakṣīṣṭa| abhārkṣīt| abhrākṣīt| abharṣṭa| abhraṣṭa| kṛṣa vilekhane| 4| kṛṣati| kṛṣate| cakarṣa| cakṛṣe|
 
-(229)
+anudāttasya cardupadhasyānyatarasyām| 6|1|59|
 
-kṣīṣṭa| abhārkṣīt| abhrākṣīt| abharṣṭa| abhraṣṭa| kṛṣa vilekha-
-
-ne| 4| kṛṣati| kṛṣate| cakarṣa| cakṛṣe|  
-anudāttasya cardupadhasyānyatarasyām| 6|1|59|  
 upadeśe'nudātto ya ṛdupadhastasyām vā jhalādāvakiti| kraṣṭā|  
-karṣṭā| kṛkṣīṣṭa|  
-(230)
+karṣṭā| kṛkṣīṣṭa|
 
 spṛśamṛśakṛṣatṛpaṭṭapeśvleḥ sijvā vācyaḥ| akrākṣīt| akārkṣīt|  
 akṛkṣat| akṛṣṭa| akṛkṣātām| akṛkṣanta| mila saṁgame| 5|  
-milati| milate| mimela| melitā| amelīt| muclṛ mocane| 6|  
-śe mucādīnām| 7|1|59|  
-muclipvidlupsickṛtkhidpiśāṁ num| muñcati| muñcate|  
-moktā| mucyāt| mukṣīṣṭa| amucat| amukta| amukṣātām| luplṛ
+milati| milate| mimela| melitā| amelīt| muclṛ mocane| 6|
 
-chedane| 7| lumpati| lumpate| loptā| alupat| alupta|  
-vidlṛ lābhe| 8| vindati| vindate| viveda| vivide| vyāghra-
-
-bhūtimate seṭ|  veditā| bhāṣyamate'niṭ| parivettā| ṣica kṣara-
-
-ṇe| 9| siñcati| siñcate|  
-(231)
+śe mucādīnām| 7|1|59| muclipvidlupsickṛtkhidpiśāṁ num| muñcati| muñcate| moktā| mucyāt| mukṣīṣṭa| amucat| amukta| amukṣātām| luplṛ chedane| 7| lumpati| lumpate| loptā| alupat| alupta| vidlṛ lābhe| 8| vindati| vindate| viveda| vivide| vyāghrabhūtimate seṭ| veditā| bhāṣyamate'niṭ| parivettā| ṣica kṣaraṇe| 9| siñcati| siñcate|
 
 lipisicihvaśca| 3|1|53|  
-ebhyaścleraṅ| asicat|  
-ātmanepadeṣvanyatarasyām| 3|1|54|  
-lipisicihvaḥ parasya cleraṅ vā| asicata| asikta| lipa
+ebhyaścleraṅ| asicat|
 
+ātmanepadeṣvanyatarasyām| 3|1|54|
+
+lipisicihvaḥ parasya cleraṅ vā| asicata| asikta| lipa  
 upadehe| 10| upadeho vṛddhiḥ| limpati| limpate| leptā|  
-alipat| alipata| alipta|  
+alipat| alipata| alipta|
+
 ityubhayapadinaḥ||
 
-(232)
+| tudādayaḥ|
 
-| tudādayaḥ|  
 kṛtī chedane|11| kṛntati| cakarta| kartitā| kartiṣyati|  
 kartsyati| akartīt| khida parighāte| 12| khindati| cikheda|  
 khettā| piśa avayave| 13| piṁśati| peśitā| ovraścū chedane|  
 14| vṛścati| vavraśca| vavraścitha| vavraṣṭha| vraścitā| vraṣṭā|  
 vraściṣyati| vrakṣyati| vṛścyāt| avraścīt| vyaca vyājīkaraṇe|  
 15| vicati| vivyāca| vivicatuḥ| vyacitā| vyaciṣyati|  
-vicyāt| avyācīt| avyacīt| vyaceḥ kuṭādilvamanasīti tu neha
-
+vicyāt| avyācīt| avyacīt| vyaceḥ kuṭādilvamanasīti tu neha  
 pravartate| anasīti paryudāsena kṛnmātraviṣayatvāt| ucchi uñche|  
 16| uñchaḥ kaṇaśa ādānaṁ kaṇiśādyarjanaṁ śilamiti yādavaḥ|  
-ṛccha gatīndriyapralayamūrtibhātreṣu| 17| ṛcchati| ṛcchatyṝtāmiti
-
+ṛccha gatīndriyapralayamūrtibhātreṣu| 17| ṛcchati| ṛcchatyṝtāmiti  
 guṇaḥ| dvihalgrahaṇasyānekahalupalakṣaṇatvānnuṭ| ānarccha|  
-ānarcchatuḥ| ṛcchitā| ujjha utsarge| 18| ujjhati| lubha
+ānarcchatuḥ| ṛcchitā| ujjha utsarge| 18| ujjhati| lubha  
+vimohane| 19| lubhati|
 
-vimohane| 19| lubhati|  
-(233)
+tīṣasahalubharuṣariṣaḥ| 7|2|48|
 
-tīṣasahalubharuṣariṣaḥ| 7|2|48|  
-icchatyādeḥ parasya tāderārdhadhātukasyeḍvā syāt| lobhitā| lo-
+icchatyādeḥ parasya tāderārdhadhātukasyeḍvā syāt| lobhitā| lobdhā| lobhiṣyati| tṛpa tṛmpha tṛptau| 20| 21| tṛpati| tatarpa|
 
-bdhā| lobhiṣyati| tṛpa tṛmpha tṛptau| 20| 21| tṛpati| tatarpa|  
-tarpitā| atarpīt| tṛmphati|  
-(234)
+tarpitā| atarpīt| tṛmphati|
 
-śe tṛmphādīnāṁ num vācyaḥ| ādiśabdaḥ prakāre tena ye'tra
-
-nakārānuṣaktāste tṛmphādayaḥ| tatṛmpha| tṛphyāt| mṛḍa pṛḍa sukhane
-
+śe tṛmphādīnāṁ num vācyaḥ| ādiśabdaḥ prakāre tena ye'tra  
+nakārānuṣaktāste tṛmphādayaḥ| tatṛmpha| tṛphyāt| mṛḍa pṛḍa sukhane  
 |22|23| mṛḍati| pṛḍati| śuna gatau| 24| sunati| iṣu icchāyām|  
 25| icchati| eṣitā| eṣṭā| eṣiṣyati| iṣyāt| aiṣīt|  
 kuṭa kauṭilye| 26| gāṅkuṭādīti ṅittvam| cukuṭitha| cukoṭa|  
-cukuṭa| kuṭitā| puṭa saṁśleṣaṇe| 27| puṭati| puṭitā| sphuṭa
-
+cukuṭa| kuṭitā| puṭa saṁśleṣaṇe| 27| puṭati| puṭitā| sphuṭa  
 vikasane| 28| sphuṭati| sphuṭitā| sphura sphula saṁcalane| 29|  
-30| sphurati| sphulati|  
-(235)
+30| sphurati| sphulati|
 
-sphuratisphulatyornirnivibhyaḥ| 8|3|76|  
-ṣatvaṁ vā| niṣphurati nisphurati| ṇū stavane| 31| pariṇūta-
+sphuratisphulatyornirnivibhyaḥ| 8|3|76|
 
-guṇodayaḥ| nuvati| nunāva| nuvitā| ṭumagjo śuddhau| 32|  
-majjati| mamajja| masjinaśoriti num|  
+ṣatvaṁ vā| niṣphurati nisphurati| ṇū stavane| 31| pariṇūtaguṇodayaḥ| nuvati| nunāva| nuvitā| ṭumagjo śuddhau| 32|
+
+majjati| mamajja| masjinaśoriti num|
+
 masjerantyāt pūrvo num vācyaḥ| saṁyogādilopaḥ| mamaṅkya|  
 mamajjitha| maṅktā| maṅkṣyati| amāṅkṣit| amāṅktām| amāṅkṣuḥ|  
-rujo bhaṅge| 33| rujati| roktā| rokṣyati| araukṣīt| bhujo
-
-kauṭilye| 34| rujivat| viśa praveśane| 35| viśati| mṛśa
-
+rujo bhaṅge| 33| rujati| roktā| rokṣyati| araukṣīt| bhujo  
+kauṭilye| 34| rujivat| viśa praveśane| 35| viśati| mṛśa  
 āmarśane| 36| āmarśanaṁ sparśaḥ| anudāttasya cardupadhasyānyatarasyām|  
 amrākṣīt| amārkṣīt| amṛkṣat| ṣadlṛ viśaraṇagatyavasādaneṣu|  
-37| sīdatītyādi| śadlṛ śātane| 38|  
-(236)
+37| sīdatītyādi| śadlṛ śātane| 38|
 
-śadeḥ śitaḥ| 1|3|60|  
+śadeḥ śitaḥ| 1|3|60|
+
 śidbhāvino'smāt taṅānau staḥ| śīyate| śīyatām| śīyeta|  
-aśīyata| śaśāda| śattā| śatsyati| aśadat| aśatsyat| kṝ
+aśīyata| śaśāda| śattā| śatsyati| aśadat| aśatsyat| kṝ  
+vikṣepe| 39|
 
-vikṣepe| 39|  
-(237)
+ṝta iddhāto| 7|1|100|
 
-ṝta iddhāto| 7|1|100|  
 kirati| cakāra| cakaratuḥ| cakaruḥ| karitā| karītā|  
-kīryāt|  
-kiratau lavane| 6|1|140|  
-upāt kirateḥ suṭ chedane| upaskirati|  
-aḍabhyāsavyavāye'pi |6|1|136|  
-suṭ kāt pūrva iti vaktavyam| upāskirat| upacaskāra|  
-hiṁsāyāṁ prateśca| 6|1|141|  
-upāt prateśca kirateḥ suṭ hiṁsāyām| upaskirati| pratiski-
+kīryāt|
 
-rati| gṝ nigaraṇe| 40|  
-aci vibhāṣā |8|2|21|  
+kiratau lavane| 6|1|140|  
+upāt kirateḥ suṭ chedane| upaskirati|
+
+aḍabhyāsavyavāye'pi |6|1|136|
+
+suṭ kāt pūrva iti vaktavyam| upāskirat| upacaskāra|
+
+hiṁsāyāṁ prateśca| 6|1|141|
+
+upāt prateśca kirateḥ suṭ hiṁsāyām| upaskirati| pratiskirati| gṝ nigaraṇe| 40|
+
+aci vibhāṣā |8|2|21|
+
 girate rephasya lo'jādau pratyaye| gilati| girati| jagāla|  
-jagāra| jagalitha| jagaritha| galitā| galītā| garitā| garītā|  
-(238)
+jagāra| jagalitha| jagaritha| galitā| galītā| garitā| garītā|
 
 praccha jñīpsāyām| 41| grahijyeti saṁprasāraṇam| pṛcchati| papraccha|  
 papracchatuḥ| papracchuḥ| praṣṭā| prakṣyati| aprākṣīt| mṛṅ prāṇatyāge|  
-42|  
-mriyaterluṅliṅośca| 1|3|61|  
-luṅliṅoḥ śitaśca prakṛtibhūtānmṛṅastaṅānau nānyatra| riṅ|  
-iyaṅ| mriyate| mamāra| martā| mariṣyati| mṛṣīṣṭa| amṛta| pṛṅ
+42|
 
+mriyaterluṅliṅośca| 1|3|61|
+
+luṅliṅoḥ śitaśca prakṛtibhūtānmṛṅastaṅānau nānyatra| riṅ|  
+iyaṅ| mriyate| mamāra| martā| mariṣyati| mṛṣīṣṭa| amṛta| pṛṅ  
 vyāyāme| 43| prāyeṇāyaṁ vyāṅpūrvaḥ| vyāpriyate| vyāpapre| vyāpaprāte|  
-vyāpariṣyate| vyāpṛta| vyāpṛṣātām| juṣī prītisevanayoḥ| 44|  juṣate|  
-jujuṣe| ovijī bhayacalanayoḥ| 45| prāyeṇotpūrvaḥ| udvijate|  
-(239)
+vyāpariṣyate| vyāpṛta| vyāpṛṣātām| juṣī prītisevanayoḥ| 44| juṣate|  
+jujuṣe| ovijī bhayacalanayoḥ| 45| prāyeṇotpūrvaḥ| udvijate|
 
 vija iṭ| 1|2|2|  
-vijeḥ para iḍādipratyayo ṅidvat| udvijitā|  
+vijeḥ para iḍādipratyayo ṅidvat| udvijitā|
+
 iti tudādayaḥ||
 
 | rudhādayaḥ|  
-rudhir āvaraṇe|1|  
-rudhādibhyaḥ śnam| 3|1|78|  
+rudhir āvaraṇe|1|
+
+rudhādibhyaḥ śnam| 3|1|78|
+
 śapo'pavādaḥ| ruṇaddhi| śnasorallopaḥ runddhaḥ| rundhanti| ruṇatsi|  
 runddhaḥ| runddha| ruṇadhmi| rundhvaḥ| rundhmaḥ| runddhe| rundhāte|  
 rundhate| runtse| rundhāthe| runddhve| rundhe| rundhvahe| rundhmahe|  
@@ -2988,118 +2950,108 @@ ruṇadhāmahai| aruṇat| aruṇad| arunddhām| arundhan| arunddha|
 arundhātām| arundhata| rundhyāt| rundhīta| rudhyāt| rutsīṣṭa|  
 arudhat| arautsīt| arotsyat| arotsyata| bhidir vidāraṇe|  
 2| chidir dvaidhīkaraṇe| 3| yujir yoge| 4| ricir virecane|  
-5| riṇakta| riṅkte| rireca| rektā| rekṣyati| ariṇak| aricat|  
-(240)
+5| riṇakta| riṅkte| rireca| rektā| rekṣyati| ariṇak| aricat|
 
-araikṣit| arikta| vicir pṛthagbhāve| 6| vinakti| viṅkte|  
-kṣudir saṁpeṣaṇe| 7| kṣuṇatti| kṣunte| kṣottā| akṣudat| akṣau-
+araikṣit| arikta| vicir pṛthagbhāve| 6| vinakti| viṅkte| kṣudir saṁpeṣaṇe| 7| kṣuṇatti| kṣunte| kṣottā| akṣudat| akṣautsīt| akṣutta| ucchṛdir dīptidevanayoḥ| 8| chṛṇatti| chṛnte|
 
-tsīt| akṣutta| ucchṛdir dīptidevanayoḥ| 8| chṛṇatti| chṛnte|  
-caccharda| se'sicīti veṭ| cacchṛtse| cacchṛdiṣe| charditā| chardi-
+caccharda| se'sicīti veṭ| cacchṛtse| cacchṛdiṣe| charditā| chardiṣyati| chartsyati| acchṛdat| acchardīt| acchardiṣṭa| utṛdir hiṁsānādarayoḥ| 9| tṛṇati| tṛnte| kṛtī veṣṭane| 10| kṛṇatti| tṛha
 
-ṣyati| chartsyati| acchṛdat| acchardīt| acchardiṣṭa| utṛdir hiṁsā-
+hisi hiṁsāyām| 11| 12|
 
-nādarayoḥ| 9| tṛṇati| tṛnte| kṛtī veṣṭane| 10| kṛṇatti| tṛha
+tṛṇaha ima| 7|3|92|
 
-hisi hiṁsāyām| 11| 12|  
-(241)
+tṛhaḥ śnami kṛte im halādau piti| tṛṇeḍhi| tṛṇḍhaḥ| tatarha| tarhitā| atṛṇeṭ| śnānnalopaḥ| hinasti| jihiṁsa| hiṁsitā| undī kledane| 13| unatti| untaḥ| undanti| undāṁcakāra| aunat| auntām| aundan| aunaḥ| aunadam| añjū vyaktimrakṣaṇakāntigatiṣu| 14| anakti| aṅktaḥ añjanti| ānañja| ānañjitha|
 
-tṛṇaha ima| 7|3|92|  
-tṛhaḥ śnami kṛte im halādau piti| tṛṇeḍhi| tṛṇḍhaḥ| tatarha|  
-tarhitā| atṛṇeṭ| śnānnalopaḥ| hinasti| jihiṁsa| hiṁsitā| undī
+ānaṅktha| añjitā| aṅktā| aṅdhi| anajāni| ānak|
 
-kledane| 13| unatti| untaḥ| undanti| undāṁcakāra| aunat|  
-auntām| aundan| aunaḥ| aunadam| añjū vyaktimrakṣaṇakānti-
+añjeḥ sici| 7|2|71|
 
-gatiṣu| 14| anakti| aṅktaḥ añjanti| ānañja| ānañjitha|  
-ānaṅktha| añjitā| aṅktā| aṅdhi| anajāni| ānak|  
-(242)
-
-añjeḥ sici| 7|2|71|  
 añjeḥ sico nityamiṭ| āñjīt| tañcū saṁkocane| 15|  
 tanakti| taṅktā| tañcitā| ovijī bhayacalanayoḥ| 16|  
 vinakti| viṅktaḥ| vija iḍiti ṅittvam| vivijitha| vijitā|  
 avinak| avijīt| śiṣlṛ viśeṣaṇe| 17| śinaṣṭi| śiṁṣṭaḥ|  
 śiṁṣanti| śinakṣi| śiśeṣa| śiśeṣitha| śeṣṭā| śekṣyati| herdhiḥ|  
 śiṇḍhi| śinaṣāṇi| aṁśinaṭ| śiṁṣyāt| śiṣyāt| aśiṣat|  
-evaṁ piṣlṛ saṁcūrṇane| 18| bhañjo āmardane| 19|  
-(243)
+evaṁ piṣlṛ saṁcūrṇane| 18| bhañjo āmardane| 19|
 
-śānnalopaḥ| 6|4|23|  
+śānnalopaḥ| 6|4|23|
+
 śnamaḥ parasya nasya lopaḥ syāt| bhanakti| babhañjitha| babhaṅktha|  
 bhaṅktā| bhaṅgdhi| abhāṅkṣīt| bhuja pālanābhyavahārayoḥ| 20|  
-bhunakti| bhoktā| bhokṣyati| abhunak|  
-bhujo'navane| 1|3|66|  
-taṅānau staḥ| odanaṁ bhuṅkte| anavane kim| mahīṁ bhunakti|  
-ñi-indhī dīptau| 21| inddhe| indhāte| indhate| iṁtse| inddhve|  
-indhāṁcakre| indhitā| inddhām| indhātām| inadhai| ainddha| aindhā-
+bhunakti| bhoktā| bhokṣyati| abhunak|
 
-tām| ainddhāḥ| vida vicāraṇe| 22| vinte| vettā|  
-(244)
+bhujo'navane| 1|3|66|
+
+taṅānau staḥ| odanaṁ bhuṅkte| anavane kim| mahīṁ bhunakti| ñi-indhī dīptau| 21| inddhe| indhāte| indhate| iṁtse| inddhve| indhāṁcakre| indhitā| inddhām| indhātām| inadhai| ainddha| aindhātām| ainddhāḥ| vida vicāraṇe| 22| vinte| vettā|
 
 iti rudhādayaḥ||
 
-|tanādayaḥ|  
+|tanādayaḥ|
+
 tanu vistāre| 1|  
-tanādikṛñbhya uḥ| 3|1|79|  
+tanādikṛñbhya uḥ| 3|1|79|
+
 śapo'pavādaḥ| tanoti| tanute| tatāna| tene| tanitāsi|  
 tanitāse| taniṣyati| taniṣyate| tanutām| atanot| tanuyāt|  
-tanvīta| tanyāt| taniṣīṣṭa| atanīt| atānīt|  
-(245)
+tanvīta| tanyāt| taniṣīṣṭa| atanīt| atānīt|
 
-tanādibhyastathāsoḥ| 2|4|79|  
+tanādibhyastathāsoḥ| 2|4|79|
+
 tanodeḥ sico va luk tathāsoḥ| atata| ataniṣṭa| atathāḥ|  
 ataniṣṭhāḥ| ataniṣyat| ataniṣyata| ṣaṇu dāne| 2| sanoti|  
-sanute|  
-ye vibhāṣā| 6|4|43|  
-janasanakhanāmātvaṁ vā yādau kṅiti| sāyāt| sanyāt|  
-janasanakhanāṁ sanjhaloḥ| 6|4|42|  
-eṣāmākāraḥ sani jhalādau kṅiti| asāta| asaniṣṭa| asāthāḥ|  
-asaniṣṭhāḥ| kṣaṇu hiṁsāyām| 3| kṣaṇoti| kṣaṇute| hyanteti na
+sanute|
 
+ye vibhāṣā| 6|4|43|  
+janasanakhanāmātvaṁ vā yādau kṅiti| sāyāt| sanyāt|
+
+janasanakhanāṁ sanjhaloḥ| 6|4|42|
+
+eṣāmākāraḥ sani jhalādau kṅiti| asāta| asaniṣṭa| asāthāḥ|  
+asaniṣṭhāḥ| kṣaṇu hiṁsāyām| 3| kṣaṇoti| kṣaṇute| hyanteti na  
 vṛddhiḥ| akṣaṇīt| akṣata| akṣaṇiṣṭa| akṣathāḥ| akṣaṇiṣṭhāḥ|  
 kṣiṇu ca| 4| upratyaye ladhūpadhasya guṇo vā| kṣiṇoti| kṣeṇoti|  
 kṣeṇitā| akṣeṇīt| akṣita| akṣeṇiṣṭa| tṛṇu adane| 5|  
-tṛṇoti| tarṇoti| tṛṇute| tarṇute| ḍukṛñ karaṇe| 6|  
-(246)
+tṛṇoti| tarṇoti| tṛṇute| tarṇute| ḍukṛñ karaṇe| 6|
 
 ata ut sārvadhātuke| 6|4|110|  
-kurutaḥ|  
+kurutaḥ|
+
 na bhakurchurām| 8|2|79|  
-bhasya kurchurorupadhāyā na dīrghaḥ| kurvanti|  
-nityaṁ karoteḥ| 6|4|108|  
+bhasya kurchurorupadhāyā na dīrghaḥ| kurvanti|
+
+nityaṁ karoteḥ| 6|4|108|
+
 karoteḥ pratyayokārasya nityaṁ lopo bhvoḥ| kurvaḥ| kurmaḥ|  
 kurute| cakāra| cakre| kartā| kariṣyati| kariṣyate| karotu|  
-kurutām| akarot| akuruta|  
-(247)
+kurutām| akarot| akuruta|
 
-ye ca| 6| 4| 109|  
+ye ca| 6| 4| 109|
+
 kṛña ulopo yādau pratyate| kuryāt| kurvīta| kriyāt| kṛṣīṣṭa|  
-akārṣīt| akṛta| akariṣyat| akariṣyata|  
-samparibhyāṁ karotau bhūṣaṇe| 6|1|137|  
-samavāye ca |6|1|138|  
-suṭ| saṁskaroti| alaṁkarotītyarthaḥ| saṁskurvanti| saṁdhībhava-
+akārṣīt| akṛta| akariṣyat| akariṣyata|
 
-ntītyarthaḥ| saṁpūrvasya kvacidabhūṣaṇe'pi suṭ| saṁskṛtaṁ bhakṣā iti
+samparibhyāṁ karotau bhūṣaṇe| 6|1|137|
 
-jñāpakāt|  
-upāt pratiyatnavaikṛtavākyādhyāhāreṣu ca |6|1|139|  
+samavāye ca |6|1|138|
+
+suṭ| saṁskaroti| alaṁkarotītyarthaḥ| saṁskurvanti| saṁdhībhavantītyarthaḥ| saṁpūrvasya kvacidabhūṣaṇe'pi suṭ| saṁskṛtaṁ bhakṣā iti
+
+jñāpakāt|
+
+upāt pratiyatnavaikṛtavākyādhyāhāreṣu ca |6|1|139|
+
 kṛñaḥ suṭ| cāt prāguktayorarthayoḥ| pratiyatno guṇādhānam|  
-vikṛtameva vaikṛtaṁ vikāraḥ| vākyādhyāhāra ākāṅkṣaikadeśapūraṇam|  
-(248)
+vikṛtameva vaikṛtaṁ vikāraḥ| vākyādhyāhāra ākāṅkṣaikadeśapūraṇam|
 
-upaskṛtā kanyā| upaskṛtā brāhmaṇāḥ| edho dakasyopaskurute|  
-upaskṛtaṁ bhuṅkte| upaskṛtaṁ brūte| vanu yācane| 7| vanute| vavane|  
-manu avabodhane| 8| manute| mene| manitā| maniṣyate| manu-
+upaskṛtā kanyā| upaskṛtā brāhmaṇāḥ| edho dakasyopaskurute| upaskṛtaṁ bhuṅkte| upaskṛtaṁ brūte| vanu yācane| 7| vanute| vavane| manu avabodhane| 8| manute| mene| manitā| maniṣyate| manutām| amanuta| manvīta| maniṣīṣṭa| amaniṣṭa| amaniṣyata|
 
-tām| amanuta| manvīta| maniṣīṣṭa| amaniṣṭa| amaniṣyata|  
 iti tanādayaḥ||
 
 kryādayaḥ|  
-ḍukrīñ dravyavinimaye|1|  
-(249)
+ḍukrīñ dravyavinimaye|1|
 
-tryādibhyaḥ śnā| 3|1|81|  
+tryādibhyaḥ śnā| 3|1|81|
+
 śapo'pavādaḥ krīṇāti| īhalyaghoḥ| krīṇītaḥ| śnābhyastayorātaḥ|  
 krīṇanti| krīṇāsi| krīṇīthaḥ| krīṇītha| krīṇāmi| krīṇīvaḥ|  
 krīṇīmaḥ| krīṇīte| krīṇāte| krīṇate| krīṇīṣe| krīṇāthe|  
@@ -3110,371 +3062,367 @@ krīṇīyāt| krīṇīta| krīyāt| kreṣīṣṭa| akraiṣīt| akreṣṭa|
 akreṣyat| akreṣyata| prīñ tarpaṇe kāntau ca| 2| prīṇāti|  
 prīṇīte| śrīñ pāke| 3| śrīṇāti| śrīṇīte| mīñ hiṁsāyām|4
 
-hinumīnā |8|4|15|  
-(250)
+hinumīnā |8|4|15|
 
 upasargasthānnimittāt parasyaitayornasya ṇaḥ syāt| pramīṇāti|  
 pramīṇīte| mīnātītyātvam| mamau| mimyatuḥ mamitha| mamātha|  
 mimye| mātā| māsyati| mīyāt| māsīṣṭa| amāsīt|  
 amāsiṣṭām| amāsta| ṣiñ bandhane| 5| sināti| sinīte|  
-siṣāya| siṣye| setā| skuñ āplavane| 6|  
-stanbhustunbhuskanbhuskunbhuskuñbhyaḥ śnuśca| 3|1|82|  
-cāt śnā| skunoti| skunute| skunāti| skunīte| cuskā-
+siṣāya| siṣye| setā| skuñ āplavane| 6|
 
-va| cuskuve| skotā| askauṣīt| askoṣṭa| stanbhvādayaśca-
+stanbhustunbhuskanbhuskunbhuskuñbhyaḥ śnuśca| 3|1|82|
 
-tvāraḥ sautrāḥ sarve rodhanārthāḥ parasmaipadinaḥ|  
-(251)
+cāt śnā| skunoti| skunute| skunāti| skunīte| cuskāva| cuskuve| skotā| askauṣīt| askoṣṭa| stanbhvādayaścatvāraḥ sautrāḥ sarve rodhanārthāḥ parasmaipadinaḥ|
 
-halaḥ śnaḥ śānajjhau| 3|1|83|  
-stabhāna|  
+halaḥ śnaḥ śānajjhau| 3|1|83|
+
+stabhāna|
+
 jṝstanbhumrucumlucugrucuglucugluñcuśvibhyaśca| 3|1|58|  
-cleraṅ vā|  
-stanbheḥ| 8|3|67|  
+cleraṅ vā|
+
+stanbheḥ| 8|3|67|
+
 stanbheḥ sautrasya sasya ṣaḥ syāt| vyaṣṭabhat| astambhīt|  
 yuñ bandhane| 7| yunāti| yunīte| yotā| knūñ śabde|8|  
 knūnāti knūnīte| knavitā| dṝñ hiṁsāyām| 9| dṝṇāti|  
-dṝṇīte| drūñ hiṁsāyām| 10| drūṇāti| drūṇīte| pūñ pavane| 11|  
-(252)
+dṝṇīte| drūñ hiṁsāyām| 10| drūṇāti| drūṇīte| pūñ pavane| 11|
 
-pvādīnāṁ hrasvaḥ 7|3|80|  
-pūñlūñstṝñkṝñvṝñdhūñśṝpṝvṝbhṝmṝjṝjhṝdhṝnṝdhvṝkṝṝgṝjyārīlīvlī-
+pvādīnāṁ hrasvaḥ 7|3|80|
 
-plīnāṁ caturviṁśateḥ śiti hrasvaḥ| punāti| punīte| pavitā| lūñ
+pūñlūñstṝñkṝñvṝñdhūñśṝpṝvṝbhṝmṝjṝjhṝdhṝnṝdhvṝkṝṝgṝjyārīlīvlīplīnāṁ caturviṁśateḥ śiti hrasvaḥ| punāti| punīte| pavitā| lūñ
 
-chedane| 12| lunāti| lunīte| stṝñ ācchādane| 13| stṛ-
+chedane| 12| lunāti| lunīte| stṝñ ācchādane| 13| stṛṇāti| śarpūrvāḥ khayaḥ| tastāra| tastaratuḥ| tastare| staritā|
 
-ṇāti| śarpūrvāḥ khayaḥ| tastāra| tastaratuḥ| tastare| staritā|  
-starītā| stṛṇīyāt| stṛṇīta| stīryāt|  
+starītā| stṛṇīyāt| stṛṇīta| stīryāt|
+
 liṅsicorātmanepadeṣu| 7|2|42|  
-vṛṅvṛñbhyāmṝdantācca parayorliṅsicoriḍvā syāt taṅi|  
-na liṅi| 7|2|39|  
-(253)
+vṛṅvṛñbhyāmṝdantācca parayorliṅsicoriḍvā syāt taṅi|
 
-vṝta iṭo liṅi na dīrghaḥ| stariṣīṣṭa| uśca| anena kittvam|  
-stīrṣīṣṭa| sici ca parasmaipadeṣu| astārīt| astāriṣṭām| a-
+na liṅi| 7|2|39|
 
-stāriṣuḥ| astariṣṭa| astīrṣṭa| kṛñ hiṁsāyām| 14| kṛṇāti|  
-kṛṇīte| cakāra| cakare| vṝñ varaṇe| 15| vṛṇāti| vṛṇīte|  
-vavāra| vavare| varitā| varītā| udoṣṭhyetyutvam| vūryāt| vari-
+vṝta iṭo liṅi na dīrghaḥ| stariṣīṣṭa| uśca| anena kittvam| stīrṣīṣṭa| sici ca parasmaipadeṣu| astārīt| astāriṣṭām| astāriṣuḥ| astariṣṭa| astīrṣṭa| kṛñ hiṁsāyām| 14| kṛṇāti|
 
-ṣīṣṭa| vūrṣīṣṭa| avārīt| avāriṣṭām| avariṣṭa| avarīṣṭa| avūrṣṭa| dhūñ
+kṛṇīte| cakāra| cakare| vṝñ varaṇe| 15| vṛṇāti| vṛṇīte| vavāra| vavare| varitā| varītā| udoṣṭhyetyutvam| vūryāt| variṣīṣṭa| vūrṣīṣṭa| avārīt| avāriṣṭām| avariṣṭa| avarīṣṭa| avūrṣṭa| dhūñ
 
 kampane| 16| dhunāti| dhunīte| dhotā| dhavitā| adhāvīt|  
 adhaviṣṭa| adhoṣṭa| graha upādāne| 17| gṛhṇāti| gṛhṇīte|  
-jagrāha| jagṛhe|  
-graho'liṭi dīrghaḥ| 7|2|37|  
-(254)
+jagrāha| jagṛhe|
 
-ekāco grahervihitasyeṭo dīrgho na tu liṭi| grahītā|  gṛhṇātu|  
-ilaḥ śnaḥ śānajjhau| 3|1|83|  
-halaḥ parasya śnaḥ śānajādeśo hau| gṛhāṇa| gṛhyāt| grahīṣīṣṭa|  
-hyanteti na vṛddhiḥ| agrahīt| agrahīṣṭām| agrahīṣṭa| agrahīṣā-
+graho'liṭi dīrghaḥ| 7|2|37|
 
-tām| kuṣa niṣkarṣe| 18| kuṣṇāti| koṣitā| aśa bhojane| 19|  
-aśnāti| āśa| aśitā| aśiṣyati| aśnātu| aśāna| muṣa
+ekāco grahervihitasyeṭo dīrgho na tu liṭi| grahītā| gṛhṇātu|
 
+ilaḥ śnaḥ śānajjhau| 3|1|83|
+
+halaḥ parasya śnaḥ śānajādeśo hau| gṛhāṇa| gṛhyāt| grahīṣīṣṭa| hyanteti na vṛddhiḥ| agrahīt| agrahīṣṭām| agrahīṣṭa| agrahīṣātām| kuṣa niṣkarṣe| 18| kuṣṇāti| koṣitā| aśa bhojane| 19|
+
+aśnāti| āśa| aśitā| aśiṣyati| aśnātu| aśāna| muṣa  
 steye| 20| moṣitā| muṣāṇa| jñā avabodhane| 21| jajñau|  
 vṛṅ saṁbhaktau| 22| vṛṇīte| vavṛṣe| vavṛḍhve| varitā| varītā|  
-avariṣṭa| avarīṣṭa| avṛta|  
+avariṣṭa| avarīṣṭa| avṛta|
+
 iti kryādayaḥ||
 
-(255)
+| curādayaḥ|
 
-| curādayaḥ|  
-cura steye| 1|  
-satyāpapāśarūpavīṇātūlaślokasenālomatvacavarmavarṇa-
+cura steye| 1|
 
-cūrṇacurādibhyo ṇic| 3|1|25|  
+satyāpapāśarūpavīṇātūlaślokasenālomatvacavarmavarṇa-  
+cūrṇacurādibhyo ṇic| 3|1|25|
+
 svārthe| puganteti guṇaḥ| sanādyantā iti dhātutvam| tipśabādi|  
-guṇāyādeśau| corayati|  
-ṇicaśca |1|3|74|  
+guṇāyādeśau| corayati|
+
+ṇicaśca |1|3|74|
+
 ṇijantādātmanepadaṁ kartṛgāmini kriyāphale| corayate| corayāmāsa|  
-corayitā| coryāt| corayiṣīṣṭa| ṇiśrīti caṅ| ṇau caṅīti
+corayitā| coryāt| corayiṣīṣṭa| ṇiśrīti caṅ| ṇau caṅīti  
+hrasvaḥ| caṅi dvitvam| halādiḥ śeṣaḥ| dīrgho laghorityabhyāsasya  
+dīrghaḥ| acūcurat| acūcurata| katha vākyaprabandhe| 2| allopaḥ|
 
-hrasvaḥ| caṅi dvitvam| halādiḥ śeṣaḥ| dīrgho laghorityabhyāsasya
+acaḥ parasmin pūrvavidhau| 1|1|57|
 
-dīrghaḥ| acūcurat| acūcurata| katha vākyaprabandhe| 2| allopaḥ|  
-(256)
+paranimitto'jādeśaḥ sthānivat sthānibhūtādacaḥ pūrvatvena dṛṣṭasya vidhau kartavye| iti sthānivattvānnopadhāvṛddhiḥ| kathayati| aglopitvāddīrghasanvadbhāvau na| acakathat| gaṇa saṁkhyāne| 3| gaṇayati|
 
-acaḥ parasmin pūrvavidhau| 1|1|57|  
-paranimitto'jādeśaḥ sthānivat sthānibhūtādacaḥ pūrvatvena dṛṣṭasya
-
-vidhau kartavye| iti sthānivattvānnopadhāvṛddhiḥ| kathayati| aglo-
-
-pitvāddīrghasanvadbhāvau na| acakathat| gaṇa saṁkhyāne| 3| gaṇayati|  
 ī ca gaṇaḥ |7|4|97|  
 gaṇayaterabhyāsasya īt syāccādaccaṅpare ṇau| ajīgaṇat|  
-ajagaṇat|  
+ajagaṇat|
+
 iti curādayaḥ||
 
-(257)
+| ṇyantāḥ|
 
-| ṇyantāḥ|  
 svatantraḥ kartā| 1|4|54|  
-kriyāyāṁ svātantryeṇa vivakṣito'rthaḥ kartā syāt|  
+kriyāyāṁ svātantryeṇa vivakṣito'rthaḥ kartā syāt|
+
 tatprayojako hetuśca| 1|4|55|  
-kartuḥ prayojako hetusaṁjñaḥ kartṛsaṁjñaśca|  
+kartuḥ prayojako hetusaṁjñaḥ kartṛsaṁjñaśca|
+
 hetumati ca 3|1|26|  
-prayojakavyāpāre preṣaṇādau vācye dhātorṇic| bhavantaṁ prerayati
+prayojakavyāpāre preṣaṇādau vācye dhātorṇic| bhavantaṁ prerayati  
+bhāvayati|
 
-bhāvayati|  
-oḥ puyaṇjyapare| 7|4|80|  
-sani pare yadaṅgaṁ tadavayavābhyāsāta it syāt pavargayaṇjakāreṣva-
+oḥ puyaṇjyapare| 7|4|80|
 
-varṇapareṣu parataḥ| abībhavat| ṣṭhā gatinivṛttau|  
-(258)
+sani pare yadaṅgaṁ tadavayavābhyāsāta it syāt pavargayaṇjakāreṣvavarṇapareṣu parataḥ| abībhavat| ṣṭhā gatinivṛttau|
 
 artihrīvlīrīknūyīkṣmāyyātāṁ puṅṇau| 7|3|36|  
-sthāpayati|  
-tiṣṭhaterit| 7|4|5|  
-upadhāyāścaṅpare ṇau| atiṣṭhipat| ghaṭa ceṣṭāyām|  
-mitāṁ hrasvaḥ| 6|4|92|  
-ghaṭādīnāṁ jñapādīnāṁ ca hrasvaḥ| ghaṭayati| jñapa jñāne jñāpane
+sthāpayati|
 
-ca| jñapayati| ajijñapat|  
+tiṣṭhaterit| 7|4|5|  
+upadhāyāścaṅpare ṇau| atiṣṭhipat| ghaṭa ceṣṭāyām|
+
+mitāṁ hrasvaḥ| 6|4|92|  
+ghaṭādīnāṁ jñapādīnāṁ ca hrasvaḥ| ghaṭayati| jñapa jñāne jñāpane  
+ca| jñapayati| ajijñapat|
+
 iti ṇyantaprakriyā||
 
-(259)
+|sannantāḥ|
 
-|sannantāḥ|  
-dhātoḥ karmaṇaḥ samānakartṛkādicchāyāṁ vā| 3|1|7|  
-iṣikarmaṇo dhātoriṣiṇaikakartṛkāt san vecchāyām| paṭha vyaktā-
+dhātoḥ karmaṇaḥ samānakartṛkādicchāyāṁ vā| 3|1|7|
 
-yāṁ vāci|  
-sanyaṅoḥ| 6|1|9|  
-sannantasya yaṅantasya ca prathamasyaikāco dve sto'jādestu dvitī-
+iṣikarmaṇo dhātoriṣiṇaikakartṛkāt san vecchāyām| paṭha vyaktāyāṁ vāci|
 
-yasya| sanyataḥ| paṭhitumicchati pipaṭhiṣati| karmaṇaḥ kim|  
+sanyaṅoḥ| 6|1|9|
+
+sannantasya yaṅantasya ca prathamasyaikāco dve sto'jādestu dvitīyasya| sanyataḥ| paṭhitumicchati pipaṭhiṣati| karmaṇaḥ kim|
+
 gamanenecchati| samānakartṛ kāt kim| śiṣyāḥ paṭhantvitīcchati guruḥ|  
-vāgrahaṇādvākyamapi| luṅsanorghaslṛ|  
-(260)
+vāgrahaṇādvākyamapi| luṅsanorghaslṛ|
 
-saḥ syārdhadhātuke| 7|4|49|  
+saḥ syārdhadhātuke| 7|4|49|
+
 sasya taḥ syāt sādāvārdhadhātuke| attumicchati jighatsati|  
-ekāca iti neṭ|  
-ajjhanagamāṁ sani| 6|4|16|  
-ajantānāṁ hanterajādeśagameśca dīrgho jhalādau sani|  
-iko jhal| 1|2|9|  
-igantājjhalādiḥ san kit| ṛta iddhātoḥ| kartumicchati
+ekāca iti neṭ|
 
-cikīrṣati|  
+ajjhanagamāṁ sani| 6|4|16|  
+ajantānāṁ hanterajādeśagameśca dīrgho jhalādau sani|
+
+iko jhal| 1|2|9|  
+igantājjhalādiḥ san kit| ṛta iddhātoḥ| kartumicchati  
+cikīrṣati|
+
 sani grahaguhośca| 7|2|12|  
 graherguherugantācca sana iṇna syāt| bubhūṣati|  
 iti sannantāḥ||
 
-(261)
+| yaṅantāḥ|
 
-| yaṅantāḥ|  
-dhātorekāco halādeḥ kriyāsamabhihāre yaṅ| 3|1|22|  
-paunaḥ punye bhṛśārthe ca dyotye dhātorekāco halāderyaṅ|  
-guṇo yaṅlukoḥ| 7|4|82|  
-abhyāsasya guṇo yaṅi yaṅluki ca| ṅidantatvādātmane-
+dhātorekāco halādeḥ kriyāsamabhihāre yaṅ| 3|1|22|
 
-padam| punaḥ punaratiśayena vā bhavati| bobhūyate| bobhūyāṁcakre|  
-abobhūyiṣṭa|  
+paunaḥ punye bhṛśārthe ca dyotye dhātorekāco halāderyaṅ|
+
+guṇo yaṅlukoḥ| 7|4|82|
+
+abhyāsasya guṇo yaṅi yaṅluki ca| ṅidantatvādātmanepadam| punaḥ punaratiśayena vā bhavati| bobhūyate| bobhūyāṁcakre|
+
+abobhūyiṣṭa|
+
 nityaṁ kauṭilye gatau| 3|1|23|  
-gatyarthāt kauṭilya eva yaṅ na tu kriyāsamabhihāre|  
+gatyarthāt kauṭilya eva yaṅ na tu kriyāsamabhihāre|
+
 dīrgho'kitaḥ |7|4|83|  
-akito'bhyāsasya dīrgho yaṅlukoḥ| kuṭilaṁ vrajati| vāvrajyate|  
-(262)
+akito'bhyāsasya dīrgho yaṅlukoḥ| kuṭilaṁ vrajati| vāvrajyate|
 
-yasya halaḥ| 6|4|49|  
-halaḥ parasya yasya lopa ārdhadhātuke| ādeḥ parasya| ato
+yasya halaḥ| 6|4|49|
 
-lopaḥ| vāvrajāṁcakre| vāvrajitā|  
-rīgṛdupadhasya ca| 7|4|90|  
+halaḥ parasya yasya lopa ārdhadhātuke| ādeḥ parasya| ato  
+lopaḥ| vāvrajāṁcakre| vāvrajitā|
+
+rīgṛdupadhasya ca| 7|4|90|
+
 ṛdupadhasya dhātorabhyāsasya rīgāgamo yaṅlukoḥ| varīvṛtyate|  
-varīvṛtāṁcakre| varīvṛtitā|  
-kṣubhnādiṣu ca| 8|4|39|  
-ṇatvaṁ na| nārīnṛtyate| jarīgṛhyate|  
+varīvṛtāṁcakre| varīvṛtitā|
+
+kṣubhnādiṣu ca| 8|4|39|
+
+ṇatvaṁ na| nārīnṛtyate| jarīgṛhyate|
+
 iti yaṅantaprakriyā||
 
-| yaṅlugantāḥ|  
-yaṅo'ci ca  2|4|74|  
-(263)
+| yaṅlugantāḥ|
 
-yaṅo'ci pratyaye luk syāccakārāt taṁ vināpi kvacit| anaimittito-
+yaṅo'ci ca 2|4|74|
 
-'yam| antaraṅgatvādādau bhavati| tataḥ pratyayalakṣaṇena yaṅantatvā-
+yaṅo'ci pratyaye luk syāccakārāt taṁ vināpi kvacit| anaimittito- 'yam| antaraṅgatvādādau bhavati| tataḥ pratyayalakṣaṇena yaṅantatvāddvitvam| abhyāsakāryam| dhātutvāllaḍādayaḥ| śeṣāt kartarīti
 
-ddvitvam| abhyāsakāryam| dhātutvāllaḍādayaḥ| śeṣāt kartarīti
+parasmaipadam| carkarītaṁ cetyadādau pāṭhācchapo luk|
 
-parasmaipadam| carkarītaṁ cetyadādau pāṭhācchapo luk|  
-yaṅo vā| 7|3|94|  
-yaṅlugantāt parasya halādeḥ pitaḥ sārvadhātukasyeḍvā syāt| bhūsu-
+yaṅo vā| 7|3|94|
 
-voriti niṣedho yaṅluki bhāṣāyāṁ na| bobhūtu tetikte iti chandasi
+yaṅlugantāt parasya halādeḥ pitaḥ sārvadhātukasyeḍvā syāt| bhūsuvoriti niṣedho yaṅluki bhāṣāyāṁ na| bobhūtu tetikte iti chandasi
 
 nipātanāt| bobhavīti| bobhoti| bobhūtaḥ| adabhyastāt|  
 bobhuvati| bobhavāṁcakāra| bobhavāmāsa| bobhavitā| bobhaviṣyati|  
 bobhavītu| bobhotu| bobhūtāt| bobhūtām| bobhuvatu| bobhūhi|  
 bobhavāni| abobhavīt| abobhot| abobhūtām| abobhavuḥ|  
 bobhūyāt| bobhūyātām| bobhūyuḥ| bobhūyāt| bobhūyāstām|  
-bobhūyāsuḥ| gātistheti sico luk| yaṅo vetīṭpakṣe guṇaṁ bādhitvā
-
+bobhūyāsuḥ| gātistheti sico luk| yaṅo vetīṭpakṣe guṇaṁ bādhitvā  
 nityatvādvūk| abobhūvīt| abobhot| abobhūtām| abobhūvuḥ|  
-abobhavipyat|  
-(264)
+abobhavipyat|
 
 iti yaṅlugantāḥ||
 
 | nāmadhātavaḥ|  
-supa ātmanaḥ kyac| 3|1|8|  
-(265)
+supa ātmanaḥ kyac| 3|1|8|
 
-iṣikarmaṇa eṣituḥ saṁbandhinaḥ subantādicchāyāmarthe kyajvā|  
-supo dhātuprātipadikayoḥ 2|4|71|  
-etayoravayavasya supo luk|  
-kyaci ca |7|4|33|  
-avarṇasya īḥ| ātmanaḥ putramicchati putrīyati|  
-naḥ kye| 1|4|15|  
+iṣikarmaṇa eṣituḥ saṁbandhinaḥ subantādicchāyāmarthe kyajvā|
+
+supo dhātuprātipadikayoḥ 2|4|71|
+
+etayoravayavasya supo luk|
+
+kyaci ca |7|4|33|
+
+avarṇasya īḥ| ātmanaḥ putramicchati putrīyati|
+
+naḥ kye| 1|4|15|
+
 kyaci kyaṅi ca nāntameva padaṁ nānyat| nalopaḥ| rājīyati|  
 nāntameveti kim| vācyati| hali ca| gīryati| pūryati|  
-dhātorityeva| neha| divamicchati divyati|  
-kyasya vibhāṣā| 6|4|50|  
-(266)
+dhātorityeva| neha| divamicchati divyati|
 
-halaḥ parayoḥ kyackryaṅorlopo vārdhadhātuke| ādeḥ parasya| ato
+kyasya vibhāṣā| 6|4|50|
 
-lopaḥ| tasya sthāniṣattvālladhūpadhaguṇo na| samidhitā| samidhyitā|  
-kāmyac ca |3|1|9|  
-uktaviṣaye kāmyac| putramātmana icchati| putrakāmyati| putra-
+halaḥ parayoḥ kyackryaṅorlopo vārdhadhātuke| ādeḥ parasya| ato  
+lopaḥ| tasya sthāniṣattvālladhūpadhaguṇo na| samidhitā| samidhyitā|
 
-kāmyitā|  
+kāmyac ca |3|1|9| uktaviṣaye kāmyac| putramātmana icchati| putrakāmyati| putrakāmyitā|
+
 upamānādācāre| 3|1|10|  
-upamānāt karmaṇaḥ subantādācāre'rthe kyac putramivācarati
+upamānāt karmaṇaḥ subantādācāre'rthe kyac putramivācarati  
+putrīyati chātram| viṣṇūyati dvijam|
 
-putrīyati chātram| viṣṇūyati dvijam|  
-sarvaprātipadikebhyaḥ kvibvā vaktavyaḥ| ato guṇe| kṛṣṇa ivāca-
+sarvaprātipadikebhyaḥ kvibvā vaktavyaḥ| ato guṇe| kṛṣṇa ivācarati kṛṣṇati| sva ivācarati svati| sasvau|
 
-rati kṛṣṇati| sva ivācarati svati| sasvau|  
-anunāsikasya kvijhaloḥ kṅiti| 6|4|15|  
-(267)
+anunāsikasya kvijhaloḥ kṅiti| 6|4|15|
 
 anunāsikāntasyopadhāyā dīrghaḥ syāt kvau jhalādau ca kṅiti|  
-idamivācarati idāmati| rājeva rājānati| panthā iva pathīnati|  
+idamivācarati idāmati| rājeva rājānati| panthā iva pathīnati|
+
 kaṣṭāya kramaṇe| 3|1|14|  
 caturthyantāt kaṣṭaśabdādutsāhe kyaṅ| kaṣṭāya kramate kaṣṭāyate|  
-pāpaṁ kartumutsahata ityarthaḥ|  
+pāpaṁ kartumutsahata ityarthaḥ|
+
 śabdavairakalahābhrakaṇvameghebhyaḥ karaṇe| 3|1|17|  
-ebhyaḥ karmabhyaḥ karotyarthe kyaṅ| śabdaṁ karoti śabdāyate|  
-tat karoti tadācaṣṭa iti ṇic|  
-prātipadikāddhātvarthe bahulamiṣṭhavacca| prātipadikāddhātvarthe ṇic
+ebhyaḥ karmabhyaḥ karotyarthe kyaṅ| śabdaṁ karoti śabdāyate|
 
-syāt| iṣṭhe yathā prātipadikasya puṁvadbhāvarabhāvaṭilopavinmatublopa-
+tat karoti tadācaṣṭa iti ṇic|
 
-yaṇādilopaprasthasphādyādeśabhasaṁjñāstadvaṇṇāvapi syuḥ| ityaglopaḥ|  
-ghaṭaṁ karotyācaṣṭe vā ghaṭayati|  
+prātipadikāddhātvarthe bahulamiṣṭhavacca| prātipadikāddhātvarthe ṇic syāt| iṣṭhe yathā prātipadikasya puṁvadbhāvarabhāvaṭilopavinmatublopayaṇādilopaprasthasphādyādeśabhasaṁjñāstadvaṇṇāvapi syuḥ| ityaglopaḥ|
+
+ghaṭaṁ karotyācaṣṭe vā ghaṭayati|
+
 iti nāmadhātavaḥ||
 
-(268)
-
 | kaṇḍvādayaḥ|  
-kaṇḍvādibhyo yak| 3|1|27|  
+kaṇḍvādibhyo yak| 3|1|27|
+
 ebhyo dhātubhyo nityaṁ yak syāt svārthe| kaṇḍūñ gātravidharṣaṇe|  
-1| kaṇḍūyati| kaṇḍūyate| ityādi|  
+1| kaṇḍūyati| kaṇḍūyate| ityādi|
+
 iti kaṇḍvādayaḥ||
 
 | ātmanepadam|  
-kartari karmavyatihāre| 1|3|14|  
-(269)
+kartari karmavyatihāre| 1|3|14|
 
-kriyāvinimaye dyotye kartaryātmanepadam| vyatilunīte| anyasya
+kriyāvinimaye dyotye kartaryātmanepadam| vyatilunīte| anyasya  
+yogyaṁ lavanaṁ karotītyarthaḥ|
 
-yogyaṁ lavanaṁ karotītyarthaḥ|  
 na gatihiṁsārthebhyaḥ | 1|3|15|  
-vyatigacchanti vyatidhnanti|  
+vyatigacchanti vyatidhnanti|
+
 nerviśaḥ |1|3|17|  
-niviśate|  
+niviśate|
+
 parivyavebhyaḥ kriyaḥ| 1|3|18|  
-parikrīṇīte| vikrīṇīte| avakrīṇīte|  
+parikrīṇīte| vikrīṇīte| avakrīṇīte|
+
 viparābhyāṁ jeḥ |1|3|19|  
-vijayate| parājayate|  
+vijayate| parājayate|
+
 samavapravibhyaḥ sthaḥ |1|3|22|  
-saṁtiṣṭhate| avatiṣṭhate| pratiṣṭhate| vitiṣṭhate|  
-(270)
+saṁtiṣṭhate| avatiṣṭhate| pratiṣṭhate| vitiṣṭhate|
 
 apahnave jñaḥ |1|3|44|  
-śatamapajānīte| apalapatītyarthaḥ|  
+śatamapajānīte| apalapatītyarthaḥ|
+
 akarmakācca| 1|3|45|  
-sarpiṣo jānīte| sarpiṣopāyena pravartata ityarthaḥ|  
+sarpiṣo jānīte| sarpiṣopāyena pravartata ityarthaḥ|
+
 samastṛtīyāyuktāt| 1|3|54|  
-rathena saṁcarate|  
+rathena saṁcarate|
+
 dāṇaśca sā ceccaturthyarthe |1|3|55|  
 samo dāṇastṛtīyāntena yuktāduktaṁ syāt tṛtīyā ceccaturthyarthe|  
-dāsyā saṁyacchate kāmī|  
+dāsyā saṁyacchate kāmī|
+
 pūrvavat sanaḥ |1|3|62|  
 sanaḥ pūrvo yo dhātustena tulyaṁ sannantādapyātmanepadaṁ syāt|  
-edidhiṣate|  
-(271)
+edidhiṣate|
 
 halantācca| 1|2|10|  
-iksamīpāddhalaḥ paro jhalādiḥ san kit| nivivikṣate|  
-gandhanāvakṣepaṇasevanasāhasikyapratiyatnaprakathanopayo-
+iksamīpāddhalaḥ paro jhalādiḥ san kit| nivivikṣate|
 
-geṣu kṛñaḥ| 1|3|32|  
-gandhanaṁ sūcanam| utkurute sūcayatītyarthaḥ| avakṣepaṇaṁ bhartsanam|  
-śyeno vartikāmutkurute| bhartsayatītyarthaḥ| harimupakurute| sevata
+gandhanāvakṣepaṇasevanasāhasikyapratiyatnaprakathanopayo-  
+geṣu kṛñaḥ| 1|3|32|
 
-ityarthaḥ| paradārān prakurute teṣu sahasā pravartate| edho dakasyopa-
-
-skurute guṇamādhatte| kathāḥ prakurute| kathayatītyarthaḥ| śataṁ
+gandhanaṁ sūcanam| utkurute sūcayatītyarthaḥ| avakṣepaṇaṁ bhartsanam| śyeno vartikāmutkurute| bhartsayatītyarthaḥ| harimupakurute| sevata ityarthaḥ| paradārān prakurute teṣu sahasā pravartate| edho dakasyopaskurute guṇamādhatte| kathāḥ prakurute| kathayatītyarthaḥ| śataṁ
 
 prakurute dharmārthaṁ viniyuṅkte| eṣu kim| kaṭaṁ karoti| bhujo anavane|  
-odanaṁ bhuṅkte| anavane kim| mahīṁ bhunakti|  
-(272)
+odanaṁ bhuṅkte| anavane kim| mahīṁ bhunakti|
 
 ityātmanepadaprakriyā||
 
-parasmaipadam|  
-anuparābhyāṁ kṛñaḥ |1|3|79|  
+parasmaipadam|
+
+anuparābhyāṁ kṛñaḥ |1|3|79|
+
 kartṛge ca phale gandhanādau ca parasmaipadaṁ syāt| anukaroti|  
-parākaroti|  
+parākaroti|
+
 abhipratyatibhyaḥ kṣipaḥ |1|3|80|  
-kṣipa preraṇe| svaritet| abhikṣipati|  
-(273)
+kṣipa preraṇe| svaritet| abhikṣipati|
 
 prādvahaḥ |1|3|81|  
-pravahati|  
+pravahati|
+
 parermṛṣaḥ| 1|3|82|  
-parimṛṣati|  
+parimṛṣati|
+
 vyāṅparibhyo ramaḥ |1|3|83|  
-ramu krīḍāyām| viramati|  
+ramu krīḍāyām| viramati|
+
 upācca| 1|3|84|  
 yajñadattamuparamati| uparamayatītyarthaḥ| antarbhāvitaṇyartho'yam|  
 iti padavyavasthā||
 
-| bhāvakarmaprakriyā|  
+| bhāvakarmaprakriyā|
+
 bhāvakarmaṇoḥ |1|3|13|  
-lasyātmanepadam|  
-(274)
+lasyātmanepadam|
 
-sārvadhātuke yak| 3|1|67|  
-bhāvakarmavācini dhātoryak sārvadhātuke| bhāvaḥ kriyā sā ca
+sārvadhātuke yak| 3|1|67|
 
-bhāvārthakalakāreṇānūdyate| yuṣmadasmadbhyāṁ sāmānādhikaraṇyābhāvāt
-
-prathamaḥ puruṣaḥ| tiṅvācyakriyāyā adravyarūpatvena dvitvādyapratīterna
-
+bhāvakarmavācini dhātoryak sārvadhātuke| bhāvaḥ kriyā sā ca  
+bhāvārthakalakāreṇānūdyate| yuṣmadasmadbhyāṁ sāmānādhikaraṇyābhāvāt  
+prathamaḥ puruṣaḥ| tiṅvācyakriyāyā adravyarūpatvena dvitvādyapratīterna  
 dvivacanādi kiṁtvekavacanamevotsargataḥ| tvayā mayānyaiśca bhūyate|  
-babhūve|  
-syasicsīyuṭtāsiṣu bhāvakarmaṇorupadeśe'jjhanagraha-
+babhūve|
 
-dṛśāṁ vā ciṇvadiṭ ca| 6|4|62|  
-upadeśe yo'c tadantānāṁ hanādīnāṁ ca ciṇīvāṅgakāryaṁ vā syāt
+syasicsīyuṭtāsiṣu bhāvakarmaṇorupadeśe'jjhanagraha-  
+dṛśāṁ vā ciṇvadiṭ ca| 6|4|62|
 
-syādiṣu bhāvakarmaṇorgamyamānayoḥ syādīnāmiḍāgamaśca| ciṇvadbhāva-
+upadeśe yo'c tadantānāṁ hanādīnāṁ ca ciṇīvāṅgakāryaṁ vā syāt syādiṣu bhāvakarmaṇorgamyamānayoḥ syādīnāmiḍāgamaśca| ciṇvadbhāvapakṣe'yamiṭ| ciṇvadbhāvādvṛddhiḥ| bhāvitā| bhavitā| bhāviṣyate|
 
-pakṣe'yamiṭ| ciṇvadbhāvādvṛddhiḥ| bhāvitā| bhavitā| bhāviṣyate|  
-bhaviṣyate| bhūyatām| abhūyata| bhāviṣīṣṭa| bhaviṣīṣṭa|  
-(275)
+bhaviṣyate| bhūyatām| abhūyata| bhāviṣīṣṭa| bhaviṣīṣṭa|
 
-ciṇ bhāvakarmaṇoḥ| 3|1|66|  
-cleściṇ syādbhāvakarmavācini te pare| abhāvi| abhāviṣyata|  
-abhaviṣyata| akarmako'pyupasargavaśāt sakarmakaḥ| anubhūyate| āna-
+ciṇ bhāvakarmaṇoḥ| 3|1|66|
 
-ndaścaitraiṇa tvayā mayā ca| anubhūyete| anubhūyante| tvamanubhūyase|  
+cleściṇ syādbhāvakarmavācini te pare| abhāvi| abhāviṣyata| abhaviṣyata| akarmako'pyupasargavaśāt sakarmakaḥ| anubhūyate| ānandaścaitraiṇa tvayā mayā ca| anubhūyete| anubhūyante| tvamanubhūyase|
+
 ahamanubhūye| anvabhāvi| anvabhāviṣātām| anvabhaviṣātām|  
 ṇilopaḥ| bhāvyate| bhāvayāṁcakre| bhāvayāṁbabhūve| bhāvayāmāse|  
 ciṇvadiṭ| bhāvitā| ābhīyatvenāsiddhatvāṇṇilopaḥ| bhāvayitā|  
@@ -3485,1937 +3433,2051 @@ stāviṣyate| stoṣyate| astāvi| astāviṣātām| astoṣātām|
 ṛ gatau| guṇo'rtīti guṇaḥ| aryate| smṛ smaraṇe| smaryate| sasmare|  
 upadeśagrahaṇācciṇvadiṭ| āritā| artā| smāritā| smartā|  
 aniditāmiti nalopaḥ| srasyate| iṭitastu| nandyate|  
-saṁprasāraṇam| ijyate|  
-(276)
+saṁprasāraṇam| ijyate|
 
---
+\--  
+tanoteryaki| 6|4|44|
 
-(277)
+ādantādeśo vā| tāyate| tanyate|
 
-tanoteryaki| 6|4|44|  
-ādantādeśo vā| tāyate| tanyate|  
-tapo'nutāpe ca |3|1|65|  
+tapo'nutāpe ca |3|1|65|
+
 tapaścleściṇ na syāt karmakartaryanutāpe ca| anvatapta pāpena|  
-dhumāsthetītvam| dīyate| dhīyate| dade|  
-āto yuk ciṇkṛtoḥ| 7|3|33|  
+dhumāsthetītvam| dīyate| dhīyate| dade|
+
+āto yuk ciṇkṛtoḥ| 7|3|33|
+
 ādantānāṁ yugāgamaściṇi ñṇiti kṛti ca| dāyitā| dātā|  
-dāyiṣīṣṭa| dāsīṣṭa| adāyi| adāyiṣātām| bhajyate|  
-(278)
+dāyiṣīṣṭa| dāsīṣṭa| adāyi| adāyiṣātām| bhajyate|
 
 bhaññeśca ciṇi| 64|33||
 
-nalopo vā| abhāji| abhañji| labhyate|  
+nalopo vā| abhāji| abhañji| labhyate|
+
 vibhāṣā ciṇṇamuloḥ| 7|1|69|  
-labhernum| alambhi| alābhi|  
+labhernum| alambhi| alābhi|
+
 iti bhāvakarmaprakriyā||
 
-karmakartṛprakriyā|  
-yadā karmaiva kartṛtvena vivakṣitaṁ tadā sakarmakāṇāmapyakarmakatvāt
+karmakartṛprakriyā|
 
-kartari bhāve ca lakāraḥ|  
-(279)
+yadā karmaiva kartṛtvena vivakṣitaṁ tadā sakarmakāṇāmapyakarmakatvāt  
+kartari bhāve ca lakāraḥ|
 
-karmavat karmaṇā tulyakriyaḥ |3|1|87|  
-karmasthayā kriyayā tulyakriyaḥ kartā karmavat syāt| kāryātideśo-
+karmavat karmaṇā tulyakriyaḥ |3|1|87|
 
+karmasthayā kriyayā tulyakriyaḥ kartā karmavat syāt| kāryātideśo-  
 'yam| tena yagātmanepadaciṇciṇvadiṭaḥ syuḥ| pacyate phalam|  
-bhidyate kāṣṭham| apāci| abhedi| bhāve| bhidyate kāṣṭhena|  
+bhidyate kāṣṭham| apāci| abhedi| bhāve| bhidyate kāṣṭhena|
+
 iti karmakartṛprakriyā||
 
-| lakārārthaḥ|  
-abhijñāvacane lṛṭ| 3|2|112|  
-smṛtibodhinyupapade bhūtānadyatane dhātorlṛṭ| laṅo'pavādaḥ| vasa
+| lakārārthaḥ|
 
-nivāse| smarasi kṛṣṇa gokule vatsyāmaḥ| evaṁ budhyase cetayase
+abhijñāvacane lṛṭ| 3|2|112|
 
-ityādiprayoge'pi|  
-(280)
+smṛtibodhinyupapade bhūtānadyatane dhātorlṛṭ| laṅo'pavādaḥ| vasa  
+nivāse| smarasi kṛṣṇa gokule vatsyāmaḥ| evaṁ budhyase cetayase  
+ityādiprayoge'pi|
 
 na yadi| 3|2|113|  
-yadhoge uktaṁ na| abhijānāsi yadvane abhuñjmahi|  
+yadhoge uktaṁ na| abhijānāsi yadvane abhuñjmahi|
+
 laṭ sme| 3|2|118|  
-liṭo'pavādaḥ| yajati sma yudhiṣṭhiraḥ|  
-vartamānasāmīpye vartamānavadvā| 3|3|131|  
-vartamāne ye pratyayā uktāste vartamānasāmīpye bhūte bhaviṣyati ca
+liṭo'pavādaḥ| yajati sma yudhiṣṭhiraḥ|
 
-vā syuḥ| kadāgato'si| ayamāgacchāmi| āgamaṁ vā| kadā gami-
+vartamānasāmīpye vartamānavadvā| 3|3|131| vartamāne ye pratyayā uktāste vartamānasāmīpye bhūte bhaviṣyati ca vā syuḥ| kadāgato'si| ayamāgacchāmi| āgamaṁ vā| kadā gamiṣyasi| eṣa gacchāmi| gamiṣyāmi vā|
 
-ṣyasi| eṣa gacchāmi| gamiṣyāmi vā|  
-hetuheumatorliṅ |3|3|156|  
-vā syāt| kṛṣṇa nameccet sukhaṁ yāyāt| kṛṣṇaṁ naṁsyati cet sukhaṁ
+hetuheumatorliṅ |3|3|156| vā syāt| kṛṣṇa nameccet sukhaṁ yāyāt| kṛṣṇaṁ naṁsyati cet sukhaṁ yāsyati| bhaviṣyatyeveṣyate| neha| hantīti palāyate| vidhinimantraṇeti liṅ| vidhiḥ preraṇam| bhṛtyādernikṛṣṭasya pravartanam|
 
-yāsyati| bhaviṣyatyeveṣyate| neha| hantīti palāyate| vidhini-
+yajeta| nimantraṇaṁ niyogakaraṇam| āvaśyake śrāddhabhojanādau dauhitrādeḥ pravartanam| iha bhuñjīta| āmantraṇaṁ kāmacārānujñā|
 
-mantraṇeti liṅ| vidhiḥ preraṇam| bhṛtyādernikṛṣṭasya pravartanam|  
-(281)
-
-yajeta| nimantraṇaṁ niyogakaraṇam| āvaśyake śrāddhabhojanādau dauhi-
-
-trādeḥ pravartanam| iha bhuñjīta| āmantraṇaṁ kāmacārānujñā|  
 ihāsīta| adhīṣṭaḥ satkārapūrvako vyāpāraḥ| putramadhyāpayed bhavān|  
-saṁpraśnaḥ saṁpradhāraṇam| kiṁ bho vedamadhīyīya uta tarkam| prārthanaṁ
+saṁpraśnaḥ saṁpradhāraṇam| kiṁ bho vedamadhīyīya uta tarkam| prārthanaṁ  
+yācñā| bho bhojanaṁ labheya| evaṁ loṭ|
 
-yācñā| bho bhojanaṁ labheya| evaṁ loṭ|  
 iti lakārārthaprakriyā|  
 iti tiṅantaprakriyā samāptā||
 
-(282)
+| kṛdantāḥ|
 
-| kṛdantāḥ|  
 dhātoḥ| 3|1|91|  
-ātṛtīyāntaṁ ye pratyaṁyāste dhātoḥ pare syuḥ| kṛdatiṅiti kṛtsaṁjñā|  
+ātṛtīyāntaṁ ye pratyaṁyāste dhātoḥ pare syuḥ| kṛdatiṅiti kṛtsaṁjñā|
+
 vāsarūpo'striyām| 3|1|94|  
-asmin dhātvadhikāre'sarūpo'pavādpratyaya utsargasya bādhako vā
+asmin dhātvadhikāre'sarūpo'pavādpratyaya utsargasya bādhako vā  
+syāt stryadhikāroktaṁ vinā|
 
-syāt stryadhikāroktaṁ vinā|  
 kṛtyāḥ| 3|1|95|  
-ṇṣultṛcāvityataḥ prāk kṛtyasaṁjñāḥ syuḥ|  
+ṇṣultṛcāvityataḥ prāk kṛtyasaṁjñāḥ syuḥ|
+
 kartari kṛt| 3|4|67|  
-iti prāpte|  
+iti prāpte|
+
 tayoreva kṛtyaktakhalarthāḥ| 3|4|70|  
-ete bhāvakarmaṇoreva syuḥ|  
-(283)
+ete bhāvakarmaṇoreva syuḥ|
 
-tavyattavyānīyaraḥ| 3|1|96|  
-dhātorete syuḥ| edhitavyam edhanīyaṁ tvayā| bhāve autsargika-
+tavyattavyānīyaraḥ| 3|1|96| dhātorete syuḥ| edhitavyam edhanīyaṁ tvayā| bhāve autsargikamekavacanaṁ klībatvaṁ ca| cetavyaścayanīyo vā dharmastvayā|
 
-mekavacanaṁ klībatvaṁ ca| cetavyaścayanīyo vā dharmastvayā|  
 kelimara upasaṁkhyānam| pacelimā bhāṣāḥ| paktavyā ityarthaḥ|  
-bhidelimāḥ saralāḥ| bhettavyāḥ karmaṇi pratyayaḥ|  
+bhidelimāḥ saralāḥ| bhettavyāḥ karmaṇi pratyayaḥ|
+
 kṛtyalyuṭo bahulam| 3|3|113|  
-kvacit pravṛttiḥ kvacidapravṛttiḥ
-
+kvacit pravṛttiḥ kvacidapravṛttiḥ  
 kvacidvibhāṣā kvacidanyadeva|  
-vidhervidhānaṁ bahudhā samīkṣya
+vidhervidhānaṁ bahudhā samīkṣya  
+cāturvidhaṁ bāhulakaṁ vadanti|1|
 
-cāturvidhaṁ bāhulakaṁ vadanti|1|  
-snātyaneneti snānīyaṁ cūrṇam| dīyate'smai dānīyo vipraḥ|  
-(284)
+snātyaneneti snānīyaṁ cūrṇam| dīyate'smai dānīyo vipraḥ|
 
 aco yat| 3|1|97|  
-ceyam|  
+ceyam|
+
 īdyati| 6|4|65|  
-yati pare āta īt syāt| deyam| gleyam|  
+yati pare āta īt syāt| deyam| gleyam|
+
 poradupadhāt| 3|1|98|  
-pavargāntādadupadhādyat| ṇyato'pavādaḥ| śapyam| labhyam|  
+pavargāntādadupadhādyat| ṇyato'pavādaḥ| śapyam| labhyam|
+
 etistuśāsvṛdṛjuṣaḥ kyap| 3|1|109|  
-ebhyaḥ kyap|  
-(285)
+ebhyaḥ kyap|
 
 hrasvasya piti kṛti tuk| 9|1|71|  
-ityaḥ stutyaḥ| śāsu anuśiṣṭau|  
+ityaḥ stutyaḥ| śāsu anuśiṣṭau|
+
 śāsa idaṅhaloḥ |6|4|34|  
 śāsa upadhāyā it syādaṅi halādau kṅiti ca| śiṣyaḥ|  
-vṛtyaḥ| ādṛtyaḥ| juṣyaḥ|  
-mṛjervibhāṣā| 3|1|113|  
-mṛjeḥ kyabvā| mṛjyaḥ|  
-ṛhalorṇyat| 3|1|124|  
-ṛvarṇāntāddhalantācca ṇyat| kāryam| hāryam dhāryam|  
-cajoḥ ku dhiṇṇyato| 7|3|52|  
-cajoḥ kutvaṁ syāddhiti ṇyati ca|  
-mṛjervṛddhiḥ| 7|2|114|  
-(286)
+vṛtyaḥ| ādṛtyaḥ| juṣyaḥ|
 
-mṛjeriko vṛddhiḥ sārvadhātukārdhadhātukayoḥ| mārgyaḥ|  
+mṛjervibhāṣā| 3|1|113|  
+mṛjeḥ kyabvā| mṛjyaḥ|
+
+ṛhalorṇyat| 3|1|124|  
+ṛvarṇāntāddhalantācca ṇyat| kāryam| hāryam dhāryam|
+
+cajoḥ ku dhiṇṇyato| 7|3|52|  
+cajoḥ kutvaṁ syāddhiti ṇyati ca|
+
+mṛjervṛddhiḥ| 7|2|114|
+
+mṛjeriko vṛddhiḥ sārvadhātukārdhadhātukayoḥ| mārgyaḥ|
+
 bhojyaṁ bhakṣye| 7|3|69|  
-bhogyamanyat|  
+bhogyamanyat|
+
 iti kṛtyaprakriyā||
 
 ṇvultṛcau| 3|1|133|  
-dhātoretau staḥ| kartari kṛditi kartrarthe|  
+dhātoretau staḥ| kartari kṛditi kartrarthe|
+
 yuvoranākau| 7|1|1|  
-yu vu etayoranākau staḥ| kārakaḥ| kartā|  
+yu vu etayoranākau staḥ| kārakaḥ| kartā|
+
 nandigrahipacādibhyo lyuṇinyacaḥ| 3|1|134|  
 nandyāderlyurgrahyāderṇiniḥ pacāderac| nandayatīti nandanaḥ|  
-janārdanaḥ| lavaṇaḥ| grāhī| sthāyī| mantrī| pacādirākṛtigaṇo'yam|  
-(287)
+janārdanaḥ| lavaṇaḥ| grāhī| sthāyī| mantrī| pacādirākṛtigaṇo'yam|
 
 igupadhajñāprīkiraḥ kaḥ| 3|1|135|  
-ebhyaḥ kaḥ| budhaḥ kṛśaḥ| jñaḥ| priyaḥ| kiraḥ|  
+ebhyaḥ kaḥ| budhaḥ kṛśaḥ| jñaḥ| priyaḥ| kiraḥ|
+
 ātaścopasarge| 3|1|136|  
-prajñaḥ| suglaḥ|  
+prajñaḥ| suglaḥ|
+
 gehe kaḥ| 3|1|144|  
-gehe kartari graheḥ kaḥ syāt| gṛham|  
+gehe kartari graheḥ kaḥ syāt| gṛham|
+
 karmaṇyaṇ| 3|2|1|  
-karmaṇyupapade dhātoraṇ| kumbhaṁ karoti kumbhakāraḥ|  
-(288)
+karmaṇyupapade dhātoraṇ| kumbhaṁ karoti kumbhakāraḥ|
 
 āto'nupasarge kaḥ |3|2|3|  
 aṇo'pavādaḥ| godaḥ| dhanadaḥ| kambaladaḥ| anupasarge kim|  
-gosaṁpradāyaḥ|  
+gosaṁpradāyaḥ|
+
 mūlavibhujādibhyaḥ| kaḥ| mūlāni vibhūjati mūlavibhujo rathaḥ|  
-ākṛtigaṇo'yam| mahīghraḥ| kudhraḥ|  
+ākṛtigaṇo'yam| mahīghraḥ| kudhraḥ|
+
 careṣṭaḥ |3|2|16|  
-adhikaraṇe upapade| kurucaraḥ|  
+adhikaraṇe upapade| kurucaraḥ|
+
 bhikṣāsenādāyeṣu ca| 3|2|17|  
-bhikṣācaraḥ| senācaraḥ| ādāyeti lyabantam| ādāyacaraḥ|  
-kṛño hetutācchīlyānulobhyeṣu| 3|2|20|  
-(289)
+bhikṣācaraḥ| senācaraḥ| ādāyeti lyabantam| ādāyacaraḥ|
 
-eṣu dyotyeṣu karoteṣṭaḥ|  
-ataḥ kṛkamikaṁsakumbhapātrakuśākarṇīṣvanavyayasya| 8|3|46|  
-aduttarasyānavyayasya visargasya samāse nityaṁ sādeśaḥ karotyādiṣu
+kṛño hetutācchīlyānulobhyeṣu| 3|2|20|
 
-pareṣu| yaśaskarī vidyā| śrāddhakaraḥ| vacanakaraḥ|  
+eṣu dyotyeṣu karoteṣṭaḥ|
+
+ataḥ kṛkamikaṁsakumbhapātrakuśākarṇīṣvanavyayasya| 8|3|46|
+
+aduttarasyānavyayasya visargasya samāse nityaṁ sādeśaḥ karotyādiṣu  
+pareṣu| yaśaskarī vidyā| śrāddhakaraḥ| vacanakaraḥ|
+
 ejeḥ khaś| 3|2|28|  
-ṇyantādejeḥ khaś|  
-arurdviṣadajantasya mum| 6|3|69|  
-aruṣo dviṣato'jantasya ca mumāgamaḥ khidante pare na tvavyaya-
+ṇyantādejeḥ khaś|
 
-sya| śittvācchabādiḥ| janamejayatīti janamejayaḥ|  
-(290)
+arurdviṣadajantasya mum| 6|3|69|
+
+aruṣo dviṣato'jantasya ca mumāgamaḥ khidante pare na tvavyayasya| śittvācchabādiḥ| janamejayatīti janamejayaḥ|
 
 priyavaśe vadaḥ khac| 3|2|28|  
-priyaṁvadaḥ| vaṁśavadaḥ|  
+priyaṁvadaḥ| vaṁśavadaḥ|
+
 ātmamāne khaś ca| 3|2|83|  
 svakarmake manane vartamānānmanyateḥ supi khaś syāt| cāṇṇiniḥ|  
-paṇḍitamātmānaṁ manyate paṇḍitaṁmanyaḥ| paṇḍitamānī|  
-anyebhyo'pi dṛśyante| 3|2|75|  
-manin kvanip vanip vic ete pratyayā dhātoḥ syuḥ|  
-neḍvaśi kṛti| 7|2|8|  
-vaśādeḥ kṛta iṇna| śṝ hiṁsāyām| suśarmā| prātaritvā|  
-viḍvanoranunāsikasyāt| 6|4|41|  
-anunāsikasyāt syāt| vijāyata iti vijāvā| oṇṛ apana-
+paṇḍitamātmānaṁ manyate paṇḍitaṁmanyaḥ| paṇḍitamānī|
 
-yane| avāvā| vic| ruṣ riṣ hiṁsāyām| roṭ| reṭ| sugaṇ|  
-(291)
+anyebhyo'pi dṛśyante| 3|2|75|  
+manin kvanip vanip vic ete pratyayā dhātoḥ syuḥ|
+
+neḍvaśi kṛti| 7|2|8|  
+vaśādeḥ kṛta iṇna| śṝ hiṁsāyām| suśarmā| prātaritvā|
+
+viḍvanoranunāsikasyāt| 6|4|41|
+
+anunāsikasyāt syāt| vijāyata iti vijāvā| oṇṛ apanayane| avāvā| vic| ruṣ riṣ hiṁsāyām| roṭ| reṭ| sugaṇ|
 
 kvip ca| 3|2|76|  
-ayamapi dṛśyate| ukhāsrat| parṇadhvat| vāhabhraṭ|  
+ayamapi dṛśyate| ukhāsrat| parṇadhvat| vāhabhraṭ|
+
 supyajātau ṇinistācchilye| 3|2|78|  
-ajātyarthe supi dhātorṇinistācchīlye dyotye| uṣṇabhojī|  
-manaḥ |3|2|82|  
-supi manyaterṇiniḥ syāt| darśanīyamānī|  
+ajātyarthe supi dhātorṇinistācchīlye dyotye| uṣṇabhojī|
+
+manaḥ |3|2|82|
+
+supi manyaterṇiniḥ syāt| darśanīyamānī|
+
 khityanavyayasya |6|3|66|  
-pūrvapadasya hrasvaḥ| kāliṁmanyā|  
-(292)
+pūrvapadasya hrasvaḥ| kāliṁmanyā|
 
 karaṇe yajaḥ |3|2|85|  
 karaṇe upapade bhūtārthayajerṇiniḥ kartari| someneṣṭavān somayājī|  
-agniṣṭomayājī|  
-dṛśeḥ kvanip| 3|2|94|  
-karmaṇi bhūte| pāraṁ dṛṣṭavān| pāradṛśvā|  
-rājani yudhikṛñaḥ| 3|2|95|  
-kvanip| yudhirantarbhāvitaṇyarthaḥ| rājānaṁ yodhitavān rājayu-
+agniṣṭomayājī|
 
-dhvā| rājakṛtvā|  
+dṛśeḥ kvanip| 3|2|94|  
+karmaṇi bhūte| pāraṁ dṛṣṭavān| pāradṛśvā|
+
+rājani yudhikṛñaḥ| 3|2|95| kvanip| yudhirantarbhāvitaṇyarthaḥ| rājānaṁ yodhitavān rājayudhvā| rājakṛtvā|
+
 sahe ca |3|2|96|  
-saha yodhitavān sahayudhvā| sahakṛtvā|  
-saptamyāṁ janerḍaḥ| 3|2|97|  
-(293)
+saha yodhitavān sahayudhvā| sahakṛtvā|
+
+saptamyāṁ janerḍaḥ| 3|2|97|
 
 tatpuruṣe kṛti bahulam| 6|3|14|  
-ṅeraluk| sarasijam| sarojam|  
-upasarge ca saṁjñāyām| 3|2|99|  
-prajā syāt saṁtatau jane|  
-ktaktavatū niṣṭhā| 1|1|26|  
-etau niṣṭhāsaṁjñau staḥ|  
-niṣṭhā |3|2|102|  
-bhūtārthavṛtterdhātorniṣṭhā| tatra tayoreveti bhāvakarmaṇoḥ ktaḥ kartari
+ṅeraluk| sarasijam| sarojam|
 
+upasarge ca saṁjñāyām| 3|2|99|  
+prajā syāt saṁtatau jane|
+
+ktaktavatū niṣṭhā| 1|1|26|  
+etau niṣṭhāsaṁjñau staḥ|
+
+niṣṭhā |3|2|102|
+
+bhūtārthavṛtterdhātorniṣṭhā| tatra tayoreveti bhāvakarmaṇoḥ ktaḥ kartari  
 kṛditi kartari ktavatuḥ| snātaṁ mayā| stutastvayā viṣṇuḥ|  
-viśvaṁ kṛtavān viṣṇuḥ|  
-(294)
+viśvaṁ kṛtavān viṣṇuḥ|
 
 radābhyāṁ niṣṭhāto naḥ pūrvasya ca daḥ| 8|2|42|  
 radābhyāṁ parasya niṣṭhātasya no niṣṭhāpekṣayā pūrvasya dhātordasya ca|  
-śṝ hiṁsāyām| śīrṇaḥ| bhinnaḥ| channaḥ|  
-saṁyogāderāto dhātoryaṇvataḥ| 8|2|43|  
-niṣṭhātasya naḥ syāt| drāṇaḥ| glānaḥ|  
-lvādibhyaḥ |8|2|44|  
-ekaviṁśaterlūñādibhyaḥ prāgvat| lūnaḥ| jyā dhātuḥ| grahijyeti
+śṝ hiṁsāyām| śīrṇaḥ| bhinnaḥ| channaḥ|
 
-saṁprasāraṇam|  
+saṁyogāderāto dhātoryaṇvataḥ| 8|2|43|  
+niṣṭhātasya naḥ syāt| drāṇaḥ| glānaḥ|
+
+lvādibhyaḥ |8|2|44|  
+ekaviṁśaterlūñādibhyaḥ prāgvat| lūnaḥ| jyā dhātuḥ| grahijyeti  
+saṁprasāraṇam|
+
 halaḥ |6|4|2|  
-aṅgāvayavāddhalaḥ paraṁ yat saṁprasāraṇaṁ tadantasya dīrghaḥ| jīnaḥ|  
-(295)
+aṅgāvayavāddhalaḥ paraṁ yat saṁprasāraṇaṁ tadantasya dīrghaḥ| jīnaḥ|
 
 oditaśca| 8|2|45|  
-bhujo bhugnaḥ| ṭu-ośvi ucchūnaḥ|  
+bhujo bhugnaḥ| ṭu-ośvi ucchūnaḥ|
+
 śuṣaḥ kaḥ| 8|2|51|  
-niṣṭhātasya| śuṣkaḥ|  
+niṣṭhātasya| śuṣkaḥ|
+
 paco vaḥ| 8|2|52|  
-pakvaḥ| kṣai harṣakṣaye|  
+pakvaḥ| kṣai harṣakṣaye|
+
 kṣāyo maḥ| 8|2|53|  
-kṣāmaḥ|  
+kṣāmaḥ|
+
 niṣṭhāyāṁ seṭi| 6|4|52|  
-ṇerlopaḥ| bhāvitaḥ| bhāvitavān| dṛha hiṁsāyām|  
-(296)
+ṇerlopaḥ| bhāvitaḥ| bhāvitavān| dṛha hiṁsāyām|
 
 dṛḍhaḥ sthūlabalayoḥ| 7|2|20|  
-sthūle balavati ca nipātyate|  
+sthūle balavati ca nipātyate|
+
 dadhāterhiḥ |7|4|42|  
-tādau kiti| hitam|  
+tādau kiti| hitam|
+
 do dadghoḥ| 7|4|46|  
-ghusaṁjñakasya dā ityasya dath tādau kiti| cartvam| dattaḥ|  
-liṭaḥ kānajvā| 3|2|106|  
+ghusaṁjñakasya dā ityasya dath tādau kiti| cartvam| dattaḥ|
+
+liṭaḥ kānajvā| 3|2|106|
+
 kvasuśca| 3|2|107|  
-liṭaḥ kānackvasū vā staḥ| taṅānāvātmanepadam| cakrāṇaḥ|  
+liṭaḥ kānackvasū vā staḥ| taṅānāvātmanepadam| cakrāṇaḥ|
+
 mvośca| 8|2|65|  
-māntasya dhātornatvaṁ mvoḥ parataḥ| jaganvān|  
-(297)
+māntasya dhātornatvaṁ mvoḥ parataḥ| jaganvān|
 
-laṭaḥ śatṛśānacāvaprathamāsamānādhikaraṇe| 3|2|124|  
-aprathamāntena samānādhikaraṇe laṭa etau vā staḥ| śabādiḥ| pacantaṁ
+laṭaḥ śatṛśānacāvaprathamāsamānādhikaraṇe| 3|2|124|
 
-caitraṁ paśya|  
-āne muk| 7|2|82|  
-adantāṅgasya| pacamānaṁ caitraṁ paśya| laḍityanuvartamāne punarlaḍ-
+aprathamāntena samānādhikaraṇe laṭa etau vā staḥ| śabādiḥ| pacantaṁ  
+caitraṁ paśya|
 
-grahaṇāt prathamāsāmānādhikaraṇye'pi kvacit| san dvijaḥ|  
+āne muk| 7|2|82| adantāṅgasya| pacamānaṁ caitraṁ paśya| laḍityanuvartamāne punarlaḍgrahaṇāt prathamāsāmānādhikaraṇye'pi kvacit| san dvijaḥ|
+
 videḥ śaturvasuḥ |7|1|36|  
-vetteḥ parasya śaturvasurādeśo vā| vidan| vidvān|  
+vetteḥ parasya śaturvasurādeśo vā| vidan| vidvān|
+
 tau sat| 3|2|127|  
-tau śatṛśānacau satsaṁjñau staḥ|  
-(298)
+tau śatṛśānacau satsaṁjñau staḥ|
 
 lṛṭaḥ sadvā |3|3|14|  
-kariṣyantaṁ kariṣyamāṇaṁ paśya|  
+kariṣyantaṁ kariṣyamāṇaṁ paśya|
+
 ā kvestacchīlataddharmatatsādhukāriṣu| 3|2|134|  
-kvipamabhivyāpya vakṣyamāṇāstacchīlādiṣu kartṛṣu bodhyāḥ|  
+kvipamabhivyāpya vakṣyamāṇāstacchīlādiṣu kartṛṣu bodhyāḥ|
+
 tṛn| 3|2|135|  
-kartā kaṭān|  
-jalpabhikṣakuṭṭaluṇṭhavṛṅaḥ ṣākan| 3|2|155|  
+kartā kaṭān|
+
+jalpabhikṣakuṭṭaluṇṭhavṛṅaḥ ṣākan| 3|2|155|
+
 ṣaḥ pratyayasya| 1|3|6|  
-pratyayasyādiḥ ṣa itsaṁjñaḥ syāt| jalpākaḥ| varākaḥ|  
+pratyayasyādiḥ ṣa itsaṁjñaḥ syāt| jalpākaḥ| varākaḥ|
+
 sanāśaṁsabhikṣa uḥ| 3|2|168|  
-cirkīrṣuḥ| āśaṁsuḥ| bhikṣuḥ|  
-(299)
+cirkīrṣuḥ| āśaṁsuḥ| bhikṣuḥ|
 
-bhrājabhāsadhurvidyutorjipṝjugrāvastuvaḥ kvip| 3|2|177|  
-vibhrāṭ| bhāḥ|  
-rāllopaḥ |6|4|21|  
+bhrājabhāsadhurvidyutorjipṝjugrāvastuvaḥ kvip| 3|2|177|
+
+vibhrāṭ| bhāḥ|
+
+rāllopaḥ |6|4|21|
+
 rephācchvorlopaḥ kvau jhalādau kṅiti ca| dhūḥ| vidyut| ūrk|  
-pūḥ| dṛśigrahaṇasyāpakarṣājjavaterdīrghaḥ| jūḥ| grāvastut|  
-kvibvacipracchyāyatastukaṭaprajuśrīṇāṁ dīrgho'saṁprasāraṇaṁ ca| vaktīti vāk|  
-(300)
+pūḥ| dṛśigrahaṇasyāpakarṣājjavaterdīrghaḥ| jūḥ| grāvastut|
 
-cchvoḥ śūḍanunāsike ca |6|4|19|  
-satukkasya chasya vasya ca kramāt ś ūṭh etāvādeśau staḥ kvau
+kvibvacipracchyāyatastukaṭaprajuśrīṇāṁ dīrgho'saṁprasāraṇaṁ ca| vaktīti vāk|
 
-anunāsikādau jhalādau kḍiti ca| pṛcchatīti prāṭ| āyataṁ stau-
+cchvoḥ śūḍanunāsike ca |6|4|19| satukkasya chasya vasya ca kramāt ś ūṭh etāvādeśau staḥ kvau anunāsikādau jhalādau kḍiti ca| pṛcchatīti prāṭ| āyataṁ stauti| āyatastūḥ| kaṭaṁ pravate kaṭaprūḥ| jūruktaḥ| śrayati hariṁ śrīḥ|
 
-ti| āyatastūḥ| kaṭaṁ pravate kaṭaprūḥ| jūruktaḥ| śrayati hariṁ śrīḥ|  
-dāmnīśasayuyujastutudasisicamihapatadaśanahaḥ karaṇe| 3|2|182|  
-dābādeḥ ṣṭran syāt karaṇe'rthe| dātyanena dātram|  
-titutratathasisusarakaseṣu ca| 7|2|9|  
+dāmnīśasayuyujastutudasisicamihapatadaśanahaḥ karaṇe| 3|2|182|
+
+dābādeḥ ṣṭran syāt karaṇe'rthe| dātyanena dātram|
+
+titutratathasisusarakaseṣu ca| 7|2|9|
+
 eṣāṁ daśānāmiṇna| śastram| yotram| yoktram| stotram|  
-toktram| setram| sektram| meḍhram| pattram| daṁṣṭrā| naddhrī|  
-(301)
+toktram| setram| sektram| meḍhram| pattram| daṁṣṭrā| naddhrī|
 
-artilūdhūsūkhanasahacara itraḥ| 3|2|184|  
+artilūdhūsūkhanasahacara itraḥ| 3|2|184|
+
 aritram| lavitram| dhavitram| savitram| khanitram| sahitram|  
-caritram|  
-puvaḥ saṁjñāyām| 3|2|185|  
-pavitram|  
-| athoṇādayaḥ|  
-kṛvāpājimisvadisādhyaśūbhya uṇ| karotīti kāruḥ| vāyuḥ|  
-pāyurgudam| jāyurauṣadham| māyuḥ pittam| svāduḥ| sādhnoti para-
+caritram|
 
-kāṁryamiti sādhuḥ| āśu śīghram|  
-uṇādayo bahulam| 3|3|1|  
-(302)
+puvaḥ saṁjñāyām| 3|2|185|  
+pavitram|
+
+| athoṇādayaḥ|
+
+kṛvāpājimisvadisādhyaśūbhya uṇ| karotīti kāruḥ| vāyuḥ| pāyurgudam| jāyurauṣadham| māyuḥ pittam| svāduḥ| sādhnoti parakāṁryamiti sādhuḥ| āśu śīghram|
+
+uṇādayo bahulam| 3|3|1|
 
 ete vartamāne saṁjñāyāṁ ca bahulaṁ syuḥ| kecidavihitā apyūhyāḥ|  
 saṁjñāsu dhāturūpāṇi pratyayāśca tataḥ pare|  
 kāryādvidyādanūbandhametacchāstramuṇādiṣu||
 
-tamunṇvulau kriyāyāṁ kriyārthāyām| 3|3|10|  
-kriyārthāyāṁ kiryāyāmupapade bhaviṣyatyarthe dhātoretau staḥ| mānta-
+tamunṇvulau kriyāyāṁ kriyārthāyām| 3|3|10|
 
-tvādavyayatvam| kṛṣṇaṁ draṣṭuṁ yāti| kṛṣṇaṁ darśako yāti|  
+kriyārthāyāṁ kiryāyāmupapade bhaviṣyatyarthe dhātoretau staḥ| māntatvādavyayatvam| kṛṣṇaṁ draṣṭuṁ yāti| kṛṣṇaṁ darśako yāti|
+
 kālasamayavelāsu tumun| 3|3|167|  
-kālaḥ samayo velā vā bhoktum|  
+kālaḥ samayo velā vā bhoktum|
+
 bhāve |3|3|18|  
-siddhāvasthāpanne dhātvarthe vācye dhātordhañ| pākaḥ|  
-(303)
+siddhāvasthāpanne dhātvarthe vācye dhātordhañ| pākaḥ|
 
 akartari ca kārake saṁjñāyām| 3|3|19|  
-kartṛbhinne kārake ghañ|  
-dhañi ca bhāvakaraṇayoḥ| 6|4|27|  
-raṅjernalopaḥ syāt| rāgaḥ| anayoḥ kim| rajyatyasminniti
+kartṛbhinne kārake ghañ|
 
-raṅgaḥ|  
+dhañi ca bhāvakaraṇayoḥ| 6|4|27|  
+raṅjernalopaḥ syāt| rāgaḥ| anayoḥ kim| rajyatyasminniti  
+raṅgaḥ|
+
 nivāsacitiśarīropasamādhāneṣvādeśca kaḥ |3|3|41|  
 eṣu cinoterghañ ādeśca kaḥ| upasamādhānaṁ rāśīkaraṇam|  
-nikāyaḥ| kāyaḥ| gomayanikāyaḥ|  
+nikāyaḥ| kāyaḥ| gomayanikāyaḥ|
+
 erac| 3|3|56|  
-ivarṇāntāt| cayaḥ| jayaḥ|  
-ṝdorap| 3|3|57|  
-(304)
+ivarṇāntāt| cayaḥ| jayaḥ|
+
+ṝdorap| 3|3|57|
 
 ṝvarṇāntāduvarṇāntāccāp| karaḥ| garaḥ| yavaḥ| stavaḥ| lavaḥ|  
-pavaḥ|  
-ghañarthe kavidhānam| prasthaḥ| vighnaḥ|  
-ḍvitaḥ kttriḥ |3|3|88|  
+pavaḥ|
+
+ghañarthe kavidhānam| prasthaḥ| vighnaḥ|
+
+ḍvitaḥ kttriḥ |3|3|88|
+
 ktrermam nityam|4|4|20|  
 ktripratyayāntānmap nirvṛtte'rthe| pākena nirvṛttaṁ paktrimam| ḍuvap|  
-uptrimam|  
+uptrimam|
+
 ṭvito'thuc| 3|3|89|  
-ṭuvepṛ kampane| vepathuḥ|  
+ṭuvepṛ kampane| vepathuḥ|
+
 yajayācayatavicchapraccharakṣo naṅ 3|3|90|  
-yajñaḥ| yācñā| yatnaḥ| viśnaḥ| praśnaḥ| rakṣṇaḥ|  
-(305)
+yajñaḥ| yācñā| yatnaḥ| viśnaḥ| praśnaḥ| rakṣṇaḥ|
 
 svapo nan |3|3|91|  
-svapnaḥ|  
-upasarge ghoḥ kiḥ| 3|3|92|  
-pradhiḥ| upadhiḥ|  
-striyāṁ ktin |3|3|94|  
-strīliṅge bhāve ktin| ghaño'pavādaḥ| kṛtiḥ| stutiḥ|  
-ṝlvādibhyaḥ ktin niṣṭhāvadvācyaḥ| tena natvam| kīrṇṇiḥ| lūniḥ|  
-dhaniḥ| pūniḥ|  
-saṁpadādibhyaḥ kvip| saṁpat| vipat| āpat| ktinnapīṣyate
+svapnaḥ|
 
-saṁpattiḥ| vipattiḥ| āpattiḥ|  
-(306)
+upasarge ghoḥ kiḥ| 3|3|92|  
+pradhiḥ| upadhiḥ|
+
+striyāṁ ktin |3|3|94|  
+strīliṅge bhāve ktin| ghaño'pavādaḥ| kṛtiḥ| stutiḥ|
+
+ṝlvādibhyaḥ ktin niṣṭhāvadvācyaḥ| tena natvam| kīrṇṇiḥ| lūniḥ|  
+dhaniḥ| pūniḥ|
+
+saṁpadādibhyaḥ kvip| saṁpat| vipat| āpat| ktinnapīṣyate  
+saṁpattiḥ| vipattiḥ| āpattiḥ|
 
 ūtiyūtijūtisātihetikīrtayaśca| 3|3|97|  
-ete nipātyante|  
+ete nipātyante|
+
 jvaratvarasrivyavimavāmupadhāyāśca| 6|4|20|  
 eṣāmupadhāvakārayorūṭh anunāsike kvau jhalādau kṅiti ca|  
-ūtiḥ| kkip| jūḥ| tūḥ| srūḥ| ūḥ| mūḥ|  
-icchā |3|3|101|  
-iṣernipāto'yam|  
-a pratyayāt| 3|3|102|  
-pratyayāntebhyaḥ striyāmakāraḥ pratyayaḥ syāt| cikīrṣā| putra-
+ūtiḥ| kkip| jūḥ| tūḥ| srūḥ| ūḥ| mūḥ|
 
-kāmyā|  
-(307)
+icchā |3|3|101|
+
+iṣernipāto'yam|
+
+a pratyayāt| 3|3|102| pratyayāntebhyaḥ striyāmakāraḥ pratyayaḥ syāt| cikīrṣā| putrakāmyā|
 
 gurośca halaḥ |3|3|103|  
-gurumato halantāt striyāmaḥ pratyayaḥ| īhā|  
-ṇyāsaśrantho yuc| 3|3|107|  
-akārasyāpavādaḥ| kāraṇā| hāraṇā|  
-napuṁsake bhāve ktaḥ| 3|3|114|  
-lyuṭ ca| 3|3|115|  
-hasitam| hasanam|  
-puṁsi saṁjñāyāṁ ghaḥ prāyeṇa |3|3|118|  
-chāderghe'dvyupasargasya |6|4|96|  
-dviprabhṛtyupasargahīnasya chāderhrasvo ghe| dantacchadaḥ| ākurvantya-
+gurumato halantāt striyāmaḥ pratyayaḥ| īhā|
 
-sminnityākaraḥ|  
-(308)
+ṇyāsaśrantho yuc| 3|3|107|  
+akārasyāpavādaḥ| kāraṇā| hāraṇā|
+
+napuṁsake bhāve ktaḥ| 3|3|114|
+
+lyuṭ ca| 3|3|115|  
+hasitam| hasanam|
+
+puṁsi saṁjñāyāṁ ghaḥ prāyeṇa |3|3|118|
+
+chāderghe'dvyupasargasya |6|4|96|
+
+dviprabhṛtyupasargahīnasya chāderhrasvo ghe| dantacchadaḥ| ākurvantyasminnityākaraḥ|
 
 ave tṝstrorghañ | 3|3|120|  
-avatāraḥ| avastāro javanikā|  
+avatāraḥ| avastāro javanikā|
+
 halaśca |3|3|121|  
 halantādghañ| ghāpavādaḥ| ramante yogino'sminniti rāmaḥ|  
-apamṛjyate'nena vyādhyādirityapāmārgaḥ|  
+apamṛjyate'nena vyādhyādirityapāmārgaḥ|
+
 īṣadduḥsuṣu kṛcchrākṛcchārtheṣu khal| 3|3|126|  
 eṣu duḥkhasukhārtheṣūpapadeṣu khal| tayoreveti| bhāve karmaṇi ca|  
-kṛcchre| duṣkaraḥ kaṭo bhavatā| akṛcchre| īṣatkaraḥ| sukaraḥ|  
-āto yuc| 3|3|128|  
-(309)
+kṛcchre| duṣkaraḥ kaṭo bhavatā| akṛcchre| īṣatkaraḥ| sukaraḥ|
 
-khalo'pavādaḥ| īṣatpānaḥ somo bhavatā| duṣpānaḥ| supānaḥ|  
+āto yuc| 3|3|128|
+
+khalo'pavādaḥ| īṣatpānaḥ somo bhavatā| duṣpānaḥ| supānaḥ|
+
 alaṁkhalvoḥ pratiṣedhayoḥ prācāṁ ktvā| 3|4|18|  
 pratiṣedhārthayoralaṁkhalvorupapadayoḥ ktvā| do daddhoḥ| anaṁ datvā|  
 dhumāsthetītvam| pītvā khalu| alaṁkhalvāḥ kim| mā kārṣīt|  
-pratiṣedhayoḥ kim| alaṁkāraḥ|  
+pratiṣedhayoḥ kim| alaṁkāraḥ|
+
 samānakartṛkayoḥ pūrvakāle| 3|4|21|  
-samānakartṛkayordhātvarthayoḥ pūrvakāle vidyamānāddhātoḥ ktvā| snātvā
+samānakartṛkayordhātvarthayoḥ pūrvakāle vidyamānāddhātoḥ ktvā| snātvā  
+vrajati| dvitvamatantram| bhuktvā pītvā vrajati|
 
-vrajati| dvitvamatantram| bhuktvā pītvā vrajati|  
 na ktvā seṭ| 1|2|18|  
-set ktvā kinna syāt| śayitvā| seṭ kim| kṛtvā|  
-(310)
+set ktvā kinna syāt| śayitvā| seṭ kim| kṛtvā|
 
-ralo vyupadhāddhalādeḥ saṁśca| 1|2|26|  
+ralo vyupadhāddhalādeḥ saṁśca| 1|2|26|
+
 ivarṇovarṇopadhāddhalāde ralantāt parau ktvāsanau seṭau vā kitau staḥ|  
 dyutitvā| dyotitvā| likhitvā| lekhitvā| vyupadhāt| kim|  
 vartitvā| ralaḥ kim| sevitvā| halādeḥ kim| eṣitvā|  
-seṭ kim| bhuktvā|  
-udito vā| 7|2|56|  
+seṭ kim| bhuktvā|
+
+udito vā| 7|2|56|
+
 uditaḥ parasya ktva iḍvā| śamitvā| śāntvā| devitvā|  
-dyūtvā| dadhāterhiḥ| hitvā|  
-(311)
+dyūtvā| dadhāterhiḥ| hitvā|
 
 jahāteśca ktvi |7|4|43|  
-hitvā| hāṅastu hātvā|  
+hitvā| hāṅastu hātvā|
+
 samāse'nañpūrve ktvo lyap|7|1|37|  
 avyayapūrvapade'nañsamāse ktvo lyabādeśaḥ| tuk| prakṛtya|  
-anañ kim| akṛtvā| avyayapūrvapade kim| paramakṛtvā|  
-ābhīkṣṇye ṇamul ca| 3|4|22|  
-ābhīkṣṇye dyotye pūrvaviṣaye ṇamul ktvā ca|  
-nityavīpsayoḥ| 8|1|4|  
-ābhīkṣṇye vīpsāyāṁ ca dyotye padasya dvitvaṁ syāt| ābhikṣṇyaṁ
+anañ kim| akṛtvā| avyayapūrvapade kim| paramakṛtvā|
 
+ābhīkṣṇye ṇamul ca| 3|4|22|  
+ābhīkṣṇye dyotye pūrvaviṣaye ṇamul ktvā ca|
+
+nityavīpsayoḥ| 8|1|4|  
+ābhīkṣṇye vīpsāyāṁ ca dyotye padasya dvitvaṁ syāt| ābhikṣṇyaṁ  
 tiṅanteṣvavyayasaṁjñakeṣu kṛdanteṣu ca| smāraṁ smāraṁ namati śivam|  
-smṛtvā smṛtvā| pāyaṁ pāyam| bhojaṁ bhojam| śrāvaṁ śrāvam|  
-(312)
+smṛtvā smṛtvā| pāyaṁ pāyam| bhojaṁ bhojam| śrāvaṁ śrāvam|
 
 anyathaivaṁkathamitthaṁsu siḍvāprayogaścet| 3|4|27|  
 eṣu kṛño ṇamul syāt siddhau'prayogo yasyaivaṁbhūtaścet kṛñ|  
 vyarthatvāt prayogānarha ityarthaḥ| anyathākāram| evaṁkāram|  
-kathaṁkāram| itthaṁkāraṁ bhuṅkte| siddheti kim| śiro'nyathā kṛtvā
+kathaṁkāram| itthaṁkāraṁ bhuṅkte| siddheti kim| śiro'nyathā kṛtvā  
+bhuṅkte|
 
-bhuṅkte|  
 iti kṛdantaprakriyā||
 
-| kārakam|  
-prātipadikārthaliṅgaparimāṇavacanamātre prathamā| 2|3|46|  
-(313)
+| kārakam|
+
+prātipadikārthaliṅgaparimāṇavacanamātre prathamā| 2|3|46|
 
 niyatopasthitikaḥ prātipadikārthaḥ| mātraśabdasya pratyekaṁ yogaḥ|  
 prātipadikārthamātre liṅgamātradyādhikye saṁkhyāmātre ca prathamā syāt|  
 prātipadikārthamātre| uccaiḥ| nīcaiḥ| kṛṣṇaḥ| śrīḥ| jñānam|  
 liṅgamātre| taṭaḥ| taṭī| taṭam| parimāṇamātre| droṇo vrīhiḥ|  
-vacanaṁ saṁkhyā| ekaḥ| dvau| bahavaḥ|  
+vacanaṁ saṁkhyā| ekaḥ| dvau| bahavaḥ|
+
 sambodhane ca| 2|3|47|  
-prathamā| he rāma|  
+prathamā| he rāma|
+
 karturīpsitatamaṁ karma| 1|4|49|  
-kartuḥ kriyayāptumiṣṭatamaṁ kārakaṁ karmasaṁjñaṁ syāt|  
-(314)
+kartuḥ kriyayāptumiṣṭatamaṁ kārakaṁ karmasaṁjñaṁ syāt|
 
 karmaṇi dvitīyā| 2|3|2|  
-anukte karmaṇi dvitīyā| hariṁ bhajati| abhihite tu karmādau
+anukte karmaṇi dvitīyā| hariṁ bhajati| abhihite tu karmādau  
+prathamā| hariḥ sevyate| lakṣmyā sevitaḥ|
 
-prathamā| hariḥ sevyate| lakṣmyā sevitaḥ|  
-akathitaṁ ca| 1|4|51|  
-apādānādiviśeṣairavivakṣitaṁ kārakaṁ karmasaṁjñaṁ syāt|  
-duhyācpacdaṇḍrudhipracchi-
+akathitaṁ ca| 1|4|51|
 
-cibrūśāsujimanthmuṣām|  
-eṣām|  
-karmayuk syādakathitaṁ
+apādānādiviśeṣairavivakṣitaṁ kārakaṁ karmasaṁjñaṁ syāt|
 
+duhyācpacdaṇḍrudhipracchi-  
+cibrūśāsujimanthmuṣām|
+
+eṣām|
+
+karmayuk syādakathitaṁ  
 tathā syānnīhṛkṛṣvahām||1||
 
 gāṁ dogdhi payaḥ| baliṁ yācate vasudhām| taṇḍulānodanaṁ pacati|  
-gargān śataṁ daṇḍayati| vrajamavaruṇaddhi gām| māṇavakaṁ panthānaṁ
-
-pṛcchati| vṛkṣamavacinoti phalāni| māṇavakaṁ dharmaṁ brūte| śāsti
-
+gargān śataṁ daṇḍayati| vrajamavaruṇaddhi gām| māṇavakaṁ panthānaṁ  
+pṛcchati| vṛkṣamavacinoti phalāni| māṇavakaṁ dharmaṁ brūte| śāsti  
 vā| śataṁ jayati devadattam| sudhāṁ kṣīranidhiṁ mathnāti| devadattaṁ
 
-(315)
-
 śataṁ muṣṇāti| grāmamajān nayati| harati karṣati vahati vā|  
-arthanibandhaneyaṁ saṁjñā| baliṁ bhikṣate vasudhām| māṇavakaṁ dharmaṁ
+arthanibandhaneyaṁ saṁjñā| baliṁ bhikṣate vasudhām| māṇavakaṁ dharmaṁ  
+bhāṣate| abhidhatte| vakti| ityādi|
 
-bhāṣate| abhidhatte| vakti| ityādi|  
 śādhakatamaṁ karaṇam| 1|4|42|  
-kriyāsiddhau prakṛṣṭopakārakaṁ karaṇasaṁjñaṁ syāt| svatantra iti
-
-kartṛsaṁjñā|  
-(316)
+kriyāsiddhau prakṛṣṭopakārakaṁ karaṇasaṁjñaṁ syāt| svatantra iti  
+kartṛsaṁjñā|
 
 kartṛkaraṇayostṛtīyā| 2|3|18|  
-anabhihite kartari karaṇe ca tṛtīyā syāt| rāmeṇa bāṇena hato
+anabhihite kartari karaṇe ca tṛtīyā syāt| rāmeṇa bāṇena hato  
+bālī|
 
-bālī|  
 karmaṇā yamabhipraiti sa saṁpradānam| 1|4|32|  
-dānasya karmaṇā yamabhipraiti sa saṁpradānasaṁjñaḥ|  
+dānasya karmaṇā yamabhipraiti sa saṁpradānasaṁjñaḥ|
+
 caturthī saṁpradāne |2|3|13|  
-viprāya gāṁ dadāti|  
+viprāya gāṁ dadāti|
+
 namaḥsvastisvāhāsvadhālaṁvaṣaḍyogācca|2|3|16|  
-ebhiryoge caturthī| haraye namaḥ| prajābhyaḥ svasti| agnaye
-
-svāhā| pitṛbhyaḥ svadhā| alamiti paryāptyarthagrahaṇam| tena
-
-daityebhyo hariralaṁ prabhuḥ samarthaḥ śakta ityādi|  
-(317)
+ebhiryoge caturthī| haraye namaḥ| prajābhyaḥ svasti| agnaye  
+svāhā| pitṛbhyaḥ svadhā| alamiti paryāptyarthagrahaṇam| tena  
+daityebhyo hariralaṁ prabhuḥ samarthaḥ śakta ityādi|
 
 dhruvamapāye'pādānam| 1|4|24|  
-apāyo viśleṣastasmin sādye yaddhruvamavadhibhūtaṁ kārakaṁ tada-
+apāyo viśleṣastasmin sādye yaddhruvamavadhibhūtaṁ kārakaṁ tada-  
+pādānasaṁjñaṁ syāt|
 
-pādānasaṁjñaṁ syāt|  
 apādāne pañcamī| 2|3|28|  
-grāmādāyāti| dhāvato'śvāt patati| ityādi|  
+grāmādāyāti| dhāvato'śvāt patati| ityādi|
+
 ṣaṣṭhī śeṣe| 2|3|50|  
 kārakaprātipadikārthavyatiriktaḥ svasvāmibhāvādiḥ śeṣastatra ṣaṣṭhī|  
-rājñaḥ puruṣaḥ| karmādīnāmapi saṁbandhamātravivakṣāyāṁ ṣaṣṭhyeva |  satāṁ
-
+rājñaḥ puruṣaḥ| karmādīnāmapi saṁbandhamātravivakṣāyāṁ ṣaṣṭhyeva | satāṁ  
 gatam| sarpiṣo jānīte| mātuḥ smarati| edho dakasyopaskurute|  
-bhaje śambhoścaraṇayoḥ|  
-(318)
+bhaje śambhoścaraṇayoḥ|
 
 ādāro'dhikaraṇam| 1|4|45|  
-kartṛkarmadvārā tanniṣṭhakriyāyā ādhāraḥ kārakamadhikaraṇaṁ syāt|  
-saptamyadhikaraṇe ca |2|3|36|  
-cakārāddūrāntikārthebhyaḥ| aupaśleṣiko vaiṣayiko'bhivyāpakaśce-
+kartṛkarmadvārā tanniṣṭhakriyāyā ādhāraḥ kārakamadhikaraṇaṁ syāt|
 
-tyādhārastridhā| kaṭe āste| sthālyāṁ pacati| mokṣe icchāsti|  
-sarvasminnātmāsti| vanasya dūre antike vā|  
-iti vibhaktyarthāḥ|  
-(319)
+saptamyadhikaraṇe ca |2|3|36| cakārāddūrāntikārthebhyaḥ| aupaśleṣiko vaiṣayiko'bhivyāpakaścetyādhārastridhā| kaṭe āste| sthālyāṁ pacati| mokṣe icchāsti|
 
-|samāsaḥ|  
-samāsaḥ pañcadhā|  
-tatra samasanaṁ samāsaḥ| sa ca viśeṣasaṁjñāvinirmuktaḥ kevalasamāsaḥ
+sarvasminnātmāsti| vanasya dūre antike vā|
 
-prathamaḥ| prāyeṇa pūrvapadārthapradhāno'vyayībhāvo dvitīyaḥ| prāyeṇottara-
+iti vibhaktyarthāḥ|
 
-padārthaṣradhānastatpuruṣastṛtīyaḥ| tatpuruṣabhedaḥ karmadhārayaḥ| karmadhā-
+|samāsaḥ|
 
-rayabhedo dviguḥ| prāyeṇānyapadārthapradhāno bahuvrīhiścaturthaḥ| prāyeṇo-
+samāsaḥ pañcadhā|
 
-bhayapadārthapradhāno dvandvaḥ pañcamaḥ|  
-samarthaḥ padavidhiḥ| 2|1|1|  
-(320)
+tatra samasanaṁ samāsaḥ| sa ca viśeṣasaṁjñāvinirmuktaḥ kevalasamāsaḥ prathamaḥ| prāyeṇa pūrvapadārthapradhāno'vyayībhāvo dvitīyaḥ| prāyeṇottarapadārthaṣradhānastatpuruṣastṛtīyaḥ| tatpuruṣabhedaḥ karmadhārayaḥ| karmadhārayabhedo dviguḥ| prāyeṇānyapadārthapradhāno bahuvrīhiścaturthaḥ| prāyeṇobhayapadārthapradhāno dvandvaḥ pañcamaḥ|
 
-padasaṁbandhī yo vidhiḥ sa samarthāśrito bodhyaḥ|  
+samarthaḥ padavidhiḥ| 2|1|1|
+
+padasaṁbandhī yo vidhiḥ sa samarthāśrito bodhyaḥ|
+
 prāk kaḍārāt samāsaḥ |2|1|3|  
-kaḍārāḥ karmadhāraya ityataḥ prāk samāsa ityadhikriyate|  
-saha supā| 2|1|4|  
-sup supā saha vā samasyate| samāsatvāt prātipadikatvena supo
+kaḍārāḥ karmadhāraya ityataḥ prāk samāsa ityadhikriyate|
 
-luk| parārthābhidhānaṁ vṛttiḥ| kṛttaddhitasamāsaikaśeṣasanādyantadhātu-
+saha supā| 2|1|4|
 
-rūpāḥ pañca vṛttayaḥ| vṛttyarthāvabodhakaṁ vākyaṁ vigrahaḥ| sa ca lauki-
+sup supā saha vā samasyate| samāsatvāt prātipadikatvena supo luk| parārthābhidhānaṁ vṛttiḥ| kṛttaddhitasamāsaikaśeṣasanādyantadhāturūpāḥ pañca vṛttayaḥ| vṛttyarthāvabodhakaṁ vākyaṁ vigrahaḥ| sa ca laukiko'laukikaśceti dvidhā| tatra pūrvaṁ bhūta iti laukikaḥ| pūrva am
 
-ko'laukikaśceti dvidhā| tatra pūrvaṁ bhūta iti laukikaḥ| pūrva am
+bhūta su ityalaukikaḥ| bhūtapūrvaḥ| bhūtapūrve caraḍiti nirdeśāt  
+pūrvanipātaḥ|
 
-bhūta su ityalaukikaḥ| bhūtapūrvaḥ| bhūtapūrve caraḍiti nirdeśāt
+ivena saha samāso vibhaktyalopaśca| vāgarthau iva vāgarthāviva|
 
-pūrvanipātaḥ|  
-(321)
+iti kevalasamāsaḥ prathamaḥ|
 
-ivena saha samāso vibhaktyalopaśca| vāgarthau iva vāgarthāviva|  
-iti kevalasamāsaḥ prathamaḥ|  
-avyayībhāvaḥ|  
+avyayībhāvaḥ|
+
 avyayībhāvaḥ| 2|1|5|  
-adhikaro'yam| prāk tatpuruṣāt|  
-avyayaṁ vibhaktisamīpasamṛddhivyṛddhyarthābhāvātyayāsaṁpra-
+adhikaro'yam| prāk tatpuruṣāt|
 
-tiśabdaprādurbhāvapaścādyathānupūrvyayaugapadyasādṛśyasaṁpatti-
-
-sākalyāntavacaneṣu| 2|1|6|  
-(322)
+avyayaṁ vibhaktisamīpasamṛddhivyṛddhyarthābhāvātyayāsaṁpra-  
+tiśabdaprādurbhāvapaścādyathānupūrvyayaugapadyasādṛśyasaṁpatti-  
+sākalyāntavacaneṣu| 2|1|6|
 
 vibhaktyarthādiṣu vartamānamavyayaṁ subantena saha nityaṁ samasyate|  
 prāyeṇāvigraho nityasamāsaḥ| prāyeṇāsvapadavigraho vā| vibhaktau|  
-hari ṅi adhi iti sthite|  
+hari ṅi adhi iti sthite|
+
 prathamānirdiṣṭaṁ samāsa upasarjanam| 1|2|43|  
-samāsaśāstre prathamānirdiṣṭamupasarjanaṁ syāt|  
-upasarjanaṁ pūrvam| 2|2|30|  
-samāse upasarjanaṁ prāk prayojyam| ityadheḥ prāk prayogaḥ| supo
+samāsaśāstre prathamānirdiṣṭamupasarjanaṁ syāt|
 
+upasarjanaṁ pūrvam| 2|2|30|
+
+samāse upasarjanaṁ prāk prayojyam| ityadheḥ prāk prayogaḥ| supo  
 luk| ekadeśavikṛtasyānanyatvāt prātipadikasaṁjñāyāṁ svādyutpattiḥ|  
-avyayībhāvaścetyavyayatvāt supo luk| adhihari|  
-(323)
+avyayībhāvaścetyavyayatvāt supo luk| adhihari|
 
-avyayībhāvaśca| 2|4|18|  
-ayaṁ napuṁsakaṁ syāt| gāḥ pātīti gopāḥ| tasminnityadhigo-
+avyayībhāvaśca| 2|4|18| ayaṁ napuṁsakaṁ syāt| gāḥ pātīti gopāḥ| tasminnityadhigopam|
 
-pam|  
 nāvyayībhāvādato'm tvapañcamyāḥ| 2|4|83|  
-adantādavyayībhāvāt supo na luk tasya pañcamīṁ vinā amādeśaḥ|  
-tṛtīyāsaptamyorbahulam| 2|4|84|  
-adantādavyayībhāvāt tṛtīyāsaptamyorbahulamambhāvaḥ| upakṛṣṇam|  
-upakṛṣṇena| madrāṇāṁ samṛddhiḥ sumadram| yavanānāṁ vyṛddhiduryavanam|  
-makṣikāṇāmabhāvo nirmakṣikam| himasyātyayo'tihimam| nidrā
+adantādavyayībhāvāt supo na luk tasya pañcamīṁ vinā amādeśaḥ|
 
-saṁprati na yujyata ityatinidram| hariśabdasya prakāśa itihari|  
-viṣṇoḥ paścādanuviṣṇu| yogyatāvīpsāpadārthānativṛttisādṛśyāni
+tṛtīyāsaptamyorbahulam| 2|4|84|
 
-yathārthāḥ| rūpasya yogyamanurūpam| arthamarthaṁ prati pratyartham| śakti-
+adantādavyayībhāvāt tṛtīyāsaptamyorbahulamambhāvaḥ| upakṛṣṇam| upakṛṣṇena| madrāṇāṁ samṛddhiḥ sumadram| yavanānāṁ vyṛddhiduryavanam| makṣikāṇāmabhāvo nirmakṣikam| himasyātyayo'tihimam| nidrā saṁprati na yujyata ityatinidram| hariśabdasya prakāśa itihari| viṣṇoḥ paścādanuviṣṇu| yogyatāvīpsāpadārthānativṛttisādṛśyāni yathārthāḥ| rūpasya yogyamanurūpam| arthamarthaṁ prati pratyartham| śaktimanatikramya yathāśakti|
 
-manatikramya yathāśakti|  
-(324)
+avyayībhāve cākāle| 6|3|81|
 
-avyayībhāve cākāle| 6|3|81|  
 sahasya saḥ syādavyayībhāve na tu kāle| hareḥ sādṛśyaṁ sahari|  
-jyeṣṭhasyānupūrvyeṇetyanujyeṣṭham| cakreṇa yugapat sacakram| sadṛśaḥ sakhyā
-
+jyeṣṭhasyānupūrvyeṇetyanujyeṣṭham| cakreṇa yugapat sacakram| sadṛśaḥ sakhyā  
 sasakhi| kṣatrāṇāṁ saṁpatiḥ sakṣatram| tṛṇamapyaparityajya satṛṇamati|  
-agnigranthaparyantamadhīte sāgni|  
-nadībhiśca| 2|1|20|  
-(325)
+agnigranthaparyantamadhīte sāgni|
+
+nadībhiśca| 2|1|20|
 
 nadībhiḥ saha saṁkhyā vā samasyate| samāhāre cāyamiṣyate|  
-pañcagaṅgam| dviyamunam|  
+pañcagaṅgam| dviyamunam|
+
 taddhitāḥ| 4|1|76|  
-ā pañcamasamāpteradhikāro'yam|  
-avyayībhāve śaratprabhṛtibhyaḥ |5|4|107|  
-śaradādibhyaṣṭac syāt samāsānto'vyayībhāve| śaradaḥ samīpamupa-
+ā pañcamasamāpteradhikāro'yam|
 
-śaradam| prativipāśam|  
-jarāyā jaras ca| upajarasam| ityādi|  
+avyayībhāve śaratprabhṛtibhyaḥ |5|4|107| śaradādibhyaṣṭac syāt samāsānto'vyayībhāve| śaradaḥ samīpamupaśaradam| prativipāśam|
+
+jarāyā jaras ca| upajarasam| ityādi|
+
 anaśca | 5|4|108|  
-annantādavyayībhāvāṭṭac|  
-nastaddhite| 6|4|144|  
-(326)
+annantādavyayībhāvāṭṭac|
 
-nāntasya bhasya ṭerlopastaddhite| uparājam| adhyātmam|  
+nastaddhite| 6|4|144|
+
+nāntasya bhasya ṭerlopastaddhite| uparājam| adhyātmam|
+
 napuṁsakādanyatarasyām| 5|4|109|  
 annantaṁ yat klībaṁ tadantādavyayībhāvāṭṭajvā| upacarmam|  
-upacarma|  
+upacarma|
+
 jhayaḥ |5|4|111|  
-jhayantādavyayībhāvāṭṭajvā| upasamidham| upasamit|  
+jhayantādavyayībhāvāṭṭajvā| upasamidham| upasamit|
+
 ityavyayībhāvaḥ||
 
-tatpuruṣaḥ|  
+tatpuruṣaḥ|
+
 tatpuruṣaḥ |2|1|22|  
-adhikāro'yam| prāgbahuvrīheḥ|  
-(327)
+adhikāro'yam| prāgbahuvrīheḥ|
 
 dviguśca| 2|1|23|  
-tatpuruṣasaṁjñakaḥ|  
-dvitīyāśritātītapatitagatātyastaprāptāpannaiḥ| 2|1|24|  
-dvitīyāntaṁ śritādiprakṛtikaiḥ subantai saha vā samasyate| kṛṣṇaṁ
+tatpuruṣasaṁjñakaḥ|
 
-śritaḥ| kṛṣṇaśritaḥ| ityādi|  
+dvitīyāśritātītapatitagatātyastaprāptāpannaiḥ| 2|1|24|
+
+dvitīyāntaṁ śritādiprakṛtikaiḥ subantai saha vā samasyate| kṛṣṇaṁ  
+śritaḥ| kṛṣṇaśritaḥ| ityādi|
+
 tṛtīyā tatkṛtārthena guṇavacanena| 2|1|30|  
 tṛtīyāntaṁ tṛtīyāntārthakṛtaguṇavacanenārthena ca saha vā prāgvat|  
-śaṅkulayā khaṇḍaḥ śaṅkulākhaṇḍaḥ| dhānyenārthaḥ dhānyārthaḥ| tatkṛteti
+śaṅkulayā khaṇḍaḥ śaṅkulākhaṇḍaḥ| dhānyenārthaḥ dhānyārthaḥ| tatkṛteti  
+kim| akṣṇā kāṇaḥ|
 
-kim| akṣṇā kāṇaḥ|  
-(328)
+kartukaraṇe kṛtā bahulam| 2|1|32|
 
-kartukaraṇe kṛtā bahulam| 2|1|32|  
 kartari karaṇe ca tṛtīyā kṛdantena bahulaṁ prāgvat| haritrātaḥ|  
-nakhabhinnaḥ| kṛdgrahaṇe gatikārakapūrvasyāpi grahaṇam| nakhanirbhinnaḥ|  
-caturthī tadarthārthabalihitasukharakṣitaiḥ| 2|1|36|  
-caturthyantārthāya yat tadvācinā arthādibhiśca caturthyantaṁ vā
+nakhabhinnaḥ| kṛdgrahaṇe gatikārakapūrvasyāpi grahaṇam| nakhanirbhinnaḥ|
 
+caturthī tadarthārthabalihitasukharakṣitaiḥ| 2|1|36|
+
+caturthyantārthāya yat tadvācinā arthādibhiśca caturthyantaṁ vā  
 prāgvat| yūpāya dāru| yūpadāru| tadarthena prakṛtivikṛtibhāva eveṣṭaḥ|  
-teneha na| randhanāya sthalī|  
-arthena nityasamāso viśeṣyaliṅgatā ceti vaktavyam| dvijāyā-
+teneha na| randhanāya sthalī|
 
-(329)
+arthena nityasamāso viśeṣyaliṅgatā ceti vaktavyam| dvijāyāyam| dvijārthaḥ sūpaḥ| dvijārthā yavāgūḥ| dvijārthaṁ payaḥ|
 
-yam| dvijārthaḥ sūpaḥ| dvijārthā yavāgūḥ| dvijārthaṁ payaḥ|  
-bhūtabaliḥ| gohitam| gosukham| gorakṣitam|  
+bhūtabaliḥ| gohitam| gosukham| gorakṣitam|
+
 pañcamī bhayena| 2|1|37|  
-corādbhayam| corabhayam|  
-stokāntikadūrārthakṛcchrāṇi ktena| 2|1|39|  
-pañcamyāḥ stokādibhyaḥ| 6|3|2|  
-aluguttarapade| stokānmuktaḥ| antikādāgataḥ| abhyāsādāga-
+corādbhayam| corabhayam|
 
-taḥ| dūrādāgataḥ| kṛcchrādāgataḥ|  
+stokāntikadūrārthakṛcchrāṇi ktena| 2|1|39|
+
+pañcamyāḥ stokādibhyaḥ| 6|3|2| aluguttarapade| stokānmuktaḥ| antikādāgataḥ| abhyāsādāgataḥ| dūrādāgataḥ| kṛcchrādāgataḥ|
+
 ṣaṣṭhī| 2|2|8|  
-subantena prāgvat| rājapuruṣaḥ|  
-(330)
+subantena prāgvat| rājapuruṣaḥ|
 
-pūrvāparādharottaramekadeśinaikādhikaraṇe| 2|2|1|  
-avayavinā saha pūrvādayaḥ samasyante ekatvasaṁkhyāviśiṣṭaścedavaya-
+pūrvāparādharottaramekadeśinaikādhikaraṇe| 2|2|1| avayavinā saha pūrvādayaḥ samasyante ekatvasaṁkhyāviśiṣṭaścedavayavī| ṣaṣṭhīsamāsāpavādaḥ| pūrvaṁ kāyasya pūrvakāyaḥ| aparakāyaḥ|
 
-vī| ṣaṣṭhīsamāsāpavādaḥ| pūrvaṁ kāyasya pūrvakāyaḥ| aparakāyaḥ|  
-ekādhikaraṇe kim| pūrvaśchātrāṇām|  
+ekādhikaraṇe kim| pūrvaśchātrāṇām|
+
 ardhaṁ napuṁsakam| 2|2|2|  
-samāṁśavācyardhaśabdo nityaṁ klībe prāgvat| ardhaṁ pippalyā
+samāṁśavācyardhaśabdo nityaṁ klībe prāgvat| ardhaṁ pippalyā  
+ardhapippalī|
 
-ardhapippalī|  
 saptamī śauṇḍaiḥ| 2|1|40|  
-saptamyantaṁ śauṇḍādibhiḥ prāgvat| akṣeṣu śauṇḍaḥ| akṣaśauṇḍaḥ|  
-(331)
+saptamyantaṁ śauṇḍādibhiḥ prāgvat| akṣeṣu śauṇḍaḥ| akṣaśauṇḍaḥ|
 
-ityādi| dvitīyā tṛtīyetyādiyogavibhāgādanyatrāpi dvitīyādi-
+ityādi| dvitīyā tṛtīyetyādiyogavibhāgādanyatrāpi dvitīyādivibhaktīnāṁ prayogavaśāt samāso jñeyaḥ|
 
-vibhaktīnāṁ prayogavaśāt samāso jñeyaḥ|  
 diksaṁkhye saṁjñāyām| 2|1|50|  
-saṁjñāyāmeveti niyamārthaṁ sūtram| pūrveṣukāmaśamī| sapta ṛṣayaḥ
+saṁjñāyāmeveti niyamārthaṁ sūtram| pūrveṣukāmaśamī| sapta ṛṣayaḥ  
+saptarṣayaḥ| teneha na| uttarā vṛkṣāḥ| pañca brāhmaṇāḥ|
 
-saptarṣayaḥ| teneha na| uttarā vṛkṣāḥ| pañca brāhmaṇāḥ|  
-taddhitārthottarapadasamāhāre ca| 2|1|51|  
-taddhitārthe viṣaye uttarapade ca parataḥ samāhāre ca vācye diksaṁ-
+taddhitārthottarapadasamāhāre ca| 2|1|51| taddhitārthe viṣaye uttarapade ca parataḥ samāhāre ca vācye diksaṁkhye prāgvat| pūrvasyāṁ śālāyāṁ bhavaḥ pūrvāśālā iti samāse jāte|
 
-khye prāgvat| pūrvasyāṁ śālāyāṁ bhavaḥ pūrvāśālā iti samāse jāte|  
-sarvanāmno vṛttimātre puṁvadbhāvaḥ|  
-(332)
+sarvanāmno vṛttimātre puṁvadbhāvaḥ|
 
 dikpūrvapadādasaṁjñāyāṁ ñaḥ| 4|2|107|  
-asmādbhavādyarthe ñaḥ syādasaṁjñāyām|  
-taddhiteṣvacāmādeḥ| 7|2|117|  
-ñiti ṇiti ca taddhiteṣvacāmāderaco vṛddhiḥ syāt| yasyeti
+asmādbhavādyarthe ñaḥ syādasaṁjñāyām|
 
-ca| paurvaśālaḥ| pañca gāvo dhanaṁ yasyeti tripade bahuvrīhau|  
-dvandvatatpuruṣayoruttarapade nityasamāsavacanam|  
-(333)
+taddhiteṣvacāmādeḥ| 7|2|117|  
+ñiti ṇiti ca taddhiteṣvacāmāderaco vṛddhiḥ syāt| yasyeti  
+ca| paurvaśālaḥ| pañca gāvo dhanaṁ yasyeti tripade bahuvrīhau|
+
+dvandvatatpuruṣayoruttarapade nityasamāsavacanam|
 
 gorataddhitaluki| 5|4|92|  
 go'ntāt tatpuruṣāṭṭac syāt samāsānto na tu taddhitaluki|  
-pañcagavadhanaḥ|  
-tatpuruṣaḥ samānādhikaraṇaḥ karmadhārayaḥ| 1|2|42|  
+pañcagavadhanaḥ|
+
+tatpuruṣaḥ samānādhikaraṇaḥ karmadhārayaḥ| 1|2|42|
+
 saṁkhyāpūrvo dviguḥ| 2|1|52|  
-taddhitārthetyatroktastrividhaḥ saṁkhyāpūrvo dvigusaṁjñaḥ syāt|  
+taddhitārthetyatroktastrividhaḥ saṁkhyāpūrvo dvigusaṁjñaḥ syāt|
+
 dvigurekavacanam| 2|4|1|  
-dvigvarthaḥ samāhāra ekavat syāt|  
+dvigvarthaḥ samāhāra ekavat syāt|
+
 sa napuṁsakam| 2|4|17|  
-samāhāre dvigurdvandvaśca napuṁsakaṁ syāt| pañcānāṁ gavāṁ samāhāraḥ
+samāhāre dvigurdvandvaśca napuṁsakaṁ syāt| pañcānāṁ gavāṁ samāhāraḥ  
+pañcagavam|
 
-pañcagavam|  
-(334)
+viśeṣaṇaṁ viśeṣyeṇa bahulam| 2|1|57| bhedakaṁ bhedyena samānādhikaraṇena bahulaṁ prāgvat| nīlamutpalaṁ nīlotpalam| bahulagrahaṇāt kvacinnityam| kṛṣṇasarpaḥ| kvacinna| rāmo
 
-viśeṣaṇaṁ viśeṣyeṇa bahulam| 2|1|57|  
-bhedakaṁ bhedyena samānādhikaraṇena bahulaṁ prāgvat| nīlamutpalaṁ nī-
+jāmadagnyaḥ|
 
-lotpalam| bahulagrahaṇāt kvacinnityam| kṛṣṇasarpaḥ| kvacinna| rāmo
-
-jāmadagnyaḥ|  
 upamānāni sāmānyavacanaiḥ| 2|1|55|  
-ghanaśyāmaḥ|  
+ghanaśyāmaḥ|
+
 śākapārthivādīnāmuttarapadalopo vaktavyaḥ| śākapriyaḥ pārthivaḥ|  
-śākapārthivaḥ| devabrāhmaṇaḥ|  
+śākapārthivaḥ| devabrāhmaṇaḥ|
+
 nañ| 2|2|6|  
-nañ supā prāgvat|  
-nalopo nañaḥ| 6|3|73|  
-(335)
+nañ supā prāgvat|
 
-naño nasya lopa uttarapade| abrāhmaṇaḥ|  
-tasmānnuḍaci| 6|3|74|  
-luptanakārānnaña uttarapadasyājādernuṭ| anaśvaḥ| naikadhetyādau tu
+nalopo nañaḥ| 6|3|73|
 
-naśabdena saha sup supeti| samāsaḥ|  
+naño nasya lopa uttarapade| abrāhmaṇaḥ|
+
+tasmānnuḍaci| 6|3|74|
+
+luptanakārānnaña uttarapadasyājādernuṭ| anaśvaḥ| naikadhetyādau tu  
+naśabdena saha sup supeti| samāsaḥ|
+
 kugatiprādayaḥ| 2|2|18|  
-ete samarthena nityaṁ samasyante| kutsitaḥ puruṣaḥ| kupuruṣaḥ|  
+ete samarthena nityaṁ samasyante| kutsitaḥ puruṣaḥ| kupuruṣaḥ|
+
 ūryādicviḍācaśca| 1|4|61|  
 ūryādayaścavyantā ḍājantāśca kriyāyoge gatisaṁjñāḥ syuḥ|  
-ūrīkṛtya| śuklīkṛtya| paṭapaṭākṛtya| supuruṣaḥ|  
-(336)
+ūrīkṛtya| śuklīkṛtya| paṭapaṭākṛtya| supuruṣaḥ|
 
-pādayo gatādyarthe prathamayā| pragata ācāryaḥ| prācāryaḥ|  
-atyādayaḥ krāntādyarthe dvitīyayā| atikrānto mālāmiti vigrahe|  
+pādayo gatādyarthe prathamayā| pragata ācāryaḥ| prācāryaḥ|
+
+atyādayaḥ krāntādyarthe dvitīyayā| atikrānto mālāmiti vigrahe|
+
 ekavibhakti cāpūrvanipāte| 1|2|44|  
-vigrahe yanniyatavibhaktikaṁ tadupasarjanaṁ na tu tasya pūrvanipātaḥ|  
+vigrahe yanniyatavibhaktikaṁ tadupasarjanaṁ na tu tasya pūrvanipātaḥ|
+
 gostriyorupasarjanasya| 1|2|48|  
-upasarjanaṁ yo gośabdaḥ strīpratyayāntaṁ ca tadantasya prātipadikasya
+upasarjanaṁ yo gośabdaḥ strīpratyayāntaṁ ca tadantasya prātipadikasya  
+hrasvaḥ| atimālaḥ|
 
-hrasvaḥ| atimālaḥ|  
-avādayaḥ kruṣṭādyarthe tṛtīyayā| avakruṣṭaḥ kokilayā| avakokilaḥ|  
-(337)
+avādayaḥ kruṣṭādyarthe tṛtīyayā| avakruṣṭaḥ kokilayā| avakokilaḥ|
 
-paryādayo glānādyarthe caturthyā| pariglāno'dhyayanāya paryadhyayanaḥ|  
-nirādayaḥ krāntādyarthe pañcamyā| niṣkrāntaḥ kauśāmbyā niṣkau-
+paryādayo glānādyarthe caturthyā| pariglāno'dhyayanāya paryadhyayanaḥ|
 
-śāmbiḥ|  
+nirādayaḥ krāntādyarthe pañcamyā| niṣkrāntaḥ kauśāmbyā niṣkauśāmbiḥ|
+
 tatropapadaṁ saptamīstham| 3|1|92|  
-saptamyante pade karmaṇītyādau vācyatvena sthitaṁ yat kumbhādi
+saptamyante pade karmaṇītyādau vācyatvena sthitaṁ yat kumbhādi  
+tadvācakaṁ padamupapadaṁ syāt|
 
-tadvācakaṁ padamupapadaṁ syāt|  
-upapadamatiṅ| 2|2|19|  
-upapadaṁ samarthena nityaṁ samasyate'tiṅantaśca samāsaḥ| kumbhaṁ
-
-karotīti kumbhakāraḥ| atiṅ kim| mā bhavān bhūt| māṅi
-
-luṅīti saptamīnirdeśānmāṅupapadam| gatikārakopapadānāṁ kṛdbhiḥ
-
-saha samāsavacanaṁ prāk subutpatteḥ| vyāghrī| aśvakrītī| kaccha-
-
-pī| ityādi|  
-(338)
+upapadamatiṅ| 2|2|19| upapadaṁ samarthena nityaṁ samasyate'tiṅantaśca samāsaḥ| kumbhaṁ karotīti kumbhakāraḥ| atiṅ kim| mā bhavān bhūt| māṅi luṅīti saptamīnirdeśānmāṅupapadam| gatikārakopapadānāṁ kṛdbhiḥ saha samāsavacanaṁ prāk subutpatteḥ| vyāghrī| aśvakrītī| kacchapī| ityādi|
 
 tatpuruṣasyāṅguleḥ saṁkhyāvyayādeḥ| 5|4|86|  
 saṁkhyāvyayāderaṅgulyantasya tatpuruṣasya samāsānto'c syāt|  
-dve aṅgulī pramāṇamasya dvyaṅgulam| nirgatamaṅgulibhyo niraṅgulam|  
+dve aṅgulī pramāṇamasya dvyaṅgulam| nirgatamaṅgulibhyo niraṅgulam|
+
 ahaḥsarvaikadeśasaṁkhyātapuṇyācca rātreḥ| 5|4|87|  
-ebhyo rātrerac syāt| cāt saṁkhyāvyayādeḥ| ahargrahaṇaṁ dvandvārtham|  
-(339)
+ebhyo rātrerac syāt| cāt saṁkhyāvyayādeḥ| ahargrahaṇaṁ dvandvārtham|
 
 rātrānhāhāḥ puṁsi| 2|4|29|  
 etadantau dvandvatatpuruṣau puṁsyeva| ahaśca rātriścāhorātraḥ|  
-sarvarātraḥ| saṁkhyātarātraḥ|  
-saṁkhyāpūrvaṁ rātraṁ klībam| dvirātram| trirātram|  
-rājāhaḥsakhibhyaṣṭac| 5|4|91|  
-etadantāt tatpuruṣāṭṭac| paramarājaḥ|  
+sarvarātraḥ| saṁkhyātarātraḥ|
+
+saṁkhyāpūrvaṁ rātraṁ klībam| dvirātram| trirātram|
+
+rājāhaḥsakhibhyaṣṭac| 5|4|91|
+
+etadantāt tatpuruṣāṭṭac| paramarājaḥ|
+
 ānmahataḥ samānādhikaraṇajātīyayoḥ| 6|3|46|  
-mahārājaḥ| prakāravacane jātīyar| mahāprakāro mahājātīyaḥ|  
+mahārājaḥ| prakāravacane jātīyar| mahāprakāro mahājātīyaḥ|
+
 dvyaṣṭanaḥ saṁkhyāyāmabahuvrīhyaśītyoḥ| 6|3|47|  
-āt syāt| dvādaśa| aṣṭāviṁśatiḥ|  
-(340)
+āt syāt| dvādaśa| aṣṭāviṁśatiḥ|
 
 paravalliṅgaṁ dvandvatatpuruṣayoḥ| 2|4|26|  
-kukkuṭamayūryāvime| mayūrīkukkuṭāvimau| ardhapippalī|  
-dviguprāptāpannālaṁpūrvagatisamāseṣu na| pañcakāpālaḥ puroḍāśaḥ|  
-prāpto jīvikāṁ prāptajīvikaḥ| āpannajīvikaḥ| alaṁ kumāryai alaṁ-
+kukkuṭamayūryāvime| mayūrīkukkuṭāvimau| ardhapippalī|
 
-kumāriḥ| ata eva jñāpakāt samāsaḥ| niṣkauśāmbiḥ|  
-ardharcāḥ puṁsi ca| 2|4|31|  
-ardharcādayaḥ puṁsi klībe ca syuḥ| ardharcaḥ ardharcam| evaṁ
+dviguprāptāpannālaṁpūrvagatisamāseṣu na| pañcakāpālaḥ puroḍāśaḥ| prāpto jīvikāṁ prāptajīvikaḥ| āpannajīvikaḥ| alaṁ kumāryai alaṁkumāriḥ| ata eva jñāpakāt samāsaḥ| niṣkauśāmbiḥ|
 
-dhvajatīrthaśarīramaṇḍapayūṣadehāṅkuśakalaśapātrasūtrādayaḥ|  
-(341)
+ardharcāḥ puṁsi ca| 2|4|31|
 
-sāmānye napuṁsakam| mṛdu pacati| prātaḥ kamanīyam|  
-iti tatpuruṣaḥ|  
-| bahuvrīhiḥ|  
+ardharcādayaḥ puṁsi klībe ca syuḥ| ardharcaḥ ardharcam| evaṁ  
+dhvajatīrthaśarīramaṇḍapayūṣadehāṅkuśakalaśapātrasūtrādayaḥ|
+
+sāmānye napuṁsakam| mṛdu pacati| prātaḥ kamanīyam|
+
+iti tatpuruṣaḥ|
+
+| bahuvrīhiḥ|
+
 śeṣo bahuvrīhiḥ| 2|2|23|  
-adhikāro'yam| prāgdvandvāt|  
+adhikāro'yam| prāgdvandvāt|
+
 anekamanyapadārthe| 2|2|24|  
-anekaṁ prathamāntamanyasya padasyārthe vartamānaṁ vā samasyate sa bahuvrīhiḥ|  
-saptamīviśeṣaṇe bahuvrīhau| 2|2|35|  
-(342)
+anekaṁ prathamāntamanyasya padasyārthe vartamānaṁ vā samasyate sa bahuvrīhiḥ|
 
-saptamyantaṁ viśeṣaṇaṁ ca bahuvrīhau pūrvaṁ syāt| kaṇṭhekālaḥ| ata
+saptamīviśeṣaṇe bahuvrīhau| 2|2|35|
 
-eva jñāpakādvyadhikaraṇapado bahuvrīhiḥ|  
-haladantāt saptamyāḥ saṁjñāyām| 6|3|9|  
-halantādadantācca saptamyā aluk| tvacisāraḥ| prāptamudakaṁ yaṁ
+saptamyantaṁ viśeṣaṇaṁ ca bahuvrīhau pūrvaṁ syāt| kaṇṭhekālaḥ| ata  
+eva jñāpakādvyadhikaraṇapado bahuvrīhiḥ|
 
-prāptodako grāmaḥ| ūḍharatho'naḍvān| upahṛtapaśū rudraḥ| uddhṛtaudanā
+haladantāt saptamyāḥ saṁjñāyām| 6|3|9|
 
-sthālī| pītāmbaro hariḥ| vīrapuruṣako grāmaḥ|  
+halantādadantācca saptamyā aluk| tvacisāraḥ| prāptamudakaṁ yaṁ  
+prāptodako grāmaḥ| ūḍharatho'naḍvān| upahṛtapaśū rudraḥ| uddhṛtaudanā  
+sthālī| pītāmbaro hariḥ| vīrapuruṣako grāmaḥ|
+
 prādibhyo dhātujasya vācyo vā cottarapadalopaḥ| prapatitaparṇaḥ|  
-praparṇaḥ|  
-(343)
+praparṇaḥ|
 
-naño'styarthānāṁ vācyo vā cottarapadalopaḥ| avidyamānaputro'putraḥ|  
-striyāḥ puṁvadbhāṣitapuṁskādanūṅ samānādhikaraṇe stri-
+naño'styarthānāṁ vācyo vā cottarapadalopaḥ| avidyamānaputro'putraḥ|
 
-yāmapūraṇīpriyādiṣu| 6|3|34|  
-uktapuṁskādanūṅ ūṅo'bhāvo yatra tathābhūtasya strīvācakaśabdasya
+striyāḥ puṁvadbhāṣitapuṁskādanūṅ samānādhikaraṇe stri-  
+yāmapūraṇīpriyādiṣu| 6|3|34|
 
+uktapuṁskādanūṅ ūṅo'bhāvo yatra tathābhūtasya strīvācakaśabdasya  
 puṁvācakasyeva rūpaṁ samānādhikaraṇe na tu pūraṇyāṁ priyādau ca|  
 gostriyoriti hrasvaḥ| citraguḥ| rūpavadbhāryaḥ| anūṅ kim|  
-vāmorūbhāryaḥ|  
-ap pūraṇīpramāṇyoḥ| 5|4|116|  
-(344)
+vāmorūbhāryaḥ|
 
-pūraṇārthapratyayāntaṁ yat strīliṅgaṁ tadantāt pramāṇyantācca bahuvrī-
+ap pūraṇīpramāṇyoḥ| 5|4|116|
 
-herap syāt| kalyāṇī pañcamī yāsāṁ rātrīṇāṁ tāḥ kalyāṇīpañcamā
+pūraṇārthapratyayāntaṁ yat strīliṅgaṁ tadantāt pramāṇyantācca bahuvrīherap syāt| kalyāṇī pañcamī yāsāṁ rātrīṇāṁ tāḥ kalyāṇīpañcamā
 
 rātrayaḥ| strī pramāṇī yasya strīpramāṇaḥ| apriyādiṣu kim|  
-kalyāṇīpriyaḥ| ityādi|  
-bahuvrīhau sakthyakṣṇoḥ svāṅgāt ṣac| 5|4|113|  
-svāṅgavācisakthyakṣyantādbahuvrīheḥ ṣac| dīrghasakthaḥ| jalajākṣī|  
-svāṅgāt kim| dīrghasakthi śakaṭam| sthūlākṣā veṇyuṣṭiḥ| akṣṇo-
+kalyāṇīpriyaḥ| ityādi|
 
-'darśanāditi vakṣyamāṇo'c|  
+bahuvrīhau sakthyakṣṇoḥ svāṅgāt ṣac| 5|4|113|
+
+svāṅgavācisakthyakṣyantādbahuvrīheḥ ṣac| dīrghasakthaḥ| jalajākṣī|  
+svāṅgāt kim| dīrghasakthi śakaṭam| sthūlākṣā veṇyuṣṭiḥ| akṣṇo-  
+'darśanāditi vakṣyamāṇo'c|
+
 dvitribhyāṁ ṣa mūrdhnaḥ| 5|4|115|  
-dvimūrdhaḥ| trimūrdhaḥ|  
-(345)
+dvimūrdhaḥ| trimūrdhaḥ|
 
 antarbahirbhyāṁ ca lomnaḥ |5|4|117|  
-ap syāt| antarlomaḥ| bahirlomaḥ|  
-pādasya lopo'hastyādibhyaḥ| 5|4|138|  
-hastyādivarjitādupamānāt parasya pādasya lopaḥ| vyāghrasyeva pādā-
+ap syāt| antarlomaḥ| bahirlomaḥ|
 
-vasya vyāghrapāt| ahastyādibhyaḥ kim| hastipādaḥ| kuśūlapādaḥ|  
+pādasya lopo'hastyādibhyaḥ| 5|4|138| hastyādivarjitādupamānāt parasya pādasya lopaḥ| vyāghrasyeva pādāvasya vyāghrapāt| ahastyādibhyaḥ kim| hastipādaḥ| kuśūlapādaḥ|
+
 saṁkhyāsupūrvasya| 5|4|140|  
-lopaḥ syāt| dvipāt| supāt|  
+lopaḥ syāt| dvipāt| supāt|
+
 udvibhyāṁ kākudasya| 5|4|148|  
-lopaḥ syāt| utkākut| vikākut|  
+lopaḥ syāt| utkākut| vikākut|
+
 pūrṇādvibhāṣā| 5|4|149|  
-pūrṇakākut| pūrṇakākudaḥ|  
-(346)
+pūrṇakākut| pūrṇakākudaḥ|
 
 suhṛddurhṛdau mitrāmitrayoḥ| 5|4|150|  
-suhṛnmitram| durhṛdamitraḥ|  
-uraḥprabhṛtibhyaḥ kap| 5|4|151|  
-kaskādiṣu ca| 8|3|48|  
-eṣviṇa uttarasya visargasya ṣo'nyasya tu saḥ| iti saḥ| vyū-
+suhṛnmitram| durhṛdamitraḥ|
 
-ḍhoraskaḥ| priyasarpiṣkaḥ|  
+uraḥprabhṛtibhyaḥ kap| 5|4|151|
+
+kaskādiṣu ca| 8|3|48| eṣviṇa uttarasya visargasya ṣo'nyasya tu saḥ| iti saḥ| vyūḍhoraskaḥ| priyasarpiṣkaḥ|
+
 niṣṭhā |2|2|36|  
-niṣṭhāntaṁ bahutrīhau pūrvaṁ syāt| yuktayogaḥ|  
+niṣṭhāntaṁ bahutrīhau pūrvaṁ syāt| yuktayogaḥ|
+
 śeṣādvibhāṣā| 5|4|154|  
 anuktasamāsāntādbahuvrīheḥ kabvā| mahāyaśaskaḥ| mahāyaśāḥ|  
 iti bahuvrīhiḥ||
 
-(347)
+| dvandvaḥ|
 
-| dvandvaḥ|  
-cārthe dvandvaḥ| 2|2|29|  
-anekaṁ subantaṁ cārthe vartamānaṁ vā samasyate sa dvandvaḥ| samuccayā-
+cārthe dvandvaḥ| 2|2|29|
 
-nvācayetaretarayogasamāhārāścārthāḥ| tatreśvaraṁ guruṁ ca bhajasveti
+anekaṁ subantaṁ cārthe vartamānaṁ vā samasyate sa dvandvaḥ| samuccayānvācayetaretarayogasamāhārāścārthāḥ| tatreśvaraṁ guruṁ ca bhajasveti
 
-parasparanirapekṣasyānekasyaikasminnanvayaḥ samuccayaḥ| bhikṣāmaṭa gāṁ cā-
-
-nyetyanyatarasyānuṣaṅgikatvenānvayo'vācayaḥ| anayorasāmarthyāt
+parasparanirapekṣasyānekasyaikasminnanvayaḥ samuccayaḥ| bhikṣāmaṭa gāṁ cānyetyanyatarasyānuṣaṅgikatvenānvayo'vācayaḥ| anayorasāmarthyāt
 
 samāso na| dhavakhadirau chindhīti militānāmanvaya itaretarayogaḥ|  
-saṁjñāparibhāṣāmiti samūhaḥ samāhāraḥ|  
-(348)
+saṁjñāparibhāṣāmiti samūhaḥ samāhāraḥ|
 
 rājadantādiṣu param| 2|2|31|  
-eṣu pūrvaprayogārhaṁ paraṁ syāt| dantānāṁ rājā rājadantaḥ|  
-dharmādiṣvaniyamaḥ| arthadharmau| dharmārthau| ityādi|  
+eṣu pūrvaprayogārhaṁ paraṁ syāt| dantānāṁ rājā rājadantaḥ|
+
+dharmādiṣvaniyamaḥ| arthadharmau| dharmārthau| ityādi|
+
 dvandve dhi| 2|2|32|  
-pūrvaṁ syāt| hariharau|  
+pūrvaṁ syāt| hariharau|
+
 ajādyadantam| 2|2|33|  
-īśakṛṣṇau|  
+īśakṛṣṇau|
+
 alpāctaram| 2|2|34|  
-śivakeśavau|  
+śivakeśavau|
+
 pitā mātrā| 1|2|70|  
-mātrā sahoktau pitā vā śiṣyate| pitarau| mātāpitarau|  
-dvandvaśca prāṇitūryasenāṅgānām| 2|4|2|  
-(349)
+mātrā sahoktau pitā vā śiṣyate| pitarau| mātāpitarau|
 
-eṣāṁ dvandva ekavat| pāṇipādam| mārdaṅgikapāṇavikam| rathi-
+dvandvaśca prāṇitūryasenāṅgānām| 2|4|2|
 
-kāśvāroham|  
-dvandvāccudaṣahāntāt samāhāre| 5|4|106|  
+eṣāṁ dvandva ekavat| pāṇipādam| mārdaṅgikapāṇavikam| rathikāśvāroham|
+
+dvandvāccudaṣahāntāt samāhāre| 5|4|106|
+
 cavargāntāddaṣahāntācca dvandvāṭṭac syāt samāhāre| vāktvacam|  
-tvaksrajam| śamīdṛṣadam| vāktviṣam| chatropānaham| samāhāre
+tvaksrajam| śamīdṛṣadam| vāktviṣam| chatropānaham| samāhāre  
+kim| prāvṛṭśaradau|
 
-kim| prāvṛṭśaradau|  
 iti dvandvaḥ||
 
-| samāsāntāḥ|  
-ṛkpūravdhūḥpathāmānakṣe |5|4|74|  
-ṛgādyantasya samāsasya apratyayo'ntāvayavaḥ| akṣe yā dhūsta-
+| samāsāntāḥ|
 
-dantasya na| ardharcaḥ| viṣṇupuram| vimalāpaṁ saraḥ| rājadhurā|  
-akṣe tu| akṣadhūḥ| dṛḍhadhūrakṣaḥ| sakhipathaḥ| ramyapatho deśaḥ|  
-(350)
+ṛkpūravdhūḥpathāmānakṣe |5|4|74|
 
-akṣṇo'darśanāt| 5|4|76|  
-acakṣuḥparyāyādakṣṇo'c syāt| gavāmakṣīva gavākṣaḥ|  
+ṛgādyantasya samāsasya apratyayo'ntāvayavaḥ| akṣe yā dhūstadantasya na| ardharcaḥ| viṣṇupuram| vimalāpaṁ saraḥ| rājadhurā|
+
+akṣe tu| akṣadhūḥ| dṛḍhadhūrakṣaḥ| sakhipathaḥ| ramyapatho deśaḥ|
+
+akṣṇo'darśanāt| 5|4|76|
+
+acakṣuḥparyāyādakṣṇo'c syāt| gavāmakṣīva gavākṣaḥ|
+
 upasargādadhvanaḥ| 5|4|85|  
-pragato'dhvānaṁ prādhvo rathaḥ|  
+pragato'dhvānaṁ prādhvo rathaḥ|
+
 na pūjanāt| 5|4|69|  
 pūjanārthāt parebhyaḥ samāsāntā na syuḥ| surājā| atirājā|  
 iti samāsāntā||
 
-(351)
+| taddhitāḥ|
 
-| taddhitāḥ|  
-samarthānāṁ prathamādvā| 4|1|82|  
-idamadhikriyate| prāgdiśa iti yāvat|  
+samarthānāṁ prathamādvā| 4|1|82|
+
+idamadhikriyate| prāgdiśa iti yāvat|
+
 aśvapatyādibhyaśca| 4|1|84|  
-ebhyo'ṇ syāt prāgdīvyatīyeṣvartheṣu|  
-taddhiteṣvacāmādeḥ| 7|2|117|  
-ñiti ṇiti ca taddhite pare'cāmāderaco vṛddhiḥ syāt| aśva-
+ebhyo'ṇ syāt prāgdīvyatīyeṣvartheṣu|
 
-paterapatyādi| āśvapatam| gāṇapatam|  
-(352)
+taddhiteṣvacāmādeḥ| 7|2|117| ñiti ṇiti ca taddhite pare'cāmāderaco vṛddhiḥ syāt| aśvapaterapatyādi| āśvapatam| gāṇapatam|
 
 dityadityādityapatyuttarapadāṇṇyaḥ |4|1|85|  
-prāgdīvyatīyeṣvartheṣu| diterapatyaṁ daityaḥ| aditerādityasya vā
+prāgdīvyatīyeṣvartheṣu| diterapatyaṁ daityaḥ| aditerādityasya vā  
+ādityaḥ| prājāpatyaḥ|
 
-ādityaḥ| prājāpatyaḥ|  
-devādyañañau| daivyam| daivam|  
-bahiṣaṣṭilopo yañ ca| bāhyaḥ| īkak ca|  
+devādyañañau| daivyam| daivam|
+
+bahiṣaṣṭilopo yañ ca| bāhyaḥ| īkak ca|
+
 kiti ca| 7|2|118|  
-acāmāderaco vṛddhiḥ syāt| bāhīkaḥ|  
-gorajādiprasaṅge yat| gorapatyādi| gavyam|  
+acāmāderaco vṛddhiḥ syāt| bāhīkaḥ|
+
+gorajādiprasaṅge yat| gorapatyādi| gavyam|
+
 utsādibhyo'ñ| 4|1|86|  
 autsaḥ| ityapatyādivikārāntārthāḥ pratyayāḥ||
 
-(353)
-
 stripuṁsābhyāṁ nañsnañau bhavanāt 4| 1| 89|  
 dhānyānāṁ bhavana ityataḥ prāgarthevābhyāmetau staḥ| straiṇaḥ|  
-pauṁsnaḥ|  
+pauṁsnaḥ|
+
 tasyāpatyam| 4|1|92|  
-ṣaṣṭhyantāt kṛtasaṁdheḥ samarthādapatye'rthe uktā vakṣyamāṇāśca pratyayā
+ṣaṣṭhyantāt kṛtasaṁdheḥ samarthādapatye'rthe uktā vakṣyamāṇāśca pratyayā  
+vā syuḥ|
 
-vā syuḥ|  
-orguṇaḥ |6|4|146|  
-uvarṇāntasya bhasya guṇastaddhite| upagorapatyamaupagavaḥ āśva-
+orguṇaḥ |6|4|146|
 
-pataḥ| daityaḥ | autsaḥ| straiṇaḥ| pauṁsnaḥ|  
-(354)
+uvarṇāntasya bhasya guṇastaddhite| upagorapatyamaupagavaḥ āśvapataḥ| daityaḥ | autsaḥ| straiṇaḥ| pauṁsnaḥ|
 
 apatyaṁ pautraprabhṛti gotram| 4|1|162|  
-apatyatvena vivakṣitaṁ pautrādi gotrasaṁjñaṁ syāt|  
-eko gotre |4|1|93|  
-pratyayaḥ syāt| upagorgotrāpatyamaupagavaḥ|  
-gargādibhyo yañ| 4|1|105|  
-gotrāpatye| gargasya gotrāpatyaṁ gārgyaḥ| vātsyaḥ|  
-yañañośca| 2|4|64|  
-gotre yadyañantamañantaṁ ca tadavayavayoretayorluk tatkṛte bahutve
+apatyatvena vivakṣitaṁ pautrādi gotrasaṁjñaṁ syāt|
 
-na tu striyām| gargāḥ| vatsāḥ|  
-(355)
+eko gotre |4|1|93|  
+pratyayaḥ syāt| upagorgotrāpatyamaupagavaḥ|
+
+gargādibhyo yañ| 4|1|105|  
+gotrāpatye| gargasya gotrāpatyaṁ gārgyaḥ| vātsyaḥ|
+
+yañañośca| 2|4|64|
+
+gotre yadyañantamañantaṁ ca tadavayavayoretayorluk tatkṛte bahutve  
+na tu striyām| gargāḥ| vatsāḥ|
 
 jīvati tu vaṁśye yuvā| 4|1|163|  
-vaṁśye pitrādau jīvati pautrāderyadapatyaṁ caturthādi tadyuvasaṁjñameva
+vaṁśye pitrādau jīvati pautrāderyadapatyaṁ caturthādi tadyuvasaṁjñameva  
+syāt|
 
-syāt|  
 gotrādyūnyastriyām| 4|1|94|  
-yūnyapatye gotrapratyayāntādeva pratyayaḥ syāt striyāṁ tu na yuva-
+yūnyapatye gotrapratyayāntādeva pratyayaḥ syāt striyāṁ tu na yuva-  
+saṁjñā|
 
-saṁjñā|  
 gotrādyūnyastriyām| 4|1|94|  
-yūnyapatye gotrapratyayāntādeva pratyayaḥ syāt striyāṁ tu na yuva-
+yūnyapatye gotrapratyayāntādeva pratyayaḥ syāt striyāṁ tu na yuva-  
+saṁjñā|
 
-saṁjñā|  
 yañiñośca| 4|1|101|  
-gotre yau yañiñau tadantāt phak|  
-āyaneyīnīyiyaḥ phaḍhakhacchaghāṁ pratyayādīnām| 7|  
-1|2|  
-pratyayādeḥ phasya āayan ḍhasyaiy khasya īn chasya īy ghasya iy
+gotre yau yañiñau tadantāt phak|
 
-ete syuḥ| gargasya yuvāpatyaṁ gārgyāyaṇaḥ| dākṣāyaṇaḥ|  
-(356)
+āyaneyīnīyiyaḥ phaḍhakhacchaghāṁ pratyayādīnām| 7|  
+1|2|
+
+pratyayādeḥ phasya āayan ḍhasyaiy khasya īn chasya īy ghasya iy  
+ete syuḥ| gargasya yuvāpatyaṁ gārgyāyaṇaḥ| dākṣāyaṇaḥ|
 
 ata iñ| 4|1|95|  
-apatye'rthe| dākṣiḥ|  
+apatye'rthe| dākṣiḥ|
+
 bāhvādibhyaśca |4|1|96|  
-bāhaviḥ| auḍulomiḥ| ākṛtigaṇo'yam|  
-anṛṣyānantarye vidādibhyo'ñ|4|1|104|  
-ye tvatrānṛṣayastebhyo'patye'nyatra tu gotre| vidasya gotraṁ vaidaḥ|  
-vaidau| vidāḥ putrasyāpatyaṁ pautraḥ| pautrau| pautrāḥ| evaṁ dauhitrā-
+bāhaviḥ| auḍulomiḥ| ākṛtigaṇo'yam|
 
-dayaḥ|  
-śivādibhyo'ṇ| 4|1|112|  
-(357)
+anṛṣyānantarye vidādibhyo'ñ|4|1|104|
 
-apatye| śaivaḥ| gāṅgaḥ|  
+ye tvatrānṛṣayastebhyo'patye'nyatra tu gotre| vidasya gotraṁ vaidaḥ| vaidau| vidāḥ putrasyāpatyaṁ pautraḥ| pautrau| pautrāḥ| evaṁ dauhitrādayaḥ|
+
+śivādibhyo'ṇ| 4|1|112|
+
+apatye| śaivaḥ| gāṅgaḥ|
+
 ṛṣyandhakavṛṣṇikurubhyaśca| 4|1|114|  
 ṛṣibhyaḥ| vāsiṣṭhaḥ| vaiśvāmitraḥ| andhakebhyaḥ| śvāphalkaḥ|  
-vṛṣṇibhyaḥ| vāsudevaḥ| kurubhyaḥ| nākulaḥ| sāhadevaḥ|  
-māturut saṁkhyāsaṁbhadrapūrvāyāḥ |4|1|115|  
-saṁkhyādipūrvasya mātṛśabdasya udādeśa syādaṇ pratyayaśca| dvaimā-
+vṛṣṇibhyaḥ| vāsudevaḥ| kurubhyaḥ| nākulaḥ| sāhadevaḥ|
 
-turaḥ| ṣāṇmāturaḥ| sāṁmāturaḥ| bhādramāturaḥ|  
+māturut saṁkhyāsaṁbhadrapūrvāyāḥ |4|1|115| saṁkhyādipūrvasya mātṛśabdasya udādeśa syādaṇ pratyayaśca| dvaimāturaḥ| ṣāṇmāturaḥ| sāṁmāturaḥ| bhādramāturaḥ|
+
 strībhyo ḍhak| 4|1|120|  
-strīpratyayāntebhyo ḍhak| vainateyaḥ|  
-(358)
+strīpratyayāntebhyo ḍhak| vainateyaḥ|
 
 kanyāyāḥ kanīna ca| 4|1|116|  
-cādaṇ| kānīno vyāsaḥ karṇaśca|  
-rājaśvaśurādyat| 4|1|137|  
-rājño jātāveva|  
+cādaṇ| kānīno vyāsaḥ karṇaśca|
+
+rājaśvaśurādyat| 4|1|137|
+
+rājño jātāveva|
+
 ye cābhāvakarmaṇoḥ| 6|4|168|  
 yādau taddhite'n prakṛtyā syānna tu bhāvakarmaṇoḥ| rājanyaḥ|  
-jātāveveti kim|  
+jātāveveti kim|
+
 an| 6|4|167|  
-an prakṛtyāṇi pare| rājanaḥ| śvaśuryaḥ|  
-(359)
+an prakṛtyāṇi pare| rājanaḥ| śvaśuryaḥ|
 
 kṣatrāddhaḥ| 4|1|138|  
-kṣitriyaḥ| jātāvityeva| kṣātriranyaḥ|  
+kṣitriyaḥ| jātāvityeva| kṣātriranyaḥ|
+
 revatyādibhyaṣṭhak| 4|1|146|  
 ṭhasyekaḥ| 7|3|50|  
-aṅgāt parasya ṭhasyekādeśaḥ| raivatikaḥ|  
+aṅgāt parasya ṭhasyekādeśaḥ| raivatikaḥ|
+
 janapadaśabdāt kṣatriyādañ| 4|1|168|  
-janapadakṣatriyavācakācchabdādañapatye| pāñcālaḥ|  
-kṣatriyasamānaśabdājjanapadāt tasya rājanyapatyavat| pañcālānāṁ
+janapadakṣatriyavācakācchabdādañapatye| pāñcālaḥ|
 
-rājā pāñcālaḥ|  
-puroraṇ| pauravaḥ|  
-(360)
+kṣatriyasamānaśabdājjanapadāt tasya rājanyapatyavat| pañcālānāṁ  
+rājā pāñcālaḥ|
 
-pāṇḍorḍyaṇ| pāṇḍyaḥ|  
+puroraṇ| pauravaḥ|
+
+pāṇḍorḍyaṇ| pāṇḍyaḥ|
+
 kurunādibhyo ṇyaḥ| 4|1|172|  
-kauravyaḥ| naiṣadhyaḥ|  
+kauravyaḥ| naiṣadhyaḥ|
+
 te tadrājāḥ| 4|1|174|  
-añādayastadrājasaṁjñāḥ syuḥ|  
-tadrājasya bahuṣu tenaivāstriyām| 2|4|62|  
+añādayastadrājasaṁjñāḥ syuḥ|
+
+tadrājasya bahuṣu tenaivāstriyām| 2|4|62|
+
 bahuṣvartheṣu tadrājasya luk tatkṛte bahutve na tu striyām|  
-pañcālāḥ| ityādi|  
+pañcālāḥ| ityādi|
+
 kambojālluk |4|1|175|  
-asmāt tadrājasya luk| kambojaḥ| kambojau|  
-kambojādibhya iti vaktavyam| colaḥ| śakaḥ| keralaḥ| yavanaḥ|  
-(361)
+asmāt tadrājasya luk| kambojaḥ| kambojau|
+
+kambojādibhya iti vaktavyam| colaḥ| śakaḥ| keralaḥ| yavanaḥ|
 
 ityapatyādhikāraḥ||
 
 tena raktaṁ rāgāt| 4|2|1|  
-aṇ syāt| kaṣāyeṇa raktaṁ vastraṁ kāṣāyam|  
+aṇ syāt| kaṣāyeṇa raktaṁ vastraṁ kāṣāyam|
+
 nakṣatreṇa yaktaḥ kālaḥ| 4|2|3|  
-aṇ syāt|  
-tiṣyapuṣyayornakṣatrāṇi yalopa iti vācyam| puṣyeṇa yuktaṁ pauṣa-
+aṇ syāt|
 
-mahaḥ|  
-lubaviśeṣe| 4|2|4|  
-pūrveṇa vihitasya lup ṣaṣṭhidaṇḍātmakasya kālasyāvāntaraviśeṣa-
+tiṣyapuṣyayornakṣatrāṇi yalopa iti vācyam| puṣyeṇa yuktaṁ pauṣamahaḥ|
 
-ścenna gamyate| adya puṣyaḥ|  
-(362)
+lubaviśeṣe| 4|2|4| pūrveṇa vihitasya lup ṣaṣṭhidaṇḍātmakasya kālasyāvāntaraviśeṣaścenna gamyate| adya puṣyaḥ|
 
 dṛṣṭaṁ sāma| 4|2|7|  
-tenetyeva| vasiṣṭhena dṛṣṭaṁ vāsiṣṭhaṁ sāma|  
+tenetyeva| vasiṣṭhena dṛṣṭaṁ vāsiṣṭhaṁ sāma|
+
 vāmadevāḍḍyaḍḍyau| 4|2|9|  
-vāmadevena dṛṣṭaṁ sāma vāmadevyam|  
+vāmadevena dṛṣṭaṁ sāma vāmadevyam|
+
 parivṛto rathaḥ |4|2|10|  
-asminnarthe'ṇ pratyayo bhavati| vastreṇa parivṛto vāstro rathaḥ|  
+asminnarthe'ṇ pratyayo bhavati| vastreṇa parivṛto vāstro rathaḥ|
+
 tatroddhṛtamamatrebhyaḥ| 4|2|14|  
-śarāve uddhṛtaḥ śārāva odanaḥ|  
+śarāve uddhṛtaḥ śārāva odanaḥ|
+
 saṁskṛtaṁ bhakṣāḥ| 4|2|16|  
 saptamyantādaṇ syāt saṁskṛte'rthe yat saṁskṛtaṁ bhakṣāścet te syuḥ|  
-bhrāṣṭreṣu saṁskṛtā bhrāṣṭrā bhakṣāḥ|  
-(363)
+bhrāṣṭreṣu saṁskṛtā bhrāṣṭrā bhakṣāḥ|
 
 sā'sya devatā| 4|2|24|  
-indro devatā'syeti aindraṁ haviḥ| pāśupatam| bārhasyatyam|  
+indro devatā'syeti aindraṁ haviḥ| pāśupatam| bārhasyatyam|
+
 śukrāddhan| 4|2|26|  
-śukriyam|  
+śukriyam|
+
 somāṭṭyaṇ| 4|2|30|  
-saumyam|  
+saumyam|
+
 vāyvṛtupitruṣaso yat| 4|2|31|  
-vāyavyam| ṛtavyam|  
+vāyavyam| ṛtavyam|
+
 rīṅ ṛtaḥ| 7|4|27|  
 akṛdyakāre'sārvadhātuke yakāre cvau ca pare ṛto rīṅādeśaḥ|  
-yasyeti ca| pitryam| uṣasyam|  
-(364)
+yasyeti ca| pitryam| uṣasyam|
 
 pitṛvyamātulamātāmahapitāmahāḥ 4|2|36|  
 ete nipātyante| piturbhrātā pitṛvyaḥ| māturbhrātā mātulaḥ|  
-mātuḥ pitā mātāmahaḥ| pituḥ pitā pitāmahaḥ|  
-tasya samūhaḥ |4|2|37|  
-kākānāṁ samūhaḥ kākam|  
-bhikṣādibhyo'ṇ| 4|2|38|  
-bhaikṣam| garbhiṇīnāṁ samūho gārbhiṇam| iha bhasyāḍhe taddhita iti
+mātuḥ pitā mātāmahaḥ| pituḥ pitā pitāmahaḥ|
 
-puṁvadbhāve kṛte|  
+tasya samūhaḥ |4|2|37|  
+kākānāṁ samūhaḥ kākam|
+
+bhikṣādibhyo'ṇ| 4|2|38|  
+bhaikṣam| garbhiṇīnāṁ samūho gārbhiṇam| iha bhasyāḍhe taddhita iti  
+puṁvadbhāve kṛte|
+
 inaṇyanapatye| 6|4|164|  
 anapatyārthe'ṇi in prakṛtyā| tena nastaddhita iti ṭilopo na|  
-yuvatīnāṁ samūho yauvatam|  
-(365)
+yuvatīnāṁ samūho yauvatam|
 
 grāmajanabandhubhyastal| 4|2|43|  
-talantaṁ striyām| grāmatā| janatā| bandhutā|  
-gajasahāyābhyāṁ ceti vaktavyam| gajatā| sahāyatā|  
-ahnaḥ khaḥ kratau| ahīnaḥ|  
-acittahastidhenoṣṭhak| 4|2|47|  
+talantaṁ striyām| grāmatā| janatā| bandhutā|
+
+gajasahāyābhyāṁ ceti vaktavyam| gajatā| sahāyatā|
+
+ahnaḥ khaḥ kratau| ahīnaḥ|
+
+acittahastidhenoṣṭhak| 4|2|47|
+
 isusuktāntāt kaḥ| 7|3|51|  
 is-us-uktāntāt parasya ṭhasya kaḥ| sāktukam| hāstikam|  
-dhainukam|  
-tadadhīte tadveda| 4|2|59|  
-(366)
+dhainukam|
+
+tadadhīte tadveda| 4|2|59|
 
 na yvābhyāṁ padāntābhyāṁ pūrvo tu tābhyāmaic| 7|3|3|  
-padāntābhyāṁ yakāravakārābhyāṁ parasya na vṛddhiḥ kiṁtu tābhyāṁ pūrvo
+padāntābhyāṁ yakāravakārābhyāṁ parasya na vṛddhiḥ kiṁtu tābhyāṁ pūrvo  
+kramādetāvāgamau staḥ| vyākaraṇamadhīte veda vā vaiyākaraṇaḥ|
 
-kramādetāvāgamau staḥ| vyākaraṇamadhīte veda vā vaiyākaraṇaḥ|  
 kramādibhyo vuna| 4|2|61|  
-kramakaḥ| padakaḥ| śikṣakaḥ| mīmāṁsakaḥ|  
+kramakaḥ| padakaḥ| śikṣakaḥ| mīmāṁsakaḥ|
+
 tadasminnastīti deśe tannāmni| 4|2|67|  
-udumbarāḥ santyasmin deśe audumbaro deśaḥ|  
+udumbarāḥ santyasmin deśe audumbaro deśaḥ|
+
 tena nirvṛttam| 4|2|68|  
-kuśāmbena nirvṛttā nagarī kauśāmbī|  
-(367)
+kuśāmbena nirvṛttā nagarī kauśāmbī|
 
 tasya nivāsaḥ |4|2|69|  
-śivīnāṁ nivāso deśaḥ śaivaḥ|  
+śivīnāṁ nivāso deśaḥ śaivaḥ|
+
 adūrabhavaśca| 4|2|70|  
-vidiśāyā adūrabhavaṁ vaidiśam|  
+vidiśāyā adūrabhavaṁ vaidiśam|
+
 janapade lup| 1|2|51|  
-janapade vācye cāturarthikasya lup|  
+janapade vācye cāturarthikasya lup|
+
 lupi yuktavadvyaktivacane| 1|2|51|  
-lupi sati prakṛtivalliṅgavacane staḥ| pañcālānāṁ nivāso janapadaḥ
+lupi sati prakṛtivalliṅgavacane staḥ| pañcālānāṁ nivāso janapadaḥ  
+pañcālāḥ| kuravaḥ| aṅgāḥ| vaṅgāḥ| kaliṅgāḥ|
 
-pañcālāḥ| kuravaḥ| aṅgāḥ| vaṅgāḥ| kaliṅgāḥ|  
 varaṇādibhyaśca| 4|2|82|  
-añanapadārtha ārambhaḥ| varaṇānāmadūrabhavaṁ nagaraṁ varaṇāḥ|  
-(368)
+añanapadārtha ārambhaḥ| varaṇānāmadūrabhavaṁ nagaraṁ varaṇāḥ|
 
-kumudanaḍavetasebhyo ḍmatup|4|2|87|  
+kumudanaḍavetasebhyo ḍmatup|4|2|87|
+
 jhayaḥ| 8|2|10|  
-jhayantānmatormasya vaḥ| kumudvān| naḍvān|  
-mādupadhāyāśca matorvo'yavādibhyaḥ| 8|2|9|  
-mavarṇāvarṇāntānmavarṇāvarṇopadhācca yavādivarjitāt parasya mato-
+jhayantānmatormasya vaḥ| kumudvān| naḍvān|
 
-rmasya vaḥ| vetasvān|  
+mādupadhāyāśca matorvo'yavādibhyaḥ| 8|2|9| mavarṇāvarṇāntānmavarṇāvarṇopadhācca yavādivarjitāt parasya matormasya vaḥ| vetasvān|
+
 naḍaśādāḍddhalac| 4|2|88|  
-naḍvalaḥ|  
+naḍvalaḥ|
+
 śikhāyā valac| 4|2|89|  
-śikhāvalaḥ|  
+śikhāvalaḥ|
+
 iti cāturarthikāḥ||
 
-śeṣe |4|2|92|  
-(369)
+śeṣe |4|2|92|
 
-apatyādicaturarthyantādanyo'rthaḥ śeṣastatrāṇādayaḥ syuḥ| cakṣuṣā
+apatyādicaturarthyantādanyo'rthaḥ śeṣastatrāṇādayaḥ syuḥ| cakṣuṣā  
+gṛhyate cākṣuṣaṁ rūpam| śrāvaṇaḥ śabdaḥ| aupaniṣadaḥ puruṣaḥ| dṛṣadi  
+piṣṭā dārṣadāḥ saktavaḥ| caturbhiruhyate cāturaṁ śakaṭam| cāturdaśyāṁ  
+dṛśyate cāturdaśaṁ rakṣaḥ| tasya vikāra ityataḥ prāk śeṣādhikāraḥ|
 
-gṛhyate cākṣuṣaṁ rūpam| śrāvaṇaḥ śabdaḥ| aupaniṣadaḥ puruṣaḥ| dṛṣadi
-
-piṣṭā dārṣadāḥ saktavaḥ| caturbhiruhyate cāturaṁ śakaṭam| cāturdaśyāṁ
-
-dṛśyate cāturdaśaṁ rakṣaḥ| tasya vikāra ityataḥ prāk śeṣādhikāraḥ|  
 rāṣṭrāvārapārāddhakhau| 4|2|93|  
-rāṣṭre jātādī rāṣṭriyaḥ| avārapārīṇaḥ|  
+rāṣṭre jātādī rāṣṭriyaḥ| avārapārīṇaḥ|
+
 avārapārādvigṛhītādapi viparītācceti vaktavyam| avārīṇaḥ|  
-pārīṇaḥ| pārāvarīṇaḥ| iha prakṛtiviśeṣādghādayaṣṭyuṭyulantā
+pārīṇaḥ| pārāvarīṇaḥ| iha prakṛtiviśeṣādghādayaṣṭyuṭyulantā  
+ucyante teṣāṁ jātādayo'rthaviśeṣāḥ samarthavibhaktayaśca vakṣyante|
 
-ucyante teṣāṁ jātādayo'rthaviśeṣāḥ samarthavibhaktayaśca vakṣyante|  
-(370)
+grāmādyakhañau| 4|2|94|
 
-grāmādyakhañau| 4|2|94|  
-grāmyaḥ| grāmīṇaḥ|  
+grāmyaḥ| grāmīṇaḥ|
+
 nadyādibhyo ḍhak| 4|2|97|  
-nādeyam| moheyam| vārāṇaseyam|  
+nādeyam| moheyam| vārāṇaseyam|
+
 dakṣiṇāpaścātpurasastyak| 4|2|98|  
-dākṣiṇātyaḥ| pāścāttyaḥ| paurastyaḥ|  
+dākṣiṇātyaḥ| pāścāttyaḥ| paurastyaḥ|
+
 dyuprāgapāgudakpratīco yat| 4|2|101|  
-divyam| prācyam| apācyam| udīcyam| pratīcyam|  
-avyayāt tyap| 4|2|104|  
-(371)
+divyam| prācyam| apācyam| udīcyam| pratīcyam|
+
+avyayāt tyap| 4|2|104|
 
 amehakvatasitrebhya eva| amātyaḥ| ihatyaḥ| kvatyaḥ|  
-tatastyaḥ| tatratyaḥ|  
-tyabnerdhruve| nityaḥ|  
+tatastyaḥ| tatratyaḥ|
+
+tyabnerdhruve| nityaḥ|
+
 vṛddhiryasyācāmādistadvṛddham|1|1|73|  
-yasya samudāyasyācāṁ madhye ādhirvṛddhistadvṛddhasaṁjñaṁ syāt|  
+yasya samudāyasyācāṁ madhye ādhirvṛddhistadvṛddhasaṁjñaṁ syāt|
+
 tyadādīni ca| 1|1|74|  
-vṛddhasaṁjñāni syuḥ|  
+vṛddhasaṁjñāni syuḥ|
+
 vṛddhācchaḥ| 4|2|114|  
-śālīyaḥ| tadīyaḥ|  
-vā nāmadheyasya| vṛddhasaṁjñā| devadattīyaḥ| daivadattaḥ|  
-(372)
+śālīyaḥ| tadīyaḥ|
+
+vā nāmadheyasya| vṛddhasaṁjñā| devadattīyaḥ| daivadattaḥ|
 
 gahādibhyaśca| 4|2|138|  
-gahīyaḥ|  
-yuṣmadasmadoranyatarasyāṁ khañ ca| 4|3|1|  
-cācchaḥ| pakṣe'ṇ| yuvayoryuṣmākaṁ vāyaṁ yuṣmadīyaḥ| asma-
+gahīyaḥ|
 
-dīyaḥ|  
+yuṣmadasmadoranyatarasyāṁ khañ ca| 4|3|1| cācchaḥ| pakṣe'ṇ| yuvayoryuṣmākaṁ vāyaṁ yuṣmadīyaḥ| asmadīyaḥ|
+
 tasminnaṇi ca yuṣmākāsmākau| 4|3|2|  
 yuṣmadasmadoretāvādeśau staḥ khañi aṇi ca| yauṣmākīṇaḥ|  
-āsmākīnaḥ| yauṣmākaḥ| āsmākaḥ|  
+āsmākīnaḥ| yauṣmākaḥ| āsmākaḥ|
+
 tavakamamakāvekavacane| 4|3|3|  
 ekārthavācinoryuṣmadasmadostavakamamakau staḥ khañi aṇi ca|  
-tāvakīnaḥ| tāvakaḥ| māmakīnaḥ| māmakaḥ| che tu|  
-pratyayottarapadayośca| 7|2|98|  
-(373)
+tāvakīnaḥ| tāvakaḥ| māmakīnaḥ| māmakaḥ| che tu|
 
-maparyantayoranayorekārthavācinostvamau staḥ pratyaye uttarapade ca
+pratyayottarapadayośca| 7|2|98|
 
-parataḥ| tvadīyaḥ| madīyaḥ| tvatputraḥ| matputraḥ|  
+maparyantayoranayorekārthavācinostvamau staḥ pratyaye uttarapade ca  
+parataḥ| tvadīyaḥ| madīyaḥ| tvatputraḥ| matputraḥ|
+
 madhyānmaḥ| 4|3|8|  
-madhyamaḥ|  
+madhyamaḥ|
+
 kālāṭṭhañ| 4|3|11|  
-kālikam| māsikam| sāṁvatsarikam|  
-avyayānāṁ bhamātre ṭilopaḥ| sāyaṁprātikaḥ| paunaḥpunikaḥ|  
+kālikam| māsikam| sāṁvatsarikam|
+
+avyayānāṁ bhamātre ṭilopaḥ| sāyaṁprātikaḥ| paunaḥpunikaḥ|
+
 prāvṛṣa eṇyaḥ| 4|3|17|  
-prāvṛṣeṇyaḥ|  
-sāyaṁciraṁprāhṇeprage'vyayebhyaṣṭyuṭyulau tuṭ ca| 4|3|23|  
-(374)
+prāvṛṣeṇyaḥ|
 
-sāyamityādibhyaścaturbhyo'vyayebhyaśca kālavācibhyaṣṭyuṭyulau sta-
+sāyaṁciraṁprāhṇeprage'vyayebhyaṣṭyuṭyulau tuṭ ca| 4|3|23|
 
-stayostuṭ ca| sāyaṁtanam| ciraṁtanam| prāhṇe prage anayoredanta-
+sāyamityādibhyaścaturbhyo'vyayebhyaśca kālavācibhyaṣṭyuṭyulau stastayostuṭ ca| sāyaṁtanam| ciraṁtanam| prāhṇe prage anayoredantatvaṁ nipātyate| prāhṇetanam| pragetanam| doṣātanam|
 
-tvaṁ nipātyate| prāhṇetanam| pragetanam| doṣātanam|  
-tatra jātaḥ| 4|3|25|  
-saptamīsamarthājjāta ityarthe'ṇādayo ghādayaśca syuḥ| srughne jātaḥ|  
-sraughnaḥ| utse jātaḥ| autsaḥ| rāṣṭre jātaḥ| rāṣṭriyaḥ| avāra-
+tatra jātaḥ| 4|3|25|
 
-pāre jātaḥ| avārapārīṇaḥ| ityādi|  
+saptamīsamarthājjāta ityarthe'ṇādayo ghādayaśca syuḥ| srughne jātaḥ| sraughnaḥ| utse jātaḥ| autsaḥ| rāṣṭre jātaḥ| rāṣṭriyaḥ| avārapāre jātaḥ| avārapārīṇaḥ| ityādi|
+
 prāvṛṣaṣṭhap| 4|3|26|  
-eṇyāpavādaḥ| prāvṛṣikaḥ|  
-prāyabhavaḥ| 4|3|39|  
-(375)
+eṇyāpavādaḥ| prāvṛṣikaḥ|
 
-tatretyeva| srughne prāyeṇa bāhulyena bhavati sraughnaḥ|  
+prāyabhavaḥ| 4|3|39|
+
+tatretyeva| srughne prāyeṇa bāhulyena bhavati sraughnaḥ|
+
 saṁ bhūte |4|3|41|  
-srughne saṁbhavati| sraughnaḥ|  
+srughne saṁbhavati| sraughnaḥ|
+
 kośāḍḍhaj| 4|3|42|  
-kauśeyaṁ vastram|  
+kauśeyaṁ vastram|
+
 tatra bhavaḥ |4|3|53|  
-sraughnaḥ autsaḥ| rāṣṭriyaḥ|  
+sraughnaḥ autsaḥ| rāṣṭriyaḥ|
+
 digādibhyo yat| 4|3|54|  
-diśyam| vargyam|  
-śarīrāvayavācca| 4|3|55|  
-dantyam| kaṇṭhyam| adhyātmādeṣṭhañiṣyate| adhyātme bhavamā-
+diśyam| vargyam|
 
-dhyātmikam|  
-(376)
+śarīrāvayavācca| 4|3|55| dantyam| kaṇṭhyam| adhyātmādeṣṭhañiṣyate| adhyātme bhavamādhyātmikam|
 
-anuśatikādīnāṁ ca |7|3|20|  
-eṣāmubhayapadavṛddhirñiti ṇiti kiti ca| ādhidaivikam| ā-
+anuśatikādīnāṁ ca |7|3|20| eṣāmubhayapadavṛddhirñiti ṇiti kiti ca| ādhidaivikam| ādhibhautikam| aihalaukikam| ākṛtigaṇo'yam|
 
-dhibhautikam| aihalaukikam| ākṛtigaṇo'yam|  
 jihvāmūlāṅguleśchaḥ| 4|3|62|  
-jihvāmūlīyam| aṅgulīyam|  
+jihvāmūlīyam| aṅgulīyam|
+
 vargāntācca |4|3|63|  
-kavargīyam|  
+kavargīyam|
+
 tata āgataḥ| 4|3|74|  
-srughnādāgataḥ| sraughnaḥ|  
-(377)
+srughnādāgataḥ| sraughnaḥ|
 
 ṭhagāyasthānebhyaḥ |4|3|75|  
-śulkaśālāyā āgataḥ śaulkaśālikaḥ|  
-vidyāyonisaṁbandhebhyo vuñ| 4|3|77|  
-aupādhyāyakaḥ| paitāmahakaḥ|  
-hetumanuṣyebhyo'nyatarasyāṁ rūpyaḥ| 4|3|81|  
-samādāgataṁ samarūpyam| pakṣe gahāditvācchaḥ| samīyam| deva-
+śulkaśālāyā āgataḥ śaulkaśālikaḥ|
 
-dattarūpyam| daivadattam|  
+vidyāyonisaṁbandhebhyo vuñ| 4|3|77|  
+aupādhyāyakaḥ| paitāmahakaḥ|
+
+hetumanuṣyebhyo'nyatarasyāṁ rūpyaḥ| 4|3|81| samādāgataṁ samarūpyam| pakṣe gahāditvācchaḥ| samīyam| devadattarūpyam| daivadattam|
+
 mayaṭ ca| 4|3|82|  
-samamayam| devadattamayam|  
+samamayam| devadattamayam|
+
 prabhavati| 4|3|83|  
-himavataḥ prabhavati haimavatī gaṅgā|  
-(378)
+himavataḥ prabhavati haimavatī gaṅgā|
 
 tadgacchati pathidūtayoḥ| 4|3|85|  
-srughnaṁ saṁgacchati sraudhnaḥ| panthā dūto vā|  
+srughnaṁ saṁgacchati sraudhnaḥ| panthā dūto vā|
+
 abhiniṣkrāmati dvāram| 4|3|86|  
-srughnamabhiniṣkrāmati sraudhnaṁ kānyakubjadvāram|  
+srughnamabhiniṣkrāmati sraudhnaṁ kānyakubjadvāram|
+
 adhikṛtya kṛte granthe|4|3|87|  
-śārīrakamadhikṛtya kṛto granthaḥ śārīrakīyaḥ|  
+śārīrakamadhikṛtya kṛto granthaḥ śārīrakīyaḥ|
+
 so'sya nivāsaḥ |4|3|89|  
-srughno nivāso'sya sraughnaḥ|  
+srughno nivāso'sya sraughnaḥ|
+
 tena proktam| 4|3|101|  
-pāṇininā proktaṁ pāṇinīyam|  
+pāṇininā proktaṁ pāṇinīyam|
+
 tasyedam| 4|3|120|  
-upagoridamaupagavam|  
+upagoridamaupagavam|
+
 iti śaiṣikāḥ||
 
-(379)
+tasya vikāraḥ |4|3|134|
 
-tasya vikāraḥ |4|3|134|  
 aśmano vikāre ṭilopaḥ| aśmano vikāra āśmaḥ|  
-bhāsmanaḥ| mārttikaḥ|  
-avayave ca prāṇyoṣadhivṛkṣebhyaḥ| 4|3|135|  
-cādvikāre| mayūrasyāvayavo vikāro vā māyūraḥ| maurvam| kā-
+bhāsmanaḥ| mārttikaḥ|
 
-ṇḍaṁ bhasma vā| paippalam|  
+avayave ca prāṇyoṣadhivṛkṣebhyaḥ| 4|3|135| cādvikāre| mayūrasyāvayavo vikāro vā māyūraḥ| maurvam| kāṇḍaṁ bhasma vā| paippalam|
+
 mayaddhaitayorbhāṣāyāmabhakṣācchādanayoḥ| 4|3|143|  
 prakṛtimātrānmayaḍvā syādvikārāvayavayoḥ| aśmamayam| āśmanam|  
-abhakṣetyādi kim| maudgaḥ sūpaḥ| kārpāsamācchādanam|  
-(380)
+abhakṣetyādi kim| maudgaḥ sūpaḥ| kārpāsamācchādanam|
 
 nityaṁ vṛddhaśarādibhyaḥ| 4|3|144|  
-āmramayam|  
+āmramayam|
+
 gośca purīṣe| 4|3|145|  
-gomayam|  
+gomayam|
+
 gopayasoryat| 4|3|160|  
-gavyam| payasyam|  
+gavyam| payasyam|
+
 iti prāgdīvyatīyāḥ||
 
 prāgvahateṣṭhak| 4|4|1|  
-tadvahatītyataḥ prāk ṭhagadhikriyate|  
+tadvahatītyataḥ prāk ṭhagadhikriyate|
+
 tena dīvyati khanati jayati jitam|4|4|2|  
-akṣairdīvyati khanati jayati jitaṁ vā ākṣikam|  
-(381)
+akṣairdīvyati khanati jayati jitaṁ vā ākṣikam|
 
 saṁskṛtam| 4|4|3|  
-dadhnā saṁskṛtaṁ dādhikam| māricikam|  
+dadhnā saṁskṛtaṁ dādhikam| māricikam|
+
 tarati|4|4|5|  
-uḍupena tarati| auḍupikaḥ|  
+uḍupena tarati| auḍupikaḥ|
+
 carati| 4|4|8|  
-hastinā carati hāstikaḥ| dadhnā carati dādhikaḥ|  
+hastinā carati hāstikaḥ| dadhnā carati dādhikaḥ|
+
 saṁsṛṣṭe |4|4|22|  
-dadhnā saṁsṛṣṭaṁ dādhikam|  
+dadhnā saṁsṛṣṭaṁ dādhikam|
+
 uñchati| 4|4|32|  
-badarāṇyuñchati bādarikaḥ|  
+badarāṇyuñchati bādarikaḥ|
+
 rakṣati| 4|4|33|  
-samājaṁ rakṣati sāmājikaḥ|  
-(382)
+samājaṁ rakṣati sāmājikaḥ|
 
 śabdadarduraṁ karoti| 4|4|34|  
-śabdaṁ karoti śābdikaḥ| darduraṁ karoti dārdurikaḥ|  
+śabdaṁ karoti śābdikaḥ| darduraṁ karoti dārdurikaḥ|
+
 dharmaṁ carati| 4|4|41|  
-dharmikaḥ|  
-adharmācceti vaktavyam| ādharmikaḥ|  
+dharmikaḥ|
+
+adharmācceti vaktavyam| ādharmikaḥ|
+
 śilpam| 4|4|55|  
-mṛdaṅgavādanaṁ śilpamasya mārdaṅgikaḥ|  
+mṛdaṅgavādanaṁ śilpamasya mārdaṅgikaḥ|
+
 praharaṇam| 4|4|57|  
-asiḥ praharaṇamasya āsikaḥ| dhānuṣkaḥ|  
+asiḥ praharaṇamasya āsikaḥ| dhānuṣkaḥ|
+
 śīlam| 4|4|61|  
-apūpabhakṣaṇaṁ śīlamasya āpūpikaḥ|  
-(383)
+apūpabhakṣaṇaṁ śīlamasya āpūpikaḥ|
 
 nikaṭe vasati| 4|4|73|  
-naikaṭiko bhikṣukaḥ|  
+naikaṭiko bhikṣukaḥ|
+
 iti ṭhagadhikāraḥ||
 
 prāgdhitādyat| 4|4|75|  
-tasmai hitamityataḥ prāgyadadhikriyate|  
+tasmai hitamityataḥ prāgyadadhikriyate|
+
 tadvahati rathayugaprāsaṅgam|4|4|76|  
-rathaṁ vahati rathyaḥ| yugyaḥ| prāsaṅgyaḥ|  
+rathaṁ vahati rathyaḥ| yugyaḥ| prāsaṅgyaḥ|
+
 dhuro yaḍḍhakau| 4|4|77|  
-dhuryaḥ| dhaureyaḥ|  
-nauvayodharmaviṣamūlamūlasītātulābhyastāryatulyaprāpya-
+dhuryaḥ| dhaureyaḥ|
 
-vadhyānāmyasamasamitasaṁmiteṣu |4|4|91|  
-nāvā tāryaṁ nāvyaṁ jalam| vayasā tulyo vayasyaḥ| dharmeṇa prāpyaṁ
+nauvayodharmaviṣamūlamūlasītātulābhyastāryatulyaprāpya-  
+vadhyānāmyasamasamitasaṁmiteṣu |4|4|91|
 
-dharmyam| viṣeṇa vadhyaḥ viṣyaḥ| mūlena ānāmyaṁ mūlyam| mūlena
-
-samo mūlyaḥ| sītayā samitaṁ sītyaṁ kṣetram| tulayā saṁmitaṁ tulyam|  
-(384)
+nāvā tāryaṁ nāvyaṁ jalam| vayasā tulyo vayasyaḥ| dharmeṇa prāpyaṁ  
+dharmyam| viṣeṇa vadhyaḥ viṣyaḥ| mūlena ānāmyaṁ mūlyam| mūlena  
+samo mūlyaḥ| sītayā samitaṁ sītyaṁ kṣetram| tulayā saṁmitaṁ tulyam|
 
 tatra sādhuḥ | 4|4|98|  
-sāmasu sādhuḥ sāmanyaḥ| karmaṇyaḥ| śaraṇyaḥ|  
+sāmasu sādhuḥ sāmanyaḥ| karmaṇyaḥ| śaraṇyaḥ|
+
 sabhāyā yaḥ| 4|4|105|  
-sabhyaḥ|  
+sabhyaḥ|
+
 iti yato'vadhiḥ||
 
-prākkrītācchaḥ| 5|1|1|  
-tena krītamityataḥ prāk cho'dhikriyate|  
-ugavādibhyo yat| 5|1|2|  
-(385)
+prākkrītācchaḥ| 5|1|1|
+
+tena krītamityataḥ prāk cho'dhikriyate|
+
+ugavādibhyo yat| 5|1|2|
 
 uvarṇāntādgavādibhyaśca yat| chasyāpavādaḥ| śaṅkavyaṁ dāru|  
-gavyam|  
-nābhi nabhaṁ ca| nabhyo'kṣaḥ| nabhyamañjanam|  
+gavyam|
+
+nābhi nabhaṁ ca| nabhyo'kṣaḥ| nabhyamañjanam|
+
 tasmai hitam| 5|1|5|  
-vatsebhyo hito vatsīyo godhuk|  
+vatsebhyo hito vatsīyo godhuk|
+
 śarīrāvayavādyat| 5|1|6|  
-dantyam| kaṇṭhyam| nasyam|  
-ātmanviśvajanabhogottarapadātkhaḥ| 5|1|9|  
+dantyam| kaṇṭhyam| nasyam|
+
+ātmanviśvajanabhogottarapadātkhaḥ| 5|1|9|
+
 ātmādhvānau khe| 6|4|169|  
 etau khe prakṛtyā staḥ| ātmane hitamātmanīnam| viśvajanīnam|  
-mātṛbhogīṇaḥ|  
+mātṛbhogīṇaḥ|
+
 iti chayatoḥ pūrṇo'vadhiḥ||
 
-(386)
-
 prāgvateṣṭhañ| 5|1|18|  
-tena tulyamityataḥ prāk ṭhañadhikriyate|  
+tena tulyamityataḥ prāk ṭhañadhikriyate|
+
 tena krītam| 5|1|37|  
-saptatyā krītaṁ sāptatikam| prāsthikam|  
-tasyeśvaraḥ| 5|1|42|  
-sarvabhūmipṛthivībhyāmaṇañau staḥ| anuśatikādīnāṁ ca| sarvabhūme-
+saptatyā krītaṁ sāptatikam| prāsthikam|
 
-rīśvaraḥ sārvabhaumaḥ| pārthivaḥ|  
-paṅktiviṁśatitriṁśaccatvāriṁśatpañcāśatṣaṣṭisaptatyaśīti-
+tasyeśvaraḥ| 5|1|42| sarvabhūmipṛthivībhyāmaṇañau staḥ| anuśatikādīnāṁ ca| sarvabhūmerīśvaraḥ sārvabhaumaḥ| pārthivaḥ|
 
-navatiśatam| 5|1|59|  
-ete rūḍhaśabdā nipātyante|  
-(387)
+paṅktiviṁśatitriṁśaccatvāriṁśatpañcāśatṣaṣṭisaptatyaśīti-  
+navatiśatam| 5|1|59|
+
+ete rūḍhaśabdā nipātyante|
 
 tadarhati| 5|1|63|  
-śvetacchatramarhati śvaitacchatrikaḥ|  
+śvetacchatramarhati śvaitacchatrikaḥ|
+
 daṇḍādibhyo yaḥ |5|1|66|  
-ebhyo yaḥ| daṇḍamarhati daṇḍyaḥ| ardhyaḥ| vadhyaḥ|  
+ebhyo yaḥ| daṇḍamarhati daṇḍyaḥ| ardhyaḥ| vadhyaḥ|
+
 tena nirvṛttam|5|1|79|  
-ahnā nirvṛttamāhnikam|  
+ahnā nirvṛttamāhnikam|
+
 iti ṭhaño'vadhiḥ||
 
 tena tulyaṁ kriyā cedvatiḥ| 5|1|115|  
-brāhmaṇena tulyaṁ brāhmaṇavadadhīte| kriyā cet kim| guṇatulye mā
+brāhmaṇena tulyaṁ brāhmaṇavadadhīte| kriyā cet kim| guṇatulye mā  
+bhūt| putreṇa tulyaḥ sthūlaḥ|
 
-bhūt| putreṇa tulyaḥ sthūlaḥ|  
-(388)
+tatra tasyeva| 5|1|116|
 
-tatra tasyeva| 5|1|116|  
-mathurāyāmiva mathurāvat srughne prākāraḥ| caitrasyeva caitravanmaitrasya gāvaḥ|  
+mathurāyāmiva mathurāvat srughne prākāraḥ| caitrasyeva caitravanmaitrasya gāvaḥ|
+
 tasya bhāvastvatalau| 5|1|119|  
-prakṛtijanyabodhe prakāro bhāvaḥ| gorbhāvo gotvam| tvāntaṁ
+prakṛtijanyabodhe prakāro bhāvaḥ| gorbhāvo gotvam| tvāntaṁ  
+klībam|
 
-klībam|  
-ā ca tvāt| 5|1|120|  
-brahmaṇastva ityataḥ prāk tvatalāvadhikriyete| apavādaiḥ saha
+ā ca tvāt| 5|1|120|
 
-smāveśārthamidam| cakāro nañsnañbhyāmapi samāveśārthaḥ| striyā
-
-bhāvaḥ straiṇam| strītvam| strītā| pauṁsnam| puṁstvam| puṁstā|  
-(389)
+brahmaṇastva ityataḥ prāk tvatalāvadhikriyete| apavādaiḥ saha  
+smāveśārthamidam| cakāro nañsnañbhyāmapi samāveśārthaḥ| striyā  
+bhāvaḥ straiṇam| strītvam| strītā| pauṁsnam| puṁstvam| puṁstā|
 
 pṛthvādibhya imanijvā| 5|1|122|  
-vāvacanamaṇādisamāveśārtham|  
+vāvacanamaṇādisamāveśārtham|
+
 ra ṛto halāderlaghoḥ| 6|4|161|  
-iṣṭhemeyassu|  
+iṣṭhemeyassu|
+
 ṭeḥ| 6|4|155|  
 ṭerlopa iṣṭhemeyassu| pṛthumṛdubhṛśakṛśadṛḍhaparivṛḍhāmāmeva ratvam|  
-pṛthorbhāvaḥ prathimā| pārthavam|  mradimā| mārdavam|  
+pṛthorbhāvaḥ prathimā| pārthavam| mradimā| mārdavam|
+
 varṇadṛḍhādibhyaḥ ṣyañ ca| 5|1|123|  
-cādimanic| śauklyam| śuklimā| dārḍhyam| draḍhimā|  
+cādimanic| śauklyam| śuklimā| dārḍhyam| draḍhimā|
+
 guṇavacanabrāhmaṇādibhyaḥ karmaṇi ca| 5|1|124|  
 cādbhāve jaḍasya bhāvaḥ karma vā jāḍyam| mauḍhyam| brāhmaṇyam|  
 ākṛtigaṇo'yam|  
-(390)
-
 sakhyuryaḥ| 5|1|1|26|  
-sakhyam|  
+sakhyam|
+
 kapijñātyorḍhak| 5|1|127|  
-kāpeyam| jñāteyam|  
+kāpeyam| jñāteyam|
+
 patyantapurohitādibhyo yak| 5|1|128|  
-saināpatyam| paurohityam|  
+saināpatyam| paurohityam|
+
 iti nañsnañoradhikāraḥ||
 
 dhānyānāṁ bhavane kṣetre khañ| 5|2|1|  
-mudgānāṁ bhavanaṁ kṣetraṁ maudgīnam|  
-(391)
+mudgānāṁ bhavanaṁ kṣetraṁ maudgīnam|
 
 vrīhiśālyorḍhak| 5|2|2|  
-vraiheyam| śāleyam|  
+vraiheyam| śāleyam|
+
 haiyaṁgavīnaṁ saṁjñāyām| 5|2|23|  
-navanīte nipātito'yam|  
-tadasya saṁjātaṁ tārakādibhya itac| 5|2|36|  
-tārakāḥ saṁjātā asya tārakitaṁ nabhaḥ| paṇḍitaḥ| ākṛti-
+navanīte nipātito'yam|
 
-gaṇo'm|  
+tadasya saṁjātaṁ tārakādibhya itac| 5|2|36| tārakāḥ saṁjātā asya tārakitaṁ nabhaḥ| paṇḍitaḥ| ākṛtigaṇo'm|
+
 pramāṇe dvayasajdaghnañmātracaḥ| 5|2|37|  
-ūrū pramāṇamasya urudvayasam| urudaghnam| urumātram|  
-yattadetebhyaḥ parimāṇe vatup| 5|2|39|  
-(392)
+ūrū pramāṇamasya urudvayasam| urudaghnam| urumātram|
 
-yat parimāṇamasya yāvān| tāvān| etāvān|  
+yattadetebhyaḥ parimāṇe vatup| 5|2|39|
+
+yat parimāṇamasya yāvān| tāvān| etāvān|
+
 saṁkhyāyā avayave tayap| 5|2|42|  
-pañcāvayavā asya pañcatayam|  
+pañcāvayavā asya pañcatayam|
+
 dvitribhyāṁ tayasyāyajvā| 5|2|43|  
-dvayam| dvitayam| trayam| tritayam|  
+dvayam| dvitayam| trayam| tritayam|
+
 ubhādudātto nityam| 5|2|44|  
-ubhayam|  
+ubhayam|
+
 tasya pūraṇe ḍaṭ| 5|2|48|  
-ekādaśānāṁ puraṇa ekādaśaḥ|  
+ekādaśānāṁ puraṇa ekādaśaḥ|
+
 nāntādasaṁkhyādermaṭ| 5|2|49|  
-maḍāgamaḥ| pañcānāṁ pūraṇaḥ pañcamaḥ| nāntāt kim| viṁśaḥ|  
-(393)
+maḍāgamaḥ| pañcānāṁ pūraṇaḥ pañcamaḥ| nāntāt kim| viṁśaḥ|
 
 ti viṁśaterḍiti| 6|4|142|  
-viṁśaterbhasya tiśabdasya lopo ḍiti pare| viṁśaḥ| asaṁkhyādeḥ
+viṁśaterbhasya tiśabdasya lopo ḍiti pare| viṁśaḥ| asaṁkhyādeḥ  
+kim| ekādaśaḥ|
 
-kim| ekādaśaḥ|  
 ṣaṭkatikatipayacaturāṁ thuk| 5|2|51|  
-ḍaṭi| ṣaṇṇāṁ pūraṇaḥ ṣaṣṭhaḥ| katithaḥ| katipayaśabdasyāta eva
+ḍaṭi| ṣaṇṇāṁ pūraṇaḥ ṣaṣṭhaḥ| katithaḥ| katipayaśabdasyāta eva  
+ḍaṭ| katipayathaḥ| caturthaḥ|
 
-ḍaṭ| katipayathaḥ| caturthaḥ|  
 dvestīyaḥ |5|2|54|  
-ḍaṭo'pavādaḥ| dvayoḥ pūraṇo dvitīyaḥ|  
-treḥ saṁprasāraṇaṁ ca| 5|2|55|  
-(394)
+ḍaṭo'pavādaḥ| dvayoḥ pūraṇo dvitīyaḥ|
 
-tṛtīyaḥ|  
+treḥ saṁprasāraṇaṁ ca| 5|2|55|
+
+tṛtīyaḥ|
+
 śrotriyeśchando'dhīte| 5|2|84|  
-śrotriyaḥ| vetyanuvṛtteśchāndasaḥ|  
+śrotriyaḥ| vetyanuvṛtteśchāndasaḥ|
+
 pūrvādiniḥ |5|2|86|  
-pūrvaṁ jñātamanena pūrvī|  
+pūrvaṁ jñātamanena pūrvī|
+
 sapūrvācca| 5|2|87|  
-kṛtapūrvī|  
+kṛtapūrvī|
+
 iṣṭādibhyaśca| 5|2|88|  
-iṣṭamanena iṣṭī| adhītī|  
+iṣṭamanena iṣṭī| adhītī|
+
 tadasyāstyasminniti matup| 5|2|94|  
-gāvo'syāsmin vā santi gomān|  
-(395)
+gāvo'syāsmin vā santi gomān|
 
 tasau matvarthe| 1|4|19|  
-tāntasāntau bhasaṁjñau sto matvarthe pratyaye| saṁprasāraṇam| viduṣmān|  
-guṇavacanebhyo matupo lugiṣṭaḥ| śulko guṇo'syāstīti śulkaḥ
+tāntasāntau bhasaṁjñau sto matvarthe pratyaye| saṁprasāraṇam| viduṣmān|
 
-paṭaḥ| kṛṣṇaḥ|  
+guṇavacanebhyo matupo lugiṣṭaḥ| śulko guṇo'syāstīti śulkaḥ  
+paṭaḥ| kṛṣṇaḥ|
+
 prāṇisthādāto lajanyatarasyām| 5|2|96|  
 cūḍālaḥ| cūḍāvān| prāṇisthāt kim| śikhāvān dīpaḥ|  
-prāṇyaṅgādeva| neha| meghāvān|  
-lomādipāmādipicchādibhyaḥ śanelacaḥ| 5|2|100|  
-(396)
+prāṇyaṅgādeva| neha| meghāvān|
 
-lomādibhyaḥ śaḥ| lomaśaḥ| lomavān| pāmādibhyo naḥ| pāmanaḥ|  
-aṅgāt kalyāṇe| aṅganā|  
+lomādipāmādipicchādibhyaḥ śanelacaḥ| 5|2|100|
+
+lomādibhyaḥ śaḥ| lomaśaḥ| lomavān| pāmādibhyo naḥ| pāmanaḥ|
+
+aṅgāt kalyāṇe| aṅganā|
+
 lakṣmyā acca| lakṣmaṇaḥ| picchādibhya ilac| picchilaḥ|  
-picchavān|  
-danta unnata urac| 5|2|106|  
-unnatā dantā asya danturaḥ|  
-keśādvo'nyatarasyām| 5|2|109|  
-keśavaḥ| keśavān|  
-anyebhyo'pi dṛśyate| maṇivaḥ|  
-(397)
+picchavān|
 
-arṇaso lopaśca| arṇavaḥ|  
+danta unnata urac| 5|2|106|  
+unnatā dantā asya danturaḥ|
+
+keśādvo'nyatarasyām| 5|2|109|  
+keśavaḥ| keśavān|
+
+anyebhyo'pi dṛśyate| maṇivaḥ|
+
+arṇaso lopaśca| arṇavaḥ|
+
 ata iniṭhanau| 5|2|115|  
-daṇḍī| daṇḍikaḥ|  
+daṇḍī| daṇḍikaḥ|
+
 vrīhyādibhyaśca| 5|2|116|  
-vrīhī| vrīhikaḥ|  
+vrīhī| vrīhikaḥ|
+
 asmāyāmedhāsrajo viniḥ| 5|2|121|  
-yaśasvī| yaśasvān| māyāvī| meghāvī| sragvī|  
+yaśasvī| yaśasvān| māyāvī| meghāvī| sragvī|
+
 vāco gminiḥ| 5|2|124|  
-vāgmī|  
+vāgmī|
+
 arśa ādibhyo'c|5|2|127|  
-arśasaḥ| ākṛtigaṇo'yam|  
-(398)
+arśasaḥ| ākṛtigaṇo'yam|
 
 iti matvarthīyāḥ||
 
-prāgdiśo vibhaktiḥ| 5|3|1|  
+prāgdiśo vibhaktiḥ| 5|3|1|
+
 dikśabdebhya ityataḥ prāgvakṣyamāṇāḥ pratyayā vibhaktisaṁjñāḥ syuḥ|  
-| atha svārthikāḥ|  
+| atha svārthikāḥ|
+
 kiṁsarvanāmabahubhyo'dvyādibhyaḥ| 5|3|2|  
-kimaḥ sarvanāmno bahuśabdācceti prāgdiśo'dhikriyate|  
+kimaḥ sarvanāmno bahuśabdācceti prāgdiśo'dhikriyate|
+
 pañcamyāstasil| 5|3|7|  
-pañcamyantebhyaḥ kimādibhyastasil vā syāt|  
-ku tihoḥ| 7|2|104|  
-(399)
+pañcamyantebhyaḥ kimādibhyastasil vā syāt|
+
+ku tihoḥ| 7|2|104|
 
 kimaḥ kustādau hādau ca vibhaktau| kutaḥ| kasmāt|  
 idama iś| 5|3|3|  
-prāgdiśīye| itaḥ|  
+prāgdiśīye| itaḥ|
+
 etado'n |5|3|5|  
 prāgdiśīye| anekāltvāt sarvādeśaḥ| ataḥ| amutaḥ| yataḥ|  
-tataḥ| bahutaḥ| dvyādestu| dvābhyām|  
+tataḥ| bahutaḥ| dvyādestu| dvābhyām|
+
 paryabhibhyāṁ ca| 5|3|9|  
-tasil| paritaḥ| sarvata ityarthaḥ| abhitaḥ| ubhayata ityarthaḥ|  
+tasil| paritaḥ| sarvata ityarthaḥ| abhitaḥ| ubhayata ityarthaḥ|
+
 saptamyāstral| 5|3|10|  
-kutra| yatra| bahutra|  
-(400)
+kutra| yatra| bahutra|
 
 idamo haḥ |5|3|11|  
-calo'pavādaḥ| iha|  
+calo'pavādaḥ| iha|
+
 kimo't| 5|3|12|  
-vā syāt|  
+vā syāt|
+
 kvāti| 7|2|105|  
-kimaḥ| kva| kutra|  
-itarābhyo'pi dṛśyante| 5|3|14|  
-pañcamīsaptamītaravibhaktyantādapi tasilādayo dṛśyante| dṛśigraha-
+kimaḥ| kva| kutra|
 
-ṇādbhavadādiyoga eva| sa bhavān| tato bhavān| tatra bhavān| tato
+itarābhyo'pi dṛśyante| 5|3|14| pañcamīsaptamītaravibhaktyantādapi tasilādayo dṛśyante| dṛśigrahaṇādbhavadādiyoga eva| sa bhavān| tato bhavān| tatra bhavān| tato
 
-bhavantam| tatra bhavantam| evaṁ dīrghāyuḥ| devānāṁ priyaḥ| āyuṣmān|  
-(401)
+bhavantam| tatra bhavantam| evaṁ dīrghāyuḥ| devānāṁ priyaḥ| āyuṣmān|
 
 sarvaikānyakiyattadaḥ kāle dā| 5|3|15|  
-sāmyantebhyaḥ kālārthe dā syāt|  
-sarvasya so'nyatarasyāṁ di| 5|3|6|  
-dādau prāgdiśīye sarvasya so vā| sarvasmin kāle sadā| sarva-
+sāmyantebhyaḥ kālārthe dā syāt|
 
-dā| anyadā| kadā| yadā| tadā| kāle kim| sarvatra deśe|  
+sarvasya so'nyatarasyāṁ di| 5|3|6|
+
+dādau prāgdiśīye sarvasya so vā| sarvasmin kāle sadā| sarvadā| anyadā| kadā| yadā| tadā| kāle kim| sarvatra deśe|
+
 idamo rhil| 5|3|16|  
-saptamyantāt|  
-etetau rathoḥ| 5|3|4|  
+saptamyantāt|
+
+etetau rathoḥ| 5|3|4|
+
 idama eta it etau sto rephādau thakārādau ca prāgdiśīye pare|  
-asmin kāle etarhi| kāle kim| iha deśe|  
-(402)
+asmin kāle etarhi| kāle kim| iha deśe|
 
 anadyatane rhilanyatarasyām| 5|3|21|  
-karhi| kadā| yarhi| yadā| tarhi| tadā|  
-etadaḥ| 5|3|5|  
-eta it etau sto rephādau thādau ca prāgdiśīye| etasmin kāle
+karhi| kadā| yarhi| yadā| tarhi| tadā|
 
-etarhi|  
+etadaḥ| 5|3|5|  
+eta it etau sto rephādau thādau ca prāgdiśīye| etasmin kāle  
+etarhi|
+
 prakāravacane thāl| 5|3|23|  
-prakāravṛttibhyaḥ kimādibhyasthāl| tena prakāreṇa tathā|  
+prakāravṛttibhyaḥ kimādibhyasthāl| tena prakāreṇa tathā|
+
 idamasthamuḥ| 5|3|24|  
-thālo'pavādaḥ|  
-etado'pi vācyaḥ| anena etena prakāreṇa vā ittham|  
+thālo'pavādaḥ|
+
+etado'pi vācyaḥ| anena etena prakāreṇa vā ittham|
+
 kimaśca| 5|3|25|  
-kena prakāreṇa katham|  
-iti prāgdiśīyāḥ|  
-(403)
+kena prakāreṇa katham|
+
+iti prāgdiśīyāḥ|
 
 atiśāyane tamabiṣṭhanau| 5|3|55|  
-atiśayaviśiṣṭārthavṛtteḥ svārtha etau staḥ| ayameṣāmatiśayenāḍhya
+atiśayaviśiṣṭārthavṛtteḥ svārtha etau staḥ| ayameṣāmatiśayenāḍhya  
+āḍhyatamaḥ| laghutamaḥ| laghiṣṭhaḥ|
 
-āḍhyatamaḥ| laghutamaḥ| laghiṣṭhaḥ|  
 tiṅaśca| 5|3|56|  
-tiṅantādatiśaye dyotye tamap syāt|  
-taraptamapau ghaḥ| 1|1|22|  
+tiṅantādatiśaye dyotye tamap syāt|
+
+taraptamapau ghaḥ| 1|1|22|
+
 kimettiṅavyayaghādāmvadravyaprakarṣe| 5|4|11|  
-kima edantāt tiṅo'vyayācca yo ghastadantādāmuḥ syānna tu
-
+kima edantāt tiṅo'vyayācca yo ghastadantādāmuḥ syānna tu  
 dravyaprakarṣe| kiṁtamām| pacatitamām| uccaistamām| dravyaprakarṣe tu|  
-uccaistamastaruḥ|  
-(404)
+uccaistamastaruḥ|
 
-dvivacanavibhajyopapade tarabīyasunau| 5|3|59|  
-dvayorekasyātiśaye vibhaktavye copapade suptiṅantādetau staḥ| pūrva-
+dvivacanavibhajyopapade tarabīyasunau| 5|3|59|
 
-yorapavādaḥ| ayamanayoratiśayena ladhurladhutaraḥ| ladhīyān|  
-udicyāḥ prācyebhyaḥ paṭutarāḥ| paṭīyāṁsaḥ|  
+dvayorekasyātiśaye vibhaktavye copapade suptiṅantādetau staḥ| pūrvayorapavādaḥ| ayamanayoratiśayena ladhurladhutaraḥ| ladhīyān|
+
+udicyāḥ prācyebhyaḥ paṭutarāḥ| paṭīyāṁsaḥ|
+
 praśasyasya śraḥ| 5|3|60|  
-iṣṭheyasoḥ parataḥ|  
+iṣṭheyasoḥ parataḥ|
+
 prakṛtyaikāc| 6|4|163|  
-iṣṭhādāvekāc prakṛtyā syāt| śreṣṭhaḥ| śreyān|  
+iṣṭhādāvekāc prakṛtyā syāt| śreṣṭhaḥ| śreyān|
+
 jya ca| 5|3|61|  
-praśasyasya jyādeśa iṣṭheyasoḥ| jyeṣṭhaḥ|  
-jyādādīyasaḥ| 6|4|160|  
-ādeḥ parasya| jyāyān|  
-(405)
+praśasyasya jyādeśa iṣṭheyasoḥ| jyeṣṭhaḥ|
+
+jyādādīyasaḥ| 6|4|160|
+
+ādeḥ parasya| jyāyān|
 
 bahorlopo bhū ca bahoḥ| 6|4|158|  
-bahoḥ parayorimeyasorlopaḥ syādbahośca bhūrādeśaḥ| bhūmā|  
+bahoḥ parayorimeyasorlopaḥ syādbahośca bhūrādeśaḥ| bhūmā|
+
 iṣṭhasya yiṭ ca| 6|4|159|  
-bahoḥ parasya iṣṭhasya lopaḥ syādyiḍāgamaśca| bhūyiṣṭhaḥ|  
+bahoḥ parasya iṣṭhasya lopaḥ syādyiḍāgamaśca| bhūyiṣṭhaḥ|
+
 vinmatorluk| 5|3|65|  
-iṣṭheyasoḥ| atiśayena sragvī| srajiṣṭhaḥ| srajīyān| atiśayena
+iṣṭheyasoḥ| atiśayena sragvī| srajiṣṭhaḥ| srajīyān| atiśayena  
+tvagvān| tvaciṣṭhaḥ| tvacīyān|
 
-tvagvān| tvaciṣṭhaḥ| tvacīyān|  
-īṣadasamāptau kalpabdeśyadeśīyaraḥ| 5|3|67|  
-īṣadūno viddhān| vidvatkalpaḥ| vidvaddeśyaḥ| vidvaddeśīyaḥ| paca-
+īṣadasamāptau kalpabdeśyadeśīyaraḥ| 5|3|67| īṣadūno viddhān| vidvatkalpaḥ| vidvaddeśyaḥ| vidvaddeśīyaḥ| pacatikalpam|
 
-tikalpam|  
-(406)
+vibhāṣā supo bahuc purastāt tu| 5|3|68| īṣadūnaḥ paṭuḥ| bahupaṭuḥ| paṭukalpaḥ| supaḥ kim| pacatikalpam|
 
-vibhāṣā supo bahuc purastāt tu| 5|3|68|  
-īṣadūnaḥ paṭuḥ| bahupaṭuḥ| paṭukalpaḥ| supaḥ kim| pacati-
-
-kalpam|  
 prāgivāt kaḥ| 5|3|70|  
-ive pratikṛtāvityataḥ prāk kādhikāraḥ|  
-avyayasarvanāmnāmakac prāk ṭeḥ| 5|3|71|  
-kāpavādaḥ|  
-ajñāte| 5|3|73|  
-kasyāyamaśvo'śvakaḥ| uccakaiḥ| nīcakaiḥ| sarvakaiḥ|  
-kutsite| 5|3|74|  
-kutsito'śvo'śvakaḥ|  
-kiṁyattado nirdhāraṇe dvayorekasya ḍatarac|5|3|92|  
-(407)
+ive pratikṛtāvityataḥ prāk kādhikāraḥ|
 
-anayoḥ kataro vaiṣṇavaḥ| yataraḥ| tataraḥ|  
+avyayasarvanāmnāmakac prāk ṭeḥ| 5|3|71|  
+kāpavādaḥ|
+
+ajñāte| 5|3|73|  
+kasyāyamaśvo'śvakaḥ| uccakaiḥ| nīcakaiḥ| sarvakaiḥ|
+
+kutsite| 5|3|74|  
+kutsito'śvo'śvakaḥ|
+
+kiṁyattado nirdhāraṇe dvayorekasya ḍatarac|5|3|92|
+
+anayoḥ kataro vaiṣṇavaḥ| yataraḥ| tataraḥ|
+
 vā bahūnāṁ jātiparipraśne ḍatamac| 5|3|93|  
 jātiparipraśna iti prayākhyātamākare| katamo bhavatāṁ kaṭhaḥ|  
-yatamaḥ| tatamaḥ| vāgrahaṇamakajartham| yakaḥ| sakaḥ|  
+yatamaḥ| tatamaḥ| vāgrahaṇamakajartham| yakaḥ| sakaḥ|
+
 iti prāgivīyāḥ||
 
 ive pratikṛtau| 5|3|96|  
-kan syāt| aśva iva pratikṛtiḥ| aśvakaḥ|  
-sarvaprātipadikebhyaḥ svārthe kan| aśvakaḥ|  
-(408)
+kan syāt| aśva iva pratikṛtiḥ| aśvakaḥ|
 
-tat prakṛtavacane mayaṭ| 5|4|21|  
-prācuryeṇa prastutaṁ prakṛtaṁ tasya vacanaṁ pratipādanam| bhāve'dhikaraṇe
+sarvaprātipadikebhyaḥ svārthe kan| aśvakaḥ|
 
+tat prakṛtavacane mayaṭ| 5|4|21|
+
+prācuryeṇa prastutaṁ prakṛtaṁ tasya vacanaṁ pratipādanam| bhāve'dhikaraṇe  
 vā lyuṭ| ādye prakṛtamannamannamayam| apūpamayam| dvitīye tu|  
-annamayo yajñaḥ| apūpamayaṁ parva|  
+annamayo yajñaḥ| apūpamayaṁ parva|
+
 prājñādibhyaśca| 5|4|38|  
-aṇ syāt| prajña eva prājñaḥ| daivataḥ|  
+aṇ syāt| prajña eva prājñaḥ| daivataḥ|
+
 bahvalpārthācchas kārakādanyatarasyām| 5|4|42|  
-bahūni dadāti bahuśaḥ| alpaśaḥ|  
-(409)
+bahūni dadāti bahuśaḥ| alpaśaḥ|
 
 ādyādibhyastaserupasaṁkhyānam| ādau āditaḥ| madhyataḥ|  
 antataḥ| pṛṣṭhataḥ| pārśvataḥ| ākṛtigaṇo'yam| svareṇa svarataḥ|  
-varṇataḥ|  
-kṛbhvastiyoge saṁpadyakartari cviḥ |5|4|50|  
-abhūtatadbhāva iti vaktavyam| vikārātmatāṁ prāpnuvatyāṁ prakṛtau
+varṇataḥ|
 
-vartamānādvikāraśabdāt svārthe cvirvā syāt karotyādibhiryoge|  
-asya cvau| 7|4|32|  
-avarṇasya īt syāccvau| akṛṣṇaḥ kṛṣṇaḥ saṁpadyate taṁ karoti
+kṛbhvastiyoge saṁpadyakartari cviḥ |5|4|50|
 
-kṛṣṇīkaroti| brahmībhavati| gaṅgīsyāt|  
-(410)
+abhūtatadbhāva iti vaktavyam| vikārātmatāṁ prāpnuvatyāṁ prakṛtau  
+vartamānādvikāraśabdāt svārthe cvirvā syāt karotyādibhiryoge|
 
-avyayasya cvāvītvaṁ neti vācyam| doṣābhūtamahaḥ| divābhūtā
+asya cvau| 7|4|32|
 
-rātriḥ|  
+avarṇasya īt syāccvau| akṛṣṇaḥ kṛṣṇaḥ saṁpadyate taṁ karoti  
+kṛṣṇīkaroti| brahmībhavati| gaṅgīsyāt|
+
+avyayasya cvāvītvaṁ neti vācyam| doṣābhūtamahaḥ| divābhūtā  
+rātriḥ|
+
 vibhāṣā sāti kārtsnye |5|4|52|  
-cviviṣaye sātirvā syāt sākalye|  
+cviviṣaye sātirvā syāt sākalye|
+
 sātpadādyoḥ| 8|3|111|  
-sasya ṣatvaṁ na| dadhi sañcati| kṛtsnaṁ śastramagniḥ saṁpadyate-
+sasya ṣatvaṁ na| dadhi sañcati| kṛtsnaṁ śastramagniḥ saṁpadyate-  
+'gnisādbhavati|
 
-'gnisādbhavati|  
 cvau ca| 7|4|26|  
-dīrghaḥ syāt| agnībhavati|  
-avyaktānukaraṇāddvyajavarārdhādanitau ḍāc| 5|4|57|  
-(411)
+dīrghaḥ syāt| agnībhavati|
 
-dvyajavaraṁ nyūnaṁ na tu tato nyūnam| anekājiti yāvat| tādṛśamardhaṁ
+avyaktānukaraṇāddvyajavarārdhādanitau ḍāc| 5|4|57|
 
-yasya tasmāḍḍāc syāt kṛbhvastibhiryoge|  
-ḍāci bahulaṁ dve bhavata iti ḍāci vivakṣite dvitvam|  
-nityamāmreḍite ḍācīti vaktavyam| ḍācparaṁ yadāmreḍitaṁ tasmin
+dvyajavaraṁ nyūnaṁ na tu tato nyūnam| anekājiti yāvat| tādṛśamardhaṁ  
+yasya tasmāḍḍāc syāt kṛbhvastibhiryoge|
 
-pare pūrvaparayorvarṇayoḥ pararūpaṁ syāt| iti takārapakārayoḥ pakāraḥ|  
-paṭapaṭā karoti| avyaktānukaraṇāt kim| dṛṣat karoti| dvyajava-
+ḍāci bahulaṁ dve bhavata iti ḍāci vivakṣite dvitvam|
 
-rārdhāt kim| śrat karoti| avareti kim| kharaṭakharaṭā karoti|  
-anitau kim| paṭiti karoti|  
+nityamāmreḍite ḍācīti vaktavyam| ḍācparaṁ yadāmreḍitaṁ tasmin pare pūrvaparayorvarṇayoḥ pararūpaṁ syāt| iti takārapakārayoḥ pakāraḥ| paṭapaṭā karoti| avyaktānukaraṇāt kim| dṛṣat karoti| dvyajavarārdhāt kim| śrat karoti| avareti kim| kharaṭakharaṭā karoti|
+
+anitau kim| paṭiti karoti|
+
 iti taddhitāḥ||
 
-(412)
+| atha strīpratyayāḥ|
 
-| atha strīpratyayāḥ|  
-ajādyataṣṭāp| 4|1|4|  
-ajādīnāmakārāntasya ca vācyaṁ yat strītvaṁ tatra dyotye ṭāp
+ajādyataṣṭāp| 4|1|4|
 
+ajādīnāmakārāntasya ca vācyaṁ yat strītvaṁ tatra dyotye ṭāp  
 syāt| ajā| eḍakā| aśvā| caṭakā| mūṣikā| bālā|  
 vatsā| hoḍā| mandā| vilātā| medhā| ityādi| gaṅgā|  
-sarvā|  
-ugitaśca| 4|1|6|  
-ugidantāt prātipadikānṅīp| bhavantī| pacantī|  
-(413)
+sarvā|
 
-ṭiḍḍhāṇañdvayasajadaghnajmātractayapṭhakṭhañkañkvarapaḥ 4|1|15|  
+ugitaśca| 4|1|6|
+
+ugidantāt prātipadikānṅīp| bhavantī| pacantī|
+
+ṭiḍḍhāṇañdvayasajadaghnajmātractayapṭhakṭhañkañkvarapaḥ 4|1|15|
+
 anupasarjanaṁ yaṭṭidādi tadantaṁ yadadantaṁ tataḥ striyāṁ ṅīp|  
 kurucarī| nadaṭ| nadī| devaṭ| devī| sauparṇeyī| aindrī|  
 autsī| ūrudvayasī| urudadhnī| urumātrī| pañcatayī| ākṣikī|  
-prāsthikī| lāvaṇikī| yādṛśī| ityarī|  
+prāsthikī| lāvaṇikī| yādṛśī| ityarī|
+
 nañsnañīkakkhyuṁstaruṇatalunānāmupasaṁkhyānam| straiṇī| pauṁsnī|  
-śāktīkī| āḍhyaṁ karaṇī| taruṇī| talunī|  
-(414)
+śāktīkī| āḍhyaṁ karaṇī| taruṇī| talunī|
 
 yañaśca| 4|1|16|  
-yañantānṅīp| akāralope kṛte|  
-halastaddhitasya| 6|4|150|  
-halaḥ parasya taddhitayakārasya lopa īti pare| gārgī|  
-prācāṁ ṣphastaddhitaḥ| 4|1|17|  
-yañantāt ṣpho vā syāt sa ca taddhitaḥ|  
-ṣidgaurādibhyaśca| 4|1|41|  
-ṅīṣ syāt| gārgyāyaṇī| nartakī| gaurī| anaḍuhī| ana-
+yañantānṅīp| akāralope kṛte|
 
-ḍvāhī| ākṛtigaṇo'yam|  
+halastaddhitasya| 6|4|150|  
+halaḥ parasya taddhitayakārasya lopa īti pare| gārgī|
+
+prācāṁ ṣphastaddhitaḥ| 4|1|17|  
+yañantāt ṣpho vā syāt sa ca taddhitaḥ|
+
+ṣidgaurādibhyaśca| 4|1|41| ṅīṣ syāt| gārgyāyaṇī| nartakī| gaurī| anaḍuhī| anaḍvāhī| ākṛtigaṇo'yam|
+
 vayasi prathame| 4|1|20|  
-prathamavayovācino'dantānṅīp| kumārī|  
-(415)
+prathamavayovācino'dantānṅīp| kumārī|
 
 dvigoḥ |4|1|21|  
-adantāddvigorṅīp| trilokī| ajāditvāt triphalā| tryanīkā|  
-varṇādanudāttāt topadhāt to naḥ| 4|1|39|  
-varṇavācī yo'nudāttāntastopadhastadantādanupasarjanādvā ṅīp takā-
+adantāddvigorṅīp| trilokī| ajāditvāt triphalā| tryanīkā|
 
-rasya naḥ| etā| enī| rohitā| rohiṇī|  
+varṇādanudāttāt topadhāt to naḥ| 4|1|39| varṇavācī yo'nudāttāntastopadhastadantādanupasarjanādvā ṅīp takārasya naḥ| etā| enī| rohitā| rohiṇī|
+
 voto guṇavacanāt| 4|1|44|  
-udantādguṇavācino vā ṅīṣ| mṛdvī| mṛduḥ|  
+udantādguṇavācino vā ṅīṣ| mṛdvī| mṛduḥ|
+
 bahvādibhyaśca| 4|1|45|  
-vā ṅīṣ| bahvī| bahuḥ|  
-kṛdikārādaktinaḥ| rātrī| rātriḥ|  
-(416)
+vā ṅīṣ| bahvī| bahuḥ|
 
-sarvato'ktinnarthādityeke| śakaṭī| śakaṭiḥ|  
+kṛdikārādaktinaḥ| rātrī| rātriḥ|
+
+sarvato'ktinnarthādityeke| śakaṭī| śakaṭiḥ|
+
 puṁyogādākhyāyām| 4|1|48|  
-yā pumākhyā puṁyogāt striyāṁ vartate tato ṅīṣ| gopasya strī
+yā pumākhyā puṁyogāt striyāṁ vartate tato ṅīṣ| gopasya strī  
+gopī|
 
-gopī|  
-pālakāntānna| gopālikā| aśvapālikā|  
-pratyayathāt kāt pūrvasyāta idāpyasupaḥ| 7|3|44|  
-pratyayasthāt kāt pūrvasyākārasyekāraḥ syādāpi sa āp supaḥ
+pālakāntānna| gopālikā| aśvapālikā|
 
-paro na cet| sarvikā| kārikā| ataḥ kim| naukā| pratyayasthāt
+pratyayathāt kāt pūrvasyāta idāpyasupaḥ| 7|3|44|
 
-kim| śaknotīti śakā| asupaḥ kim| bahuparivrājakā nagarī|  
-(417)
+pratyayasthāt kāt pūrvasyākārasyekāraḥ syādāpi sa āp supaḥ  
+paro na cet| sarvikā| kārikā| ataḥ kim| naukā| pratyayasthāt  
+kim| śaknotīti śakā| asupaḥ kim| bahuparivrājakā nagarī|
 
-sūryāddevatāyāṁ cāp| sūryasya strī devatā sūryā| devatāyāṁ kim|  
-sūryāgastyayośche ca ṅyāṁ ca yalopaḥ| sūrī kuntī|  
-indravaruṇabhavaśarvarudramṛḍahimāraṇyayavayavanamātulā-
+sūryāddevatāyāṁ cāp| sūryasya strī devatā sūryā| devatāyāṁ kim|
 
-cāryāṇāmānuk| 4|1|49|  
+sūryāgastyayośche ca ṅyāṁ ca yalopaḥ| sūrī kuntī|
+
+indravaruṇabhavaśarvarudramṛḍahimāraṇyayavayavanamātulā-  
+cāryāṇāmānuk| 4|1|49|
+
 ṅiṣ ca| indrasya strī indrāṇī| varuṇānī| bhavānī| śarvāṇī|  
-rudrāṇī| mṛḍānī|  
-himāraṇyayormahattve| mahaddhimaṁ himānī| mahadaraṇyamaraṇyānī|  
-yavāddoṣe| duṣṭo yavo yavānī|  
-(418)
+rudrāṇī| mṛḍānī|
 
-yavannāllipyām| yavanānāṁ lipiryavanānī|  
+himāraṇyayormahattve| mahaddhimaṁ himānī| mahadaraṇyamaraṇyānī|
+
+yavāddoṣe| duṣṭo yavo yavānī|
+
+yavannāllipyām| yavanānāṁ lipiryavanānī|
+
 mātulopādhyāyayorānugvā| mātulānī| mātulī| upādhyāyānī|  
-upādhyāyī|  
-ācāryādaṇatvaṁ ca| ācāryānī|  
-aryakṣatriyābhyāṁ vā svārthe| aryāṇī| aryā| kṣatriyāṇī| kṣatriyā|  
+upādhyāyī|
+
+ācāryādaṇatvaṁ ca| ācāryānī|
+
+aryakṣatriyābhyāṁ vā svārthe| aryāṇī| aryā| kṣatriyāṇī| kṣatriyā|
+
 krītāt karaṇapūrvāt| 4|1|50|  
-ṅīṣ| vastrakrītī| kvacinna| dhanakrītā|  
-(419)
+ṅīṣ| vastrakrītī| kvacinna| dhanakrītā|
 
-svāṅgāccopasarjanādasaṁyogopadhāt| 4|1|54|  
-asaṁyogopadhamupasarjanaṁ yat svāṅgaṁ tadantānṅīṣ vā| keśānati-
+svāṅgāccopasarjanādasaṁyogopadhāt| 4|1|54|
 
-krāntā atikeśī| atikeśā| candramukhī| candramukhā| asaṁyogo-
+asaṁyogopadhamupasarjanaṁ yat svāṅgaṁ tadantānṅīṣ vā| keśānatikrāntā atikeśī| atikeśā| candramukhī| candramukhā| asaṁyogopadhāt kim| sugulphā| upasarjanāt kim| suśikhā|
 
-padhāt kim| sugulphā| upasarjanāt kim| suśikhā|  
-na kroḍādivahvacaḥ| 4|1|56|  
+na kroḍādivahvacaḥ| 4|1|56|
+
 kroḍādervahvacaśca svāṅgānna ṅīṣ| kalyāṇakroḍā| ākṛtigaṇo'yam|  
-sujaghanā|  
+sujaghanā|
+
 nakhamukhāt saṁjñāyām| 4|1|58|  
-na ṅīṣ|  
-pūrvapadāt saṁjñāyāmagaḥ| 8|4|3|  
-(420)
+na ṅīṣ|
 
-pūrvapadasthānnimittāt parasya nasya ṇaḥ syāt saṁjñāyāṁ na tu gakāra-
+pūrvapadāt saṁjñāyāmagaḥ| 8|4|3|
 
-vyavadhāne| śūrpaṇakhā| gauramukhā| saṁjñāyāṁ kim| tāmramukhī kanyā|  
-jāterastrīviṣayādayopadhāt| 4|1|63|  
+pūrvapadasthānnimittāt parasya nasya ṇaḥ syāt saṁjñāyāṁ na tu gakāravyavadhāne| śūrpaṇakhā| gauramukhā| saṁjñāyāṁ kim| tāmramukhī kanyā|
+
+jāterastrīviṣayādayopadhāt| 4|1|63|
+
 jātivāci yanna ca striyāṁ niyatamayopadhaṁ tato ṅīṣ| taṭī|  
-vṛṣalī| kaṭhī| bahvṛcī| jāteḥ kim| muṇḍā| astrīviṣayāt
+vṛṣalī| kaṭhī| bahvṛcī| jāteḥ kim| muṇḍā| astrīviṣayāt  
+kim| balākā| ayopadhāt kim| kṣatriyā|
 
-kim| balākā| ayopadhāt kim| kṣatriyā|  
 yopadhapratiṣedhe gavayahayamukayamatsyamanuṣyāṇāmapratiṣedhaḥ| gavayī|  
-hayī| mukayī| halastaddhitasyeti yalopaḥ| manuṣī| matsyasya ṅyāṁ
-
-yalopaḥ| matsī|  
-(421)
+hayī| mukayī| halastaddhitasyeti yalopaḥ| manuṣī| matsyasya ṅyāṁ  
+yalopaḥ| matsī|
 
 ito manuṣyajāteḥ| 4|1|65|  
-ṅīṣ| dākṣī|  
-ūṅutaḥ| 4|1|66|  
-udantādayopadhānmanuṣyajātivācinaḥ striyāmūṅ| kurūḥ| ayopa-
+ṅīṣ| dākṣī|
 
-dhāt kim| adhvaryurbrāhmaṇī|  
-paṅgośca| paṅgūḥ|  
-śvaśurasyokārākāralopaśca| śvaśrūḥ|  
-(422)
+ūṅutaḥ| 4|1|66|
+
+udantādayopadhānmanuṣyajātivācinaḥ striyāmūṅ| kurūḥ| ayopadhāt kim| adhvaryurbrāhmaṇī|
+
+paṅgośca| paṅgūḥ|
+
+śvaśurasyokārākāralopaśca| śvaśrūḥ|
 
 ūrūttarapadādaupamye| 4|1|69|  
 upamānavācipūrvapadamūrūttarapadaṁ yat prātipadikaṁ tasmādūṅ|  
-karabhorūḥ|  
-saṁhitaśaphalakṣaṇavāmādeśca| 4|1|70|  
-anaupamyārthaṁ sūtram| saṁhitorūḥ| śaphorūḥ| lakṣaṇorūḥ| vāmorūḥ|  
-śārṅgaravādyaño ṅīn| 4|1|73|  
-śārṅgaravāderaño yo'kārastadantācca jātivācino ṅīn| śārṅgaravī|  
-vaidī| brāhmaṇī|  
-(423)
+karabhorūḥ|
 
-nṛnarayorvṛddhiśca| nārī|  
+saṁhitaśaphalakṣaṇavāmādeśca| 4|1|70|  
+anaupamyārthaṁ sūtram| saṁhitorūḥ| śaphorūḥ| lakṣaṇorūḥ| vāmorūḥ|
+
+śārṅgaravādyaño ṅīn| 4|1|73|
+
+śārṅgaravāderaño yo'kārastadantācca jātivācino ṅīn| śārṅgaravī|  
+vaidī| brāhmaṇī|
+
+nṛnarayorvṛddhiśca| nārī|
+
 yūnastiḥ| 4|1|77|  
-yuvanśabdāt striyāṁ tiḥ syāt| yuvatiḥ|  
+yuvanśabdāt striyāṁ tiḥ syāt| yuvatiḥ|
+
 iti strīpratyayāḥ||
 
 śāstrāntare praviṣṭānāṁ bālānāṁ copakārikā|  
@@ -5424,5 +5486,3 @@ kṛtā varadarājena laghusiddhāntakaumudī||
 iti śrīvaradarājakṛtā laghusiddhāntakaumudī samāptā||
 
 || laghukaumudī samāptā||
-
-(424)

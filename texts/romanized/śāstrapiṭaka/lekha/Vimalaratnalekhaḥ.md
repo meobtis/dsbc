@@ -1,10 +1,13 @@
 ---
 title: Vimalaratnalekhaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/lekha
 category_path: Romanized»śāstrapiṭaka»lekha
 book_id: 879
 source_url: https://www.dsbcproject.org/canon-text/book/879
+source_edition: 'Proceedings and Transactions of the Fifth Indian Oriental Conference. India: University of the Panjab, 1930.'
 chapters_count: 1
 bibliography:
   Title: Proceedings and Transactions of the Fifth Indian Oriental Conference
@@ -25,247 +28,189 @@ technical_details:
 
 # Vimalaratnalekhaḥ
 
-||Vimalaratnalekhaḥ||
+|| Vimalaratnalekhaḥ||
 
-bhāratabhāṣāyām
+bhāratabhāṣāyām  
+vimalaratnalekho nāma|
 
-vimalaratnalekho nāma|  
 bhoṭabhāṣāyām
 
-dri ma med pa rin po che-i phrina cesa vya va|  
+dri ma med pa rin po che-i phrina cesa vya va|
+
 guruve namaḥ|  
 tārādevyai namaḥ||
 
 (1)
 
-mahāgati(?)kāyaṁ dṛṣṭvā
-
-barddhayan buddhaśāsanam
-
-dharmeṇa pālayan rājyaṁ
-
+mahāgati(?)kāyaṁ dṛṣṭvā  
+barddhayan buddhaśāsanam  
+dharmeṇa pālayan rājyaṁ  
 nayapālo nṛpo'bhavat||1||
 
-tvaya pūrvvaṁ dānaṁ
-
+tvaya pūrvvaṁ dānaṁ  
 daśa kuśalāni poṣadhaḥ|  
-kṣāntirvīryañcābhyastamiti
-
+kṣāntirvīryañcābhyastamiti  
 deva tvamadhunā sampannaḥ|| 2||
 
 (2)
 
-guruṇāmājñāṁ
-
+guruṇāmājñāṁ  
 dhammānugataṁ sūtrādikañcedam|  
-bhaktyā śirasā gṛhāṇa
-
+bhaktyā śirasā gṛhāṇa  
 ātmaparayorhitaṁ bhavet||3||
 
-vivarjayan sarvvasaṁśayaṁ
-
+vivarjayan sarvvasaṁśayaṁ  
 siddhye kuru mahāyatnam|  
-nidrālutvaṁ tandrāñca vivarjayan
-
+nidrālutvaṁ tandrāñca vivarjayan  
 nityamudyamaṁ kuryā vīryāya||4||
 
 (3)
 
-smṛtijñānāpramādena
-
+smṛtijñānāpramādena  
 sadendriyadvārāṇi rakṣet|  
-ahorātraṁ punaḥpuna-
-
+ahorātraṁ punaḥpuna-  
 ścittasantānaṁ parīkṣeta|| 5||
 
-svadoṣajñānaṁ cakṣuriva kuryāt
-
+svadoṣajñānaṁ cakṣuriva kuryāt  
 paradoṣajñānaṁ tvandhavat|  
-smṛtimanahaṅkāraṁ
-
+smṛtimanahaṅkāraṁ  
 śūnyatāñca sadā bhāvayet||6||
 
 (4)
 
-kuryāt svadoṣakīrttanaṁ
-
+kuryāt svadoṣakīrttanaṁ  
 nāparasya bhrāntimanusandadhyāt|  
-kīrttayedaparasya guṇaṁ
-
+kīrttayedaparasya guṇaṁ  
 ātmaguṇantu gopayet||7||
 
-tyajellābhaṁ satkārañca
-
+tyajellābhaṁ satkārañca  
 nityamātmakhyātiṁ tyajet|  
-maitrīṁ karuṇāñca bhāvayed
-
+maitrīṁ karuṇāñca bhāvayed  
 bodhicittaṁ sthiraṁ kuru||8||
 
 (5)
 
-daśākuśalāni heyāni
-
+daśākuśalāni heyāni  
 sadā śraddhā dṛḍhīkāryā|  
-manāgapi priyaṁ santoṣaḥ
-
+manāgapi priyaṁ santoṣaḥ  
 kṛtānukampā ca smarttavyam|| 9||
 
-krodho garvañca prahātavyaṁ
-
+krodho garvañca prahātavyaṁ  
 kāryā ca hīnacittatā|  
-mithyājīvikā vivarjanīyā
-
+mithyājīvikā vivarjanīyā  
 dharmajīvikā jīvitavyā||10||
 
 (6)
 
-sarvamāmiṣaṁ vivarjayed
-
+sarvamāmiṣaṁ vivarjayed  
 āryadhanena (ātmānaṁ) sampannaṁ kuryyāt|  
-sadā samājaṁ tyajed
-
+sadā samājaṁ tyajed  
 araṇye nivaset||11||
 
-tyajed vācamasambaddhāṁ
-
+tyajed vācamasambaddhāṁ  
 nityaṁ syāt śuddhasaṁyataḥ|  
-gurūpādhyāyadaśane
-
+gurūpādhyāyadaśane  
 śraddhayā paricaryāṁ kuryāt||12||
 
-viśiṣṭe puruṣe
-
+viśiṣṭe puruṣe  
 dharmacakṣuṣi pudgale|  
-ādikarmmikasattveṣu ca
-
+ādikarmmikasattveṣu ca  
 śāstṛsaṁjñāmutpādayet||13||
 
 (7)
 
-duḥkhataptānāṁ
-
+duḥkhataptānāṁ  
 sarvveṣāṁ sattvānāñca darśane|  
-bodhicittamutpādya
-
+bodhicittamutpādya  
 mātṛpitāputrasaṁjñāñcotpādayet||14||
 
-sarvaṁ lokakṛtyaṁ tyaktvā
-
+sarvaṁ lokakṛtyaṁ tyaktvā  
 nityaṁ samādhibhāvanāṁ kuru|  
-tyaja pāpamitraṁ
-
+tyaja pāpamitraṁ  
 kalyāṇamitramā_ya||15||
 
 (8)
 
-duḥśīlabhikṣūṇām
-
+duḥśīlabhikṣūṇām  
 anyeṣāṁ dharmmahīnānām|  
-pāpācārāṇāñca darśane
-
+pāpācārāṇāñca darśane  
 teṣāṁ nigrahānna viramet||16||
 
-sarvverakalyāṇamitraiḥ
-
+sarvverakalyāṇamitraiḥ  
 sarvvaiḥ pāpasahāyaiḥ|  
-ratnatraye gurā-
-
+ratnatraye gurā-  
 vupādhyāya ācārye ca śraddhāhīnaiḥ|| 17||
 
 (9)
 
-akṛtajñai-
-
+akṛtajñai-  
 raihikabuddhibhiḥ|  
-paratrālpaśraddhaiśca
-
+paratrālpaśraddhaiśca  
 dinatrayātikrameṇa na vaset||18||
 
-duṣṭāmaśubhāṁ bhūmiṁ parityajya
-
+duṣṭāmaśubhāṁ bhūmiṁ parityajya  
 yatra śubhaṁ gantavyam|  
-yatra rāgastat parityājyam
-
+yatra rāgastat parityājyam  
 anāsaktaṁ vaset|| 19||
 
-rāgo hi sugatimaprāpayan
-
+rāgo hi sugatimaprāpayan  
 mokṣajīvanaṁ chīnatti|  
-yatra kalyāṇamitraṁ vasati
-
+yatra kalyāṇamitraṁ vasati  
 tatra nityaṁ vaset|| 20||
 
 (10)
 
-guruṁ sadāśritya
-
+guruṁ sadāśritya  
 nityaṁ sūtranikāyamavalokayet|  
-ādau yadārabdhaṁ
-
+ādau yadārabdhaṁ  
 prathamaṁ tadeva sādhayitavyam|  
 anyathā nobhayaṁ sidhyati||21||
 
-anyeṣu pāpadeśanāyāṁ
-
+anyeṣu pāpadeśanāyāṁ  
 paramapuṇye ca yateta|  
-vṛttānukūlaṁ lokaṁ
-
+vṛttānukūlaṁ lokaṁ  
 sadā paralokacittañca rakṣet||22||
 
 (11)
 
-yadā cittamunnataṁ jāyate
-
+yadā cittamunnataṁ jāyate  
 tadā garvaṁ chindyāt|  
-apramādavirahe
-
+apramādavirahe  
 gurūpadeśaḥ smarttavyaḥ|| 23||
 
-līnacitte jāte
-
+līnacitte jāte  
 cittonnatimapi praśaṁset|  
-smṛtvā prajñāpāramitāṁ
-
+smṛtvā prajñāpāramitāṁ  
 nikhilaprapañcopaśamaṁ kuryāt||24||
 
 (12)
 
-yadā rāgadveṣaviṣayo jāyate
-
+yadā rāgadveṣaviṣayo jāyate  
 māyāprapañcavat paśyet|  
-nindāvākyaśravaṇe
-
+nindāvākyaśravaṇe  
 pratiśrutkāvajjānīyāt||25||
 
 (13)
 
-kāyapīḍodbhave
-
+kāyapīḍodbhave  
 pūrvakarmāvalokayet|  
-prāntāraṇye pravasan
-
+prāntāraṇye pravasan  
 mṛgaśavavat|| 26||
 
-yatra kenāpi na jñāyate
-
+yatra kenāpi na jñāyate  
 [ tatra] ātmanātmānaṁ gopayet|  
-sadeṣṭadevatāmāśrayet
-
+sadeṣṭadevatāmāśrayet  
 kāme vyāpāde middhe styāne|| 27||
 
-ālasye tandrāyāñca yadā cittamutpadyate
-
+ālasye tandrāyāñca yadā cittamutpadyate  
 tadā svapāpaṁ gaṇayet|  
-vrataṁ hṛdi smared
-
+vrataṁ hṛdi smared  
 anityatāṁ mṛtyuñca bhāvayet|| 28||
 
-anyasya purato'vasthānakāle
-
+anyasya purato'vasthānakāle  
 śāntamṛju ca bhāṣeta|  
 bhrūkuṭimukhena hāsyaṁ prahātavyaṁ|  
-sadā smitena sthātavyaṁ
-
+sadā smitena sthātavyaṁ  
 nityamanyeṣu prītiśca kāryā||29||
 
 (14)
@@ -277,54 +222,43 @@ sarvve vādāḥ prahātavyāḥ|| 30||
 
 paricayena vinā nūtanena saṅgaṁ na kuryāt|  
 sadā mantre samarthaḥ syāt|  
-sadā kṣāntimān
-
+sadā kṣāntimān  
 alpakāmaśca san santoṣaṁ kuryāt||31||
 
 (15)
 
-caṇḍāladāsasaṁjñaḥ syāt
-
+caṇḍāladāsasaṁjñaḥ syāt  
 lajjājñāne'patrapāyāṁ|  
 tasyāṁ paralokārādhanāyāñca yateta|  
 ātmasaṁyamaṁ kuryāt|| 32||
 
-parāvajñā prahātavyā
-
+parāvajñā prahātavyā  
 śraddhāśīlena tiṣṭhet|  
-paropadeśakaraṇe
-
+paropadeśakaraṇe  
 kāruṇyopakāracittaḥ (tat) kuryāt||33||
 
 (16)
 
-buddhadharmme śraddhāṁ
-
+buddhadharmme śraddhāṁ  
 saddharmmañca na jātu tyajet|  
-nityaṁ ratnatraye śraddhāṁ
-
+nityaṁ ratnatraye śraddhāṁ  
 saṁsāratrayaṁ ca pariśuddhaṁ kuryāt|| 34||
 
-pūrvaṁ karuṇāgato
-
+pūrvaṁ karuṇāgato  
 'horātraṁ trikṛtvaḥ|  
-prasiddhasyārādhanāsaptakasya
-
+prasiddhasyārādhanāsaptakasya  
 skandhatrayaṁ gṛhṇīyāt||35||
 
-jagadduḥkhanirākaraṇakāma
-
+jagadduḥkhanirākaraṇakāma  
 udārapraṇidhānaṁ sthāpayet|  
 sattvaparipākaṁ bodhiñcecchet|  
 sarvaṁ mahābodhau pariṇamayet|| 36||
 
 (17)
 
-ciraṁ pratijñāya
-
+ciraṁ pratijñāya  
 sadodyogī bhavet|  
-evaṁ kṛte dvivargaḥ
-
+evaṁ kṛte dvivargaḥ  
 sampadyata āvaraṇadvayañca kṣīyate||37||
 
 naradehalābhaḥ sārthako bhavati|  
@@ -334,30 +268,25 @@ paramatattvaṁ ca prāpyate|| 38||
 
 (18)
 
-nidāghakokilapotaḥ madhuraṁ kūjatīti
-
+nidāghakokilapotaḥ madhuraṁ kūjatīti  
 kiṁ mayūrapoto na madhuraṁ kūjati|  
-yadyapi bahubhiḥ paṇḍitairuktaṁ
-
+yadyapi bahubhiḥ paṇḍitairuktaṁ  
 (tathāpi) rājñāṁ vyasanacchedāya likhitamidam||39||
 
-_____ kathāṁ śreyo'bhiprāyeṇa kuru|  
-anyasmāyapi matimate janāya kathaya|  
+\_\_\_\_\_ kathāṁ śreyo'bhiprāyeṇa kuru|  
+anyasmāyapi matimate janāya kathaya|
+
 (19)
 
 nityaṁ ṣaḍdevatāḥ smara śuddhaṁ vratamācara|  
 rājaṁ dharmmeṇa pālaya ātmānaṁ ca kṣamaṁ kuru|| 40||
 
-vimalaratnalekho nāma
-
-sthaviramahāpaṇḍitadīpaṅkaraśrījñānād
-
+vimalaratnalekho nāma  
+sthaviramahāpaṇḍitadīpaṅkaraśrījñānād  
 rājñe nayapālāya preritā ślokacatvāriṁśat sampūrṇā||
 
-tasminneva kāle tenaiva guruṇā
-
-parivarttakena bhikṣuṇā jayaśīlena ca parivartitā
-
+tasminneva kāle tenaiva guruṇā  
+parivarttakena bhikṣuṇā jayaśīlena ca parivartitā  
 ślokacatvāriṁśat||
 
 (20)

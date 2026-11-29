@@ -1,10 +1,13 @@
 ---
 title: Ṣaṭpāramitāstotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/prajñāpāramitā
 category_path: Romanized»śāstrapiṭaka»stotra»prajñāpāramitā
 book_id: 172
 source_url: https://www.dsbcproject.org/canon-text/book/172
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,7 +30,7 @@ technical_details:
 
 ṣaṭpāramitāstotram
 
-dānabalena  samudgatabuddho dānabalādhipatā narasiṃhe |  
+dānabalena samudgatabuddho dānabalādhipatā narasiṃhe |  
 dānabalekṣaka śrūyati śabdaḥ kāruṇikena pure praviśantam || 1 ||
 
 śīlabalena samudgatabuddho śīlabalādhipatā narasiṃhe |  

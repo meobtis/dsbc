@@ -1,10 +1,13 @@
 ---
 title: Saddharma-pārājikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: vinayapiṭaka
 category_path: Romanized»vinayapiṭaka
 book_id: 766
 source_url: https://www.dsbcproject.org/canon-text/book/766
+source_edition: 'Pārājikā (Texts from Nepal). Pune, India: Savitri Prakashan, 2013.'
 chapters_count: 1
 bibliography:
   Title: Pārājikā (Texts from Nepal)
@@ -33,8 +36,7 @@ sarvabuddhaṃ namasyāmi sarvasattvārthakāraṇāt|
 sarvakarmaviśuddhyarthaṃ sarvaduḥkhopaśāntaye||
 
 yasyābhavadvai karuṇā triloke lokasya duḥkhārṇavaśoṣaṇāntam|  
-śauddhodaniṃ pāragasaṃbhavābdhe sambuddhamāryaṃ
-
+śauddhodaniṃ pāragasaṃbhavābdhe sambuddhamāryaṃ  
 sugataṃ namāmi||
 
 na praṇaśyanti karmāṇi kalpakoṭiśatairapi|  
@@ -43,21 +45,18 @@ sāmagrīṃ prāpya kālaṃ ca phalanti khalu dehinām||
 kṛtvā budho'lpamapi pāpamadhaḥ prayāti|  
 kṛtvā buddho mahadapi prajahātyanāthaḥ||
 
-majja ( ? ) tyayālpamapi vāriṇīsahitahi|| ( ? )
-
+majja ( ? ) tyayālpamapi vāriṇīsahitahi|| ( ? )  
 pattrikṛtaṃ mahadapi plutatatadeva||
 
 kṛtāni karmāṇi sudāruṇāni tanva ( nvī)bhavantyātmanavi(ni )graheṇa||
 
 prakāśanā saṃvaraṇā (ca) va teṣāmatyantamūlādharamāvadāmi (mūloddharaṇaṃ vadāmi)
 
-mañjuśrīruvācahna
-
+mañjuśrīruvācahna  
 bhagavannanāgate'dhvani kaliyugeṣu satvānām|  
 kukarmavipākajaṃ duḥkhaṃ kathaṃ śuddhyati||
 
-śrībhagavānuvācahna
-
+śrībhagavānuvācahna  
 sādhu sādhu ca mañjuśri, sādhu sādhu ca suṣṭhu ca, manasi kuru bhāṣiṣye|  
 bhavedvādaśava(rṣe)ṇa arhat-ghātapātakam||
 
@@ -68,8 +67,6 @@ mucyate pātakaṃ krūraṃ mantrajāpādibhāvanaiḥ|
 bhavecca kṣatriyaṃ hatvā aṣṭavarṣeṇa muñcati||
 
 dānādiśīlarakṣaṇā(t) pāpaṃ śuddhyati, nānyathā|  
-(15)
-
 vaiśyasya ṣaṣṭhavarṣeṇa ca kṛtapātakam|  
 tasya śuddhyati dānena saṃvareṇa viśeṣataḥ||
 
@@ -85,14 +82,11 @@ cāṇḍālādisatvena keśādikarṣaṇaṃ yadā||
 tadā śuddhyati śīlena parivartanatrayeṇa tu|  
 tatkuleṣu yadā bhraṣṭaḥ śuddhyati dinaviṃśatyā||
 
-tribhistu śuddhyate śīlaiḥ parivartasaptakena
-
+tribhistu śuddhyate śīlaiḥ parivartasaptakena  
 tu|  
-etena kulabhraṣṭādiśuddhiḥhna
-
+etena kulabhraṣṭādiśuddhiḥhna  
 ekadivasamāśritya velāhālanirāmiṣaṃ (nirāhāraṃ/nirāmiṣam)|  
-stūpaṃ pradakṣiṇīkṛtya sa gaccheccharaṇaṃ
-
+stūpaṃ pradakṣiṇīkṛtya sa gaccheccharaṇaṃ  
 trayam||
 
 dvitīye(yaṃ) divasamāśritya na kṣetrāhārasamācaret|  
@@ -111,11 +105,8 @@ vāpīkūpapraṇālīṃ ca icchādrumapraropaṇaiḥ|
 hastyaśvakharaṇāvoṣṭrayānavāhanadānakam||
 
 bhūstrīsuvarṇaratnāni cānnapānābhayāni vai|  
-(16)
-
 kṛtāni karmāṇi sudāruṇāni tannayatyātmavigarhaṇena|  
-prakāśanā samvaraṇā ca teṣāmatyantamūloddharaṇāṃ
-
+prakāśanā samvaraṇā ca teṣāmatyantamūloddharaṇāṃ  
 vadāmi||
 
 etena sarvasya kukarmaja-vipākaśuddhiḥ|  
@@ -136,13 +127,11 @@ kṣīrasaptagrahaṃ dadyāt dadhi pañcapalāni ca|
 gomayaṃ ca dadhi sarpiḥ kuśodakena miśrayet|  
 mantreṇādhiṣṭhitaṃ kuryāt kalpoktavidhinā gataḥ||
 
-(kalpoktanidhi rāgataḥ)
-
+(kalpoktanidhi rāgataḥ)  
 bhāvyaṃ gurūpadeśena dadyātīrthombunā (tīrthāmbunā ? ) saha|  
 ||tatrāyam mantraḥ||
 
-oṃ amoghapariśuddhaśodhāya samantena dhīra-aśuddhasatva
-
+oṃ amoghapariśuddhaśodhāya samantena dhīra-aśuddhasatva  
 mahāpadye hu|  
 aṣṭāviṃśākṣaraṃ mantraṃ aṣṭottaraśataṃ japet|  
 ekaviṃśativārāya āryamahāpātakanāśanam||
@@ -150,15 +139,12 @@ ekaviṃśativārāya āryamahāpātakanāśanam||
 adhyeṣaṇā||
 
 sarvapāpavināśārthaṃ pūtāya pavitrāya ca|  
-mahākāruṇikā, nātha dehi me pañcagavyakam|| (durgateḥ)
-
+mahākāruṇikā, nātha dehi me pañcagavyakam|| (durgateḥ)  
 mahākāruṇikā, nātha dehi me pañcagavyakam|  
 aśeṣajinasaṃbhūta sarvadhātuviśodhakam||
 
 mahākāruṇikā, nātha dehi me pañcagavyakam|  
 gaṇajyeṣṭhasya hastena dadyācca gavyapañcakam||
-
-(17)
 
 etena śuddhyate kāyaḥ dadyādbhojyaṃ gaṇāya ca|  
 pūjayecca yathāśaktyā cīvarādiviśeṣataḥ||
@@ -171,8 +157,7 @@ ekāṃśaṃ khaṇḍayeddānaiḥ ekāṃśaṃ tu pradakṣiṇaiḥ||
 
 śeṣāṇāṃ kramadviguṇāṃ pāṭhajāpadhyānakarmaṇā||
 
-āryasaddharmatripiṭakāduddhṛtasatvasya
-
+āryasaddharmatripiṭakāduddhṛtasatvasya  
 kukarmajavipākaśuddhi prāyaścintavidhiḥ samāptamiti||
 
 pratyekādhiṣṭhānamantrāḥ||
@@ -183,12 +168,9 @@ pūrvoktamantreṇa mīlayediti||
 
 pañcagavyasthāpanā||
 
-bhūmadhye pañcamaṇḍalaṃ kṛtvā tatra madhye
-
+bhūmadhye pañcamaṇḍalaṃ kṛtvā tatra madhye  
 gomayaṃ sthāpya pūrve gomūtraṃ bhavet, dakṣiṇe dadhi, paścime dugdham||
 
 uttare goghṛtaṃ bhavet||
 
 madhye ca kuśodakamiti|| śubham||
-
-(18)

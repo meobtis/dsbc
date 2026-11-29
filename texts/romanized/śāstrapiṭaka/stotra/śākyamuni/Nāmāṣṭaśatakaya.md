@@ -1,6 +1,8 @@
 ---
 title: Nāmāṣṭaśatakaya
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 178
@@ -29,58 +31,58 @@ Nāmāṣṭaśatakaya
 
 namaḥ śākyasiṃhāya
 
-1. sambuddha puṇḍarīkākṣa sarvajña karuṇāspadam
+1\. sambuddha puṇḍarīkākṣa sarvajña karuṇāspadam  
+samantabhadra śāstāra śākyasiṃham namāmy aham|
 
-samantabhadra śāstāra śākyasiṃham namāmy aham|  
-2. śrīghana śrīmati śreṣṭha śīlarāśi śivaṅkaram
+2\. śrīghana śrīmati śreṣṭha śīlarāśi śivaṅkaram  
+śrīmanta śrīkara śānta śāntaveśa namāmy aham|
 
-śrīmanta śrīkara śānta śāntaveśa namāmy aham|  
-3. nairātmyavādina siddha niravadya nirāśravam
+3\. nairātmyavādina siddha niravadya nirāśravam  
+nītijña nirmalātmāna niṣkalaṅkam namāy aham|
 
-nītijña nirmalātmāna niṣkalaṅkam namāy aham|  
-4. nirvāda nirahaṅkāra nirvikalpa tathāgatām
+4\. nirvāda nirahaṅkāra nirvikalpa tathāgatām  
+nirdhūtanikhilakleśa niṣprapañca namāmy aham|
 
-nirdhūtanikhilakleśa niṣprapañca namāmy aham|  
-5. viśveśvara vimuktijña viśvarūpa vināyakam
+5\. viśveśvara vimuktijña viśvarūpa vināyakam  
+viśvalakṣaṇasampūrṇa vītarāga namāmy aham|
 
-viśvalakṣaṇasampūrṇa vītarāga namāmy aham|  
-6. vidyācaraṇasampanna viśveśa vimalaprabham
+6\. vidyācaraṇasampanna viśveśa vimalaprabham  
+vinītaveśa vipula vītadoṣa namāmy aham|
 
-vinītaveśa vipula vītadoṣa namāmy aham|  
-7. durdāntadamaka sarvya śuddha śauddhodani munim
+7\. durdāntadamaka sarvya śuddha śauddhodani munim  
+sugata sugati saumya śubhrakīrtti namāmy aham|
 
-sugata sugati saumya śubhrakīrtti namāmy aham|  
-8. yogīśvara daśabala lokajña lokapūjitam
+8\. yogīśvara daśabala lokajña lokapūjitam  
+lokācāryya nirācāryya lokanātha namāmy aham|
 
-lokācāryya nirācāryya lokanātha namāmy aham|  
-9. kalaṅkamukta kāmārim akalaṅka kalādharam
+9\. kalaṅkamukta kāmārim akalaṅka kalādharam  
+kāntamūrtti dayāpātra kanakābha namāmy aham|
 
-kāntamūrtti dayāpātra kanakābha namāmy aham|  
-10. paramārttha parajyoti parama parameśvaram
+10\. paramārttha parajyoti parama parameśvaram  
+bhavābhavakara bhavya bhagavanta namāmy aham|
 
-bhavābhavakara bhavya bhagavanta namāmy aham|  
-11. mahāmati mahāvīryya mahābhijña mahābalam
+11\. mahāmati mahāvīryya mahābhijña mahābalam  
+mahodyama mahādhairyya mahābāhu namāmy aham|
 
-mahodyama mahādhairyya mahābāhu namāmy aham|  
-12. ādya pavitra sarvīyam aparājitam acyutam
+12\. ādya pavitra sarvīyam aparājitam acyutam  
+mita parahita nātham amitābha namāmy aham|
 
-mita parahita nātham amitābha namāmy aham|  
-13| catur-mārārivijita tatvajña śaṅkara śivam
+13| catur-mārārivijita tatvajña śaṅkara śivam  
+satvasāra sadācāra sārtthavāha namāmy aham|
 
-satvasāra sadācāra sārtthavāha namāmy aham|  
-14. devadeva mahādeva devavanditam avyayam
+14\. devadeva mahādeva devavanditam avyayam  
+pramāṇātītadeveśa divyarūpa namāmy aham|
 
-pramāṇātītadeveśa divyarūpa namāmy aham|  
-15. jitendriya jitakleśa jinendra puruṣottamam
+15\. jitendriya jitakleśa jinendra puruṣottamam  
+uttama sattama brāhma puṇyakṣetra namāmy aham|
 
-uttama sattama brāhma puṇyakṣetra namāmy aham|  
-16.  bhaktyeda yaḥ paṭhen nitya prātar utthāya mānavaḥ
+16\. bhaktyeda yaḥ paṭhen nitya prātar utthāya mānavaḥ  
+nāmāṣṭaśataka puṇya pavitra pāpanāśanam,
 
-nāmāṣṭaśataka puṇya pavitra pāpanāśanam,  
-17. sa labhetamitān bhogān bhaumān svargodbhvās tathā
+17\. sa labhetamitān bhogān bhaumān svargodbhvās tathā  
+vyādhayas ta na bādhante duḥsvapna tasya naśyati|
 
-vyādhayas ta na bādhante duḥsvapna tasya naśyati|  
-18. āyurārogyasampannas sarvaiśvaryyasamanvitaḥ
+18\. āyurārogyasampannas sarvaiśvaryyasamanvitaḥ  
+medhāvī kulajo vāgmī bhavej janmani janmani|
 
-medhāvī kulajo vāgmī bhavej janmani janmani|  
 nāmāṣṭaśatakaya nimi|

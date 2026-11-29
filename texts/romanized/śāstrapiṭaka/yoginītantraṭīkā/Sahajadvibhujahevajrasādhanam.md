@@ -1,6 +1,8 @@
 ---
 title: Sahajadvibhujahevajrasādhanam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 925
@@ -25,10 +27,7 @@ technical_details:
 
 # Sahajadvibhujahevajrasādhanam
 
-p.1
-
-ācāryaśrīmad-alalavajrapādānām
-
+ācāryaśrīmad-alalavajrapādānām  
 sahajadvibhujahevajrasādhanam
 
 namaḥ śrīhevajrāya
@@ -42,34 +41,25 @@ grāhyagrāhakavirahitamanu pamamajamadvayakhaśa(sa)mam ||2||
 tadevācaittaṁ sugatāḥ sasutāḥ krodhāśca sarvadevatyaḥ |  
 cittaṁ caitattribhavaṁ samamiti lokaḥ sukhī bhavatu ||3||
 
-nocchedi viśvaṁ khasamaṁ svabhāvā -
-
+nocchedi viśvaṁ khasamaṁ svabhāvā -  
 datopyalagnaṁ sadapati dharmi |  
-syātbhrāntimātraṁ sakalārthakāri
-
+syātbhrāntimātraṁ sakalārthakāri  
 jñānasvabhāvādupalabhyate ca ||4||
 
-ādyantadvayabhāga kalpavigamādāmūlamunmūlitam
-
+ādyantadvayabhāga kalpavigamādāmūlamunmūlitam  
 bāhyānnāsti punarmano bhramavaśāt jātañjagaccitraṁ(tra)vat |  
-mrakṣepāpacayena nirjitamiti svacchaṁ budhāḥ sevyatā -
-
+mrakṣepāpacayena nirjitamiti svacchaṁ budhāḥ sevyatā -  
 majñānāñca(cca) bhavo jinaiḥ śama iti proktaṁ parijñāvatām ||5||
 
-rūpādayo'tra pratibhānti ye'mī
+rūpādayo'tra pratibhānti ye'mī  
+śāntasvabhāvasumanaḥ prasūtāḥ |
 
-śāntasvabhāvasumanaḥ prasūtāḥ |  
-p.2
-
-te devatākāravatopabhuktā
-
+te devatākāravatopabhuktā  
 buddhatvalakṣmīphaladā bhavanti ||6||
 
-bhavaśamatvaṁ svamano jinatvaṁ
-
+bhavaśamatvaṁ svamano jinatvaṁ  
 bodhyaṅgatāṁ(tā) kleśagaṇaśca yatra |  
-prayāti tatra kriyatāṁ praveśaḥ
-
+prayāti tatra kriyatāṁ praveśaḥ  
 sarvajña mārge'tisunirmale'smin ||7||
 
 avidyāvāsanābaddhaṁ cittaṁ [baddhaṁ] prakīrtitam |  
@@ -98,8 +88,6 @@ avācyāddheturūpaḥ syātsudṛḍhaṁ phalarūpi ca ||15||
 
 prasphuradraśmisuvyaktaṁ jagatsthiracalātmakam |  
 acintyānantanirmāṇa(ṇaṁ) sarvabuddhaguṇālayam ||16||
-
-p.3
 
 atastadeva saṁpūjya bāhyābhyantarapūjayā |  
 samupabhujyate rūpaṁ gandhaḥ sparśo raso dhvaniḥ ||17||
@@ -137,8 +125,6 @@ kṛtrimakalpanānāśādanabhisaṁskṛtalakṣaṇam ||27||
 ataḥ skandhādikaṁ śūnyamādyanutpannarūpataḥ |  
 tasmāt sahajarūpeṇa śūnyatābodhiragrataḥ ||28||
 
-p.4
-
 ajñānamitiradhvansi samyakjñānamahā[ra]vau |  
 cittamātramakṣaraṁ śuddhaṁ siddhaṁ tadudbhavaṁ sphuṭam ||29||
 
@@ -166,17 +152,13 @@ prajvalatsuprabhālokavyaktāśeṣanirālayaḥ(yāḥ) ||36||
 tasya hṛdbījasaṁbhūtadīptipūritadiṅmukha - |  
 khadyotā iva lakṣyante vyuditāḥ sūryakoṭayaḥ ||37||
 
-yasyāsya vātātativepitāni
-
+yasyāsya vātātativepitāni  
 kṣetrāṇyanantāni jināśrayāṇi |  
-teṣāṁ rajobhiḥ pramitāni tāni
-
+teṣāṁ rajobhiḥ pramitāni tāni  
 srontī nayatvaśriyamāvahanti ||38||
 
 evaṁvidhaṁ sthiraṁ vyaktaṁ siddhaṁ sarvamidaṁ jagat |  
 ādarśasthamiva svacchaṁ paśyannādarśa ucyate ||39||
-
-p.5
 
 samatvaṁ caikarūpatvāt svānyayoḥ samatā matāḥ(tā) |  
 prasphuṭākārasadrūpasyekṣaṇāt pratyavekṣaṇā ||40||
@@ -197,11 +179,9 @@ viśvopabhuñjanaṁ kāmaṁ kāyaḥ saṁbhoga ucyate |44||
 nirmiṇoti jagadyasmāt kāyo nirmāṇasaṁjñakaḥ |  
 avidyākṣayātkāyo'yaṁ mahāsukha iti smṛtaḥ ||45||
 
-itthaṁ maṇḍalacakrametadi(da)khilaṁ traidhātukanirmala(kairnirmalaṁ)
-
+itthaṁ maṇḍalacakrametadi(da)khilaṁ traidhātukanirmala(kairnirmalaṁ)  
 puṇyajñānamayaṁ vicitraṁ(tra)managhaṁ śuddhaṁ svabhāvādidam |  
-sattvācintyamahāsukhotsavarasaiḥ pūrṇaṁ kimapyadbhutaṁ
-
+sattvācintyamahāsukhotsavarasaiḥ pūrṇaṁ kimapyadbhutaṁ  
 niḥśaṅkaṁ bhava bhuṁkta nirmamamidaṁ cetastvayā nirmitam ||46||
 
 siddhimadvayacidrūpahetuśūnyamarūpi ca |  
@@ -215,8 +195,6 @@ bhavedaṣṭadalaṁ padmamaiśvaryādaṣṭabhirguṇaiḥ ||49||
 
 tiraskaroti yato nityaṁ tejasā tribhavaṁ samam |  
 tadviśuddhyā kathyate'sau sūryasyopari saṁsthitāḥ ||50||
-
-p.6
 
 dharmadhātusthitatvena gataprāṇottamā manaḥ |  
 jagatsahajarūpatvāt sahajākāratayā sthitaḥ ||51||
@@ -254,8 +232,6 @@ stutigītādikaṁ kṛtyaṁ saṁkallya tyajanaṁ baliḥ ||61||
 śruvākārastu kuṇḍāgnirbhakṣaṇaṁ homa ucyate |  
 prajñājalasudhāpānaṁ japaṁ jalpanamucyate ||62||
 
-p.7
-
 manastu trāṇabhūtatvāttanmantramiti kīrtitam |  
 bhramaṇaṁ tasya sattvārtho vacanadeśanā matā ||63||
 
@@ -277,33 +253,25 @@ pañcavidhakramoddeśaṁ leśamatraiva sūcitam ||68||
 atigāḍhatarāropātsphuṭarūpasya yoginaḥ |  
 kāyavākcittavajraṁ karmasaṁkalpānakṛtamatam(?) ||69||
 
-samīkṣya mṛtyuṁ priyaviprayogaṁ
-
+samīkṣya mṛtyuṁ priyaviprayogaṁ  
 vyādhiṁ jarākarmavipākamugram |  
-nityaṁ janā niścalacittavṛttyā
-
+nityaṁ janā niścalacittavṛttyā  
 svadevatā bhāvayata prayata(t)nāt ||70||
 
-śraddhāṁ ca vīryaṁsmaraṇaṁ samādhi -
-
+śraddhāṁ ca vīryaṁsmaraṇaṁ samādhi -  
 prajñāṁ sadā rakṣatapañcadharmān |  
-vyāpādakāmoddhatasaṁśayākhyān
-
+vyāpādakāmoddhatasaṁśayākhyān  
 middhañca pañcāpi vivarjjayadhvam ||71||
 
 nandipādājñayā svalpaṁ likhitaṁ siddhasādhanam |  
 tenāryavajrayoginyaḥ kṣamā kurvantu me sadā ||72||
 
-p.8
-
 yadatropacita(taṁ) puṇyaṁ likhanāt sādhanasya me |  
 tenā'stu nikhi[lo] lokaḥ śrīmaddhevajrarūpakaḥ ||73||
 
-iti sahajamacintyaikāntamādyantatu(ta)sthaṁ
-
+iti sahajamacintyaikāntamādyantatu(ta)sthaṁ  
 gagananagarakalpaṁ maṇḍalaṁ viśvametat |  
-bhavaśamasamarūpiprasphuṭaṁ niḥsvabhāvam
-
+bhavaśamasamarūpiprasphuṭaṁ niḥsvabhāvam  
 prabhavatu bhavabhājāṁ sarvasampattihetoḥ ||74||
 
 iti sahajadvibhujahevajrasādhanaṁ samāptam |  

@@ -1,10 +1,13 @@
 ---
 title: Saptākṣarastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/avalokiteśvara
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 135
 source_url: https://www.dsbcproject.org/canon-text/book/135
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -50,7 +53,7 @@ locanā-māmakī-tārā-pāṇḍarābhyo namo namaḥ || 6 ||
 yakṣarākṣasavetālabhujaṅgabhayahāriṇe |  
 amitābhakirīṭāya siddhidāya namo'stu te || 7 ||
 
-bhikṣuromasahasrāṇi  bhikṣurakṣāya te namaḥ |  
+bhikṣuromasahasrāṇi bhikṣurakṣāya te namaḥ |  
 ślokāṣṭakamidaṃ puṇyaṃ kīrtitaṃ te samādhipa || 8 ||
 
 śrīmadāryāvalokiteśvarasya saptākṣarastotraṃ samāptam |

@@ -1,10 +1,13 @@
 ---
 title: Svayambhū purāṇa
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/avadāna
 category_path: Romanized»sūtrapiṭaka»avadāna
 book_id: 7
 source_url: https://www.dsbcproject.org/canon-text/book/7
+source_edition: 'Svayambhu Purāṇa. Nepal: Nagarjuna Institute of Exact Methods, 2001.'
 chapters_count: 10
 bibliography:
   Title: Svayambhu Purāṇa
@@ -13,6 +16,24 @@ bibliography:
   Place of Publication: Nepal
   Year: '2001'
   Book in Other version: N/A
+technical_details:
+  Text Version: Romanized
+  Input Personnel: DSBC Staff
+  Input Date: '2008'
+  Proof Reader: Miroj Shakya
+  Supplier: Nagarjuna Institute of Exact Methods
+  Sponsor: University of the West
+  Parallel Devanāgarī version:
+  - प्रथम अध्यायः
+  - द्वितीय अध्यायः
+  - तृतीय अध्यायः
+  - चतुर्थ अध्यायः
+  - पञ्चम अध्यायः
+  - षष्ठम अध्यायः
+  - सप्तम अध्यायः
+  - अष्टम अध्यायः
+  - नवम अध्यायः
+  - दशम अध्यायः
 ---
 
 # Svayambhū purāṇa
@@ -21,11 +42,12 @@ bibliography:
 
 svayambhu purāṇa
 
-prathama adhyāyaḥ
+### prathama adhyāyaḥ
 
 svayambhūdharmadhātusamutpatti nidānakathā
 
-om namaḥ śrī dharmadhātuvāgīśvarāya sarva buddhadharmabodhisattvebhyaḥ|  
+om namaḥ śrī dharmadhātuvāgīśvarāya sarva buddhadharmabodhisattvebhyaḥ|
+
 śrīmatā yena saddharmastrailoke saṃprakāśitaḥ|  
 śrīghanaṃ taṃ mahābuddhaṃ vandeka'haṃ śaraṇāśritaḥ||1||
 
@@ -148,8 +170,7 @@ bodhisattvo mahābhijñā bhavajjinātmajo dhruvaṃ||40||
 durgatiṃ na brajet kvāpi saṃsāre sa kadācana|  
 sadā sadgatisaṃjāto bodhicaryāvrataṃ caret||41||
 
-evaṃ sa saṃsaralloke kṛtvā sarvatra bhadratā
-
+evaṃ sa saṃsaralloke kṛtvā sarvatra bhadratā  
 saṃbodhi praṇidhiṃ dhṛtvā saṃcare tadjagaddhite||42||
 
 evaṃ ca bodhi saṃbhāraṃ pūrayitvā yathākramaṃ|  
@@ -239,8 +260,7 @@ evaṃ sa trijagannātho dharmadhātu jinālayaḥ||70||
 sarvasattva śubhārthena saṃśobhitā vyavasthitaḥ|  
 tatra ye śaraṇaṃ gatvā yānti śuddhayā mudā||71||
 
-durggatiṃ te na gachanti saṃsāre'tra kadācana
-
+durggatiṃ te na gachanti saṃsāre'tra kadācana  
 sadgatāveva saṃjātā dharmmaśrī saṃghaśobhitā||72||
 
 bodhisattvā mahāsattvāḥ pariśuddhatrimaṇḍalāḥ|  
@@ -538,13 +558,13 @@ iti vipaśvinā śāstā samādiṣṭaṃ śrutaṃ mayā||169||
 tathā yuṣmatprodhārtha samākhyātaṃ pravuddhyatāṃ|  
 ityādiṣṭaṃ munīndreṇa śrīghanena niśamyate||170||
 
-maitreyādi samālokāḥ sarve'pi saṃprasedire|  
+maitreyādi samālokāḥ sarve'pi saṃprasedire|
+
 iti svayambhūdharmadhātu samutpatti nidānakathā prathamo'dhyāyaḥ samāptaḥ|
 
 ## Dvitīya adhyāyaḥ
 
-dvitīya adhyāyaḥ
-
+dvitīya adhyāyaḥ  
 pūjāphalavarṇano nāma
 
 atha dhīmān mahāsattvo maitreyaḥ sa jinātmajaḥ|  
@@ -1012,7 +1032,8 @@ sadhātudravyaratnādi dakṣiṇānyatra ye mudā||151||
 divyaśrīsukhabhuṃjānā bhadraśrī sadguṇāśrayāḥ||152||
 
 sarvasattvahitaṃ kṛtvā saṃprayānti jinālaye|  
-ye cāpi stutibhistathyairenaṃ buddhālayaṃ mudā||153|  
+ye cāpi stutibhistathyairenaṃ buddhālayaṃ mudā||153|
+
 padyairgadyamayaiścāpi stutvā bhajanti sādaraṃ|  
 bahuratnasamṛddhāste sarvvavidyāvicakṣaṇāḥ||154||
 
@@ -1098,13 +1119,13 @@ tataḥ sambodhi saṃbhāraṃ pūrayitvā tathākramaṃ||180||
 mārānnirjjitya saṃbodhi prāpya buddhapadaṃ labheḥ|  
 iti śāstārhatā diṣṭaṃ samyakanarādhipaḥ||181||
 
-aśokaḥ sasabhālokaḥ prābhyanandaṃ prabodhitaḥ|  
+aśokaḥ sasabhālokaḥ prābhyanandaṃ prabodhitaḥ|
+
 iti śrī svayambhūtpatti kathāyā śrī svayambhū bhaṭṭārakoddeśa pūjāvarṇanā nāma dvītīyo'dhyāya samāpta|
 
 ## Tṛtīya adhyāyaḥ
 
-tṛtīya adhyāyaḥ
-
+tṛtīya adhyāyaḥ  
 mahāhradaśoṣaṇadharmadhātupadmagiri sampratiṣṭhāpanno nāma
 
 athāśoko mahīpālaḥ sāñjaliḥpura āśritaḥ|  
@@ -1410,8 +1431,7 @@ saṃbuddhakṣaṇamāsādya sarva dharmmādhipo'bhavat||100||
 tataḥ śrīmān sa ācāryo bodhisattva jagaddhite|  
 sa saṃghānyavasat tatra dharmadhātaurūpāśramaiḥ||101||
 
-tatsamabhyaṣitatvāt saṃpradeśaḥ śrī manoharaḥ
-
+tatsamabhyaṣitatvāt saṃpradeśaḥ śrī manoharaḥ  
 syātsarvatrāpi mañjuśrīparvata iti viśrutaḥ||102||
 
 tatra śritaḥ sadāpyaspa dharmmadhātorūpāsakaḥ|  
@@ -1426,8 +1446,7 @@ uṣitvā dhāraṇī mantraḥ dhyātvā tāṃ śrī jineśvarīṃ||105||
 yathāvidhi samabhyarcya kṛtvā pradakṣiṇāni ca|  
 kṛtvāṣṭāṃga praṇāmāni stutibhiścā bhajaṃ mudā||106||
 
-evaṃ tasyāmahādevyāḥ sarve tai śaraṇāśritāḥ
-
+evaṃ tasyāmahādevyāḥ sarve tai śaraṇāśritāḥ  
 dharmaśrīguṇasaṃpatti maharddhisiddhimāpnuvan||107||
 
 tataste cāmarāḥ sarve sendra brahmādayādhipāḥ|  
@@ -1571,8 +1590,7 @@ vijñāyāsyā mahādevyā bhajadhvaṃ śaraṇe sthitā||153||
 asyāpi dharma dhātauśca bhajanodbhūtamuktamaṃ|  
 puṇyaṃ mahattaraṃ siddhaṃ sambuddhapadasādhanaṃ||154||
 
-asyāpi mañjudevasyaḥ bhajanod bhūtamuktamaṃ
-
+asyāpi mañjudevasyaḥ bhajanod bhūtamuktamaṃ  
 puṇyaṃ mahattaraṃ siddhaṃ sambuddhapadasādhanaṃ||155||
 
 matveti yadi vo vāṃcchā vidyate saugate pade|  
@@ -1723,8 +1741,7 @@ iti śrī svayambhūtpattisamuddeśa mahāhrada śoṣaṇa dharmmadhātu padmag
 
 ## Caturtha adhyāyaḥ
 
-caturtha adhyāyaḥ
-
+caturtha adhyāyaḥ  
 śrīsvayambhūcaityasamutpattikathā vītarāgatīrtharāṣṭrapravartano nāma
 
 athāsautha mahāsattva maitreya sugatātmajaḥ|  
@@ -2247,8 +2264,7 @@ iti śrī svayaṃbhū caitya samutpatti kathā vītarāgatīrtha rāṣṭra pr
 
 ## Pañcama adhyāyaḥ
 
-pañcama adhyāyaḥ
-
+pañcama adhyāyaḥ  
 svayambhūtpatyaneka tīrthasaṃjātapuṇyamahātmyavarṇano nāma
 
 athāsau ca mahāsattva maitreya sāñjalirmudā|  
@@ -2389,8 +2405,7 @@ sarvasattva hitāraktā bhaveyu brahmacāriṇaḥ||45||
 tataste bodhisaṃbhāra purayitvā yathākramaṃ|  
 arhanto bodhimāsādya sambuddhapadamāpnuyuḥ||46||
 
-tataḥ suvarṇṇavatyā ca bāgamatyā yatra saṃgame
-
+tataḥ suvarṇṇavatyā ca bāgamatyā yatra saṃgame  
 nidhānatīrthamākhyātaṃ sarva sampatidāyakaṃ||47||
 
 tatra nāgau haritavarṇau nandaupanandanāvubhau|  
@@ -2453,8 +2468,7 @@ tataśca yatra vāgmatyā ratnāvatyāḥ samāgame||66||
 pramodatīrthamākhyātaṃ ratiprītivaśārthadaḥ|  
 tatra nāgādhipaḥ padmo dhavaladivya sundaraḥ||67||
 
-divyaratna mahākānti phaṇāmaṇḍala bhūṣitaḥ
-
+divyaratna mahākānti phaṇāmaṇḍala bhūṣitaḥ  
 tatra ye mānavā yāvadekaviṃśativāsaraṃ||68||
 
 snāna dānāni sarvāṇi kuryuḥ karmmāṇi pūrvavat|  
@@ -2700,17 +2714,16 @@ tataḥ saṃbodhiṃ saṃbhāraṃ pūrayitvā yathākramaṃ||148||
 āśu tribodhimāsādya prāpsyatha saugataṃ padaṃ|  
 ityādiṣṭaṃ munīndreṇa śrutvā sarve pravodhitāḥ||149||
 
-maitreyādi sabhālokāḥ prāpyananda pravodhitāḥ|  
+maitreyādi sabhālokāḥ prāpyananda pravodhitāḥ|
+
 iti śrī svayaṃbhū samutpatti kathāyāṃ aneka tīrtha saṃjāta puṇya mahātmya varṇano nāma pañcamo'dhyāya|
 
 ## Ṣaṣṭhama adhyāyaḥ
 
-ṣaṣṭhama adhyāyaḥ
-
+ṣaṣṭhama adhyāyaḥ  
 svayambhūdharmadhātuvāgīśvarābhidhānaprasiddhapravartano nāma
 
-athāsau ca mahāsattvo maitreyaḥ sugatātmajaḥ
-
+athāsau ca mahāsattvo maitreyaḥ sugatātmajaḥ  
 munīndraṃ śrīghanaṃ natvā sāñjalirevamabravīt||1||
 
 yadasya bhagavan dharmmadhātu vāgīśvarābhidhaṃ|  
@@ -3036,28 +3049,36 @@ vijñāya taṃ mahābhijñaṃ saṃpaśyannevamavravīt||108||
 
 kathaṃ vinā abhiṣekaṃ te mantrārthamupadeśyate||109||
 
-tāvadatrabhiṣeka tvaṃ gṛhvāṇhedaṃ yadīcchasi|  
+tāvadatrabhiṣeka tvaṃ gṛhvāṇhedaṃ yadīcchasi|
+
 ityuktaṃ mañjudevena niśamya sa yatiḥ sudhīḥ||110||
 
-mañjudevaṃ namostasya sāñjalirevamavravīt|  
+mañjudevaṃ namostasya sāñjalirevamavravīt|
+
 sarvajña bhagavāñchāstā nirdhano'hamakiṃcanaḥ||111||
 
-kiṃ dāsye bhavataṃ śāstre dakṣiṇāṃ guru bhaktimān|  
+kiṃ dāsye bhavataṃ śāstre dakṣiṇāṃ guru bhaktimān|
+
 iti tenoditaṃ śrutvāḥ mañjudevaḥ sasanmatiḥ||112||
 
-saṃpaśyansteyatī dharmaśrīmitramevamavravīt|  
+saṃpaśyansteyatī dharmaśrīmitramevamavravīt|
+
 yataḥ kiṃ dhanasaṃpatyā śraddhā te yadi vidyate||113||
 
-tuṣyante guruvo bhaktimātreṇātra dhanenatu|  
+tuṣyante guruvo bhaktimātreṇātra dhanenatu|
+
 ityuktvā mañjudevena dharmaśrīmitra unmatāḥ||114||
 
-aṣṭāṃgestaṃ guruṃ natvā prārthayadevamādarāt|  
+aṣṭāṃgestaṃ guruṃ natvā prārthayadevamādarāt|
+
 bhagavanyadi bhaktyaiva tuṣyate'tra bhavān mama||115||
 
-bhavatāṃ suśrūṣāmeṣa karomi bhaktimānahaṃ|  
+bhavatāṃ suśrūṣāmeṣa karomi bhaktimānahaṃ|
+
 iti me kṛpayā śāsta abhiṣeka yathāvidhiḥ||116||
 
-datvā dvādaśa mantrārthaṃ viśuddhi dātumarhasi|  
+datvā dvādaśa mantrārthaṃ viśuddhi dātumarhasi|
+
 iti saṃprārthitaṃ tena mañjudevaṃ sa sarvavit||117||
 
 bhaktimanta tamālokya paṇyamevamabhāṣata|  
@@ -3276,7 +3297,8 @@ bhadraśrī sadguṇādhārāḥ sarva vidyā vicakṣaṇāḥ||187||
 
 arhantastrividhāṃ bodhiṃ prāpya yāyu jiṃnālayaṃ||189||
 
-iti matvā'bhivāchanti prāptuṃ ye saugataṃ padaṃ|  
+iti matvā'bhivāchanti prāptuṃ ye saugataṃ padaṃ|
+
 te'tra bauddhālaye dharmmadhātu vāgīśvare sadā||190||
 
 śraddhayā bhajanaṃ kṛtvā prāpyābhiṣekamādarāt|  
@@ -3301,8 +3323,7 @@ itiśrī svayaṃbhū dharmmadhātu vāgīśvarābhidhāna prasiddha pravartano 
 
 ## Saptama adhyāyaḥ
 
-saptama adhyāyaḥ
-
+saptama adhyāyaḥ  
 svayambhūdharmadhātuvāgīśvaragutikṛtapravartano nāma
 
 atha bhūyaḥ sa maitreyo bodhisattvo mahāmatiḥ|  
@@ -3347,8 +3368,7 @@ kumbhāṇḍā rākṣasāścāpi nāgāśca garuḍā api|
 yatayo yoginaścāpi tathānyecāpyupāsakāḥ|  
 brāhmaṇā kṣatriyāścāpi rājānopi mahībhṛtaḥ||14||
 
-vaiśyāśca mantriṇo'mātyā bhṛtyā sainyādhipāgaṇā apiḥ
-
+vaiśyāśca mantriṇo'mātyā bhṛtyā sainyādhipāgaṇā apiḥ  
 śilpino vaṇijaścāpi sārthavāho mahājanāḥ||15||
 
 paurā jānapadā grāmyānaigamāḥ pārvatā api|  
@@ -3906,8 +3926,7 @@ iti śrīsvayaṃbhūdharmmadhātuvāgīśvara guptikṛta pravarttano nāma sap
 
 ## Aṣṭama adhyāyaḥ
 
-aṣṭama adhyāyaḥ
-
+aṣṭama adhyāyaḥ  
 svayambhūcaityāśramanāma sādhanāsuvṛṣṭicaraṇo nāma
 
 atha sa bhagavāñchāstā sa samādherutthitaḥ punaḥ|  
@@ -3931,8 +3950,7 @@ bhadraśrīsadguṇādhīrā babhūvurbodhicāriṇaḥ||6||
 evameṣāṃ prasiddhābhūdṛddhisiddhiguṇārthadā|  
 ṛddhāsphītā subhikṣā śrīsamāśrayābhiśobhitāḥ||7||
 
-tenātra yogino vijñā yatayo brahmacāriṇaḥ
-
+tenātra yogino vijñā yatayo brahmacāriṇaḥ  
 smṛtvā dhyātvā kuleśānaṃ samārādhya samāśrayan||8||
 
 tathānye'pi sulokāśca samāgatya prasāditāḥ|  
@@ -4183,8 +4201,7 @@ yadyatra nṛpatiḥ samyaga vicārya pramādataḥ||
 
 svayaṃ kāmasukhānyeva bhuktvā caradyathecchayā||90||
 
-tathā sarve'pi lokāśca nṛpacaryānucāriṇaḥ
-
+tathā sarve'pi lokāśca nṛpacaryānucāriṇaḥ  
 bhuktvā kāmasukhānyeva pracareyuryathecchayā||91||
 
 tadā tatra mahotpātaṃ pravarttat pāpato dhruvaṃ|  
@@ -4250,8 +4267,7 @@ saṃbuddhaguṇasatsaukhyaṃ cāraya poṣadhaṃ vrataṃ||111||
 eteṣāṃ ca triratnādidevānāṃ bhajanaṃ sadā|  
 kārayitvā mahotsāhairbodhimārge pracāraya||112||
 
-tadaitatpuṇyabhāvena sarvatrāpi caracchubhaṃ
-
+tadaitatpuṇyabhāvena sarvatrāpi caracchubhaṃ  
 tadā sarvamahotpātaṃ sarvatra vilayaṃ vrajet||113||
 
 tadā brahmamarendrādyāḥ sarve lokādhipā api|  
@@ -4603,8 +4619,7 @@ iti svayambhū caityāśramanāmasādhanasuvṛṣṭicāraṇo nāmāṣṭamo'
 
 ## Navama adhyāyaḥ
 
-navama adhyāyaḥ
-
+navama adhyāyaḥ  
 śrīmahācārya śāntikaraguṇasaṃsiddhimahātmyānubhāva prakathanapravartano nāma
 
 atha maitreya ālokya samutthāya kṛtāñjaliḥ|  
@@ -4858,8 +4873,7 @@ iti śrīmahācāryaśāntikaraguṇasaṃsiddhimāhātmyānubhāvaprakathanapra
 
 ## Daśama adhyāyaḥ
 
-daśama adhyāyaḥ
-
+daśama adhyāyaḥ  
 śrī dharmmadhātusvayambhūtpattidharmmamāhātmyasubhāṣitasūtraṃ nāma
 
 athāsau bhagavān bhūyo maitreyaṃ taṃ mahāmatiṃ|  

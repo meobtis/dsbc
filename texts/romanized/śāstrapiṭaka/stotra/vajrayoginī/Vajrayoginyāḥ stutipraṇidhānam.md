@@ -1,10 +1,13 @@
 ---
 title: Vajrayoginyāḥ stutipraṇidhānam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vajrayoginī
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 217
 source_url: https://www.dsbcproject.org/canon-text/book/217
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -29,7 +32,8 @@ vajrayoginyāḥ stutipraṇidhānam
 
 siddhācārya-virūpādaviracitam
 
-om namaḥ śrī vajrayoginyai, namobuddhadharmasaṃghebhyaḥ, namo gurubuddhabodhisattvebhyaḥ, namo locanādidaśavajravilāsinībhyaḥ, namo yamāntakādidaśakrodhavīrebhyaḥ saprajñebhyaḥ |  
+om namaḥ śrī vajrayoginyai, namobuddhadharmasaṃghebhyaḥ, namo gurubuddhabodhisattvebhyaḥ, namo locanādidaśavajravilāsinībhyaḥ, namo yamāntakādidaśakrodhavīrebhyaḥ saprajñebhyaḥ |
+
 om o ā hūṃ iti kāyavākacita indriyavijñānāni, vākacittāni manovijñānāni, paracittajñānābhijñā, parakāyapraveśābhijñā puṇḍarīkeṣu nābhisthe raktasūrya maṇḍalaḥ || 1 ||
 
 dharmodayā padmamadhye sindūrāruṇarūpiṇī |  

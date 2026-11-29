@@ -1,10 +1,13 @@
 ---
 title: Vajravilāsinīsādhanāstavaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vajrayoginī
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 213
 source_url: https://www.dsbcproject.org/canon-text/book/213
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -27,46 +30,34 @@ technical_details:
 
 vajravilāsinīsādhanāstavaḥ
 
-ravivikasvarabhāsvarasundarī-
-
+ravivikasvarabhāsvarasundarī-  
 prabalakeśarasaṃvarakarṇikāt |  
-udayamastakaśṛṅgasamullasa-
-
+udayamastakaśṛṅgasamullasa-  
 nnavasupūrṇaśaśāṅkakarāṅkitām || 1 ||
 
-vividhapuṣparasāsavavedyapi
-
+vividhapuṣparasāsavavedyapi  
 drutavilambitamadhyanadaddhvaniḥ |  
-alirupetya niśārdhamahotsave
-
+alirupetya niśārdhamahotsave  
 dhayati tadgatadhīriti vismayaḥ || 2 ||
 
-udayate'stamupaiti niśākaraḥ
-
+udayate'stamupaiti niśākaraḥ  
 punarato'pyudayācalamaulitām |  
-ubhayakoṭikalāpinirīkṣaṇe
-
+ubhayakoṭikalāpinirīkṣaṇe  
 na ca śaśī na vibhāti divākaraḥ || 3 ||
 
-ravirudeti sarojadalāntare
-
+ravirudeti sarojadalāntare  
 śikharato'pi vidhuḥ pravilīyate |  
-vrajati cordhvamasau vaḍavānalo
-
+vrajati cordhvamasau vaḍavānalo  
 gilati rāhuradhaḥ śaśibhāskarau || 4 ||
 
-kamalinīkamalāsanalocana-
-
+kamalinīkamalāsanalocana-  
 prakaṭagocaragocaramīlanam |  
-prathamamaṅgamidaṃ kuliśāmbuja-
-
+prathamamaṅgamidaṃ kuliśāmbuja-  
 dvayanimīlanamatra tato'param || 5 ||
 
-sapadi sādhakabījanigharṣaṇāt
-
+sapadi sādhakabījanigharṣaṇāt  
 tritayamambarameti caturthakam |  
-sahajamakṣayadhāmakalāvalī-
-
+sahajamakṣayadhāmakalāvalī-  
 kalitakālavilāpanaleliham || 6 ||
 
 yadi suśikṣitavajravilāsinīgurumukhādhigamo'dhigato bhavet |  

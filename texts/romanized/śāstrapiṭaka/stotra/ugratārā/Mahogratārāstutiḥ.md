@@ -1,10 +1,13 @@
 ---
 title: Mahogratārāstutiḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/ugratārā
 category_path: Romanized»śāstrapiṭaka»stotra»ugratārā
 book_id: 202
 source_url: https://www.dsbcproject.org/canon-text/book/202
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -29,11 +32,9 @@ mahogratārāstutiḥ
 
 om namaḥ śrī ugratārāyai
 
-prakaṭavikaṭadaṃṣṭrā ghorarudrāṭṭahāsā
-
+prakaṭavikaṭadaṃṣṭrā ghorarudrāṭṭahāsā  
 naraśirakṛtamālā meghagambhīrarāvā |  
-tribhuvanajanadhātrī khaḍgavinyastahastā
-
+tribhuvanajanadhātrī khaḍgavinyastahastā  
 karakaratikapālā pātu va ugratārā ||
 
 ghorarūpe mahārāve sarvaśatrukṣayaṅkari |  

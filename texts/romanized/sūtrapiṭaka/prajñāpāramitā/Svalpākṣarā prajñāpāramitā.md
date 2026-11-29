@@ -1,16 +1,18 @@
 ---
 title: Svalpākṣarā prajñāpāramitā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/prajñāpāramitā
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 75
 source_url: https://www.dsbcproject.org/canon-text/book/75
+source_edition: 'Mahāyāna-sūtra-saṃgrahaḥ ( part 1). ed. Vaidya, P.L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1961.'
 chapters_count: 1
 bibliography:
   Title: Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
   Editor: Vaidya, P.L
-  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit
-    Learning
+  Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
   Year: '1961'
   Book in Other version: N/A
@@ -37,9 +39,11 @@ atha khalu bhagavān āryāvalokiteśvarāya bodhisattvāya mahāsattvāya mahā
 
 atha khalu āryāvalokiteśvaro bodhisattvo mahāsattvo bhagavantametadavocat-tena hi sugata bhāṣatu sarvasattvānāmarthāya hitāya sukhāya ca||
 
-atha khalu bhagavāṃstasyāṃ velāyāṃ sarvaduḥkhapramocano nāma samādhiṃ samāpadyate sma, yasya ca samādhiṃ samāpannasya bhagavata ūrṇākośavivarāllavādanekāni raśmikoṭiniyutaśatasahasrāṇi niścaranti sma| taiśca raśmibhiḥ sarvabuddhakṣetrāṇi parisphuṭānyabhūvan| ye ca sattvāstayā prabhayā spṛṣṭāḥ, te sarve niyatā abhūvannanuttarāya samyaksaṃbodhau| yāvannārakāḥ sattvāḥ *  *  * sarve ca buddhakṣetrāṇi ṣaḍvikāraṃ praviceluḥ| divyāni ca candanacūrṇavarṣāṇi tathāgatapādamūlaṃ vavarṣuḥ||
+atha khalu bhagavāṃstasyāṃ velāyāṃ sarvaduḥkhapramocano nāma samādhiṃ samāpadyate sma, yasya ca samādhiṃ samāpannasya bhagavata ūrṇākośavivarāllavādanekāni raśmikoṭiniyutaśatasahasrāṇi niścaranti sma| taiśca raśmibhiḥ sarvabuddhakṣetrāṇi parisphuṭānyabhūvan| ye ca sattvāstayā prabhayā spṛṣṭāḥ, te sarve niyatā abhūvannanuttarāya samyaksaṃbodhau| yāvannārakāḥ sattvāḥ \* \* \* sarve ca buddhakṣetrāṇi ṣaḍvikāraṃ praviceluḥ| divyāni ca candanacūrṇavarṣāṇi tathāgatapādamūlaṃ vavarṣuḥ||
 
-atha khalu bhagavāṃstasyāṃ velāyāṃ prajñāpāramitāṃ bhāṣate sma| tadyathā-bodhisattvena mahāsattvena samacittena bhavitavyam| sarvasattveṣu maitracittena bhavitavyam| kṛtajñena bhavitavyam| kṛtavedinā ca bhavitavyam| sarvapāpaviratacittena bhavitavyam| idaṃ ca prajñāpāramitāhṛdayamāgrahītavyam-namo ratnatrayāya| namaḥ śākyamunaye tathāgatāya arhate samyaksaṃbuddhāya| tadyathā-oṃ mune mune mahāmunaye svāhā|| asyāḥ prajñāpāramitāyā lābhāt mayā anuttarā samyaksaṃbodhiranuprāptā| sarvabuddhāśca ato niryātāḥ|| mayā api iyameva prajñāpāramitā śrutā mahāśākyamunestathāgatasya sākṣāt| tena hi tvaṃ sarvabodhisattvānāmagrato buddhatve ca vyākṛtaḥ-bhaviṣyasi tvaṃ māṇava anāgate'dhvani sa(mantaraśmisamu)dgataḥ śrīkūṭarājā nāma tathāgato'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devānāṃ ca manuṣyāṇāṃ ca buddho bhagavān| [badiyamapi ?] ye idaṃ nāmadheyaṃ śroṣyanti dhārayiṣyanti vācayiṣyanti likhayayiṣyanti, parebhyaśca vistareṇa saṃprakāśayiṣyanti, pustakalikhitamapi kṛtvā gṛhe dhārayiṣyanti pūjayiṣyanti, te sarve alpopāyena alpaśravaṇena ca tathāgatā bhaviṣyanti| tadyathā-oṃ jeya jeya padmābhe avame avame sarasaraṇi dhiridhiri devatā anupālani yuddhottāriṇi paracakranivāriṇi pūraya pūraya bhagavati sarva āśā mama ca sarvasattvānāṃ ca| sarvakarmāvaraṇāni viśodhaya, buddhādhiṣṭhite svāhā|| iyaṃ sā kulaputra paramārthaprajñāpāramitā sarvabuddhānāṃ jananī bodhisattvamātā (bodhidātrī) pāpahārakā| sarvabuddhairapi na śaknoti asyānuśaṃsā vaktuṃ yāvatkalpakoṭiśatairapi| anayā paṭhitamātreṇa sarvaparṣanmaṇḍalābhiṣiktā bhavanti, sarve ca mantrāḥ abhimukhā bhavanti||
+atha khalu bhagavāṃstasyāṃ velāyāṃ prajñāpāramitāṃ bhāṣate sma| tadyathā-bodhisattvena mahāsattvena samacittena bhavitavyam| sarvasattveṣu maitracittena bhavitavyam| kṛtajñena bhavitavyam| kṛtavedinā ca bhavitavyam| sarvapāpaviratacittena bhavitavyam| idaṃ ca prajñāpāramitāhṛdayamāgrahītavyam-namo ratnatrayāya| namaḥ śākyamunaye tathāgatāya arhate samyaksaṃbuddhāya| tadyathā-oṃ mune mune mahāmunaye svāhā|| asyāḥ prajñāpāramitāyā lābhāt mayā anuttarā samyaksaṃbodhiranuprāptā| sarvabuddhāśca ato niryātāḥ|| mayā api iyameva prajñāpāramitā śrutā mahāśākyamunestathāgatasya sākṣāt| tena hi tvaṃ sarvabodhisattvānāmagrato buddhatve ca vyākṛtaḥ-bhaviṣyasi tvaṃ māṇava anāgate'dhvani sa(mantaraśmisamu)dgataḥ śrīkūṭarājā nāma tathāgato'rhan samyaksaṃbuddho vidyācaraṇasaṃpannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devānāṃ ca manuṣyāṇāṃ ca buddho bhagavān|
+
+[badiyamapi ?] ye idaṃ nāmadheyaṃ śroṣyanti dhārayiṣyanti vācayiṣyanti likhayayiṣyanti, parebhyaśca vistareṇa saṃprakāśayiṣyanti, pustakalikhitamapi kṛtvā gṛhe dhārayiṣyanti pūjayiṣyanti, te sarve alpopāyena alpaśravaṇena ca tathāgatā bhaviṣyanti| tadyathā-oṃ jeya jeya padmābhe avame avame sarasaraṇi dhiridhiri devatā anupālani yuddhottāriṇi paracakranivāriṇi pūraya pūraya bhagavati sarva āśā mama ca sarvasattvānāṃ ca| sarvakarmāvaraṇāni viśodhaya, buddhādhiṣṭhite svāhā|| iyaṃ sā kulaputra paramārthaprajñāpāramitā sarvabuddhānāṃ jananī bodhisattvamātā (bodhidātrī) pāpahārakā| sarvabuddhairapi na śaknoti asyānuśaṃsā vaktuṃ yāvatkalpakoṭiśatairapi| anayā paṭhitamātreṇa sarvaparṣanmaṇḍalābhiṣiktā bhavanti, sarve ca mantrāḥ abhimukhā bhavanti||
 
 atha āryāvalokiteśvaro bodhisattvo mahāsattvo bhagavantametadavocat- kena kāraṇena bhagavan iyaṃ svalpākṣarā prajñāpāramitā ? bhagavānāha-alpopāyatvāt| ye'pi sattvā mandāsvādāḥ, te'pi imāṃ prajñāpāramitāṃ svalpākṣarāṃ dhārayiṣyanti vācayiṣyanti likhiṣyanti likhayiṣyanti, te sarve alpopāyena bodhiparāyaṇā bhaviṣyanti| anena kāraṇena kulaputra iyaṃ saṃkṣiptā svalpākṣarā prajñāpāramitā||
 

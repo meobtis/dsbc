@@ -1,10 +1,13 @@
 ---
 title: Pratītyasamutpādahṛdayavyākhyānam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 249
 source_url: https://www.dsbcproject.org/canon-text/book/249
+source_edition: 'Pratityasamutpadahrdaya and aryadharmadhatugarbhavivarana. ed. Namdrol, Gyaltsen. Sarnath: Central Institute of Higher Tibetan Studies, 1997.'
 chapters_count: 1
 bibliography:
   Title: Pratityasamutpadahrdaya and aryadharmadhatugarbhavivarana
@@ -25,14 +28,13 @@ technical_details:
 
 # Pratītyasamutpādahṛdayavyākhyānam
 
-pratītyasamutpādahṛdayavyākhyānam
-
+pratītyasamutpādahṛdayavyākhyānam  
 ācārya nāgārjunakṛtam
 
-iha kaścit śuśrūṣamāṇaḥ śramaṇaḥ śravaṇa dhāraṇohāpohaśaktisampannaḥ śiṣya ācāryasya pāda [mūla] māgamya tathāgataśāsanamārabhya evaṃ pṛṣṭavān-bhagavan atra
+iha kaścit śuśrūṣamāṇaḥ śramaṇaḥ śravaṇa dhāraṇohāpohaśaktisampannaḥ śiṣya ācāryasya pāda [mūla] māgamya tathāgataśāsanamārabhya evaṃ pṛṣṭavān-bhagavan atra dvādaśa ye'ṅgaviśeṣā muninoddiṣṭāḥ pratītyasambhūtāḥ|
 
-dvādaśa ye'ṅgaviśeṣā muninoddiṣṭāḥ pratītyasambhūtāḥ|  
-kva teṣāṃ saṅgraha iti śrotumicchāmi| iti|  
+kva teṣāṃ saṅgraha iti śrotumicchāmi| iti|
+
 tasya teṣāṃ dharmāṇāṃ tattvavubhutsāmavetya ācārya idamuktavān
 
 teṃ kleśakarmaduḥkheṣu saṅgṛhītāstriṣu [yathāvan]||1||
@@ -41,13 +43,18 @@ tatra daśa ca dvau ca dvādaśa| aṅgānyeva viśeṣā aṅgaviśeṣāḥ| r
 
 pṛcchati| ke punaste kleśāḥ| kiṃ karma| kiṃ duḥkham yeṣu ime pratyayaviśeṣāḥ saṅgrahaṃ gacchanti| āha-
 
-ādyāṣṭamanavamāḥ syuḥ kleśāḥ|  
-dvādaśāṅgaviśeṣāṇāṃ [madhye] ādyā avidyā, aṣṭamī tṛṣṇā, navamamupādānam ime trayaḥ kleśasaṅgṛhītāḥ pratyavagantavyāḥ| kiṃ karma|  
-karma dvitīyadaśamau ca|  
-saṃskāro dvitīyaḥ bhavo daśamaḥ| [imā] dvau dharmau karmasaṅgṛhītau veditavyau|  
+ādyāṣṭamanavamāḥ syuḥ kleśāḥ|
+
+dvādaśāṅgaviśeṣāṇāṃ [madhye] ādyā avidyā, aṣṭamī tṛṣṇā, navamamupādānam ime trayaḥ kleśasaṅgṛhītāḥ pratyavagantavyāḥ| kiṃ karma|
+
+karma dvitīyadaśamau ca|
+
+saṃskāro dvitīyaḥ bhavo daśamaḥ| [imā] dvau dharmau karmasaṅgṛhītau veditavyau|
+
 śeṣāḥ sapta ca duḥkham
 
-karmakleśasaṅgṛhītānā [maṅga] viśeṣāṇāṃ ye śeṣā [aṅga] viśeṣāḥ sapta ca te duḥkha [saṅgṛhītā] veditavyāḥ| tadyathā vijñānaṃ nāmarūpaṃ ṣaḍāyatanaṃ sparśo vedanā jātijarāmaraṇam| ca śabdaḥ priyaviyogāpriyasaṃyogeṣṭavighātaduḥkhāni sañcinoti|  
+karmakleśasaṅgṛhītānā [maṅga] viśeṣāṇāṃ ye śeṣā [aṅga] viśeṣāḥ sapta ca te duḥkha [saṅgṛhītā] veditavyāḥ| tadyathā vijñānaṃ nāmarūpaṃ ṣaḍāyatanaṃ sparśo vedanā jātijarāmaraṇam| ca śabdaḥ priyaviyogāpriyasaṃyogeṣṭavighātaduḥkhāni sañcinoti|
+
 trisaṅgrahā dvādaśa tu dharmāḥ||2||
 
 atra ete dvādaśa dharmāḥ karmakleśaduḥkhā[khyā] veditavyāḥ| [anyūnā] dhikajñapanārthastu śabdaḥ| etāvanta eveme sūtrāntanirdiṣṭā nātaḥ paramastīti parigaṇitam||2||
@@ -56,14 +63,17 @@ pṛcchati| kleśakarmaduḥkhānā[meṣāṃ] kutaḥ kimutpadyata iti vyākhy
 
 tribhyā bhavati dvandvam
 
-kleśākhyebhyastribhyaḥ karmākhyaṃ dvandvamutpadyate|  
+kleśākhyebhyastribhyaḥ karmākhyaṃ dvandvamutpadyate|
+
 dvandvātprabhavanti sapta
 
-duḥkhākhyāḥ pūrvanirdiṣṭāḥ|  
+duḥkhākhyāḥ pūrvanirdiṣṭāḥ|
+
 saptabhyaḥ|  
 traya udbhavanti
 
-kleśākhyāḥ| tebhyastribhyaḥ kleśebhyaśca dvandvamutpadyate|  
+kleśākhyāḥ| tebhyastribhyaḥ kleśebhyaśca dvandvamutpadyate|
+
 bhūyastadeva tu bhramati bhavacakram||3||
 
 bhavāḥ kāmarūpārūpyasaṃśabditāḥ| [te ca] anavasthānāccakrabhūtāḥ| teṣu pṛthagjano loka eva paribhramati| tuśabdaśca aniyatajñāpanārthaḥ| yathā cakramanupūrvyāṃ paribhramati| na tathā triṣu bhaveṣūtpattiḥ| [kiṃ tarhi] niyamo nāstīti jñāpayati||3||
@@ -74,8 +84,10 @@ hetuphalañca hi jagat
 
 prajñaptiṃ vihāya
 
-anyo nāsti kaścidiha sattvaḥ|  
-paramārthataḥ kalpitaḥ| kalpitaśca nāsti| kalpitamātraviṣaye (kāma) iṣṭadravyaṃ sat na yujyate|  
+anyo nāsti kaścidiha sattvaḥ|
+
+paramārthataḥ kalpitaḥ| kalpitaśca nāsti| kalpitamātraviṣaye (kāma) iṣṭadravyaṃ sat na yujyate|
+
 pṛcchati| yadyevam, tarhi asmāllokāt kaḥ paralokaṃ saṅkrāmati| āha| asmāllokātparalokaṃ sūkṣmo'ṇurapi na saṅkrāmati| atha ca
 
 śūnyebhya eva śūnyā dharmāḥ prabhavanti dharmebhyaḥ||4||
@@ -84,22 +96,23 @@ pṛcchati| yadyevam, tarhi asmāllokāt kaḥ paralokaṃ saṅkrāmati| āha| 
 
 atra svabhāvato'nātmadharmebhya eva svabhāvato'nātmadharmāḥ prabhavanti ityatra ko dṛṣṭāntaḥ| atrocyate-
 
-svādhyāyadīpamudrādarpaṇaghoṣārkakāntabījāmlaiḥ|  
-ebhyo dṛṣṭāntebhyaḥ kalpitebhyo'pi svabhāvato'nātmanaśca paralokasiddhirveditavyā| tadyathā-gurumukhāduścaritā yadi śiṣyaṃ saṅkrāmanti| guruṇoccaritāstadvirāhatā api syuriti na saṅkrāmanti| śiṣyeṇa proktamapi nānyato'sti| ahetubhūtatvāt| yathā gurumukhāduccaritāḥ tathā maraṇāṃśikacittamapi| śāśvata [ākhya] doṣaḥ syāt paraloke na saṅkramaḥ| paraloko'pi nānyato bhavati| ahetudoṣasattvāt| yathā guruṇoccāritahetoḥ śiṣyeṇo [ccāritaḥ] sa eva anyo vā iti na nirṇetuṃ śakyate| tathā maraṇacittaṃ pratītya aupapattyaṃśikaṃ cittamapi tadeva tāto'nyadvā iti na vaktuṃ śakyate| tathā| yathā pradīpātpradīpaḥ, mukhāt darpaṇe pratibimbamutpadyate| mudrātaḥ pratimudrotpadyate| arkakāntādagniḥ bījādaṅkuraphalāni amlarasāt rasavatpunaḥ, śabdātpratiśrutkaścotpadyate| te ca ta eva vā tato'nye vā iti na jñātuṃ śakyate| tathā-
+svādhyāyadīpamudrādarpaṇaghoṣārkakāntabījāmlaiḥ|
 
-skandhapratisandhirasaṅkramaśca vidvadbhiravadhāryau||5||
+ebhyo dṛṣṭāntebhyaḥ kalpitebhyo'pi svabhāvato'nātmanaśca paralokasiddhirveditavyā| tadyathā-gurumukhāduścaritā yadi śiṣyaṃ saṅkrāmanti| guruṇoccaritāstadvirāhatā api syuriti na saṅkrāmanti| śiṣyeṇa proktamapi nānyato'sti| ahetubhūtatvāt| yathā gurumukhāduccaritāḥ tathā maraṇāṃśikacittamapi| śāśvata [ākhya] doṣaḥ syāt paraloke na saṅkramaḥ| paraloko'pi nānyato bhavati| ahetudoṣasattvāt| yathā guruṇoccāritahetoḥ śiṣyeṇo [ccāritaḥ] sa eva anyo vā iti na nirṇetuṃ śakyate| tathā maraṇacittaṃ pratītya aupapattyaṃśikaṃ cittamapi tadeva tāto'nyadvā iti na vaktuṃ śakyate| tathā| yathā pradīpātpradīpaḥ, mukhāt darpaṇe pratibimbamutpadyate| mudrātaḥ pratimudrotpadyate| arkakāntādagniḥ bījādaṅkuraphalāni amlarasāt rasavatpunaḥ, śabdātpratiśrutkaścotpadyate|
 
-tatra pañcaskandhā rūpavedanāsaṃjñāsaṃskāravijñānākhyāḥ skandhāḥ| teṣāṃ pratisandhirniṣiddhaḥ| hetorhi phalamanyadutpadyate|  
+te ca ta eva vā tato'nye vā iti na jñātuṃ śakyate|  
+tathāskandhapratisandhirasaṅkramaśca vidvadbhiravadhāryau||5||
+
+tatra pañcaskandhā rūpavedanāsaṃjñāsaṃskāravijñānākhyāḥ skandhāḥ| teṣāṃ pratisandhirniṣiddhaḥ| hetorhi phalamanyadutpadyate|
+
 asmāt lokātparalokaṃ na ko'pi bhāvaḥ sūkṣmo'pi saṅkrāmati| evaṃ cakrabhramaṇaṃ bhrāntivikalpavāsanayā samutpadyate| anta iti tu viparyayaḥ| tato nivartayitavyam| anityaduḥkhaśūnyānātmabhāvān na nityabhāvān vyāmuhyāt| asati vyāmohe na rāgaḥ| asati rāge na dveṣaḥ| asati dveṣe na karma karoti| asati karmaṇi nopādīyate bhāvaḥ| asatyupādāne na bhavamabhisaṃskaroti| asati bhave na jātiḥ| asatyāṃ jātau na kāyacittayorduḥkhaṃ bhaveta| evamacintyāt taddhetupañcakānnānyatphalamutpadyate| ayaṃ mokṣo veditavyaḥ| evaṃ śāśvatocchedādidurdṛṣṭayo'panītā bhavanti||5||
 
-atra dvau ślokau bhavataḥ-
-
+atra dvau ślokau bhavataḥ-  
 ya ucchedaṃ prakalpayatyatisūkṣme'pi vastuni|  
 pratītyasambhavasyārthamavijñaḥ sa na paśyati||6||
 
 nāpaneyamataḥ kiñcitprakṣepyaṃ nāpi kiñcana|  
 bhūtaśca bhūtato dṛṣṭvā bhūtadarśī vimucyate||7||
 
-ācārya nāgārjunakṛtaṃ
-
+ācārya nāgārjunakṛtaṃ  
 pratītyasamutpādahṛdayavyākhyānaṃ samāptam|

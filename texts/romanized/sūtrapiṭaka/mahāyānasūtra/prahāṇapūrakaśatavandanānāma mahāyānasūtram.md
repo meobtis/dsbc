@@ -1,6 +1,8 @@
 ---
 title: prahāṇapūrakaśatavandanānāma mahāyānasūtram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: sūtrapiṭaka/mahāyānasūtra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 906
@@ -25,19 +27,17 @@ technical_details:
 
 # prahāṇapūrakaśatavandanānāma mahāyānasūtram
 
-p.1
-
 prahāṇapūrakaśatavandanānāma mahāyānasūtram
 
-namaḥ sādaram anantāparyantāsu daśasu dikṣu triṣu kāleṣu gacchadbhyo virājamānebhyo buddha-bodhisattvebhyoḥ saparivārebhyo'śeṣaprasarasthebhyaḥ samastatriratnebhyaḥ ||1|| namaḥ sādaraṁ daśadigavasthebhyaḥ samastabuddhebhyaḥ ||2|| namaḥ pūrvadiśāyāḥ tathāgataratnasambhavāya ||3|| namo dakṣiṇadiśāyāḥ aśokaśriye tathāgatabuddhāya ||4|| namaḥ paścimadiśāyāḥ ratnārciṣe tathāgatabuddhāya ||5|| namaḥ uttaradiśāyāḥ jinendrāya tathāgatabuddhāya ||6|| namaḥ īśānakoṇasya śrīparamasamādhihastine tathāgatabuddhāya ||7|| namaḥ āgneyakoṇasya paramapadmāya tathāgatabuddhāya ||8|| namo nairṛtyakoṇasya paramasūryamaṇḍalāvabhāsāya tathāgatabuddhāya ||9|| namaḥ vāyavyakoṇasya śrīparamacchatrāya tathāgatabuddhāya ||10|| namaḥ adhodiśāyāḥ śrīpadmāya tathāgatabuddhāya ||11|| namaḥ ūrdhvadiśāyāḥ śrī - ānandāya tathāgatabuddhāya ||12|| namaḥ punaḥ purvadiśāyāḥ akṣobhyāya tathāgatabuddhāya ||13|| namo dakṣiṇadiśāyāḥ ratnasambhavāya tathāgatabuddhāya ||14|| namaḥ paścimadiśāyāḥ amitābhāya tathāgatabuddhāya ||15|| namo dakṣiṇadiśāyāḥ amoghasiddhaye tathāgatabuddhāya ||16||
+namaḥ sādaram anantāparyantāsu daśasu dikṣu triṣu kāleṣu gacchadbhyo virājamānebhyo buddha-bodhisattvebhyoḥ saparivārebhyo'śeṣaprasarasthebhyaḥ samastatriratnebhyaḥ ||1|| namaḥ sādaraṁ daśadigavasthebhyaḥ samastabuddhebhyaḥ ||2|| namaḥ pūrvadiśāyāḥ tathāgataratnasambhavāya ||3|| namo dakṣiṇadiśāyāḥ aśokaśriye tathāgatabuddhāya ||4|| namaḥ paścimadiśāyāḥ ratnārciṣe tathāgatabuddhāya ||5|| namaḥ uttaradiśāyāḥ jinendrāya tathāgatabuddhāya ||6|| namaḥ īśānakoṇasya śrīparamasamādhihastine tathāgatabuddhāya ||7|| namaḥ āgneyakoṇasya paramapadmāya tathāgatabuddhāya ||8|| namo nairṛtyakoṇasya paramasūryamaṇḍalāvabhāsāya tathāgatabuddhāya ||9||
+
+namaḥ vāyavyakoṇasya śrīparamacchatrāya tathāgatabuddhāya ||10|| namaḥ adhodiśāyāḥ śrīpadmāya tathāgatabuddhāya ||11|| namaḥ ūrdhvadiśāyāḥ śrī - ānandāya tathāgatabuddhāya ||12|| namaḥ punaḥ purvadiśāyāḥ akṣobhyāya tathāgatabuddhāya ||13|| namo dakṣiṇadiśāyāḥ ratnasambhavāya tathāgatabuddhāya ||14|| namaḥ paścimadiśāyāḥ amitābhāya tathāgatabuddhāya ||15|| namo dakṣiṇadiśāyāḥ amoghasiddhaye tathāgatabuddhāya ||16||
 
 namo harṣarājavīradṛḍhasenāya tathāgatabuddhāya ||17|| namaḥ amitāyustathāgatabuddhāya ||18|| namaḥ akṣobhyāya tathāgatabuddhāya ||19|| namo bhaiṣajyaguruvaiḍūryaprabharājāya tathāgatabuddhāya ||20|| namaḥ suvikasitaśālapuṣpendrarājāya tathāgatabuddhāya ||21|| nama śākyamunaye tathāgatabuddhāya ||22|| namo ratnaśrīrājāya tathāgatabuddhāya ||23|| namo ratnabhadrāya tathāgatabuddhāya ||24|| namo vairocanāya tathāgatabuddhāya ||25|| namo vikasitotpalagandha-rājaketave tathāgatabuddhāya ||26||
 
 namaḥ kāṣāyadhvajalokasya vajragarbhapramardine suvinītathāgatabuddhāya ||27|| namaḥ akaivarta-cakravarjitalokasya atyavaśyapadmavikasitakāyatathāgatabuddhāya 28|| namo virajaskalokasya tathāgatasiṁhāya ||29|| namaḥ ābhāsalokasya ratnacūḍatathāgatabuddhāya ||30|| namaḥ suprabhalokasya vairocanatathāgatabuddhāya ||31|| namo duḥsamatikramalokasya dharmaprabhāsātivistarakāyāya tathāgatabuddhāya ||32|| namaḥ subhadralokasya sarvajñamatiprabhāsarājatathāgatabuddhāya ||33|| namaḥ ādarśamaṇḍalaghoṣalokasya candracittatathāgatabuddhāya ||34|| namaḥ śrīpadmalokasya śrībhadraparyantaṁ sarvatathāgatabuddhebhyaḥ ||35||
 
 namaḥ candraprabhatathāgatabuddhāya ||36|| namaḥ mahācārutathāgatabuddhāya ||37|| namaḥ lokamaṇḍalasya indrarājatathāgatabuddhāya ||38|| namaḥ ānandacakṣuṣe tathāgatabuddhāya ||39|| namaḥ śrīsāgaratathāgatabuddhāya ||40|| namaḥ svarṇarūpatathāgatabuddhāya ||41|| namaḥ ānandaguṇaprabhatathāgatabuddhāya ||42|| namaḥ sakalapraṇidhānasambhavātiratnatejase viśiṣṭarājatathāgatabuddhāya ||43|| namaḥ kīrtighoṣarājatathāgatabuddhāya ||44|| namaḥ jñānavajrasāgarendratathāgatabuddhāya ||45|| namo vilocanatathāgatabuddhāya ||46|| namaḥ uṣṇīṣavate tathāgatabuddhāya ||47||
-
-p.2
 
 namaḥ aśeṣendrāya tathāgatabuddhāya ||48|| namo viparītaśraddhānirhārakatathāgatabuddhāya ||49|| namaḥ kanakamunaye tathāgatabuddhāya ||50|| namaḥ kāśyapatathāgatabuddhāya ||51|| namaḥ samastebhyaḥ atītabuddhebhyaḥ ||52|| namaḥ samastavirājamānapratyutpannabuddhebhyaḥ ||53|| namaḥ samastebhyaḥ anāgatatathāgatabuddhebhyaḥ ||54||
 
@@ -51,32 +51,32 @@ namo bodhisattvasamantāvalokiteśvarāya ||87|| namo bodhisattvamaitreyāya ||8
 
 namo mahāprajñeṣu agrāya āryaśārīputrāya ||98|| namo maharddhimatām agrāya āryamaudgalyāyanāya ||99|| namo mahāśrutānām agrāya āryānandāya ||100|| namo dhūtaguṇeṣu śreṣṭhāya āryakāśyapāya ||101|| namaḥ śikṣādarakeṣu śreṣṭhāya āryadhanadattadharāya ||102|| namoḥ vinayadhareṣu śreṣṭhāya ārya-upālaye ||103|| namaḥ cakṣurbhūtāya ṛddhiṣu śreṣṭhāya āryāniruddhāya ||104|| namaḥ praśnottareṣu śreṣṭhāya āryasubhūtaye ||105||
 
-p.3
-
 namaḥ samastāryāvartasya saṅghebhyaḥ ||106|| namaḥ samastāryapratyekabuddhebhyaḥ ||107|| namaḥ samastāsu daśadikṣu virājamānāya saṅghebhyaḥ ||108||
 
-śraddhāya ratnatritayaṁ praṇamya
-
+śraddhāya ratnatritayaṁ praṇamya  
 pāpakṣatiḥ puṇyacayasya vṛddhiḥ |  
-prāptaṁ ca kiñcid bhagavadvacobhyaḥ
-
+prāptaṁ ca kiñcid bhagavadvacobhyaḥ  
 bhavetsa siddho hi guṇairviśiṣṭaiḥ ||
 
-namo daśadiśāṁ triratnebhyaḥ, teṣāṁ stutiṁ praśaṁsāṁ ca karomi, dṛṣṭvā parīkṣaṇaṁ karomi, bodhisattvānāṁ vistareṇa prāptānāṁ puṇyānāṁ asamasamavibhinnottamapūjāpramukhaparamaviśiṣṭabhadrapraṇīta-anuttareṇa ca asamasamaḥ daśadiśāṁ samastabhājanalokaḥ pūrṇatayā cūlikābaddhaṁ kṛtvā dharmapūjāsahitaṁ aśeṣa - niḥśeṣa - niravaśeṣatriratnāni aparāntakoṭiniṣṭhāni sadā nirantaraṁ pūjayitvā pāṭhaṁ karomi, samarpya ca yācanāṁ karomi, satkaromi, gurūkaromi, ādaraṁ karomi, abhirādhanāṁ ca karomi |  
-mayā asmin janmani anādi - anantajanmasu ca tribhave saṁsāre saṁsaratā rāgadveṣamohatrayavaśatayā kāya - vāk - cittaiḥ daśākuśalāni pañca ānantaryādīni kṛtāni, samastavacanaviruddhāni akuśalapāpakarmāṇi mayā kṛtāni kāritāni syuḥ anyaiḥ kriyamāṇāni anumoditāni bhaveyuḥ tāni rajomātrāṇi leśamātrāṇyapi samastāni pratideśayāmi, āviṣkaromi, viśodhya dhvastīkaromī, śamayitvā pāṭhaṁ karomi, na praticchādayāmi, na gopayiṣyāmi, asatkārapūrvakam upasthānaṁ na kariṣyāmi | tatpaścāt tasmin samaye samastapāpānāṁ nāśaḥ samastapuṇyānāṁ sampannatā bhavatīti |  
-itaḥ prārabhya bodhimaṇḍaprāptiparyantam abhiprāyavaśatayā nirmitasattvān vinā yadā yadā madhye madhye janma - janmāntareṣu vidhnakarāsu triṣu durgatyādiṣu vidhnakarāsu gatiṣu na bhaved janma tathā nāpi bhavettatra patanam | mithyā akuśalakarmaṇāṁ na bhaveyaṁ pakṣadharaḥ, na ca bhaveyaṁ tatkārakaḥ | karmakleśānāṁ hetupakṣe na bhaveyaṁ tathā na bhaveyaṁ teṣāṁ sañcayakartā, samasta nindanīyakāyebhyaḥ samastaduḥkhaphalebhyaḥ ca mukto bhūtvā kadāpi duḥkhabhoktā na bhaveyam |  
-itaḥ prārabhya bodhimaṇḍaprāptiparyantaṁ tridvārebhyaḥ nadīdhārā iva avicchinnatayā kuśalakarmakaraḥ bhaveyam, kutrāpi kasminnapi janajātiṣu janma gṛhṇīyāṁ sukhotsavasampanno bhūtvā samastasattvārthakaraṇena balaśaktimāṁśca bhaveyam, (yā) kevalaṁ tathāgatenāvabuddhā anuttarā dharmabodhiḥ avaśyaṁ buddhatvasya arthaḥ yattattvaṁ tat mayāpi abhrāntatayā jñātvā bhāvanā kṛtā | anyebhyo'pi abhrāntatayā nirdiśya teṣām uddhārako bhaveyam |  
-itaḥ prārabhya bodhimaṇḍaprāptiparyantaṁ triratnaśaraṇaṁ gacchāmi | svakāyārpaṇaṁ tāvat mahākaruṇāsamanvitāḥ pṛthak - pṛthak svīkuryaḥ |  
-p.4
+namo daśadiśāṁ triratnebhyaḥ, teṣāṁ stutiṁ praśaṁsāṁ ca karomi, dṛṣṭvā parīkṣaṇaṁ karomi, bodhisattvānāṁ vistareṇa prāptānāṁ puṇyānāṁ asamasamavibhinnottamapūjāpramukhaparamaviśiṣṭabhadrapraṇīta-anuttareṇa ca asamasamaḥ daśadiśāṁ samastabhājanalokaḥ pūrṇatayā cūlikābaddhaṁ kṛtvā dharmapūjāsahitaṁ aśeṣa - niḥśeṣa - niravaśeṣatriratnāni aparāntakoṭiniṣṭhāni sadā nirantaraṁ pūjayitvā pāṭhaṁ karomi, samarpya ca yācanāṁ karomi, satkaromi, gurūkaromi, ādaraṁ karomi, abhirādhanāṁ ca karomi |
 
-yathā traikālikāḥ buddha - bodhisattvāḥ sarvabhāvavigataṁ skandhadhātvāyatanagrāhyagrāhakavarjitaṁ dharmanairātmyasamatayā ādyanutpannaṁ śūnyatāsvabhāvaṁ bodhicittam utpādayanti, tathaiva ahamapi evaṁnāmā etatkālamārabhya bodhimaṇḍaprāptiparyantaṁ bodhicittamutpādayāmi | bodhicittaṁ kadāpi naiva tyakṣyāmi | tasmāt paramakalyāṇamitrāt kadāpi viyuktaḥ naiva bhaveyam |  
-yathā traikālikā buddhāḥ (bhagavantaḥ) anuttarapuṇyam anumodayanti, tathaiva ahamapi evaṁnāmā loka - lokottarasarvaṁ puṇyam anumodayāmi |  
-yadā (ahaṁ) niścitamṛtyukālasamīpe bhaveyam, tadā sakalabuddhabodhisattvānāṁ mukhamaṇḍalāni pratyakṣarūpeṇa paśyan, svarṇavarṇaṁ dakṣiṇahastaṁ prasārya (bhagavanto buddhāḥ) mama mūrdhni saṁsthāpayantu, āgamasya ca śravaṇaṁ bhavet | ahamapi kliṣṭacittena avyākulito bhūtvā nairātmya-dharmānukūlacchandasamanvito bhaveyam evaṁ ca aparimāṇabodhicittasamanvitaḥ san mṛtyuṁ prāpnuyām |  
-saṁkṣepato naṣṭasamastabījaḥ
+mayā asmin janmani anādi - anantajanmasu ca tribhave saṁsāre saṁsaratā rāgadveṣamohatrayavaśatayā kāya - vāk - cittaiḥ daśākuśalāni pañca ānantaryādīni kṛtāni, samastavacanaviruddhāni akuśalapāpakarmāṇi mayā kṛtāni kāritāni syuḥ anyaiḥ kriyamāṇāni anumoditāni bhaveyuḥ tāni rajomātrāṇi leśamātrāṇyapi samastāni pratideśayāmi, āviṣkaromi, viśodhya dhvastīkaromī, śamayitvā pāṭhaṁ karomi, na praticchādayāmi, na gopayiṣyāmi, asatkārapūrvakam upasthānaṁ na kariṣyāmi | tatpaścāt tasmin samaye samastapāpānāṁ nāśaḥ samastapuṇyānāṁ sampannatā bhavatīti |
 
+itaḥ prārabhya bodhimaṇḍaprāptiparyantam abhiprāyavaśatayā nirmitasattvān vinā yadā yadā madhye madhye janma - janmāntareṣu vidhnakarāsu triṣu durgatyādiṣu vidhnakarāsu gatiṣu na bhaved janma tathā nāpi bhavettatra patanam | mithyā akuśalakarmaṇāṁ na bhaveyaṁ pakṣadharaḥ, na ca bhaveyaṁ tatkārakaḥ | karmakleśānāṁ hetupakṣe na bhaveyaṁ tathā na bhaveyaṁ teṣāṁ sañcayakartā, samasta nindanīyakāyebhyaḥ samastaduḥkhaphalebhyaḥ ca mukto bhūtvā kadāpi duḥkhabhoktā na bhaveyam |
+
+itaḥ prārabhya bodhimaṇḍaprāptiparyantaṁ tridvārebhyaḥ nadīdhārā iva avicchinnatayā kuśalakarmakaraḥ bhaveyam, kutrāpi kasminnapi janajātiṣu janma gṛhṇīyāṁ sukhotsavasampanno bhūtvā samastasattvārthakaraṇena balaśaktimāṁśca bhaveyam, (yā) kevalaṁ tathāgatenāvabuddhā anuttarā dharmabodhiḥ avaśyaṁ buddhatvasya arthaḥ yattattvaṁ tat mayāpi abhrāntatayā jñātvā bhāvanā kṛtā | anyebhyo'pi abhrāntatayā nirdiśya teṣām uddhārako bhaveyam |
+
+itaḥ prārabhya bodhimaṇḍaprāptiparyantaṁ triratnaśaraṇaṁ gacchāmi | svakāyārpaṇaṁ tāvat mahākaruṇāsamanvitāḥ pṛthak - pṛthak svīkuryaḥ |
+
+yathā traikālikāḥ buddha - bodhisattvāḥ sarvabhāvavigataṁ skandhadhātvāyatanagrāhyagrāhakavarjitaṁ dharmanairātmyasamatayā ādyanutpannaṁ śūnyatāsvabhāvaṁ bodhicittam utpādayanti, tathaiva ahamapi evaṁnāmā etatkālamārabhya bodhimaṇḍaprāptiparyantaṁ bodhicittamutpādayāmi | bodhicittaṁ kadāpi naiva tyakṣyāmi | tasmāt paramakalyāṇamitrāt kadāpi viyuktaḥ naiva bhaveyam |
+
+yathā traikālikā buddhāḥ (bhagavantaḥ) anuttarapuṇyam anumodayanti, tathaiva ahamapi evaṁnāmā loka - lokottarasarvaṁ puṇyam anumodayāmi |
+
+yadā (ahaṁ) niścitamṛtyukālasamīpe bhaveyam, tadā sakalabuddhabodhisattvānāṁ mukhamaṇḍalāni pratyakṣarūpeṇa paśyan, svarṇavarṇaṁ dakṣiṇahastaṁ prasārya (bhagavanto buddhāḥ) mama mūrdhni saṁsthāpayantu, āgamasya ca śravaṇaṁ bhavet | ahamapi kliṣṭacittena avyākulito bhūtvā nairātmya-dharmānukūlacchandasamanvito bhaveyam evaṁ ca aparimāṇabodhicittasamanvitaḥ san mṛtyuṁ prāpnuyām |
+
+saṁkṣepato naṣṭasamastabījaḥ  
 syāṁ jñānapuṇyobhayasambhṛto'ham |  
-aśeṣamuktaiśca tathā gatīnāṁ
-
+aśeṣamuktaiśca tathā gatīnāṁ  
 śīghrābhisambodhimavāpnuyāṁ hi ||
 
 || prahāṇapūrakaśatavandanānāma mahāyānasūtraṁ samāptam ||

@@ -1,10 +1,13 @@
 ---
 title: Viṃśatikākārikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yogācāra
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 340
 source_url: https://www.dsbcproject.org/canon-text/book/340
+source_edition: 'Vijnaptimatratasiddhi prakarana dvayam. ed. Tripathi, Ram Shankar. Varanasi: Sampurnananda Sanskrit University, 1992.'
 chapters_count: 1
 bibliography:
   Title: Vijnaptimatratasiddhi prakarana dvayam

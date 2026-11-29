@@ -1,10 +1,13 @@
 ---
 title: Triṃśikāvijñaptikārikāḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/yogācāra
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 337
 source_url: https://www.dsbcproject.org/canon-text/book/337
+source_edition: 'Seven Works of Vasubandhu. ed. Anacker, Stephan. Delhi: Motilal Banarsidass, 1984.'
 chapters_count: 1
 bibliography:
   Title: Seven Works of Vasubandhu
@@ -25,8 +28,7 @@ technical_details:
 
 # Triṃśikāvijñaptikārikāḥ
 
-triṃśikāvijñaptikārikāḥ
-
+triṃśikāvijñaptikārikāḥ  
 |ṃamaḥ sarvabuddhabodhisattvebhyaḥ||
 
 ātmadharmopacāro hi vividho yaḥ pravartate|  
@@ -119,6 +121,6 @@ acitto'nupalambho'sau jñānaṃ lokottaraṃ ca tat|
 sa evānāsravo dhāturacintyaḥ kuśalo dhruvaḥ|  
 sukho vimuktikāyo'sau dharmākhyo'yaṃ mahāmuneḥ||30||
 
-||triṃśikāvijñaptikārikāḥ samāptāḥ||
+|| triṃśikāvijñaptikārikāḥ samāptāḥ||
 
 |kṛtiriyamācāryavasubandhoḥ||

@@ -1,10 +1,13 @@
 ---
 title: Gurupañcāśikā
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/darśana
 category_path: Romanized»śāstrapiṭaka»darśana
 book_id: 221
 source_url: https://www.dsbcproject.org/canon-text/book/221
+source_edition: 'Bauddhalaghugrangtha-sangraha. ed. Pandey, Janardan. Sarnath: Central Institute of Higher Tibetan Studies,, 1997.'
 chapters_count: 1
 bibliography:
   Title: Bauddhalaghugrangtha-sangraha
@@ -25,14 +28,11 @@ technical_details:
 
 # Gurupañcāśikā
 
-gurupañcāśikā
-
+gurupañcāśikā  
 om namo buddhāya|  
-śrīvajrasattvapadavīpratilambhaheto-
-
+śrīvajrasattvapadavīpratilambhaheto-  
 rnatvā yathāvidhi guroścaraṇāravindam|  
-tatparyupāstiramalā bahutantragītā
-
+tatparyupāstiramalā bahutantragītā  
 saṃkṣipya kathyata iyaṃ śṛṇutādareṇa||1||
 
 abhiṣekāgralabdho hi vajrācāryastathāgataiḥ|  
@@ -179,13 +179,11 @@ guroradhītyānupaṭhet kuryādutsargameva ca||48||
 tato mantrādidānena kṛtvā saddharmapātrakam|  
 paṭhecca dhārayeccāpi mūlāpattīścaturdaśa||49||
 
-gurumanugataśiṣyasyānavadyasya kṛtvā
-
+gurumanugataśiṣyasyānavadyasya kṛtvā  
 sakalasuhitavṛddhiṃ saṃcitaṃ yanmayedam|  
-kuśalapadamanantaṃ tena vai sarvasatvāḥ
-
+kuśalapadamanantaṃ tena vai sarvasatvāḥ  
 vijitasugatabhāvā drāk susiddhiṃ labheyuḥ||50||]
 
-||iti gurupañcāśikā samāptā||
+|| iti gurupañcāśikā samāptā||
 
 |kṛtiriyaṃ mahācāryāśvaghoṣasya||

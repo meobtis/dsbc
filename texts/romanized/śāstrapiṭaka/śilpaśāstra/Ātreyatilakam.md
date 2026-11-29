@@ -1,10 +1,13 @@
 ---
 title: Ātreyatilakam
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/śilpaśāstra
 category_path: Romanized»śāstrapiṭaka»śilpaśāstra
 book_id: 312
 source_url: https://www.dsbcproject.org/canon-text/book/312
+source_edition: 'Ātreyatilaka. ed. Janardan Pandey. Sarnath, Varanasi, India: Central Institute of Higher Tibetan Studies (CIHTS), 2003.'
 chapters_count: 1
 bibliography:
   Title: Ātreyatilaka
@@ -25,11 +28,11 @@ technical_details:
 
 # Ātreyatilakam
 
-Ātreyatilakam
-
+Ātreyatilakam  
 (pratibimbalakṣaṇam )
 
-namo buddhāya |  
+namo buddhāya |
+
 ātreyatilake bauddhaśāstre'nyatra purātanaiḥ |  
 uktaṃ yatpūrvamunibhiḥ pratimāmānalakṣaṇam ||1||
 
@@ -316,7 +319,7 @@ sarvatra triguṇaṃ kāryamaṅgulīnāṃ tathaiva ca ||94||
 apāṅgalocanañcaiva stanau tu kaṭireva ca |  
 īṣanmānādhikaṃ kuryādyena vṛ(dṛ)ṣṭisu(duḥ)khaṃ bhavet ||95||
 
-||iti devīlakṣaṇam aṣṭatālasya ||
+|| iti devīlakṣaṇam aṣṭatālasya ||
 
 athātaḥ sampravakṣyāmi bālānāṃ mānalakṣaṇam |  
 ṣaḍguṇaṃ bālarūpīṇāṃ saināpatyañca ṣaḍguṇam ||96||
@@ -364,7 +367,7 @@ evaṃ kārayate vidvānpādāṅgulasuśobhanam ||109||
 tryaṅgulañca tathā pārṣṇi vistareṇa prakīrtitā |  
 aṣṭa cāṅguṣṭhakā caiva navasaptañca madhyamā ||110||
 
-||iti ātreyatilake ṣaḍrūpalakṣaṇam ||
+|| iti ātreyatilake ṣaḍrūpalakṣaṇam ||
 
 ataḥ paraṃ pravakṣyāmi daśatālasya lakṣaṇam |  
 brahmā ca carccikādevī ṛṣīṇāṃ brahmarakṣasām ||111||
@@ -475,7 +478,7 @@ rājā jayamavāpnoti śasyavṛddhikaraṃ bhavet ||143||
 jīrṇoddhāraṇamarccānāṃ kṛtvā(taṃ)yena mahātmanā |  
 yugakoṭiśatasahasraṃ devaloke mahīyate ||144||
 
-||ātreyatilake jīrṇoddhāraḥ samāptaḥ ||
+|| ātreyatilake jīrṇoddhāraḥ samāptaḥ ||
 
 pārthivī ca bhavedarccā yadi syānmṛṇmayīmapi |  
 bhūkhanitvā śiro mātre nyasettasmin prapūrayet ||141||
@@ -489,4 +492,4 @@ rājā jayamavāpnoti śasyavṛddhikaraṃ bhavet ||143||
 jīrṇoddhāraṇamarccānāṃ kṛtvā(taṃ)yena mahātmanā |  
 yugakoṭiśatasahasraṃ devaloke mahīyate ||144||
 
-||ātreyatilake jīrṇoddhāraḥ samāptaḥ |
+|| ātreyatilake jīrṇoddhāraḥ samāptaḥ |

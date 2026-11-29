@@ -1,10 +1,13 @@
 ---
 title: Mūlamadhyamakakārikā prajñā nāma
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 931
 source_url: https://www.dsbcproject.org/canon-text/book/931
+source_edition: 'Nagarjuna''s Mūlamadhyamakakārikā prajñā nāma. ed. J.W De Jong. Chennai, India: The Adyar Library and Research Centre.'
 chapters_count: 1
 bibliography:
   Title: Nagarjuna's Mūlamadhyamakakārikā prajñā nāma
@@ -51,8 +54,6 @@ avidyamāne svabhāve parabhāvo na vidyate||3||
 kriyā na pratyayavatī nāpratyayavatī kriyā|  
 pratyayā nākriyāvantaḥ kriyāvantaśca santyuta||4||
 
-(1)
-
 utpadyate pratītyemānitīme pratyayāḥ kila|  
 yāvannotpadyata ime tāvannāpratyayāḥ katham||5||
 
@@ -83,8 +84,6 @@ phalamasvamayebhyo yat tat pratyayamayaṁ katham||13||
 tasmānna pratyayamayaṁ nāpratyayamayaṁ phalam|  
 saṁvidyate phalābhāvāt pratyayāpratyayāḥ kutaḥ|| 14||
 
-(2)
-
 2 gatāgatagamyamānaparīkṣā
 
 gataṁ na gamyate tāvadagataṁ naiva gamyate|  
@@ -113,8 +112,6 @@ anyo ganturagantuśca kastṛtīyo'tha gacchati||8||
 
 gantā tāvad gacchatīti kathamevopapatsyate|  
 gamanena vinā gantā yadā naivopapadyate||9||
-
-(3)
 
 pakṣo gantā gacchatīti yasya tasya prasajyate|  
 gamanena vinā gantā ganturgamanamicchataḥ||10||
@@ -149,8 +146,6 @@ ekībhāvaḥ prasajyeta kartuḥ karmaṇa eva ca|| 19||
 anya eva punargantā gateryadi vikalpyate|  
 gamanaṁ syādṛte ganturgantā syād gamanādṛte||20||
 
-(4)
-
 ekībhāvena vā siddhirnānābhāvena vā yayoḥ|  
 na vidyate tayoḥ siddhiṁ kathaṁ nu khalu vidyate||21||
 
@@ -182,8 +177,6 @@ darśanaṁ paśyatītyevaṁ kathametat tu yujyate||4||
 
 paśyati darśanaṁ naiva naiva paśyatyadarśanam|  
 vyākhyāto darśanenaiva draṣṭā cāpyavagamyatām||5||
-
-(5)
 
 draṣṭā nāstyatiraskṛtya tiraskṛtya ca darśanam|  
 draṣṭavyaṁ darśanaṁ caiva draṣṭaryasati te kutaḥ||6||
@@ -217,8 +210,6 @@ na kāraṇasyāsadṛśaṁ kāryamityupapadyate||6||
 vedanācittasaṁjñānāṁ saṁskārāṇāṁ ca sarvaśaḥ|  
 sarveṣāmeva bhāvānāṁ rūpeṇaiva samaḥ kramaḥ||7||
 
-(6)
-
 vigrahe yaḥ parīhāraṁ kṛte śūnyatayā vadet|  
 sarvaṁ tasyāparihṛtaṁ samaṁ sādhyena jāyate|| 8||
 
@@ -251,8 +242,6 @@ tasmānna bhāvo nābhāvo na lakṣyaṁ nāpi lakṣaṇam|
 astitvaṁ ye tu paśyanti nāstitvaṁ cālpabuddhayaḥ|  
 bhāvānāṁ te na paśyanti draṣṭavyopaśamaṁ śivam||8||
 
-(7)
-
 6 rāgaraktaparīkṣā
 
 rāgād yadi bhavet pūrvaṁ rakto rāgatiraskṛtaḥ|  
@@ -281,8 +270,6 @@ sahabhāvaprasiddhyarthaṁ pṛthaktvaṁ bhūya icchasi||8||
 
 pṛthagbhāvāprasiddheśca sahabhāvo na sidhyati|  
 katamasmin pṛthagbhāve sahabhāvaṁ satīcchasi||9||
-
-(8)
 
 evaṁ raktena rāgasya siddhirna saha nāsaha|  
 rāgavat sarvadharmāṇāṁ siddhirna saha nāsaha|| 10||
@@ -315,8 +302,6 @@ utpādaḥ svaparātmānāvubhāvutpādayet tathā||8||
 
 pradīpe nāndhakāro'sti yatra casau pratiṣṭhitaḥ|  
 kiṁ prakāśayate dīpaṁ prakāśo hi tamovadhaḥ||9||
-
-(9)
 
 kathamutpadyamānena pradīpena tamo hatam|  
 notpadyamāno hi tamaḥ pradīpaḥ prāpnute yadā|| 10||
@@ -351,8 +336,6 @@ athānutpāda utpannaḥ sarvamutpadyatāṁ tathā||19||
 sataśca tāvadutpattirasataśca na yujyate|  
 na sataścāsataśceti pūrvamevopapāditam|| 20||
 
-(10)
-
 nirudhyamānasyotpattirna bhāvasyopapadyate|  
 yaścānirudhyamānastu sa bhāvo nopapadyate|| 21||
 
@@ -386,8 +369,6 @@ ekatve na hi bhāvaśca nābhāvaścopapadyate||30||
 asato'pi na bhāvasya nirodha upapadyate|  
 na dvitīyasya śirasaśchedanaṁ vidyate yathā||31||
 
-(11)
-
 na svātmanā nirodho'sti nirodho na parātmanā|  
 utpādasya yathotpādo nātmanā na parātmanā||32||
 
@@ -419,8 +400,6 @@ mārgaḥ sarvakriyāṇāṁ ca nairarthakyaṁ prasajyate|| 6||
 
 kārakaḥ sadasadbhūtaḥ sadasat kurute na tat|  
 parasparaviruddhaṁ hi saccāsaccaikataḥ kutaḥ|| 7||
-
-(12)
 
 satā ca kriyate nāsan nāsatā kriyate ca sat|  
 kartrā sarve prasajyante doṣāstatra ta eva hi|| 8||
@@ -454,8 +433,6 @@ yaḥ prāg vyavasthito bhāvaḥ kena prajñapyate'tha saḥ|| 3||
 vināpi darśanādīni yadi cāsau vyavasthitaḥ|  
 amūnyapi bhaviṣyanti vinā tena na saṁśayaḥ||4||
 
-(13)
-
 ajyate kenacit kaścit kiṁcit kenacidajyate|  
 kutaḥ kiṁcidvinā kaścit kiṁcit kiṁcidvinā kutaḥ|| 5||
 
@@ -487,8 +464,6 @@ anyaścedindhanādagnirindhanādapyṛte bhavet||1||
 
 nityapradīpta eva syādapradīpanahetukaḥ|  
 punarārambhavaiyarthyamevaṁ cākarmakaḥ sati||2||
-
-(14)
 
 paratra nirapekṣatvādapradīpanahetukaḥ|  
 punarārambhavaiyarthyaṁ nityadīptaḥ prasajyate||3||
@@ -523,8 +498,6 @@ apekṣyendhanamagniṁ na nānapekṣyāgnimindhanam||12||
 āgacchatyanyato nāgnirindhane'gnirna vidyate|  
 atrendhane śeṣamuktaṁ gamyamānagatāgataiḥ||13||
 
-(15)
-
 indhanaṁ punaragnirna nāgniranyatra cendhanāt|  
 nāgnirindhanavān nāgnāvindhanāni na teṣu saḥ|| 14||
 
@@ -556,8 +529,6 @@ prapañcayanti tāṁ jātiṁ tajjarāmaraṇaṁ ca kim||6||
 
 kāryaṁ ca kāraṇaṁ caiva lakṣyaṁ lakṣaṇameva ca|  
 vedanā vedakaścaiva santyarthā ye ca kecana||7||
-
-(16)
 
 pūrvā na vidyate koṭiḥ saṁsārasya na kevalam|  
 sarveṣāmapi bhāvanāṁ pūrvā koṭī na vidyate|| 8||
@@ -591,8 +562,6 @@ paro nātmakṛtaścet syād duḥkhaṁ parakṛtaṁ katham|| 8||
 syādubhābhyāṁ kṛtaṁ duḥkhaṁ syādekaikakṛtaṁ yadi|  
 parākārāsvayaṁkāraṁ duḥkhamahetukaṁ kutaḥ||9||
 
-(17)
-
 na kevalaṁ hi duḥkhasya cāturvidhyaṁ na vidyate|  
 bāhyānāmapi bhāvānāṁ cāturvidhyaṁ na vidyate|| 10||
 
@@ -622,8 +591,6 @@ na kiṁcidastyaśūnyaṁ ca kutaḥ śūnyaṁ bhaviṣyati|| 7||
 śūnyatā sarvadṛṣṭīnāṁ proktā niḥsaraṇaṁ jinaiḥ|  
 yeṣāṁ tu śūnyatādṛṣṭistānasādhyān babhāṣire|| 8||
 
-(18)
-
 14 saṁsargaparīkṣā
 
 draṣṭavyaṁ darśanaṁ draṣṭā trīṇyetāni dviśo dviśaḥ|  
@@ -649,8 +616,6 @@ avidyamāne cānyatve nāstyanyad vā tadeva vā||7||
 
 na tena tasya saṁsargo nānyenānyasya yujyate|  
 saṁsṛjyamānaṁ saṁsṛṣṭaṁ saṁsraṣṭā ca na vidyate|| 8||
-
-(19)
 
 15 bhāvābhāvaparīkṣā
 
@@ -681,8 +646,6 @@ prakṛteranyathābhāvo na hi jātūpapadyate||8||
 prakṛtau kasya vāsatyāmanyathātvaṁ bhaviṣyati|  
 prakṛtau kasya vā satyāmanyathātvaṁ bhaviṣyati||9||
 
-(20)
-
 astīti śāśvatagrāho nāstītyucchedadarśanam|  
 tasmādastitvanāstitve nāśrīyet vicakṣaṇaḥ||10||
 
@@ -698,7 +661,7 @@ pudgalaḥ saṁsarati cet skandhāyatanadhātuṣu|
 pañcadhā mṛgyamāṇo'sau nāsti kaḥ saṁsariṣyati||2||
 
 upādānādupādānaṁ saṁsaran vibhavo bhavet|  
-vibhavaścānupādānaḥ kaḥ  sa kiṁ saṁsarriṣyati||3||
+vibhavaścānupādānaḥ kaḥ sa kiṁ saṁsarriṣyati||3||
 
 saṁskārāṇāṁ na nirvāṇaṁ kathaṁcidupapadyate|  
 sattvasyāpi na nirvāṇaṁ kathaṁcidupapadyate||4||
@@ -714,8 +677,6 @@ na cāsti taccheṣamuktaṁ gamyamānagatāgataiḥ||7||
 
 baddho na mucyate tāvadabaddho naiva mucyate|  
 syātāṁ baddhe mucyamāne yugapad bandhamokṣaṇe||8||
-
-(21)
 
 nirvāsyāmyanupādāno nirvāṇaṁ me bhaviṣyati|  
 iti yeṣāṁ grahasteṣāmupādānamahāgrahaḥ||9||
@@ -748,8 +709,6 @@ tataḥ phalamṛte bījāt sa ca nābhipravartate||7||
 
 bījācca yasmāt saṁtānaḥ saṁtānācca phalodbhavaḥ|  
 bījapūrvaṁ phalaṁ tasmānnocchinnaṁ nāpi śāśvatam||8||
-
-(22)
 
 yastasmāccittasaṁtānaścetaso'bhipravartate|  
 tataḥ phalamṛte cittāt sa ca nābhipravartate||9||
@@ -784,8 +743,6 @@ dviprakārasya sarvasya vipakve'pi ca tiṣṭhati|| 18||
 phalavyatikramād vā sa maraṇād vā nirudhyate|  
 anāsravaṁ sāsravaṁ ca vibhāgaṁ tatra lakṣayet||19||
 
-(23)
-
 śūnyatā ca na cocchedaḥ saṁsāraśca na śāśvatam|  
 karmaṇo'vipraṇāśaśca dharmo buddhena deśitaḥ|| 20||
 
@@ -819,8 +776,6 @@ asti yasmādidaṁ karma tasmāt kartāpi nāstyuta||29||
 karma cennāsti kartā ca kutaḥ syāt karmajaṁ phalam|  
 asatyatha phale bhoktā kuta eva bhaviṣyati||30||
 
-(24)
-
 yathā nirmitakaṁ śāstā nirmimītarddhisaṁpadā|  
 nirmito nirmimītānyaṁ sa ca nirmitakaḥ punaḥ||31||
 
@@ -852,8 +807,6 @@ buddhairnātmā na cānātmā kaścidityapi deśitam||6||
 
 nirvṛttamabhidhātavyaṁ nivṛttaścittagocaraḥ|  
 anutpannāniruddhā hi nirvāṇamiva dharmatā||7||
-
-(25)
 
 sarvaṁ tathyaṁ na vā tathyaṁ tathyaṁ cātathyameva ca|  
 naivātathyaṁ naiva tathyametad buddhānuśāsanam||8||
@@ -887,8 +840,6 @@ uttamādhamamadhyādīnekatvādīṁśca lakṣayet||4||
 nāsthito gṛhyate kālaḥ sthitaḥ kālo na vidyate|  
 yo gṛhyetāgṛhītaśca kālaḥ prajñapyate katham||5||
 
-(26)
-
 bhāvaṁ pratītya kālaścet kālo bhāvādṛte kutaḥ|  
 na ca kaścana bhāvo'sti kutaḥ kālo bhaviṣyati||6||
 
@@ -920,8 +871,6 @@ hetupratyayanirmuktaṁ phalamāhetukaṁ bhavet||8||
 
 niruddhe cet phalaṁ hetau hetoḥ saṁkramaṇaṁ bhavet|  
 pūrvajātasya hetośca punarjanma prasajyate||9||
-
-(27)
 
 janayet phalamutpannaṁ niruddho'staṁgataḥ katham|  
 hetustiṣṭhannapi kathaṁ phalena janayed vṛtaḥ||10||
@@ -957,8 +906,6 @@ hetoḥ phalasya cānyatvaṁ na hi jātūpapadyate||19||
 ekatve phalahetvoḥ syādaikyaṁ janakajanyayoḥ|  
 pṛthaktve phalahetvoḥ syāt tulyo heturahetunāḥ||20||
 
-(28)
-
 phalaṁ svabhāvasadbhūtaṁ kiṁ heturjanayiṣyati|  
 phalaṁ svabhāvāsadbhūtaṁ kiṁ heturjanayiṣyati||21||
 
@@ -990,8 +937,6 @@ na janma maraṇaṁ caiva tulyakālaṁ hi vidyate||5||
 
 sahānyonyena vā siddhirvinānyonyena vā yayoḥ|  
 na vidyate tayoḥ siddhiḥ kathaṁ nu khalu vidyate||6||
-
-(29)
 
 kṣayasya saṁbhavo nāsti nākṣayasyāsti saṁbhavaḥ|  
 kṣayasya vibhavo nāsti vibhavo nākṣayasya ca||7||
@@ -1026,8 +971,6 @@ vyayasyāpunarutpatterhetūcchedaḥ prasajyate||16||
 sadbhāvasya svabhāvena nāsadbhāvaśca yujyate|  
 nirvāṇakāle cocchedaḥ praśamād bhavasaṁtateḥ||17||
 
-(30)
-
 carame na niruddhe ca prathamo yujyate bhavaḥ|  
 carame nāniruddhe ca prathamo yujyate bhavaḥ||18||
 
@@ -1060,8 +1003,6 @@ sa idānīmupādadyādupādāya tato bhavet||5||
 skandhāṁścāpyanupādāya nāsti kaścit tathāgataḥ|  
 yaśca nāstyanupādāya sa upādāsyate katham||6||
 
-(31)
-
 na bhavatyanupādattamupādānaṁ ca kiṁcana|  
 na cāsti nirupādānaḥ kathaṁcana tathāgataḥ||7||
 
@@ -1092,8 +1033,6 @@ te prapañcahatāḥ sarve na paśyanti tathāgatam||15||
 tathāgato yatsvabhāvastatsvabhāvamidaṁ jagat|  
 tathāgato niḥsvabhāvo niḥsvabhāvamidaṁ jagat||16||
 
-(32)
-
 23 viparyāsaparīkṣā
 
 saṁkalpaprabhavo rāgo dveṣo mohaśca kathyate|  
@@ -1122,8 +1061,6 @@ gandharvanagarākārā marīcisvapnasaṁnibhāḥ||8||
 
 aśubhaṁ vā śubhaṁ vāpi kutasteṣu bhaviṣyati|  
 māyāpuruṣakalpeṣu pratibimbasameṣu ca||9||
-
-(33)
 
 anapekṣya śubha nāstyaśubhaṁ prajñapayemahi|  
 yat pratītya śubhaṁ tasmācchubhaṁ naivopapadyate||10||
@@ -1158,8 +1095,6 @@ viparyayeṣvajāteṣu viparyayagataḥ kutaḥ||19||
 [ na svato jāyate bhāvaḥ parato naiva jāyate|  
 na svataḥ parataśceti viparyayagataḥ kutaḥ||20||]
 
-(34)
-
 ātmā ca śuci nityaṁ ca sukhaṁ ca yadi vidyate|  
 ātmā ca śuci nityaṁ ca sukhaṁ ca na viparyayāḥ||21||
 
@@ -1191,8 +1126,6 @@ abhāvāccāryasatyānāṁ saddharmo'pi na vidyate||4||
 
 dharme cāsati saṁghe ca kathaṁ buddho bhaviṣyati|  
 evaṁ trīṇyapi ratnāni bruvāṇaḥ pratibāghase||5||
-
-(35)
 
 śūnyatāṁ phalasadbhāvamadharmaṁ dharmameva ca|  
 sarvasaṁvyavahārāṁśca laukikān pratibādhase||6||
@@ -1227,8 +1160,6 @@ aśvamevābhirūḍhaḥ sannaśvamevāsi vismṛtaḥ||15||
 svabhāvād yadi bhāvānāṁ sadbhāvamanupaśyasi|  
 ahetupratyayān bhāvāṁstvamevaṁ sati paśyasi||16||
 
-(36)
-
 kāryaṁ ca kāraṇaṁ caiva kartāraṁ karaṇaṁ kriyām|  
 utpādaṁ ca nirodhaṁ ca phalaṁ ca pratibādhase||17||
 
@@ -1262,8 +1193,6 @@ parijñānaṁ nanu kila svabhāvaḥ samavasthitaḥ||26||
 prahāṇasākṣātkaraṇe bhāvanā caivameva te|  
 parijñāvanna yujyante catvāryapi phalāni ca|| 27||
 
-(37)
-
 svabhāvenānadhigataṁ yat phalaṁ tat punaḥ katham|  
 śakyaṁ samadhigantuṁ syāt svabhāvaṁ parigṛhṇataḥ||28||
 
@@ -1292,12 +1221,10 @@ sarvasaṁvyavahārāṁśca lokikān pratibādhase|
 yaḥ pratītyasamutpādaśūnyatāṁ pratibādhase||36||
 
 na kartavyaṁ bhavet kiṁcidanārabdhā bhavet kriyā|  
-kārakaḥ syādakurvāṇaḥ śūnyatāṁ pratibādhataḥ||  37||
+kārakaḥ syādakurvāṇaḥ śūnyatāṁ pratibādhataḥ|| 37||
 
 ajātamaniruddhaṁ ca kūṭasthaṁ ca bhaviṣyati|  
 vicitrābhiravasthābhiḥ svabhāve rahitaṁ jagat||38||
-
-(38)
 
 asaṁprāptasya ca prāptirduḥkhaparyantakarma ca|  
 sarvakleśaprahāṇaṁ ca yadyaśūnyaṁ na vidyate|| 39||
@@ -1330,8 +1257,6 @@ nirvāṇaṁ yatra bhāvo na nābhāvastatra vidyate|| 7||
 
 yadyabhāvaśca nirvāṇamanupādāya tat katham|  
 nirvāṇaṁ na hyabhāvo'sti yo'nupādāya vidyate||8||
-
-(39)
 
 ya ājavaṁjavībhāva upādāya pratītya vā|  
 so'pratītyānupādāya nirvāṇamupadiśyate||9||
@@ -1366,8 +1291,6 @@ na bhavatyubhayaṁ ceti nobhayaṁ ceti nājyate|| 18||
 na saṁsārasya nirvāṇāt kiṁcidasti viśeṣaṇam|  
 na nirvāṇasya saṁsārāt kiṁcidasti viśeṣaṇam||19||
 
-(40)
-
 nirvāṇasya ca yā koṭiḥ koṭiḥ saṁsaraṇasya ca|  
 na tayorantaraṁ kiṁcit susūkṣmamapi vidyate||20||
 
@@ -1400,8 +1323,6 @@ nāmarūpaṁ pratītyaivaṁ vijñānaṁ saṁpravartate||4||
 saṁnipātastrayāṇāṁ yo rūpavijñānacakṣuṣām|  
 sparśaḥ sa tasmāt sparśācca vedanā saṁpravartate||5||
 
-(41)
-
 vedanāpratyayā tṛṣṇā vedanārthaṁ hi tṛṣyate|  
 tṛṣyamāṇa upādānamupādatte caturvidham||6||
 
@@ -1433,8 +1354,6 @@ bhaviṣyāmīti cāntādyā aparāntaṁ samāśritāḥ||2||
 
 abhūmatītamadhvānamityetannopapadyate|  
 yo hi janmasu pūrveṣu sa eva na bhavatyayam||3||
-
-(42)
 
 sa evātmeti tu bhavedupādānaṁ viśiṣyate|  
 upādānavinirmukta ātmā te katamaḥ punaḥ||4||
@@ -1469,8 +1388,6 @@ ubhayaṁ nobhayaṁ ceti naiṣā samupapadyate||13||
 adhvanyanāgate kiṁ nu bhaviṣyāmīti darśanam|  
 na bhaviṣyāmi cetyetadatītenādhvanā samam|| 14||
 
-(43)
-
 sa devaṁ sa manuṣyaścedevaṁ bhavati śāsvatam|  
 anutpannaśca devaḥ syājjāyate na hi śāśvatam||15||
 
@@ -1504,8 +1421,6 @@ skandhāḥ skandhān pratītyemālloko'nanto bhavedatha||24||
 antavānekadeśaścedekadeśastvanantavān|  
 syādantavānanantaśca lokastacca na yujyate||25||
 
-(44)
-
 kathaṁ tāvadupādāturekadeśo vinaṅkṣyate|  
 na naṅkṣyate caikadeśa evaṁ caitanna yujyate||26||
 
@@ -1520,5 +1435,3 @@ kva kasya katamāḥ kasmāt saṁbhaviṣyanti dṛṣṭayaḥ||29||
 
 sarvadṛṣṭiprahāṇāya yaḥ saddharmamadeśayet|  
 anukampāmupādāya taṁ namasyāmi gautamam||30||
-
-(45)

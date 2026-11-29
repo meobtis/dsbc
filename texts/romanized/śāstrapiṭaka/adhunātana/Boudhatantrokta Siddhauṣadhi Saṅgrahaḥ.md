@@ -1,6 +1,8 @@
 ---
 title: Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/adhunātana
 category_path: Romanized»śāstrapiṭaka»adhunātana
 book_id: 876
@@ -65,282 +67,340 @@ sarvakāyāvimardaśca vardhante te naśaṁsayam ||
 nirnakhaṁ tarjanī kṛtvā mrakṣayitvā tu tena vai |  
 yonīmadhye tu prakṣipya phondayet randhavardhanam ||
 
-vāraṇa pippalīśvetāparājitākṛtā tathā
+vāraṇa pippalīśvetāparājitākṛtā tathā  
+māhiṣya navanītatela mardanāt liṁga vardhanam |
 
-māhiṣya navanītatela mardanāt liṁga vardhanam |  
-śaivālakaṭurohiṇīmāhiṣyanavanītenamardanāt liṁgavarddhanam |  
-dhatturarasenāśvagandhāmūlaṁ piṣṭvā māhiṣyanavanītaṁ miśritaṁ
+śaivālakaṭurohiṇīmāhiṣyanavanītenamardanāt liṁgavarddhanam |
 
-dhatturaphalakoṭaramorātraṁ svāpayet tato liṁgaṁ māhiṣya
-
+dhatturarasenāśvagandhāmūlaṁ piṣṭvā māhiṣyanavanītaṁ miśritaṁ  
+dhatturaphalakoṭaramorātraṁ svāpayet tato liṁgaṁ māhiṣya  
 śakṛtā dṛḍhaṁ mardayitvā pūrvoktena rātrī trayaṁ liptvā mardayet |  
-vardhate|  
-indragopa cūrṇena dhṛtaṁ sādhayitvā māhiṣyaṁ yaunya bhentare
+vardhate|
 
-lepayet | śiṭhilā yonī gāḍhā bhavati |  
-padhmavījotpalavījṛṁṇālośīramustakaiḥ
+indragopa cūrṇena dhṛtaṁ sādhayitvā māhiṣyaṁ yaunya bhentare  
+lepayet | śiṭhilā yonī gāḍhā bhavati |
 
-tilatailena pācayet tenabhagābhyaṁgāt daurgandhāḥ śithilā vaiṣamyonatādikaṁ nāśayet |  
+padhmavījotpalavījṛṁṇālośīramustakaiḥ  
+tilatailena pācayet tenabhagābhyaṁgāt daurgandhāḥ śithilā vaiṣamyonatādikaṁ nāśayet |
+
 nimvatvak kvāthena bhagaṁ prakṣālayet |  
 nimvatvacā dhūpayet ca |  
-saukumāraṁ sugandhi subhagādi guṇopetaṁ bhavati |  
-haritāla bhāgāpañca kiṁśukakṣāra bhāgaikaṁyavakṣāra
+saukumāraṁ sugandhi subhagādi guṇopetaṁ bhavati |
 
+haritāla bhāgāpañca kiṁśukakṣāra bhāgaikaṁyavakṣāra  
 bhāgaikaṁ kadalīkṣāra bhāgaikaṁ jalena piṣṭvā lepena bhaga,  
-kakṣa,liṁganāṁ roma nāśanam |  
-tato hālāhamasarpapucchacūrṇamiśritaṁ  kaṭutailaṁ saptāhaṁ tena
+kakṣa,liṁganāṁ roma nāśanam |
 
-liṁgādikaṁ mrakṣayet na puna keśā prādurbhavanti |  
-mahivasūkarahastīkarkaṭamedatailābhyāṁ mardanāt
+tato hālāhamasarpapucchacūrṇamiśritaṁ kaṭutailaṁ saptāhaṁ tena  
+liṁgādikaṁ mrakṣayet na puna keśā prādurbhavanti |
 
-stanādināṁ vṛddhi |  
+mahivasūkarahastīkarkaṭamedatailābhyāṁ mardanāt  
+stanādināṁ vṛddhi |
+
 jātipuṣpaṁtilena piṣṭvā bhagamudrartayet |  
-ucchvasitaṁ bhavati |  
-māhiṣa navanīta vacākuṣṭha valā nāgavalābhi
+ucchvasitaṁ bhavati |
 
-mardanāt stana vṛddhiḥ |  
-tatpodaka kṣālanāt varditaṁ liṁga sadṛśaṁ bhavati |  
-daṇḍotpalamūlaṁ gandhadhṛtena pivet ṛtukāle garbhiṇī bhavati |  
-aśvagandhamūla dhṛtena pivet garbhiṇī bhavati |  
+māhiṣa navanīta vacākuṣṭha valā nāgavalābhi  
+mardanāt stana vṛddhiḥ |
+
+tatpodaka kṣālanāt varditaṁ liṁga sadṛśaṁ bhavati |
+
+daṇḍotpalamūlaṁ gandhadhṛtena pivet ṛtukāle garbhiṇī bhavati |
+
+aśvagandhamūla dhṛtena pivet garbhiṇī bhavati |
+
 valātivalā sitarśakarāḥ tilaṁ mākṣika madhuyuktaṁ pivet |  
-garbhiṇī bhavati |  
-valāmūlamudakena piṣṭvā pivet raktapravāhaṁ nāśayti |  
-yavacūrṇa gomūtraṁ sarjarasa yaṣṭimadhu dhṛtena
+garbhiṇī bhavati |
 
-uddhartanāt sarvagātraṁ bhadraṁ bhavati |  
-varāhakrāntāmūlaṁ ṛtukāle karṇevandhanāt | garbhiṇī bhavati |  
+valāmūlamudakena piṣṭvā pivet raktapravāhaṁ nāśayti |
+
+yavacūrṇa gomūtraṁ sarjarasa yaṣṭimadhu dhṛtena  
+uddhartanāt sarvagātraṁ bhadraṁ bhavati |
+
+varāhakrāntāmūlaṁ ṛtukāle karṇevandhanāt | garbhiṇī bhavati |
+
 kalamvīśākaṁ bhakṣayet śukra vṛddhi |  
-madhura dadhi bhakṣaṇena śukra vṛddhi |  
+madhura dadhi bhakṣaṇena śukra vṛddhi |
+
 āmalakīcūrṇa jalena ghṛtena madhunā vā vikāle avalehet |  
-cakṣuṣyaṁ tāruṇyaṁ bhavati | prajñāṁ ca janayati |  
-āmalakīcūrṇa tilacūrṇa ghṛtamadhunā bhakṣayet tathaiva phalam |  
-gorakṣataṇḍulamūlaṁ aśvagandha tila yavān guḍena
+cakṣuṣyaṁ tāruṇyaṁ bhavati | prajñāṁ ca janayati |
 
-samarasīkṛtya bhakṣayet | yovanaṁ janayati |  
+āmalakīcūrṇa tilacūrṇa ghṛtamadhunā bhakṣayet tathaiva phalam |
+
+gorakṣataṇḍulamūlaṁ aśvagandha tila yavān guḍena  
+samarasīkṛtya bhakṣayet | yovanaṁ janayati |
+
 arjunatvaka cūrṇa dūgdhādinā bhakṣayet |  
-varṣa prayogena triśatāyu |  
-āmalakī rasapalaikaṁ vākucī kaṣaikaṁ pivet prātara
+varṣa prayogena triśatāyu |
 
-jīrṇe kṣīra bhojanam | māsena pañcaśatāyuḥ |  
-vākucicūrṇa kavaikaṁ takreṇa jalena kāñjikena
+āmalakī rasapalaikaṁ vākucī kaṣaikaṁ pivet prātara  
+jīrṇe kṣīra bhojanam | māsena pañcaśatāyuḥ |
 
-dūgdhena vā pivet | vaṇmāsena yauvanādhupeto bhavati|  
-puṇḍarīka cūrṇa ghṛtena bhakṣayet dvisaptāhena
+vākucicūrṇa kavaikaṁ takreṇa jalena kāñjikena  
+dūgdhena vā pivet | vaṇmāsena yauvanādhupeto bhavati|
 
-dviraṣṭavarṣākṛtiḥ bhavati |  
-śaṇavījacūrṇa palaikaṁ raktaśālī palaikaṁ ekavarṇa gokṣīreṇa śarāvadvayenarandhayet | prathamaṁ śarāva ekaṁ kṣīraṁ kṣayaṁ nitvā śaṇādikaṁ tatra datvā pacet | tato bhakṣayet jīrṇe dūgdhena bhojayet vātātapa varjita saptāhatrayaṁ yāvat yathā kriyā tavottara kriyā tata keśādaya patanti | puna utiṣṭhanti | tato vali palita rahito jīvati śatāyuḥ pañca |  
-raktocaṭāmūlaṁ ghṛta madhunā viḍāla pada mātraṁ bhakṣayet |tathaiva phalam |  
-āmalakī harītakī bhṛṁgarāja pippalī marīca lohacūṇaṁ madhuśakaṁrābhyāṁ udumbaramātraṁ guṭikāṁ kuryāt tato guḍikaikāṁ bhakṣayet māsena triśatāyu |  
-kumārīpalamekaṁ ghṛtadadhiyuktaṁ bhakṣayet saptāhena triśatāyu |  
-yava tila aśvagandhā nāgavalā māṣān ṣdiguṇa
+puṇḍarīka cūrṇa ghṛtena bhakṣayet dvisaptāhena  
+dviraṣṭavarṣākṛtiḥ bhavati |
 
-gudena bhakṣayet mahāvalo bhavati |  
-bhadrāvalī guṇḍakaṁ triguṇa harītakyā  ekaṁ
+śaṇavījacūrṇa palaikaṁ raktaśālī palaikaṁ ekavarṇa gokṣīreṇa śarāvadvayenarandhayet | prathamaṁ śarāva ekaṁ kṣīraṁ kṣayaṁ nitvā śaṇādikaṁ tatra datvā pacet | tato bhakṣayet jīrṇe dūgdhena bhojayet vātātapa varjita saptāhatrayaṁ yāvat yathā kriyā tavottara kriyā tata keśādaya patanti | puna utiṣṭhanti | tato vali palita rahito jīvati śatāyuḥ pañca |
 
-jalādinā bhakṣayet mahāvalī syāt |  
-eraṇḍamūlaṁ piṣṭvā śiromardayet śiraśūlaṁ vinaśyati |  
-chāgasya goṇasya vā koṣṇaṁ mūtraṁ sasaindhavaṁ
+raktocaṭāmūlaṁ ghṛta madhunā viḍāla pada mātraṁ bhakṣayet |tathaiva phalam |
 
-karṇa pūrayet karṇaroganāśaḥ |  
-śuṣkamarkaṭa tailaṁ vā dadyāt |  
-kaṭakaṁ pippalī āmalakī haridrā vacā śiśireṇa
+āmalakī harītakī bhṛṁgarāja pippalī marīca lohacūṇaṁ madhuśakaṁrābhyāṁ udumbaramātraṁ guṭikāṁ kuryāt tato guḍikaikāṁ bhakṣayet māsena triśatāyu |
 
+kumārīpalamekaṁ ghṛtadadhiyuktaṁ bhakṣayet saptāhena triśatāyu |
+
+yava tila aśvagandhā nāgavalā māṣān ṣdiguṇa  
+gudena bhakṣayet mahāvalo bhavati |
+
+bhadrāvalī guṇḍakaṁ triguṇa harītakyā ekaṁ  
+jalādinā bhakṣayet mahāvalī syāt |
+
+eraṇḍamūlaṁ piṣṭvā śiromardayet śiraśūlaṁ vinaśyati |
+
+chāgasya goṇasya vā koṣṇaṁ mūtraṁ sasaindhavaṁ  
+karṇa pūrayet karṇaroganāśaḥ |
+
+śuṣkamarkaṭa tailaṁ vā dadyāt |
+
+kaṭakaṁ pippalī āmalakī haridrā vacā śiśireṇa  
 jalena vaṭikāṁ kuryāt | tena añjanāt sarva cakṣuroga nāśa |  
-madhū piplyā vā añjayet |  
-karṇagūṭhaṁ madhunā añjayet | rātryandha nāśaḥ |  
-ghoṣaphalaṁ dhātvā kaṁkolamūla taṇḍulodakena
+madhū piplyā vā añjayet |
 
-pivet | nāsikāyāṁ nasyaṁ ca daddhyāt | kāmalā nāśaḥ |  
-alaktakarasaṁ durvārasaṁ dāḍimapuṣparasaṁ melayitvā nasyaṁ
+karṇagūṭhaṁ madhunā añjayet | rātryandha nāśaḥ |
 
-dadghāt | nāsikayā raktaṁ nasravati |  
-kāṣṭhodumvara mūlaṁ taṇḍulodakena pivet
+ghoṣaphalaṁ dhātvā kaṁkolamūla taṇḍulodakena  
+pivet | nāsikāyāṁ nasyaṁ ca daddhyāt | kāmalā nāśaḥ |
 
-mukhadvāreṇa rakta nasravati |  
-sephālīkā mūlaṁ carvaṇāt galaśuṇḍī vinaśyati |  
-guñjāmūlena dantakīṭa vināśaḥ |  
+alaktakarasaṁ durvārasaṁ dāḍimapuṣparasaṁ melayitvā nasyaṁ  
+dadghāt | nāsikayā raktaṁ nasravati |
+
+kāṣṭhodumvara mūlaṁ taṇḍulodakena pivet  
+mukhadvāreṇa rakta nasravati |
+
+sephālīkā mūlaṁ carvaṇāt galaśuṇḍī vinaśyati |
+
+guñjāmūlena dantakīṭa vināśaḥ |
+
 godhṛtaṁ godugdhaṁ karkaṭapadaṁ pacet |  
-pādamrakṣaṇāt danta kaṭkaṭī naśyati |  
-mūlaka bījaṁ raktacandanaṁ kuṣṭhaṁ piṣṭvā
+pādamrakṣaṇāt danta kaṭkaṭī naśyati |
 
-udvartanāt markaṭdhyādi vinaśyati |  
-hariṇamāsaṁ śuṣkaṁ chāga kṣīreṇa pivet
+mūlaka bījaṁ raktacandanaṁ kuṣṭhaṁ piṣṭvā  
+udvartanāt markaṭdhyādi vinaśyati |
 
-palamekaṁ | kṣayaroga nāśaḥ |  
-māhiṣadadhi bhaktabhojanāt atisāra nāśaḥ | amlabhaktāśanāt tathā |  
-kuṭajavalkalabhāgadvayaṁmarīca , guḍaśuṣṭhināmekaṁ
+hariṇamāsaṁ śuṣkaṁ chāga kṣīreṇa pivet  
+palamekaṁ | kṣayaroga nāśaḥ |
 
-bhāgaṁ gaṣyatakreṇa pivet | grahaṇī nāśaḥ |  
-āmalakī pippalī citrakaṁ ādrakaṁ purātana guḍa ghṛtamadhusamaṁ
+māhiṣadadhi bhaktabhojanāt atisāra nāśaḥ | amlabhaktāśanāt tathā |
 
+kuṭajavalkalabhāgadvayaṁmarīca , guḍaśuṣṭhināmekaṁ  
+bhāgaṁ gaṣyatakreṇa pivet | grahaṇī nāśaḥ |
+
+āmalakī pippalī citrakaṁ ādrakaṁ purātana guḍa ghṛtamadhusamaṁ  
 bhakṣayet vikāle | śvāsakāsaṁ vināśayet |  
-harītakīcūṇaṁ madhunā tathā |  
+harītakīcūṇaṁ madhunā tathā |
+
 ārdraka jīrakaṁ ca dadhnā maṇḍena vā mūtrakṛccha vināśanam |  
-śarkarāyavakṣāraṁ samaṁ vā bhakṣayet |  
-śaubhāñjana mūla kvāthaṁ vā pivet aśmarī patati |  
-harītakī citrakaṁ ārdrakaṁ ca mastunā pivet plīha nāśanam |  
-jīraka guḍena bhakṣayet | jvara vāta vinaśyati |  
-yavakṣāra dadhnā pivet | āmavāt nāśaḥ |  
+śarkarāyavakṣāraṁ samaṁ vā bhakṣayet |
+
+śaubhāñjana mūla kvāthaṁ vā pivet aśmarī patati |
+
+harītakī citrakaṁ ārdrakaṁ ca mastunā pivet plīha nāśanam |
+
+jīraka guḍena bhakṣayet | jvara vāta vinaśyati |
+
+yavakṣāra dadhnā pivet | āmavāt nāśaḥ |
+
 kaṭutrayaṁ, viḍaṅ saindhavaṁ mandakoṣṇaṁ pivet |  
-agnidīpyati krimayo vinaśyanti |  
-harītakī guḍena bhakṣayet | durnāma vinaśyati |  
-harītakīṁ śuṇṭhayā bhakṣayet | āmavātanāśaḥ |  
+agnidīpyati krimayo vinaśyanti |
+
+harītakī guḍena bhakṣayet | durnāma vinaśyati |
+
+harītakīṁ śuṇṭhayā bhakṣayet | āmavātanāśaḥ |
+
 durvā haridrayā piṣṭvā lepayet | kacchūnāśaḥ |  
-anenaiva dadu viṣphoṭakaḥ krūra daṣṭrāghātādikaṁ nāśayet |  
-kāsamardakamūlaṁ kāñjiakena piṣṭvā tathā
+anenaiva dadu viṣphoṭakaḥ krūra daṣṭrāghātādikaṁ nāśayet |
 
-guḍakaṭutailena pivet | śvāso vinaśyati |  
-arjunatvacaṁ ghṛtādinā bhakṣayet hṛdayavyathānāśaḥ |  
-vilvaṁ dadhnā guḍena bhakṣayet | raktātisāra nāśa |  
-mātṛluṁṅarasaṁ guḍena pivet | śūlaṁ naśyati |  
-guḍaṁ śuṇṭhinādadadhyāt sarvaśleṣmanāśaḥ |  
-kaṭakaṁ madhunā añjayet | cakṣuroga nāśaḥ |  
-kāñjikaṁ saindhava durvāmūlaṁ ca kāṁsye nighṛsya
+kāsamardakamūlaṁ kāñjiakena piṣṭvā tathā  
+guḍakaṭutailena pivet | śvāso vinaśyati |
 
-añjayet cakṣūśūlaṁ nāśayet |  
-guṁḍa ghṛtena bhakṣayet vātapittaśleṣmakuṣṭhādayo vinaśyanti |  
-triphalācūrṇa ghṛtamadhunā bhakṣayet | sarvaroga nāśaḥ |  
-harītakīcūrṇa ghṛtamadhunā vikāle avalihet |  
+arjunatvacaṁ ghṛtādinā bhakṣayet hṛdayavyathānāśaḥ |
+
+vilvaṁ dadhnā guḍena bhakṣayet | raktātisāra nāśa |
+
+mātṛluṁṅarasaṁ guḍena pivet | śūlaṁ naśyati |
+
+guḍaṁ śuṇṭhinādadadhyāt sarvaśleṣmanāśaḥ |
+
+kaṭakaṁ madhunā añjayet | cakṣuroga nāśaḥ |
+
+kāñjikaṁ saindhava durvāmūlaṁ ca kāṁsye nighṛsya  
+añjayet cakṣūśūlaṁ nāśayet |
+
+guṁḍa ghṛtena bhakṣayet vātapittaśleṣmakuṣṭhādayo vinaśyanti |
+
+triphalācūrṇa ghṛtamadhunā bhakṣayet | sarvaroga nāśaḥ |
+
+harītakīcūrṇa ghṛtamadhunā vikāle avalihet |
+
 vāsakapañcāṁṅa vacāṁ vrāmhīṁ pipalīṁ ca śuṣkacūṇaṁ
 
 kṛtvā saindhavamadhunā ca vaṭīṁ kuryāt | tat bhakṣayet |  
-vātaśleṣmā vinaśyati | susvaraṁ madhuraṁ ca bhaviṣyati |  
-vrāmhīṁ vacāṁ śuṇṭhīṁ pippalīṁ harītakīṁ vāsakaṁ khadiraṁca
+vātaśleṣmā vinaśyati | susvaraṁ madhuraṁ ca bhaviṣyati |
 
-madhunā guṭīkāṁ kṛtvā bhakṣayet | tathaiva phalam |  
-yavānīvūśuṇṭhīharītakīsaindhavānsamānsakṣayet
+vrāmhīṁ vacāṁ śuṇṭhīṁ pippalīṁ harītakīṁ vāsakaṁ khadiraṁca  
+madhunā guṭīkāṁ kṛtvā bhakṣayet | tathaiva phalam |
 
-sarvājīrṇa nāśaḥ |  
-guḍucīrasaṁ madhunā pivet māsatrayena pramehanāśaḥ |  
+yavānīvūśuṇṭhīharītakīsaindhavānsamānsakṣayet  
+sarvājīrṇa nāśaḥ |
+
+guḍucīrasaṁ madhunā pivet māsatrayena pramehanāśaḥ |
+
 dūgdhaṁ pippalīcūrṇaṁ ghṛtamadhubhiḥ pivet |  
-jvara hṛdroga kāsādayo naśyanti |  
+jvara hṛdroga kāsādayo naśyanti |
+
 lajjālu śarapuṁkhayormūlaṁ vāṣpodakena piṣṭvā lepayet |  
-guḍucīmūlaṁ bhakṣayet nāḍīvraṇaṁ nāśayet |  
-śūṇṭhīṁyavakṣāreṇa bhakṣayet vubhukṣito bhavati |  
+guḍucīmūlaṁ bhakṣayet nāḍīvraṇaṁ nāśayet |
+
+śūṇṭhīṁyavakṣāreṇa bhakṣayet vubhukṣito bhavati |
+
 jayantīvījaṁ marīcena pivet dinatrayam |  
 pāparoganāśaḥ
 
-triphalānīlikā kṛṣṇamṛttikā bhṛṁgarāja sahakāramlavījaṁlohacūrṇa
+triphalānīlikā kṛṣṇamṛttikā bhṛṁgarāja sahakāramlavījaṁlohacūrṇa  
+kāñcikaṁ ebhiḥ yāmanaṁ kuryāt tato guggulunā keśa dhūpayitvā tena mardayet tato saptāhaṁ vadhvā sthāpayet | keśa rañjanam |
 
-kāñcikaṁ ebhiḥ yāmanaṁ kuryāt tato guggulunā keśa dhūpayitvā tena mardayet tato saptāhaṁ vadhvā sthāpayet | keśa rañjanam |  
-mayūrapucchaṁ bhṛṁgarājarasena gaṣyadhṛtaṁ paktvā naśyaṁ dadyāt | saptāhāt keśa rañjanam |  
+mayūrapucchaṁ bhṛṁgarājarasena gaṣyadhṛtaṁ paktvā naśyaṁ dadyāt | saptāhāt keśa rañjanam |
+
 pulinadairaṇḍayo kvāvaṁ kuryāt ṣoḍaśa guṇena jalena bhāgaikaṁ svāpayet |  
 tataḥ gālayitvā śveta guñjācūrṇa dadadhyāt | tataḥ taila śarāvekaṁ randhayet |  
-anena keśābhyaṁṅāt keśarañjanam |  
-bhūmividārītrikaṭugandhakasamaṁ cūrṇīkṛtya varttikāmadhye kṛtvā jvālayet | adhomukhavarttikā krameṇa kaṭutailaṁ saṁgṛhṛdhya tat vindu dvayasya nasyena
+anena keśābhyaṁṅāt keśarañjanam |
 
-valipalitaṁ naśyati | etena marditena kuṣṭha lepāt śāntirbhavati |  
-sadhyonavanītamarditagandhakaṁmāsaikaṁsahitarasatolakaṁśāliñcilauṇa āpiṇḍena ghaṭa yantreṇa ghaṭābhentare mūṣikā pihitena vālukā sahitena vanhi dānāt rasavandhaḥ kṣaṇāt bhavati | kṣayādi nāśaḥ |  
+bhūmividārītrikaṭugandhakasamaṁ cūrṇīkṛtya varttikāmadhye kṛtvā jvālayet | adhomukhavarttikā krameṇa kaṭutailaṁ saṁgṛhṛdhya tat vindu dvayasya nasyena valipalitaṁ naśyati | etena marditena kuṣṭha lepāt śāntirbhavati |
+
+sadhyonavanītamarditagandhakaṁmāsaikaṁsahitarasatolakaṁśāliñcilauṇa āpiṇḍena ghaṭa yantreṇa ghaṭābhentare mūṣikā pihitena vālukā sahitena vanhi dānāt rasavandhaḥ kṣaṇāt bhavati | kṣayādi nāśaḥ |
+
 govatsasya prathamaviṣṭāṁ gṛhītvā guṭīkāṁ kārayet |  
 piṇḍa tagaramūlaṁ piṣṭvā veṣṭayet |  
-ekāṁ guṭīkāṁ bhakṣayitvā viṣaṁ bhakṣayet na prabhavati |  
+ekāṁ guṭīkāṁ bhakṣayitvā viṣaṁ bhakṣayet na prabhavati |
+
 jamvūvījaṁ vījapūravījaṁ śirīvavījaṁ ca cūrṇayitvā ajā kṣīreṇa pāyasaṁ randhayet |  
-ghṛtena bhakṣayet pakṣaikaṁ yāvat vubhukṣā nabhavati |  
-āmalakī kuṣṭhaṁ utpalamāsī valā evāṁ lepena viralā keśā ghanāḥ syū |  
-kukkuradantaṁ antaradhūmena dagdhvā dūgdhaghṛtānvitāṁ kṛtvā mrakṣayet | dūrjātā api keśā uttiṣṭhanti |  
-viḍaṁṅa tagaraṁ kuṣṭhaṁ madīrayā dadhyāt | anicchāṁ nāśayet |  
-ajasya liṁgaṁ ādāya kaṭayāṁ śmasānasūtreṇa athavā karaṭakasya pucchaṁ vandhayet | śukra staṁbhanam |  
-mūlaṁ sitakokilākṣasya dhattūrasyāthavottaraṁ śvetasarapuṁkha mūlaṁ ca vandhayet śukra staṁbhanam |  
-śaṇamūlaṁ satāmbūlaṁ yadi surasunnakaṁ bhakṣayet maithunāt pūrva śukra staṁbhanam |  
-karañjaṁ korayitvā pāradena prapurayet vandhanāt ca kaṭau sūtrai śukrasya dharaṇītamam |  
-sukarasya tu tailena lākṣā rasañjata śvaitārka tulavattrya dīpaṁ jvālayet | śukra staṁbhanam |  
+ghṛtena bhakṣayet pakṣaikaṁ yāvat vubhukṣā nabhavati |
+
+āmalakī kuṣṭhaṁ utpalamāsī valā evāṁ lepena viralā keśā ghanāḥ syū |
+
+kukkuradantaṁ antaradhūmena dagdhvā dūgdhaghṛtānvitāṁ kṛtvā mrakṣayet | dūrjātā api keśā uttiṣṭhanti |
+
+viḍaṁṅa tagaraṁ kuṣṭhaṁ madīrayā dadhyāt | anicchāṁ nāśayet |
+
+ajasya liṁgaṁ ādāya kaṭayāṁ śmasānasūtreṇa athavā karaṭakasya pucchaṁ vandhayet | śukra staṁbhanam |
+
+mūlaṁ sitakokilākṣasya dhattūrasyāthavottaraṁ śvetasarapuṁkha mūlaṁ ca vandhayet śukra staṁbhanam |
+
+śaṇamūlaṁ satāmbūlaṁ yadi surasunnakaṁ bhakṣayet maithunāt pūrva śukra staṁbhanam |
+
+karañjaṁ korayitvā pāradena prapurayet vandhanāt ca kaṭau sūtrai śukrasya dharaṇītamam |
+
+sukarasya tu tailena lākṣā rasañjata śvaitārka tulavattrya dīpaṁ jvālayet | śukra staṁbhanam |
+
 viṣṇukrāntāmūlaṁ kusumatailaṁ pacet |  
-tena pādatalaṁ mrakṣayet staṁbhanam |  
-sitakākajaṁṅāmūlaṁ sitapadhmakeśaramūlā bhirlepāt śukra stabhanam |  
-viṣṇukrāntāmūlaṁ padhmapatreṇa veṣṭayitvā kaṭau vandhayet | śukrastaṁbhanam |  
-haritāla pārada rasāñjana pippalī saindhava kuṣṭha pārāvata
+tena pādatalaṁ mrakṣayet staṁbhanam |
 
-viṣṭāṁ ca piṣṭvā liṁgodartanāt śukra stabhanam |  
+sitakākajaṁṅāmūlaṁ sitapadhmakeśaramūlā bhirlepāt śukra stabhanam |
+
+viṣṇukrāntāmūlaṁ padhmapatreṇa veṣṭayitvā kaṭau vandhayet | śukrastaṁbhanam |
+
+haritāla pārada rasāñjana pippalī saindhava kuṣṭha pārāvata  
+viṣṭāṁ ca piṣṭvā liṁgodartanāt śukra stabhanam |
+
 udhvaṁ valivardhaśvagaṁ gṛhaya nighṛṣya liṁga lepayet |  
-udhrva liṁgo bhavati |  
-kapikacchūmūlaṁ darpichāga mūtreṇa piṣṭvā liṁgaṁ saṁlipya
+udhrva liṁgo bhavati |
 
+kapikacchūmūlaṁ darpichāga mūtreṇa piṣṭvā liṁgaṁ saṁlipya  
 saṁmardhotpādayet vāratrayaṁ lepayet |  
 vāratrayaṁ stabdhaliṁgo bhavati |  
-tatpadaka kṣālanāt śāntirbhavati |  
-kapardakābhyantare pārada pūrayitvā mukhe svāpayet |  
+tatpadaka kṣālanāt śāntirbhavati |
+
+kapardakābhyantare pārada pūrayitvā mukhe svāpayet |
+
 chāga mūtreṇa indravāruṇīṁ saptāhaṁ bhāvayet |  
-tena udvartanāt stabdhaṁ bhavati liṁgam |  
-ivaṇāmūla kākamācī mūlaṁ dhattūra vījaṁ karpura jalena
+tena udvartanāt stabdhaṁ bhavati liṁgam |
 
-piṣṭvā liṁga lepayitvā strīyaṁ kāmayet dravati |  
-saindhava ṭaṅṇa karpura ghoṣaka cūrṇa madhunā piṣṭvā
+ivaṇāmūla kākamācī mūlaṁ dhattūra vījaṁ karpura jalena  
+piṣṭvā liṁga lepayitvā strīyaṁ kāmayet dravati |
 
-liṁga lepāt tathā |  
-pārāvata puriṣaṁ madhunā piṣṭvā liṁgaṁ pralipya kāmayet kṣarati |  
-kākamācī mūlaṁ tāmvūlena surata kṣaṇe strīyaṁ bhakṣāpayet |  
-plakṣa tintilasikā saindhavena miśrī kṛtya
+saindhava ṭaṅṇa karpura ghoṣaka cūrṇa madhunā piṣṭvā  
+liṁga lepāt tathā |
 
-svatarjanyaṅuliṁ pralipya tasyā bhage prakṣipya
+pārāvata puriṣaṁ madhunā piṣṭvā liṁgaṁ pralipya kāmayet kṣarati |
 
+kākamācī mūlaṁ tāmvūlena surata kṣaṇe strīyaṁ bhakṣāpayet |
+
+plakṣa tintilasikā saindhavena miśrī kṛtya  
+svatarjanyaṅuliṁ pralipya tasyā bhage prakṣipya  
 vajradhātvisvarī nāḍī cālayet |  
-yāvat sā kṣarati |  
-karpūra ṭaṁkaṇa pārada hastipippalī madhunā lepāt kṣarati strī |  
-rāmadūtīmūlaṁ sapatraṁ carvayitvā liṁga
+yāvat sā kṣarati |
 
+karpūra ṭaṁkaṇa pārada hastipippalī madhunā lepāt kṣarati strī |
+
+rāmadūtīmūlaṁ sapatraṁ carvayitvā liṁga  
 prakṣipya kāmayet | kṣaratī
 
-jayantyāmūlaṁ piṣṭvā taṇḍulodakamiśritaṁ
+jayantyāmūlaṁ piṣṭvā taṇḍulodakamiśritaṁ  
+rātrau yonī pralepana vandhyā nārī naśaṁsayam |
 
-rātrau yonī pralepana vandhyā nārī naśaṁsayam |  
-piṣṭvā palāśavījaṁ tu lepayet madhu sarpivā pānāt
+piṣṭvā palāśavījaṁ tu lepayet madhu sarpivā pānāt  
+ca raktacitrasya vandhyā nārī nasaṁśayet |
 
-ca raktacitrasya vandhyā nārī nasaṁśayet |  
-salabhapataṁgacūrṇa yonau dadyāt gāḍhā bhavati |  
+salabhapataṁgacūrṇa yonau dadyāt gāḍhā bhavati |
+
 sādhanamālā
 
 gṛhābhidhānapatrāṇi śaṭhī yaṣṭhīmadhutathā |  
 brāmhī ca māgadhī caiva sakṣaidrāṁ bhakṣayetakṛtī ||
 
-kanye bhakṣayet | śayanakāle ca poṭalikāṁ kṛtvā mukhe
+kanye bhakṣayet | śayanakāle ca poṭalikāṁ kṛtvā mukhe  
+prakṣipya sūpyāt | etena mahāprājño bhavati |
 
-prakṣipya sūpyāt | etena mahāprājño bhavati |  
 ghṛtaṁ tagaramūlaṁ ca cakrāṁkitaṁ tathaivaca|  
 daṁṣṭrāghāte pralepena pāpena ca haredviṣam ||
 
-samudrajasauvīrasya pānayogātva viṣaṁ nasyati |  
-śvetakaravīrakāṣṭhaṁ saptavārānabhimantrya bhakṣayet
+samudrajasauvīrasya pānayogātva viṣaṁ nasyati |
 
-aprārthitamannaṁ anulabhate |  
-akṣiśūle saindhavaṁ cūrṇayitvā saptavārānra abhimantrya
+śvetakaravīrakāṣṭhaṁ saptavārānabhimantrya bhakṣayet  
+aprārthitamannaṁ anulabhate |
 
-akṣi bhūrayet akṣiśūlaṁ apanayati |  
-gajaviṣṭotthitagajrjanasambhavāṁchatrikāyakiṁśukapatre
+akṣiśūle saindhavaṁ cūrṇayitvā saptavārānra abhimantrya  
+akṣi bhūrayet akṣiśūlaṁ apanayati |
 
-vadhdvā mṛdvanginā paktvā śuṣkalāpitāṁ sukhoṣṇāṁ saindhavacūrṇa
-
+gajaviṣṭotthitagajrjanasambhavāṁchatrikāyakiṁśukapatre  
+vadhdvā mṛdvanginā paktvā śuṣkalāpitāṁ sukhoṣṇāṁ saindhavacūrṇa  
 kṛtvā saptavārāṁ abhimantrya karṇau pūrayet |  
-tatkṣaṇāt upaśamayet |  
-prasavakāle strīyāḥ mūḍhgarbhāyāḥ śūlādibhūtāyā āṭaruṣamūlaṁ
+tatkṣaṇāt upaśamayet |
 
-niṣprāṇodakena piṣṭvā nābhideśe pralepayet sukhena
+prasavakāle strīyāḥ mūḍhgarbhāyāḥ śūlādibhūtāyā āṭaruṣamūlaṁ  
+niṣprāṇodakena piṣṭvā nābhideśe pralepayet sukhena  
+prasavati | kaṣṭaśalyaṁ vā puruṣaṁ purāṇa ghṛtamaṣṭaśatavārāna  
+abhimantrya pāyayet lepayecca tatpradeśaṁ  
+tatkṣaṇādeva niḥśalyaṁ bhavati |
 
-prasavati | kaṣṭaśalyaṁ vā puruṣaṁ purāṇa ghṛtamaṣṭaśatavārāna
-
-abhimantrya pāyayet lepayecca tatpradeśaṁ
-
-tatkṣaṇādeva niḥśalyaṁ bhavati |  
-ajīrṇa visūcikā atisāre śūle ca sauvarcalaṁ
-
+ajīrṇa visūcikā atisāre śūle ca sauvarcalaṁ  
 saindhavaṁ vā lavaṇaṁ saptavāraṁ abhimantrya bhakṣayet |  
-tasmāt vyādhito mūcyate | tadahani svastho bhavati |  
-prasavadharmiṇyā prasavakākṣiṇyā aśvagandhamūlaṁ
+tasmāt vyādhito mūcyate | tadahani svastho bhavati |
 
-gavya kṣīreṇa piṣṭvā āloḍhya pañcaviṁśati japena
+prasavadharmiṇyā prasavakākṣiṇyā aśvagandhamūlaṁ  
+gavya kṣīreṇa piṣṭvā āloḍhya pañcaviṁśati japena  
+ṛtukāle pāyayet paradāravarjitena svapatnīmabhigacchet  
+janayati sutam |
 
-ṛtukāle pāyayet paradāravarjitena svapatnīmabhigacchet
+anenaimantreṇa strīpradarādi rogeṣu alambuṣamūla  
+kṣīreṇa piṣṭvā aṣṭaśatābhi mantritaṁ kṛtvā  
+kṣīreṇa āloḍhya pivet svasthā bhavati |
 
-janayati sutam |  
-anenaimantreṇa strīpradarādi rogeṣu alambuṣamūla
-
-kṣīreṇa piṣṭvā aṣṭaśatābhi mantritaṁ kṛtvā
-
-kṣīreṇa āloḍhya pivet svasthā bhavati |  
 ajākṣīrābharābhayāvyoṣapāḍhogrāśigrusaindhavaiḥ |  
 sidvaṁ sārasvataṁ sarpiḥ pivet saptābhimantritam ||
 
-caturguṇe ajākṣīre ghṛtaprasthaṁ vipācaye
-
+caturguṇe ajākṣīre ghṛtaprasthaṁ vipācaye  
 auṣadhaiḥ palikāmātraiḥ śanaimṛdvagninā sukhīḥ ||
 
 māsamayaṁ prayuñjīta vāṇīṁ prāptotyanuttarām |  
@@ -349,31 +409,31 @@ ghaṇmāsopayogena sākṣād vāgīśvaro bhavet ||
 mattakokilanirghoṣo jāyate madhurasvaraḥ |  
 saṁśayo neha karttavyo vicitrā bhāvaśaktayaḥ ||
 
-vrāmhīcūrṇa viḍālapadamātramaṣṭaśatābhimantritaṁ
-
-prabhāte maṇḍalakaṁ kṛtvā yathāvibhavaṁ bhagavantaṁ sampūjya
-
+vrāmhīcūrṇa viḍālapadamātramaṣṭaśatābhimantritaṁ  
+prabhāte maṇḍalakaṁ kṛtvā yathāvibhavaṁ bhagavantaṁ sampūjya  
 ghṛtenāranālena vā pivet |  
-vacāmardhatolakapramāṇaṁtathaivābhimantryaghṛtenakṣīreṇa
-
+vacāmardhatolakapramāṇaṁtathaivābhimantryaghṛtenakṣīreṇa  
 tailena vā māsamaika pivet |  
 jaḍatāgaṁdamūkatvaṁ vinaśyati |  
-vaṇmāsenā aśrutānyapiśāstrāṇipratyakṣī
-
+vaṇmāsenā aśrutānyapiśāstrāṇipratyakṣī  
 bhavanti, na jātu vinaśyati |  
-śrutidharo mattakokila madhurasvara spaṣṭavākyo bhavati |  
+śrutidharo mattakokila madhurasvara spaṣṭavākyo bhavati |
+
 vajravārāhī kalpa
 
 indrayava vacā kṛṣṭhaṁ tagaraṁ sarṣapaṁ tathā |  
 sūṣmailā nāgapuṣpaṁ ca bhāgaṁ sarjarasya ca ||
 
-etena dhūpitaṁ vastu śīghraṁ gacchati vikrayam |  
+etena dhūpitaṁ vastu śīghraṁ gacchati vikrayam |
+
 budhdāṁgireṣṭha kāleṇḍa nirguṇḍī cātravalgujaḥ |  
 dhatturapatraniryāsa kasturī candanānvitaiḥ ||
 
 udvertayanti yaḥ svāṁge yaca vālasamanvitai |  
-sarva roga vinirmukta nirviṣaḥsyāt sakāntimān |  
-triphalā candanotpatpalacūrṇa śītalayāsahaḥ |  
+sarva roga vinirmukta nirviṣaḥsyāt sakāntimān |
+
+triphalā candanotpatpalacūrṇa śītalayāsahaḥ |
+
 kastūryā yaḥ pivet varṣa sabhavet nirjarārujaḥ
 
 triphalā candanaṁ cūrṇa kastūryāsaha sevayet |  
@@ -385,79 +445,65 @@ yaḥ pivet satataṁ śītaṁ sa bhavet nirjarārujam ||
 kastūrī triphalā yuktaṁ pāṣāṇa pātra saṁsthitam |  
 yaḥ pivet satataṁ śītaṁ sa bhavet nirjarārujam ||
 
-dvikaravīrapuṣpāṇī dve candane tathā
-
-kuṣṭhaṁ dviharidrapuṣpaṁ ca puṣpaṁ dāruharidrayoḥ
-
-utpalaṁ ca padhmakeśaramevaca priyaṁgu śatapuṣpā śvetasidhdāsidhdārṣakaṁ tathā
-
-nirguṇḍī bhūtakeśī ca rocane trikaṭukaṁ vānaravījamevaca
-
-manaḥśilā triphalā caiva uśīraṁ nimvapatrakaṁ
-
-harakarañjavījaṁ ca hiṁgu bhallātakaṁ tathā
-
+dvikaravīrapuṣpāṇī dve candane tathā  
+kuṣṭhaṁ dviharidrapuṣpaṁ ca puṣpaṁ dāruharidrayoḥ  
+utpalaṁ ca padhmakeśaramevaca priyaṁgu śatapuṣpā śvetasidhdāsidhdārṣakaṁ tathā  
+nirguṇḍī bhūtakeśī ca rocane trikaṭukaṁ vānaravījamevaca  
+manaḥśilā triphalā caiva uśīraṁ nimvapatrakaṁ  
+harakarañjavījaṁ ca hiṁgu bhallātakaṁ tathā  
 pañcaviṁśati etāni samabhāgāni kārayet |  
-yavedaṁ guṭikāṁ kṛtvā ādityeva prayojayet
-
-upavāsaparo bhūtvā kṛṣṇāṣṭamyāṁ viśeṣataḥ
-
-puṣpādityasaṁyuktena pañcagaṣyeṇa peśayet
-
-sveṣṭadevatā vācā japet aṣṭasahastrakam
-
+yavedaṁ guṭikāṁ kṛtvā ādityeva prayojayet  
+upavāsaparo bhūtvā kṛṣṇāṣṭamyāṁ viśeṣataḥ  
+puṣpādityasaṁyuktena pañcagaṣyeṇa peśayet  
+sveṣṭadevatā vācā japet aṣṭasahastrakam  
 evaṁpūrṇa vidhānen pratiṣṭhā homaṁ ca pūjayet |  
-grahāṇāṁ añjanaṁ lepaṁ mastake pañca dāpayet
-
-takṣaṇāt sarva doṣesu mucyate nātra śaṁsayaḥ
-
-vālānāṁ śirasi lepaṁ nijrvaro bhavet
-
-sabhāmadhye vivāde ca rājadvāre lalāṭe dhārayet
-
+grahāṇāṁ añjanaṁ lepaṁ mastake pañca dāpayet  
+takṣaṇāt sarva doṣesu mucyate nātra śaṁsayaḥ  
+vālānāṁ śirasi lepaṁ nijrvaro bhavet  
+sabhāmadhye vivāde ca rājadvāre lalāṭe dhārayet  
 sajayo bhavet | kuntale lepayet strīvaśo bhavet |  
 kanyā dhārayet subhagā bhavati |  
 duṣṭa prasavā nārīṇāṁ nābhiyoniṣu lepayet śīghraṁ prasuyati |  
 sarva kuṣṭha rogeṣu gomūtreṇa pralepayet svastho bhavati |  
-ṛtukāle jāta hāriṇīnāṁ pañcagavyena saha pivet
-
+ṛtukāle jāta hāriṇīnāṁ pañcagavyena saha pivet  
 gabhāṁtiṣṭhanti putravatī bhavati |  
 raktaśūlake taṇḍulodakena saha pivet | śūlaṁ praśāmyati |  
 cakṣūrogeṣu mastake lepayet | cakṣurogaṁ nāśayet |  
 viṣadaṁśakāle śleṣmaṇā lepayet | cakṣurogaṁ nāśayet |  
-viṣadaṁśakāle śleṣmaṇā lepayet | nirviṣo bhavati |  
-pārāvatapuriṣaṁ ca indragopaḥ rasājjanaṁ guggula
+viṣadaṁśakāle śleṣmaṇā lepayet | nirviṣo bhavati |
 
-tvaka nakhaṁ kuṣṭhaṁ kanakavījaṁ tathaivaca eteṣāṁ dhūpa guḍena
+pārāvatapuriṣaṁ ca indragopaḥ rasājjanaṁ guggula  
+tvaka nakhaṁ kuṣṭhaṁ kanakavījaṁ tathaivaca eteṣāṁ dhūpa guḍena  
+yojita dhūpoyaṁ sarva bhāṇḍānāṁ salābho vikrayo bhavet |
 
-yojita dhūpoyaṁ sarva bhāṇḍānāṁ salābho vikrayo bhavet |  
-balāmūlaṁ saptakhaṇḍaṁ  kṛtvā haste vadhvā jvaraṁ nāśayet |  
-apāmārga mūlaṁ vadhvā caturthaka jvaraṁ nāśayati |  
+balāmūlaṁ saptakhaṇḍaṁ kṛtvā haste vadhvā jvaraṁ nāśayet |  
+apāmārga mūlaṁ vadhvā caturthaka jvaraṁ nāśayati |
+
 saptaparṇa kāṣṭhaṁ gṛhītvā dvāramūle vāmārge dhārayet |  
 madhyaṁ vinaśyati | udṛte mokṣaḥ
 
-piśācamūlaṁ mukhe prakṣipya yāvat icchati tāvat
+piśācamūlaṁ mukhe prakṣipya yāvat icchati tāvat  
+liṁgaṁ karmaṇyam bhavati | nānyathā pravadāmyaham |
 
-liṁgaṁ karmaṇyam bhavati | nānyathā pravadāmyaham |  
-bhūmilatā tila tailena pacet pādatale kṣipet |  
-tad bhavati vidūvāṁ sarva kālaṁ stabdhaṁ viduḥ |  
-pāṭhā kaṭurohīṇī aśvagandhālī cetānī
+bhūmilatā tila tailena pacet pādatale kṣipet |
 
+tad bhavati vidūvāṁ sarva kālaṁ stabdhaṁ viduḥ |
+
+pāṭhā kaṭurohīṇī aśvagandhālī cetānī  
 ca samabhāgāni kārayet | vidhicaiścamahākṛpaḥ |  
-arkakṣīreṇa pṛṣṭvā tu tenāvartita liṁgakam
-
+arkakṣīreṇa pṛṣṭvā tu tenāvartita liṁgakam  
 yatpramāṇaṁ icchati ca tatpramāṇaṁ bhavet iti |  
-śīghraṁ uṣṇodakena prakṣālayet | pūrva pramāṇaṁ bhavati |  
-śveta padhmakeśaraṁ ca śveta tilaṁ tathā paraṁ
+śīghraṁ uṣṇodakena prakṣālayet | pūrva pramāṇaṁ bhavati |
 
-navanītaikaravīrasya mūla madhunāsaha tata
+śveta padhmakeśaraṁ ca śveta tilaṁ tathā paraṁ  
+navanītaikaravīrasya mūla madhunāsaha tata  
+lepaṁ datvā tāvat liṁga napatati |
 
-lepaṁ datvā tāvat liṁga napatati |  
-rajanīdvayaṁ saṁgṛhaya gāvogavyaṁ samā prasvadvayaṁ kvathitaṁ
-
+rajanīdvayaṁ saṁgṛhaya gāvogavyaṁ samā prasvadvayaṁ kvathitaṁ  
 yāvat prasthamekaṁ bhavati |  
 evaṁ pitvā sapta divase niṣpādayet rasāyanam |  
-evaṁ yoga varaṁ śreṣṭhaṁ samyak vīreṇa bhāvitam |  
+evaṁ yoga varaṁ śreṣṭhaṁ samyak vīreṇa bhāvitam |
+
 pañcarakṣā āryamahāsahasra pramardanī
 
 śirīṣapuṣpamapāmārgamagurukaṭakātphalaṁ |  
@@ -503,9 +549,9 @@ aputro labhate putramadhano labhate dhanam ||
 
 samvarodaya
 
-somaḥ sillaka kastūrī bhaiṣajyaṁ pīta candanam
+somaḥ sillaka kastūrī bhaiṣajyaṁ pīta candanam  
+pṛṣak pṛthak samastaṁ vā jarā maraṇa vañcakam |
 
-pṛṣak pṛthak samastaṁ vā jarā maraṇa vañcakam |  
 vyādhidhnī mṛganābhi syāt bhaiṣajyaṁ śāntikārakam |  
 catussamo bhaveta nityaṁ pratyuṣe sevayet sadā ||
 
@@ -532,21 +578,15 @@ saṁpudodbhavasarvatantra nidāna mahākalparāja daśamaḥ
 sūtakagandhakaścaiva śaileyena samanvitaḥ |  
 dhṛtena saṁplavaṁ kṛtvā yojayet sarvakarmaṣu ||
 
-atha taila vidhi vakṣe | nalinī ājyaṁ valā ājyaṁ
-
+atha taila vidhi vakṣe | nalinī ājyaṁ valā ājyaṁ  
 tailaścaivacatusamaṁ ete samasamāyuktam |  
 asitaharidrākalkaṁ ca valātoya samanvitam |  
-guḍucisāra samuddhṛtya gokṣīraścasamantata atha
-
-vibhāgaṁ kavayāmi me | cūrṇadvābhiśatpala gṛhya toyaṁ
-
+guḍucisāra samuddhṛtya gokṣīraścasamantata atha  
+vibhāgaṁ kavayāmi me | cūrṇadvābhiśatpala gṛhya toyaṁ  
 dviguṇāṁ tathā tāvat kvāṣayet yāvat sarāva catustaya |  
-valātrayaṁ tridhā sādhayet | yathānukrameṇa tailātcaturguṇāṁ
-
-kṣīraṁ guḍuci tad ardhasya ca etat ardha bhavet
-
-kalakaṁ purvoktaṁ dravyai saha ekīkṛtya pacet mṛdunā
-
+valātrayaṁ tridhā sādhayet | yathānukrameṇa tailātcaturguṇāṁ  
+kṣīraṁ guḍuci tad ardhasya ca etat ardha bhavet  
+kalakaṁ purvoktaṁ dravyai saha ekīkṛtya pacet mṛdunā  
 yadi atyayaṁ tadā madhyamaṁ guḍucī vahisthitām |  
 śirobhyaṁge kharaṁ proktaṁ pākatraya paraṁhitaḥ |  
 nasye dvipañcakaṁ palaṁ pānena śatapalaṁ proktam |  
@@ -555,35 +595,29 @@ sahāstrārdha bhavet nasye peye pañcaśataṁ tathā |
 śatatrayaṁ śirobhyaṁge mama vākyaṁ naśasayam |  
 divyarupī bhavati susvaraśca priyo bhavet |  
 nityaṁ sarva śāstrāviśāradaḥ |  
-dīptadehomahādyuti sarvavighna nikṛntakaḥ |  
-vākuci utpala sārilauha puriṣā gandhādu guggula
+dīptadehomahādyuti sarvavighna nikṛntakaḥ |
 
+vākuci utpala sārilauha puriṣā gandhādu guggula  
 sarjarasa karpūra mṛgajomada |  
 ebhidravyai pacet tailaṁ diptī ārogyavarddhanam |  
 śirobhyaṁge valipalitaharam | sarvarogā panayanam |  
-bhavati eva naśaṁsayam |  
+bhavati eva naśaṁsayam |
+
 atha uddhartanatailavidhi vakṣyayet |  
-tadevataila kintu raktāpahā kanakadumā ca dṛḍhaprarohā
-
+tadevataila kintu raktāpahā kanakadumā ca dṛḍhaprarohā  
 sindhuvārai saha prāg uktavidhinā mantrīprasādhayet toyam |  
-tadanu śyāmā priyaṁgu keśarī vakula vilādharī nāga
-
-cakramardanī niśā avanikanaka, śikhī pravarabhūtāni
-
-parahallabhā muktaka śaramañjarī hemataru ca vākuci
-
+tadanu śyāmā priyaṁgu keśarī vakula vilādharī nāga  
+cakramardanī niśā avanikanaka, śikhī pravarabhūtāni  
+parahallabhā muktaka śaramañjarī hemataru ca vākuci  
 dhanaṁ dāru sarvari |  
-mañjaṣṭhā rogendra nāgavalā śveta sarvarogā
-
-panayanakārī candane dve mṛgamadaṁ karpūraṁ śallakī nakhadhūpa
-
+mañjaṣṭhā rogendra nāgavalā śveta sarvarogā  
+panayanakārī candane dve mṛgamadaṁ karpūraṁ śallakī nakhadhūpa  
 guḍa samāyukta sarvakāma prasādhaka |  
 kaṇḍū lutā vicarcikā aṁgajaṁ viṣaṁ sarva nāśayet |  
-mama vākyaṁ naśaṁsayam |  
-rajanībhavarajasindhūvāravihāreṣṭakareṇukanakapatra
+mama vākyaṁ naśaṁsayam |
 
+rajanībhavarajasindhūvāravihāreṣṭakareṇukanakapatra  
 niryāśa kastūrī catusamaṁ matam |  
-corakotsunāsaha nāśa iti vividha roga
-
+corakotsunāsaha nāśa iti vividha roga  
 kṛmīkuṣṭhaṁ viṣajodabhavam |  
 kiṁ punarvākuci saha urddhatana vidhi |

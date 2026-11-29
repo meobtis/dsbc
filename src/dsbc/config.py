@@ -13,6 +13,8 @@ RAW_CONTENT_DIR = RAW_DIR / "content"
 MANIFEST_PATH = DATA_DIR / "manifest.json"
 TEXTS_DIR = PROJECT_ROOT / "texts"
 TRANSLITERATE_PATH = DATA_DIR / "transliterate.json"
+SPLIT_CHAPTERS_PATH = DATA_DIR / "split_chapters.json"
+TEXT_FACTS_PATH = DATA_DIR / "text_facts.json"
 
 # Request headers to simulate browser
 DEFAULT_HEADERS = {

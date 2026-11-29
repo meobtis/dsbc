@@ -1,10 +1,13 @@
 ---
 title: Vajrapāṇināmāṣṭottaraśatastotram
-script: romanized
+script: iast
+language: sa
+buddhist: true
 category: śāstrapiṭaka/stotra/vajrapāṇi
 category_path: Romanized»śāstrapiṭaka»stotra»vajrapāṇi
 book_id: 205
 source_url: https://www.dsbcproject.org/canon-text/book/205
+source_edition: 'Bauddha Stotra Saṃgraha. ed. Pandey, Janardan Shastri. Varanasi: Motilal Banarsidass, 1994.'
 chapters_count: 1
 bibliography:
   Title: Bauddha Stotra Saṃgraha
@@ -28,7 +31,7 @@ technical_details:
 vajrapāṇināmāṣṭottaraśatastotram
 
 vajrasattva mahāsattva mahāyāna mahātmaka |  
-mahāprabha mahāśuddha mahānātha namo'stu  te || 1 ||
+mahāprabha mahāśuddha mahānātha namo'stu te || 1 ||
 
 vajrarāja mahāvajra vajra sarvatathāgata |  
 mahāsattva mahāvīrya mahopāya namo'stu te || 2 ||
@@ -45,7 +48,7 @@ sarvaratna mahāśobhavibhūṣaṇa namo'stu te || 5 ||
 vajrateja mahāteja vajraprabha mahādyute |  
 jinaprabha mahājvāla buddhaprabha namo'stu te || 6 ||
 
-vajraketu mahāketu  mahādhvaja dhanaprada |  
+vajraketu mahāketu mahādhvaja dhanaprada |  
 ākāśaketo mahāyaṣṭi tyāgadhvaja namo'stu te || 7 ||
 
 vajrahāsa mahāhāsa mahāprītipramodana |  
