@@ -593,4 +593,4 @@ nyāyānyāyavicāre me'dbhutā budhadhīrnahi |
 kintvanyeritasatyānāṃ bahusaṃkṣipya deśanāt || 187 ||
 
 jñānabhāsā mohatamodhvaṃsaḥ sākṣātkṛto budhaiḥ |  
-adyacordhvañca mahatāṃ mārge mūḍhaḥ prasīṃ datu || 188 ||
+adyacordhvañca mahatāṃ mārge mūḍhaḥ prasīṃ dam̐tu || 188 ||

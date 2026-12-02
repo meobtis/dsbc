@@ -195,7 +195,7 @@ iti hetvābhāsāḥ|
 
 ## Atha dvitīyaṃ prakaraṇam
 
-### atha dvitīyaṃ prakaraṇam|
+atha dvitīyaṃ prakaraṇam|
 
 pūrvamaṣṭavidhā vādadharmā uktāḥ| atha nigraha[sthāna]dharmān vakṣyāmaḥ|
 
@@ -265,7 +265,7 @@ anyacca| bhavatā pūrvamuktamaspaṣṭatvānme saṃśaya utpanna iti| nāha�
 
 ## Atha tṛtīyaṃ prakaraṇam
 
-### atha tṛtīyaṃ prakaraṇam|
+atha tṛtīyaṃ prakaraṇam|
 
 vādī prāha| yadi kaścidvadedasti sattvo yāvatsanti prāṇā asti jīva ityādi| kathaṃ jñātam| aindriyakatvāt| yathā nirupadhiśeṣanirvāṇasyendriyairanupalabdherabhāvaḥ sattvānāntu na tathā| tasmātsantyeva iti jñātam|
 

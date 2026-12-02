@@ -7,11 +7,11 @@ category: śāstrapiṭaka/vividha
 category_path: Romanized»śāstrapiṭaka»vividha
 book_id: 323
 source_url: https://www.dsbcproject.org/canon-text/book/323
-source_edition: 'Śrīmokṣākaraguptaviracitā tarkabhāṣāṭīkā. ed. Bhattacharyya, Beynotosh. Baroda: The Oriental Institute, 1942.'
+source_edition: 'Śrīmokṣākaraguptaviracitā tarkabhāṣāṭīkā. ed. Embar Krishnamacharya. Baroda: The Oriental Institute, 1942.'
 chapters_count: 1
 bibliography:
   Title: Śrīmokṣākaraguptaviracitā tarkabhāṣāṭīkā
-  Editor: Bhattacharyya, Beynotosh
+  Editor: Embar Krishnamacharya
   Publisher: The Oriental Institute
   Place of Publication: Baroda
   Year: '1942'
@@ -92,8 +92,9 @@ vivakṣāmarpayanto'pi vāgbhirābhiḥ kudṛṣṭayaḥ || iti | (tattvasa�
 
 sāṅkhyādyabhimataṃ śabdaprāmāṇyaṃ nirasyati-śābdaṃ ca jñānamityādinā | eṣṭavyamiti | śābdaṃ jñānaṃ pramāṇamiti vadatā bāhyārthāvisaṃvāditvena prāmāṇyamaṅgīkarttavyam, avisaṃvādaśca tadarthaprāpaṇayogyatayā sā ca tadarthaparicchedakatayā, arthaviśeṣaparicchittau śabdaviśeṣasya hetutvaṃ ca tayoḥ śabdārthayoḥ sambandhamantareṇa na saṃbhavati, cakṣuṣa iva rūpādiparicchedakatvaṃ na naisargikam | unmīlitamātre cakṣuṣi nīlādiparicchittivat śrutamātre śabdaviśeṣe'rthaparicchittiḥ sarveṣāmeva (avyutpannānāmapi) syāt | ataḥ sambandhaḥ śabdārthayorvācyaḥ sa ka iti vikalpya dūṣayati-śabdārthayoḥ sambandho bhavannityādinā |
 
-bhinnapratibhāse'pīti | deśabhedāt kālabhedādarthabhedācca tayornaikaḥ pratibhāsaḥ, śabdaḥ śrotreṇārthaścakṣuṣā, śabdaḥ śrūyate'nyasmin deśe, artho dṛśyate'nyatra, evaṃ kālabhedaḥ | tasmādekadhīgocaratvābhāvānna śabdārthayostādātmyamiti bhāvaḥ | āha ca śāntarakṣitaḥbhinnākṣagrahaṇādibhyo naikātmyaṃ na tadudbhavaḥ |
+bhinnapratibhāse'pīti | deśabhedāt kālabhedādarthabhedācca tayornaikaḥ pratibhāsaḥ, śabdaḥ śrotreṇārthaścakṣuṣā, śabdaḥ śrūyate'nyasmin deśe, artho dṛśyate'nyatra, evaṃ kālabhedaḥ | tasmādekadhīgocaratvābhāvānna śabdārthayostādātmyamiti bhāvaḥ | āha ca śāntarakṣitaḥ-
 
+bhinnākṣagrahaṇādibhyo naikātmyaṃ na tadudbhavaḥ |  
 vyabhicārānna cānyasya yujyate'vyabhicāritā || iti (tattvasaṃ. 440)
 
 arthaṃ prati śabdasya, śabdaṃ prati vā'ryasya hetutve sati tayoḥ kāryakāraṇabhāvaḥ sambandho ghaṭeta, tadubhayamapi nāstītyāha-nāpītyādinā tālvādivyāpārādeva tadutpatterityantena |
@@ -104,10 +105,9 @@ yogya eveti | saṅketamapekṣyaivārthapratyāyanayogyo jāyata iti bhinnakram
 
 sambandhābhāvādaviśeṣādvivakṣitārtha evānena śabdena bodhyeteti nirṇayo naiva bhavediti bhāvaḥ | anupapadyamānamapi sambandhaṃ tuṣyatviti nyāyenābhyupagamyāpi dūṣayati-astu veti | aya eva - tādātmyatadutpattibhyāmanya eva |
 
-niyate vastunaḥ svabhāve nākṣepāvasara ityabhiprāyeṇa śaṅkate-atha vaktavyamiti | pratikṣipati - tadayuktamiti | pramāṇasiddhe vastunaḥ svabhāve nākṣepāvasaraḥ, kalpyamāne tu syādevāśaṅkāvasara iti bhāvaḥ | yathā|gnirutpadyamāno nisargata eva dāhakaśaktiviśiṣṭa evotpadyate tathā śabdaviśeṣo'rthaviśeṣapratyāyakaśaktiviśiṣṭa evotpadyate ityabhiprāyeṇa pareṇa kriyamāṇāṃ śaṅkāmanūdya pratikṣipati-nacaivaṃ vaktavyamityādinā | niyatārthavyabhicāritvamiti | nacaivaṃ vaktavyamityanvayaḥ | tatra hetumāha-tathāhīsyādinā | yacca parairāptoccāritaṃ vākyaṃ pramāṇamityucyate tad dūṣayati-nāpyāptapraṇītaśabdānāmiti |
+niyate vastunaḥ svabhāve nākṣepāvasara ityabhiprāyeṇa śaṅkate-atha vaktavyamiti | pratikṣipati - tadayuktamiti | pramāṇasiddhe vastunaḥ svabhāve nākṣepāvasaraḥ, kalpyamāne tu syādevāśaṅkāvasara iti bhāvaḥ | yathā|gnirutpadyamāno nisargata eva dāhakaśaktiviśiṣṭa evotpadyate tathā śabdaviśeṣo'rthaviśeṣapratyāyakaśaktiviśiṣṭa evotpadyate ityabhiprāyeṇa pareṇa kriyamāṇāṃ śaṅkāmanūdya pratikṣipati-nacaivaṃ vaktavyamityādinā | niyatārthavyabhicāritvamiti | nacaivaṃ vaktavyamityanvayaḥ | tatra hetumāha-tathāhīsyādinā | yacca parairāptoccāritaṃ vākyaṃ pramāṇamityucyate tad dūṣayati-nāpyāptapraṇītaśabdānāmiti | anāptānuccāritaṃ vākyaṃ pramāṇamiti vadatāṃ vedasyāpauruṣeyatvena svataḥ prāmāṇyaṃ varṇayatāṃ mīmāṃsakānāṃ pakṣaṃ dūṣayati-sambandhadūṣaṇenaivati | śabdaprāmāṇye nirasyamāne lokavyavahāramātrocchedaprasaṅgamāśaṅkya pariharati-kathaṃ tarhītyādinā | vivakṣāvaśāditi | prayokturarthavivakṣāyā vaco liṅgatayā jñāpakaṃ bhavatīti bhāvaḥ | āhaca śāntarakṣitaḥ-
 
-anāptānuccāritaṃ vākyaṃ pramāṇamiti vadatāṃ vedasyāpauruṣeyatvena svataḥ prāmāṇyaṃ varṇayatāṃ mīmāṃsakānāṃ pakṣaṃ dūṣayati-sambandhadūṣaṇenaivati | śabdaprāmāṇye nirasyamāne lokavyavahāramātrocchedaprasaṅgamāśaṅkya pariharati-kathaṃ tarhītyādinā | vivakṣāvaśāditi | prayokturarthavivakṣāyā vaco liṅgatayā jñāpakaṃ bhavatīti bhāvaḥ | āhaca śāntarakṣitaḥvacobhyo nikhilebhyo'pi vivakṣaiṣā'numīyate |
-
+vacobhyo nikhilebhyo'pi vivakṣaiṣā'numīyate |  
 pratyakṣānupalambhābhyāṃ taddhetuḥ sā hi niścitā || iti | (tattvasaṃ. pa. 441)
 
 sā vivakṣā taddhetuḥ tasya prayujyamānasya vacaso hetuḥ, pratyakṣānupalambhābhyāṃ tayormhetuhetumadbhāvo niścīyata iti tadarthaḥ |
@@ -436,7 +436,7 @@ svabhāvaviruddhopalabdhiryatheti | pratiṣedhyasya yaḥ svabhāvaḥ, tadviru
 
 kāryaviruddhopalabdhiryatheti | pratiṣedhyasya yat kāryaṃ tadviruddhasyopalabdhirityarthaḥ | antyadaśāprāptameveti | sarvaṣāṃ kṣaṇikatvana kāraṇasantāneṣu pūrvapūrveṣu na sarvameva kāryotpādanasamaryam, tathā sati pūrvapūryasamaya eva kāryotpādaprasaṅgāt tasmāt pūrvapūrvakṣaṇātmani kāraṇasantāne yadantimakṣaṇātmakaṃ kāryādavyahitapūrvakṣaṇarūpaṃ tadevāpratibaddhasāmarthyamityāśayaḥ | 6 |
 
-kāraṇaviruddhopalabdhiryatheti | niṣedhyasa yat kāraṇaṃ tadviruddhasyopalabdhirityarthaḥ | nāsyetyādinā | asyeti puruṣaviśeṣo dharmī | romaharṣādiviśeṣābhāvaḥ sādhyam, ādiśadbād dantavīṇadikaṃ grāhyam, sannihitadahanaviśeṣatvāditi hetuḥ | sannihito dahanaviśeṣo yasyeti bahuvīhiḥ | viśeṣaśabdaḥ prabhūtaparaḥ, tadgrahaṇādatyalpānāṃ śītāvirodhināṃ dīpādīnāṃ vyāvṛttiḥ | yadā dūrātpaśyati puruṣaṃ vahniṃ ca tatrāyaṃ prayogo bhavati | tadā hi romaharsādi nopalambhayogyam, nāpi śītam, kāraṇaviruddhamātropalambhāt kāryābhāvo'numīyate | sannihite tu puruṣe upalambhayogyasyāpi romaharṣādiviśeṣasyānupalambhād dṛśyānupalabdhyaiva tadabhāvaḥ sidhyet | tathopalambhayogyasya śītasyānupalabdhyā kāraṇānupalabdhyaiva tasya siddhiḥ syāt | 7 |
+kāraṇaviruddhopalabdhiryatheti | niṣedhyasa yat kāraṇaṃ tadviruddhasyopalabdhirityarthaḥ | nāsyetyādinā | asyeti puruṣaviśeṣo dharmī | romaharṣādiviśeṣābhāvaḥ sādhyam, ādiśadbād dantavīṇadikaṃ grāhyam, sannihitadahanaviśeṣatvāditi hetuḥ | sannihito dahanaviśeṣo yasyeti bahuvrīhiḥ | viśeṣaśabdaḥ prabhūtaparaḥ, tadgrahaṇādatyalpānāṃ śītāvirodhināṃ dīpādīnāṃ vyāvṛttiḥ | yadā dūrātpaśyati puruṣaṃ vahniṃ ca tatrāyaṃ prayogo bhavati | tadā hi romaharsādi nopalambhayogyam, nāpi śītam, kāraṇaviruddhamātropalambhāt kāryābhāvo'numīyate | sannihite tu puruṣe upalambhayogyasyāpi romaharṣādiviśeṣasyānupalambhād dṛśyānupalabdhyaiva tadabhāvaḥ sidhyet | tathopalambhayogyasya śītasyānupalabdhyā kāraṇānupalabdhyaiva tasya siddhiḥ syāt | 7 |
 
 vyāpakaviruddhopalabdhiryatheti--pratiṣedhyasya yo vyāpakaḥ, tadviruddhasyopalabdhirityarthaḥ | udāharati--nātra tuṣārasparśo dahanāditi | tuṣārasparśo yadā nopalambhayogyo nāpi śītaṃ tatra vahnimātropalambhādbhavatyayaṃ hetuḥ | anyathā tu svabhāvānupalabdhiḥ vyāpakānupalabdhirvā syāt | 8 |
 

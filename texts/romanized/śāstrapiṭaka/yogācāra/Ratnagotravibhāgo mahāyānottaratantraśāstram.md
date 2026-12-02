@@ -37,7 +37,7 @@ technical_details:
 
 ratnagotravibhāgo Mahāyānottaratantraśāstram
 
-### prathamaḥ paricchedaḥ
+prathamaḥ paricchedaḥ
 
 oṃ namaḥ śrīvajrasattvāya|
 
@@ -1025,7 +1025,7 @@ iti ratnagotravibhāge mahāyānottaratantraśāstre tathāgatagarbhādhikāra�
 
 ## Dvitīyaḥ paricchedaḥ
 
-### dvitīyaḥ paricchedaḥ
+dvitīyaḥ paricchedaḥ
 
 uktā samalā tathatā| nirmalā tathatedānīṃ vaktavyā| tatra katamā nirmalā tathatā yāsau buddhānāṃ bhagavatāmanāsravadhātau sarvākāramalavigamādāśrayaparivṛttirvyavasthāpyate| sā punaraṣṭau padārthānadhikṛtya samāsato veditavyā| aṣṭau padārthāḥ katame|
 
@@ -1303,7 +1303,7 @@ iti ratnagotravibhāge mahāyānottaratantraśāstre bodhyadhikāro nāma dvitī
 
 ## Tṛtīyaḥ paricchedaḥ
 
-### tṛtīyaḥ paricchedaḥ
+tṛtīyaḥ paricchedaḥ
 
 uktā nirmalā tathatā| ye tadāśritā maṇiprabhāvarṇasaṃsthānavadabhinnaprakṛtayo'śāntarnimalā guṇāsta idānīṃ vaktavyā iti| anantaraṃ buddhaguṇavibhāgamārabhya ślokaḥ|
 
@@ -1467,7 +1467,7 @@ iti ratnagotravibhāge mahāyānottaratnatraśāstre guṇādhikāro nāma trit�
 
 ## Caturthaḥ paricchedaḥ
 
-### caturthaḥ paricchedaḥ
+caturthaḥ paricchedaḥ
 
 uktā vimalā buddhaguṇāḥ| tatkarma jinakriyedānīṃ vaktavyā| sā punaranābhogataścāpraśrabdhitaśca samāsato dvābhyāmākarābhyā pravartata iti| anantaramanābhogāpraśrabdha buddhakāryamārabhya dvau ślokau|
 

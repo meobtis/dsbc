@@ -65,15 +65,14 @@ class DSBCClient:
             for attempt in range(1, self.max_retries + 1):
                 try:
                     resp = await self._client.get(url)
+                    if resp.status_code == 404:
+                        raise RuntimeError(f"404 Not Found: {url}")
                     if resp.status_code == 200:
                         text = resp.text
                         if cache_path:
                             cache_path.parent.mkdir(parents=True, exist_ok=True)
                             cache_path.write_text(text, encoding="utf-8")
                         return text
-                    elif resp.status_code == 404:
-                        logger.warning(f"404 Not Found: {url}")
-                        return ""
                     else:
                         logger.warning(
                             f"HTTP {resp.status_code} on {url} (attempt {attempt}/{self.max_retries})"

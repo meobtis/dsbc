@@ -130,10 +130,11 @@ anupamakruṇāyāḥ saṅgamuktāgrabuddheḥ |
 aparimitavicitrajñeyarāśeḥ samatvaṃ  
 svaparaparasukhāṅgaṃ tattvamūcurmunīndrāḥ ||28||
 
-iti prajñopāyaviniścayasiddho prajñopāyavipañco nāma  
-prathamaḥ paricchedaḥ |
+iti prajñopāyaviniścayasiddho prajñopāyavipañco nāma
 
-## dvitīyaḥ paricchedaḥ |
+## prathamaḥ paricchedaḥ |
+
+dvitīyaḥ paricchedaḥ |
 
 athātaḥ kathyate kiñcit tattvaratnasya labdhaye |  
 hitāya bhavadurbhedabhrāntibyāmohitātmanām ||1||

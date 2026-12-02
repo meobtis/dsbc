@@ -7,6 +7,7 @@ category: sūtrapiṭaka/tantra/yoginītantra
 category_path: Romanized»sūtrapiṭaka»tantra»yoginītantra
 book_id: 809
 source_url: https://www.dsbcproject.org/canon-text/book/809
+content_note: 'DSBC''s text has no section marker VII: section VI is followed by VIII.'
 source_edition: 'Ḍākārṇavaḥ. ed. Nagendra Narayan Chaudhuri. Calcutta: Metropolitan Printing & Publishing House, 1935.'
 chapters_count: 1
 bibliography:
@@ -260,8 +261,7 @@ e-kāra-karṇābharaṇaṁ ḍākinī-mantraśca avarodhanaṁ sarva iti|
 śoṣaya-mantrapadaṁ dvirbhaṇitavyaṁ jñānyahaṅkāra-naṣṭakañca bodhanābodhana-tattvam|  
 evaṁ dvādaśapadaṁ hi bhūmeḥ (svarūpam) yogikarmasvarūpam|
 
-IX
-
+IX  
 ka-varga-dvitīya-bījaṁ yoginījana-tattvam|  
 ṭa-(akṣaram) gṛhītaṁ pa-syāntamāsanam aṁ-svara-mukuṭa-maṇḍitañca,  
 a-kāreṇa pūrttakaṁ tasya (mantrasya) , ṣaḍgateḥ svabhāvakaśca|  
@@ -386,7 +386,7 @@ dvirbhaṇitavyaṁ vajrasattvo guhyakaḥ (=guhyaka-rūpam)|
 kha-dvayaṁ dhu-dvayaṁ muru-dvayaṁ karmaṇo bhāvaśca prāṇaiḥ samastham|
 
 advaite-mahāyoginipaṭhitasiddhe-maṇtrapadaṁ tacca kāyāntarūpam|  
-dre -dha-dvayaṁ padam, graṁ-dvayaṁ padam,  
+drem̐ -dham̐-dvayaṁ padam, graṁ-dvayaṁ padam,  
 he-dvayaṁ padam, ha-dvayaṁ padam, -  
 krodha-daśakākṣarāṇi yamādi-boddhavyam|
 
@@ -398,7 +398,7 @@ XIV
 
 hasa-hasa-vīre-mantrapadāni ṣaṭ tathatā-bījaṁ guṇasyānantavyākhyānam|  
 hā-kāraścaturbījāni, ho-ekam,  
-hu-dvayaṁ bhaṇitavyam-saptākṣarāṇi svatva-dhāturhi carmādiḥ|
+hum̐-dvayaṁ bhaṇitavyam-saptākṣarāṇi svatva-dhāturhi carmādiḥ|
 
 trailokyanāśani iti mantro duṣṭakavāciko hi|  
 śata-sahasra-ekakoṭi-tathāgata-parivārite-(mantraḥ) ,  
@@ -484,8 +484,7 @@ XXIII
 yama-dūto yogī asi tvam, tatrājarāmaraṁ prāpsyasi punarhi|  
 maraṇaṁ na prāpnoti bodhiranuttaraḥ, yoginī pāpena na puṇyena yuktā||
 
-XXIV
-
+XXIV  
 indriyāṇi bodhisattvajanitāni,  
 viṣayāṇāṁ buddhatvaṁ kuru|  
 skandhaṁ buddha-svabhāvaṁ dhara,  

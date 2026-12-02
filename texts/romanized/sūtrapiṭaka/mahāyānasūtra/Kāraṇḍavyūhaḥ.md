@@ -520,7 +520,7 @@ tadyathāpi nāma kulaputra vajrāṅkuśo nāma parvatarājo navanavatiyojanasa
 
 na tu kulaputra śakyate mayā ṣaḍakṣarimahāvidyāyāḥ puṇyaskandhaṃ gaṇayitum | tadyathāpi nāma kulaputra śakyate mayā śīrṣavanasya ekaikapatrāṇi gaṇayitum, na tu ṣaḍakṣarimahāvidyāyāḥ śakyate ekajāpasya puṇyaskandham gaṇayitum| tadyathāpi nāma kulaputra caturdvipanivāsinaṃ strīpuruṣadārakadārikāste sarve daśabhūmipratiṣṭhitā bodhisattvā bhaveyuḥ | yatteṣāṃ bodhisattvānāṃ puṇyaskandham, tataḥ ṣaḍakṣarimahāvidyāyā ekajāpasya puṇyaskandham | tadyathāpi nāma kulaputra dvādaśamāsikena saṃvatsareṇa adhimāsikena trayodaśamāsikena vā saṃvatsareṇa tathā saṃvatsaragaṇanayā pūrṇa kalpaṃ devo ratrau divā varṣati, tacchakyate mayā kulaputra ekaikaṃ binduṃ gaṇayitum |
 
-na tu kulaputra ṣaḍakṣarimahāvidyāyā ekajāpasya puṇyaskandhaṃ gaṇayitum | evaṃ kulaputra bahavo matsadṛśāḥ tathāgatakoṭaya ekasthānadhāritā divyaṃ kalpaṃ cīvarapiṇḍapātraśayanāsanaglānapratyayabhaiṣajyapariṣkāraiḥ sarvopakaraṇopasthāne nopasthitā bhaveyuḥ | na ca tathāgatāḥ śaknuvanti ṣaḍakṣarimahāvidyāyāḥ puṇyaskandhaṃ gaṇayitum | prāgevāhamekākī asmillokadhātau viharāmi | acintyadhyānapadena samutthānenāhaṃ kulaputra bhāvanāyogamanuyuktaḥ | sa ca sūkṣmo dharmaḥ, avyakto dharmaṃ, anāgato dharmaḥ, paramahṛdayaprāptaḥ| avalokiteśvarasya bodhisattvasya mahāsattvasyopāyakuśalairdharmaiḥ pratiṣṭhitaḥ |
+na tu kulaputra ṣaḍakṣarimahāvidyāyā ekajāpasya puṇyaskandhaṃ gaṇayitum | evaṃ kulaputra bahavo matsadṛśāḥ tathāgatakoṭaya ekasthānadhāritā divyaṃ kalpaṃ cīvarapiṇḍapātraśayanāsanaglānapratyayabhaiṣajyapariṣkāraiḥ sarvopakaraṇopasthāne nopasthitā bhaveyuḥ | na ca tathāgatāḥ śaknuvanti ṣaḍakṣarimahāvidyāyāḥ puṇyaskandhaṃ gaṇayitum | prāgevāhamekākī asmim̐llokadhātau viharāmi | acintyadhyānapadena samutthānenāhaṃ kulaputra bhāvanāyogamanuyuktaḥ | sa ca sūkṣmo dharmaḥ, avyakto dharmaṃ, anāgato dharmaḥ, paramahṛdayaprāptaḥ| avalokiteśvarasya bodhisattvasya mahāsattvasyopāyakuśalairdharmaiḥ pratiṣṭhitaḥ |
 
 evaṃ kulaputra ṣaḍakṣarimahāvidyāyā upāyakauśalyaṃ prāptumahamapi kulaputra anekāni lokadhātukoṭīniyutaśatasahasrāṇi paribhramitaḥ | gatvā cāmitābhasya tathāgatasya purastātprāñjalībhūtvā dharmavegenāśrūṇi pramuktāni, tathāmitābhastathāgato jānāti anāgatapratyutpannam||
 
@@ -605,7 +605,7 @@ iti ṣaḍakṣarimahāvidyāmaṇḍalavarṇanaṃ ṣaṣṭhaṃ prakaraṇ
 
 ## Saptamaṃ prakaraṇam
 
-### saptamaṃ prakaraṇam |
+saptamaṃ prakaraṇam |
 
 atha bhagavān śākyamunistathāgato'rhan samyaksaṃbuddhastametadavocat–labdhalābhastvaṃ kulaputra? sa āha–yathā bhagavān jñānaṃ saṃjānīte | tataḥ saptasaptatiḥ samyaksaṃbuddhakoṭayaḥ saṃnipatitāḥ | taiścāpi tathāgatairiyaṃ dhāraṇī bhāṣitumārabdhā– namaḥ saptānāṃ samyaksaṃbuddhakoṭīnām |
 
@@ -647,7 +647,7 @@ ayaṃ kulaputra maheśvaranirvyūho nāma khyāta iti ||
 
 ## Aṣṭamaṃ prakaraṇam
 
-### aṣṭamaṃ prakaraṇam |
+aṣṭamaṃ prakaraṇam |
 
 atha sarvanīvaraṇaviṣkambhī bhagavantametadavocat–āgato bhagavannavalokiteśvaraḥ| yathāndhabhūtena cakṣuranuprāptam, evaṃ bhagavannavalokiteśvaro'nuprāptaḥ| adya me saphalaṃ janma| adya me āśā paripūrṇā| adya me pariśodhito bodhimārgaḥ| sa cetanasadharmakāyanirvāṇopadarśakam||
 

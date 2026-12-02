@@ -10,7 +10,8 @@ from __future__ import annotations
 
 import re
 from collections import Counter
-from typing import List, Optional, Tuple
+from dataclasses import dataclass
+from typing import List, Optional, Sequence, Tuple
 
 from . import readable
 from .numbers import Line
@@ -51,8 +52,8 @@ def line_break_strength(lines: List[Line]) -> int:
 
 LETTER = r"[^\W\d_]|[ऀ-ॣॱ-ॿ]"
 DOUBLE = r"(?:\|\||//|॥|।।)"  # the last is two single dandas typed for a double one
-HYPHEN_END = re.compile(r"(?:[^\W\d_]|[ऀ-ॣॱ-ॿ]|[̀-ͯ‌‍])[-­]$")
-BRACKET_HYPHEN_END = re.compile(r"[)\]>][-­]$")
+HYPHEN_END = re.compile(r"(?:[^\W\d_]|[ऀ-ॣॱ-ॿ]|[̀-ͯ‌‍])-$")
+BRACKET_HYPHEN_END = re.compile(r"[)\]>]-$")
 CLOSERS = r"[)\]\"”’'>\s]*"
 END_PUNCT = re.compile(
     rf"(?:\|\||//|[|।॥.,;:?!/])(?:\s*[\[(<]?[\d०-९][\d०-९.,\-– ]*[\])>]?\s*(?:\|\||//|[|।॥])?)?{CLOSERS}$"
@@ -67,6 +68,26 @@ ENUMERATOR = re.compile(r"^(?:\(?[\d०-९]+(?:\.[\da-z०-९]+)*[.)]\)?|\([\d
 
 PROSE_LENGTH = 110
 VERSE_LENGTH = 200
+WINDOW = 200  # lines: how much of a page is looked at where its wrapping changes from part to part
+
+DEVA_CONSONANT = re.compile(r"[\u0915-\u0939\u0958-\u095f]")
+DEVA_ASPIRATE = re.compile(r"[खघछझठढथधफभ]")
+DEVA_REPLACES_A = re.compile(r"[\u093e-\u094d\u0962\u0963]")  # vowel signs and virama
+DEVA_DIPHTHONG = re.compile(r"[ऐऔैौ]")
+
+
+def length(text: str) -> int:
+    """The length of a line as IAST would write it, so that both scripts of a book are measured alike."""
+    if not re.search(r"[\u0900-\u097f]", text):
+        return len(text)
+    return (
+        len(text)
+        + len(DEVA_CONSONANT.findall(text))  # the inherent "a"
+        + len(DEVA_ASPIRATE.findall(text))  # "kh"
+        + len(DEVA_DIPHTHONG.findall(text))
+        - len(DEVA_REPLACES_A.findall(text))
+        - text.count("\u093c")
+    )
 
 
 def _plain(text: str) -> str:
@@ -102,18 +123,77 @@ QUOTING = re.compile(
     r"(?:āha|āhuḥ|āhuś|ūcuḥ|uktam|uktaṃ|uktaṁ|ktam|ktaṃ|ktaṁ|hitam|hitaṃ|hitaṁ|ṣitam|ṣitaṃ|rṇitam|"
     r"ucyate|vocat|śrūyate|śrūyatām|śāstram|gāthāyām|pāṭhaḥ|\btathāhi|(?<![^\W\d_])hi|"
     r"आह|आहुः|आहुश्|ऊचुः|उक्तम्|उक्तं|क्तम्|क्तं|हितम्|हितं|षितम्|षितं|र्णितम्|उच्यते|वोचत्|श्रूयते|श्रूयताम्|"
-    r"शास्त्रम्|गाथायाम्|पाठः|(?<![ऀ-ॣ])हि)-$"
+    r"शास्त्रम्|गाथायाम्|पाठः|तथाहि|(?<![ऀ-ॣ])हि|"
+    r"ाह|ाहुः|ाहुश्|ूचुः)-$"  # the same words after sandhi: "ityāha", "evamāhuḥ"
 )
-AHA = re.compile(r"(?:āha|आह)-$")
+AHA = re.compile(r"(?:āha|आह|ाह)-$")
 AHA_WORD = re.compile(r"r|ny|ṇ|र|न्य|ण")  # "vyāha-rati", "āha-nyate": the word goes on
 NEW_VOWEL = re.compile(r"[aāiīuūṛṝḷḹeoAĀIĪUŪṚEO\u0904-\u0914\u0950\u0960\u0961]")
 HALF_WORD = re.compile(r"(?:[yvhśṣsḷlṇ]|bh|dh|th|ph|kh|gh|ch|jh|ḍh|ṭh)-$")
 
 
-def divided(line: str, following: str) -> bool:
+# What no word can begin with, so that the line before it holds the first half: "r" before a consonant, a doubled
+# consonant, or a vowel sign.
+IMPOSSIBLE_START = re.compile(
+    r"r[kgcjṭḍtdpbmnṇyvśṣsh]|([kgcjṭḍtdnpbmylvśs])\1|[\u093e-\u094d]|र्|([\u0915-\u0939])्\2"
+)
+HALF_WORD_DEVA = re.compile(r"[यवहशषसळलणभधथफखघछझढठ]्-$")
+
+
+@dataclass(frozen=True)
+class Rules:
+    """What is particular to one book (data/hyphens.json and data/layout.json)."""
+
+    dash_book: bool = False  # a hyphen at a line end introduces a quotation unless a word is plainly divided
+    dashes: Sequence[Tuple[str, str]] = ()  # (end of one line, start of the next): a dash
+    words: Sequence[Tuple[str, str]] = ()  # the same: a divided word
+    wrapped: Optional[bool] = None  # True: every page is wrapped prose, whatever it looks like
+    by_part: bool = False  # wrapping changes within a page, and is judged part by part
+    numbered_prose: bool = True  # False for commentaries, whose numbers close paragraphs of prose
+    marker_headings: bool = False  # a line "॥ १ ॥" heads the list that follows it
+    headings: Sequence[str] = ()  # lines of a page, in order, that head parts of it which are not the book's work
+
+
+NO_RULES = Rules()
+
+
+def last_word(line: str) -> str:
+    words = line[:-1].split()
+    return words[-1] if words else ""
+
+
+def _listed(pairs: Sequence[Tuple[str, str]], line: str, following: str) -> bool:
+    """Whether a pair of lines is one listed: the last word (or, after "*", its end) and the start of the next line."""
+    if not pairs:
+        return False
+    word = last_word(line).lstrip("([{<“\"'‘")
+    return any(
+        following.startswith(right) and (word.endswith(left[1:]) if left.startswith("*") else word == left)
+        for left, right in pairs
+    )
+
+
+def compound(line: str) -> bool:
+    """Whether the line ends inside a compound that the source writes with hyphens ("dharma-bala-jñāna-")."""
+    word = last_word(line)
+    return word.count("-") >= 2 and word[-1] not in ")]>" and not re.search(r"(?:[mtṃṁḥ]|्|ं|ः)$", word)
+
+
+def divided(line: str, following: str, rules: Rules = NO_RULES) -> bool:
     """Whether a word is divided between a line and the following one, with a hyphen."""
     if not (hyphen_end(line) and starts_letter(following)):
         return False
+    if _listed(rules.dashes, line, following):
+        return False
+    if _listed(rules.words, line, following):
+        return True
+    if rules.dash_book:
+        return bool(
+            IMPOSSIBLE_START.match(following)
+            or HALF_WORD.search(line)
+            or HALF_WORD_DEVA.search(line)
+            or compound(line)
+        )
     if QUOTING.search(line) and not (AHA.search(line) and AHA_WORD.match(following)):
         return False
     return not (NEW_VOWEL.match(following) and not HALF_WORD.search(line))
@@ -121,12 +201,13 @@ def divided(line: str, following: str) -> bool:
 
 def long_line(text: str) -> bool:
     """A line that is a paragraph of prose by itself, not a line of verse."""
-    if len(text) > VERSE_LENGTH:
+    size = length(text)
+    if size > VERSE_LENGTH:
         return True
     mid = mid_punct(text)
-    if len(text) > PROSE_LENGTH:
+    if size > PROSE_LENGTH:
         return not (ends_punct(text) and mid <= 1)
-    return len(text) > 80 and mid >= 2
+    return size > 80 and mid >= 2
 
 
 def is_wrapped(lines: List[Line]) -> Optional[bool]:
@@ -135,6 +216,7 @@ def is_wrapped(lines: List[Line]) -> Optional[bool]:
     n = len(texts)
     if n < 8:
         return None
+    # The width of a line in the characters of its own script, as the page was typed.
     if sum(len(t) > 130 for t in texts) / n > 0.04:
         return False
     hyphen = sum(hyphen_end(t) for t in texts) / n
@@ -151,30 +233,31 @@ Block = Tuple[str, List[str]]  # ("prose" or "verse", source lines)
 
 def line_width(lines: List[Line]) -> int:
     """The length that all but the longest tenth of a page's lines stay within."""
-    return sorted(len(line.text) for line in lines)[int(len(lines) * 0.9)]
+    return sorted(length(line.text) for line in lines)[int(len(lines) * 0.9)]
 
 
-def groups(lines: List[Line], wrapped: bool, stats: Counter) -> List[List[Line]]:
+def groups(lines: List[Line], flags: List[bool], rules: Rules) -> List[List[int]]:
+    """The positions of the lines of each group; ``flags`` says for each line whether it is in wrapped prose."""
     base = line_break_strength(lines)
-    width = line_width(lines)
-    result: List[List[Line]] = []
-    for line in lines:
+    result: List[List[int]] = []
+    for i, line in enumerate(lines):
         if not result:
-            result.append([line])
+            result.append([i])
             continue
-        previous = result[-1][-1].text
+        previous = lines[result[-1][-1]].text
         # A word divided at a line end, or a sentence cut by a page number, goes on over a larger break.
         continues = (
-            divided(previous, line.text) and (wrapped or line.after_number or long_line(previous))
+            divided(previous, line.text, rules) and (flags[i] or line.after_number or long_line(previous))
         ) or (
             line.after_number
             and not ends_punct(previous)
-            and (long_line(previous) or (wrapped and len(previous) >= 0.6 * width))
+            and not HEADING.fullmatch(previous)
+            and starts_letter(line.text)
         )
         if strength(line.gap) <= base or continues:
-            result[-1].append(line)
+            result[-1].append(i)
         else:
-            result.append([line])
+            result.append([i])
     return result
 
 
@@ -182,19 +265,19 @@ def _verse_run(texts: List[str], start: int) -> Optional[int]:
     """In wrapped prose: the last line of a stanza that begins at ``start``, if one does."""
     for end in range(start, min(start + 8, len(texts))):
         text = texts[end]
-        if len(text) > PROSE_LENGTH or mid_punct(text):
+        if length(text) > PROSE_LENGTH or mid_punct(text):
             return None
         if closes_stanza(text):
             run = texts[start : end + 1]
-            if len(run) < 2 or sum(map(ends_punct, run)) / len(run) < 0.4 or min(map(len, run[:-1])) < 8:
+            if len(run) < 2 or sum(map(ends_punct, run)) / len(run) < 0.4 or min(map(length, run[:-1])) < 8:
                 return None
             return end
     return None
 
 
-def _wrapped_blocks(texts: List[str], width: int) -> List[Block]:
+def _wrapped_blocks(texts: List[str], width: int, rules: Rules) -> List[Block]:
     whole = 2 <= len(texts) <= 8 and all(
-        len(t) <= PROSE_LENGTH and not mid_punct(t) and ends_punct(t) for t in texts
+        length(t) <= PROSE_LENGTH and not mid_punct(t) and ends_punct(t) for t in texts
     )
     if whole:
         return [("verse", texts)]
@@ -203,7 +286,11 @@ def _wrapped_blocks(texts: List[str], width: int) -> List[Block]:
     i = 0
     while i < len(texts):
         end = _verse_run(texts, i)
-        if end is not None and (i == 0 or ends_punct(texts[i - 1]) or len(texts[i - 1]) < 0.6 * width):
+        if end is not None and (
+            i == 0
+            or ends_punct(texts[i - 1])
+            or (length(texts[i - 1]) < 0.6 * width and not divided(texts[i - 1], texts[i], rules))
+        ):
             if prose:
                 blocks.append(("prose", prose))
                 prose = []
@@ -211,7 +298,7 @@ def _wrapped_blocks(texts: List[str], width: int) -> List[Block]:
             i = end + 1
             continue
         text = texts[i]
-        if prose and ENUMERATOR.match(text) and (ends_punct(prose[-1]) or len(prose[-1]) < 0.6 * width):
+        if prose and ENUMERATOR.match(text) and (ends_punct(prose[-1]) or length(prose[-1]) < 0.6 * width):
             blocks.append(("prose", prose))
             prose = []
         prose.append(text)
@@ -221,51 +308,126 @@ def _wrapped_blocks(texts: List[str], width: int) -> List[Block]:
     return blocks
 
 
-def _lined_blocks(texts: List[str], flat: bool) -> List[Block]:
+def _lined_blocks(lines: List[Line], flat: bool, rules: Rules) -> List[Block]:
     """A group in a page whose lines are the source's own: verse lines and one-line paragraphs."""
     blocks: List[Block] = []
-    for text in texts:
+    for position, line in enumerate(lines):
+        text = line.text
         kind = "prose" if long_line(text) else "verse"
+        following = lines[position + 1] if position + 1 < len(lines) else None
+        # The first of two short lines that the source set one under the other: verse that prose leads into.
+        opens_verse = (
+            following is not None
+            and following.gap == "b"
+            and kind == "verse"
+            and ends_punct(text)
+            and not mid_punct(text)
+            and not long_line(following.text)
+        )
         if blocks:
             last_kind, last = blocks[-1]
             previous = last[-1]
-            joined_word = divided(previous, text) and (
+            joined_word = divided(previous, text, rules) and (
                 last_kind == "prose" or kind == "prose" or mid_punct(previous) or mid_punct(text)
             )
-            unfinished = last_kind == "prose" and long_line(previous) and not ends_punct(previous) and text[:1].islower()
+            unfinished = (
+                last_kind == "prose"
+                and long_line(previous)
+                and not ends_punct(previous)
+                and starts_letter(text)
+                and not text[:1].isupper()
+                and not opens_verse
+            )
             if joined_word or unfinished:
                 blocks[-1] = ("prose", last + [text])
                 continue
             if kind == "verse" and last_kind == "verse" and not closes_stanza(previous):
-                # Where the page gives no paragraphing, two unpunctuated lines are two headings, not a stanza.
-                if not (flat and not ends_punct(previous) and not ends_punct(text)):
+                # Where the page gives no paragraphing, two unpunctuated lines are two headings, not a stanza,
+                # unless only a page number parted them.
+                if line.after_number or not (flat and not ends_punct(previous) and not ends_punct(text)):
                     last.append(text)
                     continue
         blocks.append((kind, [text]))
     return blocks
 
 
-def page_blocks(lines: List[Line], wrapped: bool, stats: Counter) -> List[Block]:
+DANDAS_ONLY = re.compile(r"(?:(?:\|\||//|[|।॥])\s*)+")
+NUMBER_ONLY = re.compile(r"<[\d०-९][\d०-९.\-–,]*>|\([\d०-९][\d०-९.\-–,]*\)|\[[\d०-९][\d०-९.\-–,]*\]")
+SECTION_MARKER = re.compile(r"(?:\|\||॥)\s*[\d०-९]+\s*(?:\|\||॥)")
+
+
+def attach_marks(lines: List[Line], stats: Counter) -> List[Line]:
+    """Lines that hold only dandas, or only the number of the verse just closed, put back at the end of that line."""
+    result: List[Line] = []
+    for line in lines:
+        if result:
+            previous = result[-1]
+            dandas = bool(DANDAS_ONLY.fullmatch(line.text))
+            number = (
+                bool(NUMBER_ONLY.fullmatch(line.text))
+                and line.gap == "b"
+                and bool(re.search(r"(?:\|\||//|॥|।।)$", previous.text))
+            )
+            if dandas or number:
+                tight = dandas and line.text[0] in "।॥" and not previous.text.endswith(("।", "॥"))
+                result[-1] = Line(
+                    previous.gap, previous.text + ("" if tight else " ") + line.text, previous.after_number
+                )
+                stats["danda and number lines put back"] += 1
+                continue
+        result.append(line)
+    return result
+
+
+def page_blocks(lines: List[Line], wrapped: bool, stats: Counter, rules: Rules = NO_RULES) -> List[Block]:
     if not lines:
         return []
-    parts = groups(lines, wrapped, stats)
+    lines = attach_marks(lines, stats)
+    flags = [wrapped or bool(rules.wrapped)] * len(lines)
+    if rules.by_part and not wrapped:
+        for start in range(0, len(lines), WINDOW):
+            part = bool(is_wrapped(lines[start : start + WINDOW]))
+            flags[start : start + WINDOW] = [part] * len(flags[start : start + WINDOW])
+    parts = groups(lines, flags, rules)
+    if rules.marker_headings:
+        cut: List[List[int]] = []
+        for part in parts:
+            run: List[int] = []
+            for i in part:
+                if SECTION_MARKER.fullmatch(lines[i].text):
+                    cut += [run, [i]]
+                    run = []
+                else:
+                    run.append(i)
+            cut.append(run)
+        parts = [part for part in cut if part]
     flat = len(parts) <= 1 + len(lines) // 50
     width = line_width(lines)
     blocks: List[Block] = []
-    for group in parts:
-        texts = [line.text for line in group]
-        blocks += _wrapped_blocks(texts, width) if wrapped else _lined_blocks(texts, flat)
+    for part in parts:
+        group = [lines[i] for i in part]
+        if flags[part[0]]:
+            blocks += _wrapped_blocks([line.text for line in group], width, rules)
+        else:
+            blocks += _lined_blocks(group, flat, rules)
     return blocks
 
 
 # ---------------------------------------------------------------------------------------------------------------------
 # Verse that was typed on one line, or run on after a double danda
 
-CLOSE = re.compile(rf"{DOUBLE}(?:\s*[\[(]?[\d०-९]+(?:[.\-–,][\d०-९]+)*[\])]?\s*{DOUBLE})?")
+NUMBER = r"[\d०-९]+(?:[.\-–,][\d०-९]+)*"
+# A verse number in brackets that follows the closing double danda: "|| <2.10.1>", "॥ (१०)", "|| [4]".
+AFTER_NUMBER = rf"(?:<{NUMBER}>|\({NUMBER}\)|\[{NUMBER}\])"
+CLOSE = re.compile(
+    rf"{DOUBLE}(?:\s*[\[(<]?{NUMBER}[\])>]?\s*{DOUBLE}|[ ]*{AFTER_NUMBER}(?!\s*{DOUBLE}))?"
+)
 # In verse: a numbered closing double danda with the next stanza on the same line.
 RUN_ON = re.compile(
-    rf"({DOUBLE} ?[\d०-९]+(?:[.\-][\d०-९]+)* ?{DOUBLE})[ ]*(?=[^\W\d_]|[\u0904-\u0939])"
+    rf"({DOUBLE} ?(?:[\d०-९]+(?:[.\-][\d०-९]+)* ?{DOUBLE}|{AFTER_NUMBER}))[ ]*(?=[^\W\d_]|[\u0904-\u0939])"
 )
+# Between a line closed by a double danda and a next line that opens with a number: the number is not the verse's.
+OWN_LINE = "\x02"
 SINGLE_DANDA = re.compile(r"(?<![|/।])(?:\|(?!\|)|।(?!।)|/(?!/))")
 IAST_VOWEL = re.compile(r"ai|au|[aāiīuūṛṝḷḹeo]", re.I)
 DEVA_VOWEL = re.compile(r"[\u0904-\u0914\u0960\u0961]|[\u0915-\u0939\u0958-\u095f]\u093c?(?![\u093c\u094d])")
@@ -297,19 +459,25 @@ def _stanza_at_end(segment: str, numbered: bool) -> Optional[Tuple[str, str, str
     return core[:start].strip(), first, f"{second} {end.strip()}" if core.endswith(" ") else second + end.strip()
 
 
-def split_verses(text: str) -> List[Block]:
+def split_verses(text: str, numbered_allowed: bool = True) -> List[Block]:
     """Cut a run of text into the stanzas that the metre shows and the prose around them."""
     result: List[Block] = []
     prose = ""
     position = 0
     for close in CLOSE.finditer(text):
+        if close.start() < position:
+            continue
         end = close.end()
         # Closing quotation marks and brackets belong to the stanza.
         while end < len(text) and text[end] in "\"”’')]":
             end += 1
+        # So do dandas with nothing but dandas after them.
+        if re.fullmatch(r"[\s|।॥/]*", text[end:]):
+            end = len(text)
         segment = text[position:end]
         position = end
-        stanza = _stanza_at_end(segment.strip(), bool(re.search(r"[\d०-९]", close.group(0))))
+        numbered = bool(re.search(r"[\d०-९]", close.group(0)))
+        stanza = None if numbered and not numbered_allowed else _stanza_at_end(segment.strip(), numbered)
         if stanza:
             before, first, second = stanza
             prose = f"{prose} {before}".strip()
@@ -342,22 +510,27 @@ def _verse_lines(lines: List[str], stats: Counter) -> List[str]:
     return out
 
 
-def _join(lines: List[str], stats: Counter) -> str:
+def _join(lines: List[str], stats: Counter, rules: Rules = NO_RULES) -> str:
     """Wrapped lines as one, counting the words that a hyphen divided."""
     prepared: List[str] = []
     for i, line in enumerate(lines):
         following = lines[i + 1] if i + 1 < len(lines) else ""
-        if hyphen_end(line) and starts_letter(following) and not divided(line, following):
+        if hyphen_end(line) and starts_letter(following) and not divided(line, following, rules):
             # A dash: keep it, and keep join_wrapped from taking it for a divided word.
             stats["line-end dashes kept (not a divided word)"] += 1
             prepared.append(line + "\x01")
             continue
-        if divided(line, following):
+        if divided(line, following, rules):
             stats["words joined at a line-end hyphen"] += 1
+            if rules.dash_book and compound(line) and line.endswith("-"):
+                prepared.append(line + "\x00")  # a hyphenated compound keeps its hyphen
+                continue
             if not re.search(r"(?:[^\W\d_]|[ऀ-ॣॱ-ॿ])-$", line):
-                # After a combining mark, a joiner, a soft hyphen or a bracket, which join_wrapped does not see.
+                # After a combining mark, a joiner or a bracket, which join_wrapped does not see.
                 prepared.append(line[:-1] + "\x00")
                 continue
+        if re.search(r"(?:\|\||//|॥|।।)$", line) and re.match(AFTER_NUMBER, following):
+            line += OWN_LINE
         prepared.append(line)
     return readable.join_wrapped(prepared).replace("\x00 ", "").replace("\x01", "")
 
@@ -386,6 +559,17 @@ HEADING = re.compile(
     re.I,
 )
 COLOPHON = re.compile(r"^(?:॥|\|\|)?\s*(?:iti|इति)\b|samāpt|समाप्त", re.I)
+# A closing title without "iti": "… caturthaḥ paricchedaḥ|", "… ṣaṣṭhaḥ|", "… parivartaś caturthaḥ //".
+CHAPTER_END = re.compile(
+    rf"\S\s+(?:{ORDINAL_IAST} ?{CHAPTER_IAST}|{ORDINAL_DEVA} ?{CHAPTER_DEVA}|"
+    r"(?:prathama|dvitīya|tṛtīya|caturtha|pañcama|ṣaṣṭha|saptama|aṣṭama|navama|daśama)(?:ḥ|o)|"
+    r"(?:प्रथम|द्वितीय|तृतीय|चतुर्थ|पञ्चम|षष्ठ|सप्तम|अष्टम|नवम|दशम)ः)\s*(?:\|{1,2}|//|[।॥]{1,2})?\s*$",
+    re.I,
+)
+
+
+def _closes_chapter(line: str) -> bool:
+    return bool(COLOPHON.search(line) or CHAPTER_END.search(line))
 
 
 def headings(blocks: List[Block]) -> List[int]:
@@ -395,40 +579,100 @@ def headings(blocks: List[Block]) -> List[int]:
         if len(lines) != 1 or i + 1 >= len(blocks) or not HEADING.fullmatch(lines[0]):
             continue
         before = " ".join(blocks[i - 1][1]) if i else ""
-        if lines[0].lower().startswith(("chapter", "canto")) or i < 4 or COLOPHON.search(before):
+        if lines[0].lower().startswith(("chapter", "canto")) or i < 4 or _closes_chapter(before):
             found.append(i)
     return found
+
+
+def part_headings(blocks: List[Block]) -> List[Block]:
+    """A chapter heading that the source's breaks left inside a block, as a block of its own."""
+    result: List[Block] = []
+    previous = ""
+    for kind, lines in blocks:
+        run: List[str] = []
+        for line in lines:
+            if (
+                len(lines) > 1
+                and HEADING.fullmatch(line)
+                and (line.lower().startswith(("chapter", "canto")) or _closes_chapter(previous))
+            ):
+                if run:
+                    result.append((kind, run))
+                    run = []
+                result.append((kind, [line]))
+            else:
+                run.append(line)
+            previous = line
+        if run:
+            result.append((kind, run))
+    return result
+
+
+def listed_headings(blocks: List[Block], names: Sequence[str]) -> Tuple[List[Block], List[int]]:
+    """The listed lines as blocks of their own, and where they are. They are looked for one after the other."""
+    waiting = list(names)
+    result: List[Block] = []
+    found: List[int] = []
+    for kind, lines in blocks:
+        run: List[str] = []
+        for line in lines:
+            if waiting and line.replace(OWN_LINE, "") == waiting[0]:
+                waiting.pop(0)
+                if run:
+                    result.append((kind, run))
+                    run = []
+                found.append(len(result))
+                result.append((kind, [line]))
+            else:
+                run.append(line)
+        if run:
+            result.append((kind, run))
+    return result, found
+
+
+def plain_title(text: str) -> str:
+    """A title for comparison: without case, spaces and punctuation, and with one anusvāra."""
+    return re.sub(r"[\s|।॥.,:;()\[\]/'’\"\-–—]+", "", text.casefold().replace("ṁ", "ṃ"))
 
 
 # ---------------------------------------------------------------------------------------------------------------------
 
 
-def render(blocks: List[Block], heading_level: int, stats: Counter) -> List[str]:
-    """Markdown blocks from source blocks."""
+def render(
+    blocks: List[Block], heading_level: int, stats: Counter, rules: Rules = NO_RULES, chapter: str = ""
+) -> List[str]:
+    """Markdown blocks from source blocks. ``chapter`` is the heading already written above them."""
     # Verse set on one line, and prose, first: a heading is looked for among what results.
     cut: List[Block] = []
     for kind, lines in blocks:
         if kind == "verse" and not (len(lines) == 1 and mid_punct(lines[0])):
             cut.append(("verse", _verse_lines(lines, stats)))
         else:
-            pieces = split_verses(_join(lines, stats))
+            pieces = split_verses(_join(lines, stats, rules), rules.numbered_prose)
             stats["stanzas split out of a line"] += sum(k == "verse" for k, _ in pieces)
             cut += pieces
-    titles = set(headings(cut))
+    cut, listed = listed_headings(part_headings(cut), rules.headings)
+    titles = {
+        i for i in headings(cut) if not (chapter and plain_title(cut[i][1][0]) == plain_title(chapter))
+    } | set(listed)
+    stats["listed headings not found"] += len(rules.headings) - len(listed)
     out: List[str] = []
     for i, (kind, lines) in enumerate(cut):
         if i in titles:
             stats["headings promoted"] += 1
-            out.append(f"{'#' * heading_level} {readable.escape(lines[0])}")
+            out.append(f"{'#' * heading_level} {readable.escape(lines[0].replace(OWN_LINE, ''))}")
         elif kind == "verse" and len(lines) > 1:
             escaped: List[str] = []
             for line in lines:
+                line = line.replace(OWN_LINE, "")
                 escaped.append(readable.escape(line))
                 if closes_stanza(line):
                     escaped.append("")  # also after "।।" and the other closings that stanzas() does not look for
             out.extend(readable.stanzas(escaped))
         else:
-            parts = readable.paragraphs(lines[0])
+            # A very long paragraph is divided after a danda, but never between a verse and its number.
+            text = re.sub(rf"([|।॥/]) (?={AFTER_NUMBER})", "\\1\x03", lines[0]).replace(OWN_LINE, "")
+            parts = readable.paragraphs(text)
             stats["paragraphs added to very long prose"] += len(parts) - 1
-            out.extend(readable.escape(part) for part in parts)
+            out.extend(readable.escape(part.replace("\x03", " ")) for part in parts)
     return out

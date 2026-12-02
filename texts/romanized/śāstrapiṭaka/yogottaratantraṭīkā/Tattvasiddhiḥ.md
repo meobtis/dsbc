@@ -7,6 +7,7 @@ category: śāstrapiṭaka/yogottaratantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 359
 source_url: https://www.dsbcproject.org/canon-text/book/359
+content_note: After the closing colophon stand stray repeated fragments of the text.
 chapters_count: 1
 bibliography:
   Title: Tattvasiddhiḥ

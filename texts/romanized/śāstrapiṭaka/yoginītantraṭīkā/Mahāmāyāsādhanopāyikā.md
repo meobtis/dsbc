@@ -7,6 +7,7 @@ category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 346
 source_url: https://www.dsbcproject.org/canon-text/book/346
+content_note: This text, too, is printed with the Mahāmāyātantra with the Guṇavatī (book 347, Sarnath 1992).
 chapters_count: 1
 bibliography:
   Title: ''
@@ -32,8 +33,9 @@ kukkurīpādānām
 
 namo vajraḍākāya |
 
-prathamaṃ mukhaśaucādikaṃ kṛtvā mṛduviṣṭaropaviṣṭaḥ svahṛdi sūryamaṇḍale huṃkārabījaṃ dṛṣṭvā purataḥ karuṇācalavajraṃ vakṣyamāṇakavarṇabhujāyudhaṃ vicintya pūjāpāpadeśanāpuṇyānumodanāpuṇyapariṇāmanātriśaraṇagamanādipraṇidhiṃ ca kṛtvā svakāyavākcite nāmākṣaraṃ- he iti hetvapagatāḥ sarvadharmāḥ, ha iti hānyutpāditāḥ sarvadharmāḥ, e iti paryeṣaṇavimuktāḥ sarvadharmāḥ, ru iti pratiśrutkopamāḥ sarvadharmāḥ, ra iti ratisamāyuktāḥ sarvadharmāḥ, u iti utpādavyayadharmiṇaḥ sarvadharmāḥ, ka iti sarvasaukhyasamāyuktāḥ sarvadharmāḥ, a iti akāro mukhaṃ sarvadharmāṇāmādyanutpannatvāt | iti kṛtvā śūnyatāṃ vibhāvya mantramuccārayet- om śūnyatājñānavajrasvabhāvātmako'ham | hukāreṇa vighnamutsārya vajrapañjaraṃ vibhāvya śmaśānāṣṭakamadhye raktacaturdalakamalapadmavaraṭakasūryamaṇḍale hukārabījaṃ dṛṣṭvā maitrīkaruṇāmuditopekṣāsvabhāvātmikāścaturdevyaḥ sañcodayanti śrīvajragītyā abhyantarasādhanehale sahi viasia kamalu pabohiu vajjeṃ |
+prathamaṃ mukhaśaucādikaṃ kṛtvā mṛduviṣṭaropaviṣṭaḥ svahṛdi sūryamaṇḍale huṃkārabījaṃ dṛṣṭvā purataḥ karuṇācalavajraṃ vakṣyamāṇakavarṇabhujāyudhaṃ vicintya pūjāpāpadeśanāpuṇyānumodanāpuṇyapariṇāmanātriśaraṇagamanādipraṇidhiṃ ca kṛtvā svakāyavākcite nāmākṣaraṃ- he iti hetvapagatāḥ sarvadharmāḥ, ha iti hānyutpāditāḥ sarvadharmāḥ, e iti paryeṣaṇavimuktāḥ sarvadharmāḥ, ru iti pratiśrutkopamāḥ sarvadharmāḥ, ra iti ratisamāyuktāḥ sarvadharmāḥ, u iti utpādavyayadharmiṇaḥ sarvadharmāḥ, ka iti sarvasaukhyasamāyuktāḥ sarvadharmāḥ, a iti akāro mukhaṃ sarvadharmāṇāmādyanutpannatvāt | iti kṛtvā śūnyatāṃ vibhāvya mantramuccārayet- om śūnyatājñānavajrasvabhāvātmako'ham | hum̐kāreṇa vighnamutsārya vajrapañjaraṃ vibhāvya śmaśānāṣṭakamadhye raktacaturdalakamalapadmavaraṭakasūryamaṇḍale hum̐kārabījaṃ dṛṣṭvā maitrīkaruṇāmuditopekṣāsvabhāvātmikāścaturdevyaḥ sañcodayanti śrīvajragītyā abhyantarasādhane-
 
+hale sahi viasia kamalu pabohiu vajjeṃ |  
 alalalalaho mahāsuheṇa ārohiu nṛtyeṃ ||
 
 ravikiraṇeṇa paphullia kamalu mahāsuheṇa |  
@@ -41,7 +43,7 @@ alalalalaho mahāsuṇeha ārohiu nṛtyeṃ ||
 
 [ vajraḍākinīnṛtyena vajrasattvaṃ niveśayet || ]
 
-iti gītisamanantaraṃ māyābaddhavastusaṃvittyā manasā hukārodbhūtaṃ karuṇācalavajraṃ nīlapītasitaśyāmacaturmukhaṃ caturbhujaṃ dakṣiṇe bhuje kapālaśaradharaṃ vāme khaṭvāṅgadhanurdharaṃ raudrāsanasthaṃ trinetraṃ sārdramuṇḍasragdāmamālinaṃ kapālamālābhiḥ śirasi bhūṣitam asthyalaṅkāravibhūṣitam īṣaddaṃṣṭrākarālavadanaṃ piṅgalordhvakeśam kāye cīkāraṃ pītaṃ cakṣuṣoḥ omkāraṃ sitaṃ śrotrayoḥ hukāraṃ raktaṃ nāsikāyāṃ khakāraṃ sitaṃ kaṇṭhe āḥkāraṃ sitaṃ hṛdaye rephaṃ raktaṃ ṣaḍaṅganyāsalakṣitaṃ svābhaprajñāliṅgitaṃ vyomāvakāśinaṃ vajradharāviśe(bhiṣe)kinaṃ kāyavākcittādhiṣṭhitaṃ suviśuddhadharmadhātujñānasvabhāvamātmānaṃ vibhāvya tatra pūrvadale vajraḍākinī nīlavarṇā nīlapītaraktaśyāmacaturmukhā caturbhujā vāmabhuje khaṭvāṅgaghaṇṭāṃ dakṣiṇe vajrakapālahastā pṛthivīdhātvādarśajñānasvabhāvā, dakṣiṇadale ratnaḍākinī pītavarṇā pītanīlaraktaśyāmacaturmukhā caturbhujā vāmabhuje patākāṃ kañcukaṃ ca dakṣiṇe triśūlaratnahastā abdhātusamatājñānasvabhāvā, paścimadale padmaḍākinī sitāruṇavarṇā raktapītanīlaśyāmacaturmukhā caturbhujā vāmabhuje dhanuḥ kapālaṃ dakṣiṇe śaraviśvapadmahastā tejodhātupratyavekṣaṇājñānasvabhāvā, uttaradale viśvaḍākinī śyāmavarṇā śyāmapītaraktanīlacaturmukhā caturbhujā vāmabhuje pāśakapālaṃ dakṣiṇe khaṭvāṅgaḍamaruhastā vāyudhātukṛtyānuṣṭhānasvabhāvā |
+iti gītisamanantaraṃ māyābaddhavastusaṃvittyā manasā hum̐kārodbhūtaṃ karuṇācalavajraṃ nīlapītasitaśyāmacaturmukhaṃ caturbhujaṃ dakṣiṇe bhuje kapālaśaradharaṃ vāme khaṭvāṅgadhanurdharaṃ raudrāsanasthaṃ trinetraṃ sārdramuṇḍasragdāmamālinaṃ kapālamālābhiḥ śirasi bhūṣitam asthyalaṅkāravibhūṣitam īṣaddaṃṣṭrākarālavadanaṃ piṅgalordhvakeśam kāye cīkāraṃ pītaṃ cakṣuṣoḥ om̐kāraṃ sitaṃ śrotrayoḥ hum̐kāraṃ raktaṃ nāsikāyāṃ khakāraṃ sitaṃ kaṇṭhe āḥkāraṃ sitaṃ hṛdaye rephaṃ raktaṃ ṣaḍaṅganyāsalakṣitaṃ svābhaprajñāliṅgitaṃ vyomāvakāśinaṃ vajradharāviśe(bhiṣe)kinaṃ kāyavākcittādhiṣṭhitaṃ suviśuddhadharmadhātujñānasvabhāvamātmānaṃ vibhāvya tatra pūrvadale vajraḍākinī nīlavarṇā nīlapītaraktaśyāmacaturmukhā caturbhujā vāmabhuje khaṭvāṅgaghaṇṭāṃ dakṣiṇe vajrakapālahastā pṛthivīdhātvādarśajñānasvabhāvā, dakṣiṇadale ratnaḍākinī pītavarṇā pītanīlaraktaśyāmacaturmukhā caturbhujā vāmabhuje patākāṃ kañcukaṃ ca dakṣiṇe triśūlaratnahastā abdhātusamatājñānasvabhāvā, paścimadale padmaḍākinī sitāruṇavarṇā raktapītanīlaśyāmacaturmukhā caturbhujā vāmabhuje dhanuḥ kapālaṃ dakṣiṇe śaraviśvapadmahastā tejodhātupratyavekṣaṇājñānasvabhāvā, uttaradale viśvaḍākinī śyāmavarṇā śyāmapītaraktanīlacaturmukhā caturbhujā vāmabhuje pāśakapālaṃ dakṣiṇe khaṭvāṅgaḍamaruhastā vāyudhātukṛtyānuṣṭhānasvabhāvā |
 
 devyaḥ sarvā raudrāsanasthāḥ kapālamālābhiḥ śirasi vibhūṣitāḥ sārdramuṇḍasragdāmamālinyastrinetrā īṣaddaṃṣṭrākarālavadanā jvalitordhvapiṅgalakeśāḥ sphuradraśmimālinyaḥ | evaṃ caturdevīsamāvṛtamātmānaṃ karuṇācalavajraṃ dhyātvā śirasi hṛdi nābhau guhye vāyumāhendravaruṇāgnimaṇḍaleṣu yathopadeśaṃ vibhāvya napuṃsakajāpaṃ kuryād mantrī | khinne sati mantrajāpaṃ kṛtvā om āḥ hrīṃ huṃ phaṭ evaṃ bhavasamasarvabhāvasvabhāvamantrasaṃsthānadharmātmā yogī sarvaviṣayādikṛtyaṃ kuryāt prākṛtakalpamuktaye iti |
 

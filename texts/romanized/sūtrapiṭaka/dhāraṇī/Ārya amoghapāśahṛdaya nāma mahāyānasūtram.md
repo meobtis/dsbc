@@ -81,9 +81,7 @@ viṣakṛtatpadyate| utpannā api na pīḍāṃ janayiṣyanti| śīghraṃ pr
 ahorātroṣitena rātroṣitena vā| triśūklabhojina triṣkālasnāpayitā śūcivastraprāvṛtto bhūtvā japā dātavyaṃ| ataḥ pratimāyā'rpataḥ ātmānaṃ ca likhitaṃ paśyati| taddaṣṭvā ca prahṛṣyati yāvat svapnane vā āryāvalokiteśvaro āgacchati| sarvesā paripūrayati| manaḥ śilāṃ rajataṃ vā parijapya kṣīṇāṃjayitvā tatoantarhito bhavati| ākāśe krāmati|
 
 asaṃmohavyūha nāma samādhiṃ prati labhate|  
-yadicchati tatkaroti eva sādhaka iti||
-
-\||
+yadicchati tatkaroti eva sādhaka iti|| ||
 
 idamavocat bhagavānāttamanā āryāvalokiteśvaro bodhisattvo mahāsattva rūteca bhikṣavarūte ca bodhisatvāste śuddhāvāsakāyikāśca devaputrāḥ sadevamānuṣāsura gandharvaścaloko bhagavato bhāṣitamabhyanandanniti|| ||
 

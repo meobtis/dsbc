@@ -8,6 +8,7 @@ from rich.progress import Progress, SpinnerColumn, TextColumn, BarColumn, TaskPr
 from .client import DSBCClient
 from .config import (
     DEVANAGARI_LIST_URL,
+    EXTRA_BOOKS_PATH,
     MANIFEST_PATH,
     RAW_BOOKS_DIR,
     RAW_DIR,
@@ -24,19 +25,19 @@ class DSBCIndexer:
     def __init__(self, client: DSBCClient):
         self.client = client
 
-    async def fetch_master_lists(self, script_filter: str = "all") -> List[Dict[str, Any]]:
+    async def fetch_master_lists(self, script_filter: str = "all", force: bool = False) -> List[Dict[str, Any]]:
         """Fetch and parse top-level book lists for Romanized and Devanagari."""
         books = []
 
         if script_filter in {"all", "romanized"}:
             cache_path = RAW_DIR / "browse_by_list_romanized.html"
-            html = await self.client.fetch(ROMANIZED_LIST_URL, cache_path=cache_path)
+            html = await self.client.fetch(ROMANIZED_LIST_URL, cache_path=cache_path, force=force)
             rom_books = parse_master_list(html, script_name="romanized")
             books.extend(rom_books)
 
         if script_filter in {"all", "devanagari"}:
             cache_path = RAW_DIR / "browse_by_list_devanagari.html"
-            html = await self.client.fetch(DEVANAGARI_LIST_URL, cache_path=cache_path)
+            html = await self.client.fetch(DEVANAGARI_LIST_URL, cache_path=cache_path, force=force)
             dev_books = parse_master_list(html, script_name="devanagari")
             books.extend(dev_books)
 
@@ -76,10 +77,26 @@ class DSBCIndexer:
         force: bool = False,
         progress: Optional[Progress] = None,
     ) -> List[Dict[str, Any]]:
-        """Crawl the canon index and save to data/manifest.json."""
-        books = await self.fetch_master_lists(script_filter=script_filter)
+        """Crawl the canon index and save to data/manifest.json.
+
+        Books that were not asked for (``--script``, ``--limit``) or could not be fetched keep the entry they have.
+        """
+        existing: Dict[int, Dict[str, Any]] = {}
+        if MANIFEST_PATH.exists():
+            existing = {b["book_id"]: b for b in json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))}
+        books = await self.fetch_master_lists(script_filter=script_filter, force=force)
+        if not books:
+            raise RuntimeError("DSBC's book list is empty or unreadable; data/manifest.json is left as it is.")
         if limit:
             books = books[:limit]
+        elif EXTRA_BOOKS_PATH.exists():
+            # Books that DSBC serves but leaves out of its lists.
+            listed = {b["book_id"] for b in books}
+            extra = json.loads(EXTRA_BOOKS_PATH.read_text(encoding="utf-8"))["books"]
+            books += [
+                b for b in extra
+                if b["book_id"] not in listed and script_filter in {"all", b["script"]}
+            ]
 
         task_id = None
         if progress:
@@ -93,7 +110,18 @@ class DSBCIndexer:
                 progress.advance(task_id)
             return res
 
-        enriched_books = await asyncio.gather(*(worker(b) for b in books))
+        fetched = await asyncio.gather(*(worker(b) for b in books))
+
+        partial = bool(limit) or script_filter != "all"
+        result = dict(existing) if partial else {}
+        for book in fetched:
+            if "error" not in book:
+                result[book["book_id"]] = book
+            elif book["book_id"] in existing:
+                result[book["book_id"]] = existing[book["book_id"]]
+            else:
+                logger.error(f"Book {book['book_id']} is left out of the manifest: {book['error']}")
+        enriched_books = list(result.values())
 
         # Sort deterministically by script then book_id
         enriched_books.sort(key=lambda b: (b.get("script", ""), b.get("book_id", 0)))

@@ -7,6 +7,7 @@ category: śāstrapiṭaka/stotra/bodhisattvacaryā
 category_path: Romanized»śāstrapiṭaka»stotra»bodhisattvacaryā
 book_id: 946
 source_url: https://www.dsbcproject.org/canon-text/book/946
+author: Candragomin
 chapters_count: 1
 bibliography:
   Title: Deśanāstava

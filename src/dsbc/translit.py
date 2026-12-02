@@ -37,6 +37,8 @@ NUKTA = {
     "\u0958": "\u0915", "\u0959": "\u0916", "\u095A": "\u0917", "\u095B": "\u091C",
     "\u095C": "\u0921", "\u095D": "\u0922", "\u095E": "\u092B", "\u095F": "\u092F",
 }
+# ऩ and ऱ (U+0929, U+0931) are न and र with a nukta, though they are not in that range.
+NUKTA.update({"\u0929": "\u0928", "\u0931": "\u0930"})
 NUKTA_RE = re.compile("[" + "".join(NUKTA) + "\u093C]")
 
 
@@ -54,7 +56,9 @@ def devanagari_to_iast(text: str) -> str:
         result = _process("\n".join(part)).split("\n")
         if len(result) != len(part):
             raise RuntimeError("Aksharamukha changed the number of lines; cannot map the runs back")
-        out.extend(result)
+        # Aksharamukha writes "_" to keep "g" + "h" apart from "gh", and ळ as l with two dots below; the source's
+        # own Latin-script texts write "gh" and "ḻ".
+        out.extend(r.replace("_", "").replace("l\u0324", "ḻ").replace("L\u0324", "Ḻ") for r in result)
     it = iter(out)
     return RUN.sub(lambda _m: next(it), text)
 

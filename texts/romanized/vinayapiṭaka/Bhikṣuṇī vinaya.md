@@ -2548,7 +2548,7 @@ yā puna bhikṣuṇī sāṃghikaṃ śayanāsanam aniḥsaritvā cārikāṃ p
 
 yā puna bhikṣuṇīti upasampannā| sāṃghikaṃ śayanāsanan ti mañcam vā pīṭham vā bisikām vā catur-asrakām vā kuccam vā bimbohanam vā| ani[ḥsari]tvā ti aniryātayitvā| cārikāṃ prakrameyā ti anyatra gacchet pācattikaṃ yāvat prajñaptiḥ| na kṣamati bhikṣuṇīye sāṃghikaṃ śayanāsanam aniḥsaritvā cārikāṃ prakramituṃ| prakramantīya vaktavyaṃ yathā paliguddhaṃ śayanāsanaṃ niḥsarāmīti| aniḥsaritvā prakrāmati pācattikam āsādayati| atha dāni eka-vastuko saṃghārāmo bhavati aniḥsaritvā cārikāṃ prakramati vinayātikramam āsādayati| tena bhagavān āha|
 
-yā puna bhikṣuṇī sāṃghikaṃ śayanāsanam aniḥsaritvā cārikāṃ prakrameya pācattikaṃ |ka||
+yā puna bhikṣuṇī sāṃghikaṃ śayanāsanam aniḥsaritvā cārikāṃ prakrameya pācattikaṃ |m̐ka||
 
 pācattika-dharma 116
 

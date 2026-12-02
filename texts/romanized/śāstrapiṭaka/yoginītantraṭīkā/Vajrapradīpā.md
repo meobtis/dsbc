@@ -415,10 +415,7 @@ tataḥ śaśiravisaṁpuṭamadhye mahāmantrarājacakravartibījākṣaraṁ d
 
 ṣaḍaṇgaṁ bhāvayitvā tu paścāt varṇaṁ visarjayet |
 
-iti || varṇavisarjanaśabdena dvidhā bodhaḥ |
-
-varṇas tathāgatāhaṁkāraḥ śāntikādibhedārthataḥ |  
-visarjanaśabdena prabhāsvara-praveśopāyakathanam ||21||
+iti || varṇavisarjanaśabdena dvidhā bodhaḥ | varṇas tathāgatāhaṁkāraḥ śāntikādibhedārthataḥ | visarjanaśabdena prabhāsvara-praveśopāyakathanam ||21||
 
 22 prabhāsvaram  
 ekakṣaṇābhisaṁboḍhiḥ
@@ -476,7 +473,7 @@ dharamūlāṣṭapadahṛdayopahṛdayānāṁ jāpaḥ || no vā nairātmyāy�
 
 tatrāyaṁ kramaḥ -
 
-cakramadhye prajñāyutam ātmānaṁ dṛṣṭvā | anenaiva vidhinā mantrāṣarāṇi devatīmukhād vinirgatāni saraśmikāni svamukhe praviśya vajramārgotsṛṣṭāni devatīpadme praviṣṭāni punar devatīmukhāt svamukham anenaiva krameṇāviccinnaṁ matram āvartayet || iti dolājāpaḥ ||
+cakramadhye prajñāyutam ātmānaṁ dṛṣṭvā | anenaiva vidhinā mantrākṣarāṇi devatīmukhād vinirgatāni saraśmikāni svamukhe praviśya vajramārgotsṛṣṭāni devatīpadme praviṣṭāni punar devatīmukhāt svamukham anenaiva krameṇāviccinnaṁ matram āvartayet || iti dolājāpaḥ ||
 
 hṛtsūrye mantrākṣarāṇi vinyasya saraśmikāny ūrdhvaśiraskāni dhyātavyāni || iti piṇḍajāpaḥ ||
 

@@ -254,7 +254,7 @@ daśānāṃ dhātūnāmiti saptānāṃ vijñānadhātūnāṃ rūpaśabdadharm
 
 hetuphalopayo gata ityutpannatvānniruddhatvācca yathākramam | saṃkleśavyavadānakāritrasamatikrāntata iti pratyutpannarāgādiśraddhādivaccittasaṃkleśavyavadānasāmarthyābhāvāt | hetuparigrahavināśato vāsanāṃ sthāpayitvā vinaṣṭatvāt | phalasvalakṣaṇabhāvābhāvato vartamāne kāle tadāhitavāsanāsadbhāvāttadādhāyakadravyābhāvācca | smarasaṃkalpādīnāṃ nimittatvamālaṃvanamātra bhāvādaveditavyam | sarveṣāmekadeśo 'nāgatapratyutpannāsaṃskṛtavarjaḥ ||
 
-hetau satyanutpannata ityasaṃskṛtādviśeṣaṇārtham, taddhayanutpannamapi sanna hetumaditi | labdhasvalakṣaṇato'nirvṛttasvabhāvatvāt | hetuphalānupayogatastadbījasyākṛtakṛtyatvāt tasya cānutpannatvāt || |
+hetau satyanutpannata ityasaṃskṛtādviśeṣaṇārtham, taddhayanutpannamapi sanna hetumaditi | labdhasvalakṣaṇato'nirvṛttasvabhāvatvāt | hetuphalānupayogatastadbījasyākṛtakṛtyatvāt tasya cānutpannatvāt |||
 
 hetuphalopayogānupayogataḥ punaranivartyatvādasthitatvācca | atītānāgataprabhāvananimittataḥ pratyutpannamadhiṣṭhāyātītānāgataprajñapteḥ | yattāmavasthāṃ prāpsyati tadanāgatam | yatprāptaṃ tadatītamiti | kāritrapratyupasthānataścakṣurādīnāṃ vijñānāśrayādibhāvāt ||
 
@@ -310,8 +310,9 @@ punarebhirevārthaḥ pratītyasamutpādasya pañcavidhaṃ gāmbhīrya veditavy
 
 antareṇa eva kartāraṃ karma kriyā cāsti tatphalopabhogaścetyayamatra karmaphalāvipraṇāśo veditavyaḥ ||
 
-na svayaṃkṛto dharmo'nutpannasyābhāvādyenāsau kriyeta | na parakṛtaḥ pratyayānāmakartṛkatvāt | nobhayakṛta etenaiva kāraṇadvayena | nāsvayaṃkārāpa[ra]kārahetusamutpannaḥ hetupratyayānāṃ phalotpattau sāmarthyāt || aparaḥ paryāyaḥ | na svayaṃkṛtaḥ pratyayāpekṣaṇāt | na parakṛtaḥ satsvapi pratyayeṣu nirvījasyānutpādāt | nobhaya kṛta stadubhayonirīhakatvāt | nāhetusamutpanno bījapratyayānāṃ śaktisadbhā[vā]diti | bhavati hyapisvabījatvānna parataḥ na svayaṃ tadapekṣaṇāt |
+na svayaṃkṛto dharmo'nutpannasyābhāvādyenāsau kriyeta | na parakṛtaḥ pratyayānāmakartṛkatvāt | nobhayakṛta etenaiva kāraṇadvayena | nāsvayaṃkārāpa[ra]kārahetusamutpannaḥ hetupratyayānāṃ phalotpattau sāmarthyāt || aparaḥ paryāyaḥ | na svayaṃkṛtaḥ pratyayāpekṣaṇāt | na parakṛtaḥ satsvapi pratyayeṣu nirvījasyānutpādāt | nobhaya kṛta stadubhayonirīhakatvāt | nāhetusamutpanno bījapratyayānāṃ śaktisadbhā[vā]diti | bhavati hyapi-
 
+svabījatvānna parataḥ na svayaṃ tadapekṣaṇāt |  
 niśceṣṭatvānna ca dvābhyāṃ tacchakternāpyahetutaḥ || iti |
 
 na svayaṃ na parato dvividhakoṭipratikṣepe 'pi gambhīraḥ pratītyasamutpādaḥ syāt prāgeva yatra catastro'pi koṭayaḥ pratikṣipyante, tasmādetasya paramagāmbhīrya veditavyam ||

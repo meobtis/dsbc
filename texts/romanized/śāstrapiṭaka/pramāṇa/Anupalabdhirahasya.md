@@ -102,9 +102,7 @@ kiṃ cātra liṅgaṃ gandhābhāvāvyabhicāri? jñānakāryānupalabdhir iti
 
 tad idaṃ pratiyogijñānarūpatālocanavañcanāphalam eva| ayaṃ ca vādī yadīndriyasādguṇyam aniścinvann etad āha, tadā sann api gandhādir nopalabhyata ity āyātam|
 
-atha niścinvann alaṃ kāryānupalabdhyeti draṣṭavyam| parokṣasambhāvite ca kāraṇādau kāryādyanupalabdhiṃ yatnena yojayati| samprati ca
-
-doṣaleśabhayāt pratyakṣasambhāvite'pi saṃśeta ity asambhaddham| tasmāt sthitam etat: yasmin vedyamāne yad avaśyaṃ vedyata eva, tasyābhinnendriyagrāhyasyānyasya vā'nindriyagrāhyasya vā buddhir anupalabdhiḥ| sā ca vyavahāram eva sādhayati, anyathā pratyakṣasiddheḥ| tadarthaṃ ca virahajñānasya sthiteḥ sthairyasya āśraya ity uktam, na tu virahaniścayasyeti|
+atha niścinvann alaṃ kāryānupalabdhyeti draṣṭavyam| parokṣasambhāvite ca kāraṇādau kāryādyanupalabdhiṃ yatnena yojayati| samprati ca doṣaleśabhayāt pratyakṣasambhāvite'pi saṃśeta ity asambhaddham| tasmāt sthitam etat: yasmin vedyamāne yad avaśyaṃ vedyata eva, tasyābhinnendriyagrāhyasyānyasya vā'nindriyagrāhyasya vā buddhir anupalabdhiḥ| sā ca vyavahāram eva sādhayati, anyathā pratyakṣasiddheḥ| tadarthaṃ ca virahajñānasya sthiteḥ sthairyasya āśraya ity uktam, na tu virahaniścayasyeti|
 
 yathā ca niyatasahopalambhayor ekajñānam anyaniṣedhāya, tathā niyatāsahopalambhayor apīty āha na vā iti| vedye yatra hi yanmatir niyamato na syād ity arthaḥ, yathā nīlam idam anīlaṃ na bhavatīti|
 

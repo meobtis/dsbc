@@ -30,7 +30,8 @@ technical_details:
 
 Vimalakīrtinirdeśa sūtram
 
-chapter 1  
+## chapter 1
+
 namaḥ sarvabuddhabodhisatvebhyaḥ //
 
 $1 evaṃ mayā śrutam / ekasmin samaye bhagavān vaiśālyāṃ viharati sma , āmrapālīvane mahatā bhikṣusamghena sārdham aṣṭābhir bhikṣusahasraiḥ ,
@@ -533,7 +534,8 @@ $78 iti hi sarve te bodhisatvā mahāsatvāḥ svakasvakān nirdeśān nirdiśan
 
 śrāvakabodhisatvavisarjanapraśno nāma tṛtīyaḥ parivartaḥ //
 
-chapter 4  
+## chapter 4
+
 $1 tatra bhagavān mañjuśriyaṃ kumārabhūtam āmantrayate sma : gaccha tvaṃ mañjuśrīḥ vimalakīrter licchaver glānaparipṛcchakaḥ /
 
 mañjuśrīr apy āha : kiṃ cāpi durāsado 'sau bhagavan vimalakīrtir licchaviḥ gambhīranayapratibhānapraviṣṭaḥ, vyastasamastavacananirhārakuśalaḥ, aviṣṭhitapratibhānaḥ, apratimabuddhiḥ sarvasatveṣu, sarvabodhisatvakriyāsu niryātaḥ, sarvabodhisatvasarvabuddhaguhyasthāneṣu supraviṣṭaḥ, sarvamārasthānavivartanakuśalamahābhijñāvikrīḍitaḥ, advayāsaṃbhedadharmadhātugocaraparamapāramiprāptaḥ, ekavyūhadharmadhātvanantākāravyūhadharmanirdeśakaḥ, sarvasatvendriyavyūhasaṃprāpaṇajñānakuśalaḥ, upāyakauśalyagatimgataḥ prāptapraśnaviniścayaḥ / sa na śakyo 'lpakena samnāhenābhirādhayitum / atha ca punar gamiṣyāmi buddhādhiṣṭhānena, tatra yathāśakti yathābalaṃ nirdekṣyāmi /
@@ -619,7 +621,8 @@ iha nirdeśe nirdiśyamāne ye mañjuśriyā kumārabhūtena sārdham āgatā de
 
 glānapratisaṃmodanāparivartaś caturthaḥ //
 
-chapter 5  
+## chapter 5
+
 $1 athāyuṣmataḥ śāriputrasyaitad abhavat : kutreme bodhisatvā niṣatsyanti, ime ca mahāśrāvakāḥ / neha gṛha āsanāni saṃvidyante /  
 atha vimalakīrtir licchavir āyuṣmataḥ śāriputrasya cetovitarkam ājñāyāyuṣmantaṃ śāriputram etad avocat : kiṃ bhadantaśāriputro dharmārthika āgata utāsanārthikaḥ /  
 āha : dharmārthikā vayam āgatā nāsanārthikāḥ /
@@ -675,7 +678,8 @@ tadyathāpi nāma bhadantamahākāśyapa na śaktir asti khadyotakasya sūryama�
 
 acintyavimokṣasamdarśanaparivartaḥ pañcamaḥ //
 
-chapter 6  
+## chapter 6
+
 $1 atha khalu mañjuśrīḥ kumārabhūto vimalakīrtiṃ licchavim etad avocat : kathaṃ satpuruṣa bodhisatvena sarvasatvā avekṣitavyāḥ /
 
 āha : tadyathāpi nāma mañjuśrīḥ vijñapuruṣa udakacandram avekṣeta, evaṃ bodhisatvena sarvasatvā avekṣitavyāḥ / tadyathāpi nāma mañjuśrīḥ ādarśamaṇḍale mukhamaṇḍalam ālokayet, evaṃ bodhisatvena sarvasatvā avekṣitavyāḥ / tadyathā mañjuśrīḥ marīcikāyām udakam, evaṃ bodhisatvena sarvasatvā avekṣitavyāḥ / tadyathā mañjuśrīḥ māyākāro māyākāranirmitaṃ puruṣam avekṣeta, evaṃ bodhisatvena sarvasatvā avekṣitavyāḥ / tadyathā mañjuśrīḥ pratiśrutkāyā rutaghoṣaḥ, evaṃ bodhisatvena sarvasatvā avekṣitavyāḥ / tadyathā mañjuśrīḥ gagane 'bhrakūṭam, evaṃ bodhisatvena sarvasatvāḥ pratyavekṣitavyāḥ / tadyathā mañjuśrīḥ phenapiṇḍsaya pūrvāntaḥ, evaṃ bodhisatvena sarvasatvāḥ pratyavekṣitavyāḥ /
@@ -811,7 +815,8 @@ $17 atha vimalakīrtir licchavir āyuṣmantaṃ śāriputram evam āha : dvāna
 
 devatāparivartaḥ ṣaṣthaḥ //
 
-chapter 7  
+## chapter 7
+
 $1 atha khalu mañjuśrīḥ kumārabhūto vimalakīrtiṃ licchavim evam āha : kathaṃ kulaputra bodhisatvo gatimgato bhavati buddhadharmeṣu /  
 āha : yadā mañjuśrīḥ bodhisatvo 'gatigamanaṃ gacchati, tadā bodhisatvo gatimgato bhavati buddhadharmeṣu /  
 āha : katamac ca bodhisatvasyāgatigamanam /
@@ -970,7 +975,8 @@ iti //
 
 tathāgatagotraparivartaḥ saptamaḥ //
 
-chapter 8  
+## chapter 8
+
 $1 atha vimalakīrtir licchavis tān bodhisatvān āmantrayate sma : pratibhātu satpuruṣāḥ katamo bodhisatvānām advayadharmamukhapraveśaḥ /  
 tatra dharmavikurvaṇo nāma bodhisatvaḥ samnipatitaḥ / sa evam āha : utpādabhaṇgau kulaputra dvayam / yan na jātaṃ notpannaṃ na tasya kaścid bhaṇgaḥ / anutpādadharmakṣāntipratilambho 'dvayapraveśaḥ /
 
@@ -1045,7 +1051,8 @@ iha nirdeśe nirdiśyamāne pañcānāṃ bodhisatvasahasrāṇām advayadharmam
 
 advayadharmamukhapraveśaparivarto 'ṣṭamaḥ //
 
-chapter 9  
+## chapter 9
+
 $1 athāyuṣmataḥ śāriputrasyaitad abhūt : kālaḥ paryantībhūtaḥ / ime ca mahāsatvā nottiṣṭhanti / kutraite paribhokṣyante /
 
 atha vimalakīrtir licchavir āyuṣmataḥ śāriputrasya cetasā cetaḥparivitarkam ājñāyāyuṣmantaṃ śāriputram evam āha : ye te bhadantaśāriputra tathāgatenāṣṭau vimokṣā ākhyātās tair vimokṣair vihara / tvaṃ mā āmiṣamrakṣitayā samtatyā dharmaṃ śrauṣīḥ / api tu khalu punar bhadantaśāriputra muhūrtam āgamayasva, yāvad anāsvāditapūrvabhojanaṃ bhokṣyase /
@@ -1192,7 +1199,8 @@ $20 atha khalu te bodhisatvā imaṃ nirdeśaṃ śrutvā tuṣṭā udagrā āt
 
 kṣayākṣayo nāma dharmaprābhṛtaparivarto daśamaḥ //
 
-chapter 11  
+## chapter 11
+
 $1 atha khalu bhagavān vimalakīrtiṃ licchavim etad avocat: yadā tvaṃ kulaputra tathāgatasya darśanakāmo bhavasi, tadā kathaṃ tvaṃ tathāgataṃ paśyasi /
 
 evam ukte vimalakīrtir licchavir bhagavantam etad avocat : yadāhaṃ bhagavan tathāgatasya darśanakāmo bhavāmi, tadā tathāgatam apaśyanayā paśyāmi / pūrvāntato 'jātam aparāntato 'samkrāntaṃ pratyutpanne 'dhvany asaṃsthitaṃ paśyāmi / tat kasya hetoḥ / rūpatathatāsvabhāvam arūpam, vedanātathatāsvabhāvam avedanām, samjñātathatāsvabhāvam asamjñam, saṃskāratathatāsvabhāvam asaṃskāram, vijñānatathatāsvabhāvam avijñānam, caturdhātvasaṃprāptam ākāśadhātusamam, ṣaḍāyatanānutpannaṃ cakṣuḥpathasamatikrāntaṃ śrotrapathasamatikrāntaṃ ghrāṇapathasamatikrāntaṃ jihvāpathasamatikrāntaṃ kāyapathasamatikrāntaṃ manaḥpathasamatikrāntam, traidhātukāsaṃsṛṣṭam, trimalāpagatam, trivimokṣānugatam, trividyānuprāptam, aprāptam saṃprāptam, sarvadharmeṣv asaṇgakoṭīgataṃ bhūtakoṭyakoṭikam, tathatāpratiṣṭhitaṃ tadanyonyavisaṃyuktam, na hetujanitaṃ na pratyayādhīnam, na vilakṣaṇaṃ na salakṣaṇam, naikalaksaṇaṃ na nānālakṣaṇam /

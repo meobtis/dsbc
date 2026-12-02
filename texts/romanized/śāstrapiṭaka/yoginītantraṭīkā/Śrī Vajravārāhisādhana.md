@@ -1,5 +1,6 @@
 ---
 title: Śrī Vajravārāhisādhana
+chapter_title: Śrī Vajravārāhīsādhana
 script: iast
 language: sa
 buddhist: true
@@ -122,11 +123,11 @@ etanmantracatuṣṭayaniṣpannāḥ kakasyadicatasro deviḥ,
 etanniṣpattikāla eva dakṣiṇāvartenāgneyyāder ubhayamantrakoṇasya raśmisaṃbhūtā yamadāḍhyādicatasro devīḥ paśyet|  
 etā aṣṭau dvibhujaikavaktrāḥ| atra prastāve nābher adhaḥ śūlākārāḥ, dakṣiṇe vajramudgara dharāḥ, vāme
 
-ātmarūpakīlakahastāḥ| spharaṇayogena gatvā digvidiksthita­sakalavighnavṛndam ānīya hūṃkāraniṣpanneṣv aṣṭasu kūpeṣu svamantrasamānavarṇaprākārasamīpavartiṣu praveṣya kīlanākoṭana mantroccāraṇapūrvakaṃ vighnavṛndaṃ kīlayitvā koṭayitvā ca prākāreṣu līyamānās taḥ paśyet|
+ātmarūpakīlakahastāḥ| spharaṇayogena gatvā digvidiksthitasakalavighnavṛndam ānīya hūṃkāraniṣpanneṣv aṣṭasu kūpeṣu svamantrasamānavarṇaprākārasamīpavartiṣu praveṣya kīlanākoṭana mantroccāraṇapūrvakaṃ vighnavṛndaṃ kīlayitvā koṭayitvā ca prākāreṣu līyamānās taḥ paśyet|
 
 atra kīlanamantro yathā - oṃ gha gha ghātaya ghātaya sarvaduṣṭān phaṭ| oṃ kīlaya kīlaya sarvapāpān phaṭ hūṃ hūṃ hūṃ| vajrakīla vajradhara ājñāpayati| sarvavighnānāṃ kāyavākcittavajraṃ kīlaya hūṃ phaḍ iti| ākoṭanamantro yathā - oṃ vajramudgara vajrakīlākoṭaya hūṃ phaḍ iti|
 
-tatpañjarāntarnivasacchmaśāna­  
+tatpañjarāntarnivasacchmaśāna-  
 madhyasthitām ūrdhvaviśālarūpām|  
 paśyet trikoṇāṃ śaradindugaurāṃ  
 dharmodayāṃ raktasarojagarbhām|(16)
@@ -429,8 +430,9 @@ bāhye piṭhādiṣu nadyā yathā toyena poṣaṇam kurvanti tathā dehe nady
 
 idānīṃ devatānāṃ mantrā ucyante| tatra vajravārāhyā hṛdayopahṛdayāṣṭapadamantrā uktaḥ| mūlamantras tv asyāḥ kathyate:
 
-oṃ namo bhagavati vajravārāhi vaṃ - aparājite trailokyamāte mahāvidyeśvari - sarvabhūtabhayāvahe mahāvajre - vajrāsani ajite'parājite vaśaṃkari netrabhrāmiṇi - śoṣaṇi roṣaṇi krodhani karālini - saṃtrāsani māraṇi suprabhedani parājaye - jaye vijaye jambhani stambhani mohani -
+oṃ namo bhagavati vajravārāhi vaṃ - aparājite trailokyamāte mahāvidyeśvari - sarvabhūtabhayāvahe mahāvajre - vajrāsani
 
+ajite'parājite vaśaṃkari netrabhrāmiṇi - śoṣaṇi roṣaṇi krodhani karālini - saṃtrāsani māraṇi suprabhedani parājaye - jaye vijaye jambhani stambhani mohani -  
 vajravārāhi mahāyogini kāmeśvari khage -
 
 prottuṅge, hana hana prāṇān, kiṅi kiṅi khiṅkhiṇi khiṅkhiṇi dhuna dhuna vajrahaste śoṣaya śoṣaya vajrakhatvāṅgakāpaladhāriṇi mahāpiśitamāṃsāśini manuṣāntraprāvṛte sāṃnidhya naraśiromālāgrathitadhāriṇi, sumbhanisumbhe, hana hana pāpaṃ mama sarvasattvānāṃ ca, sarvapaśūnāṃ mahāmāṃsacchedani krodhamūrte daṃṣṭrākarālini mahāmudre śriherukadevasyāgramahiṣi sahasragrīve sahasrabāhave śatasahasrānane jvalitatejase jvālāmukhi piṅgalalocane vajraśarīre vajrāsane mili mili timili timili he he he he huṃ huṃ kha kha dhu dhu ru ru, dhuru dhuru muru muru advaite mahāyogini paṭhitasiddhe oṃ dhraṃ he he ha ha bhīme hasa hasa hā hā ho ho hūṃ hūṃ trailokyavināśini śatasahasrakoṭitathāgataparivāre hūṃ hūṃ hūṃ phaṭ phaṭ siṃharūpe khaḥ gajarūpe āḥ trailokyodare mahāsamudramekhale grasa grasa hūṃ hūṃ phaṭ phaṭ vīrādvaite huṃ huṃ hā hā mahāpaśumohani, mahāyogeśvarī tvaṃ, ḍākini sarvalokānāṃ vandani sadyaḥpratyayakāriṇi hūṃ hūṃ phaṭ bhūtatrāsani mahāvīre paramasiddhayogeśvari phaṭ hūṃ hūṃ hūṃ phaṭ svāhā|
@@ -486,9 +488,8 @@ niṣpādite tasmin baliṃ dadyāt vidhināmunā| (66)
 
 jvālāmudrā phetkārābhayām ānītaṃ devatācakram arghādipuraḥsaraṃ pūjayitvā -
 
-\<oṃ> anyonyānugatāḥ sarvadharmāḥ parasparānupraviṣṭāḥ sarvadharmāḥ hūṃ
-
-iti mantrapāṭhapūrvakaṃ candrasūryārūḍhahūṃkāradvaya­  
+\<oṃ> anyonyānugatāḥ sarvadharmāḥ parasparānupraviṣṭāḥ sarvadharmāḥ hūṃ  
+iti mantrapāṭhapūrvakaṃ candrasūryārūḍhahūṃkāradvaya-  
 pariṇāmeṇa vajrāñjalikṛtakaratale amṛtabhāṇḍam avasthāpya dhyātvā vā abhimatasiddhyarthaṃ paṭhed idam -
 
 devyaḥ pramāṇaṃ samayaḥ pramāṇaṃ taduktavācaś ca paraṃ pramāṇam|  
@@ -535,7 +536,7 @@ atha bāhyapūjāvidhir ucyate| prātar utthāya svadevatāyogavān yogī śucip
 tato hṛdbījavinirgatapuṣpādyaiḥ saṃpūjya yathāvidhiśodhita vāmakareṇa oṃ āḥ hūṃ iti mantram uccārayan puṣpaṃ dadyāt tad anu hṛdayopahṛdayāṣṭapadaiś ca puṣpaṃ dadyāt| tad anu śmaśānasthitadikpālādikaṃ tryakṣareṇa saṃpūjya nāmavidarbhitena pūjayet|
 
 tato vāmakaravinyastānāṃ devatānāṃ tattatsthāneṣu tattanmantreṇa vakṣyamāṇena oṃ ha ityādinā puṣpaṃ dadyāt|  
-\<tatas tad vāmakaragatapuṣpam aṣṭapadamantroccāraṇa>­  
+\<tatas tad vāmakaragatapuṣpam aṣṭapadamantroccāraṇa>-  
 pūrvakaṃ maṇḍale prakṣipya śirasi puṣpañjaliṃ baddhvā vāmakaragataṃ devatācakram ātmani praveśayet|
 
 tato hṛdayāṣṭapadamantrair anyaiś ca stotraiḥ stutiṃ ca  

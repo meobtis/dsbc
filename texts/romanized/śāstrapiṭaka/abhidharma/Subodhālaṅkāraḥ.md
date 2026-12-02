@@ -1,6 +1,8 @@
 ---
 title: Subodhālaṅkāraḥ
 script: iast
+language: mixed
+language_note: Pāli verses, each followed by a Sanskrit rendering.
 buddhist: true
 category: śāstrapiṭaka/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
@@ -1433,7 +1435,7 @@ asesavatthu visaye pabhedo rūpake ayaṃ |
 ekadesavivattimhi bhedodāni pavuccati || 218 ||
 
 aśeṣavastuviṣaye prabhedo rūpake hyayam |  
-ekadeśavivarttiṣu bhedāstu kathayāmyaham ||
+ekadeśavivarttiṣu bhedām̐stu kathayāmyaham ||
 
 'vilāsahāsakusumaṃ rūcirādharapallavaṃ |  
 sukhaṃ ke vā na vindati passantā munino mukhaṃ || 219 ||

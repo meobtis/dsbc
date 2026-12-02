@@ -367,9 +367,7 @@ sautrāntikādibhiḥ kṛta eva brahyasūtra-tacchāṅkara-bhāṣyaṭīkādi
 
 samarthitaśca | kimadhikena, satyadvayaṃ trayaṃ vā ādhṛtya śaṃkarabhagavatpādaiḥ mithyāvādamūlo'dvaitavādo
 
-yo hi khyāpitaḥ sa sautrāntikānāṃ sva-samānyagatavastusattādvayavādasya anukaraṇamātrameva
-
-\|  
+yo hi khyāpitaḥ sa sautrāntikānāṃ sva-samānyagatavastusattādvayavādasya anukaraṇamātrameva |  
 na tirohitaṃ yad bauddhamate yathā svalakṣaṇamāśrityaiva
 
 mithyābhūtaṃ sāmānyalakṣaṇaṃ vastutvena adhyavasīyate, tathaiva brahyavāde brahyādhiṣṭhānakaṃ nānātvaṃ
@@ -471,9 +469,5 @@ yo hi ācāryervihitaḥ sa parāpekṣayaiva , na vijñānavādāpekṣayā | s
 tu pramāṇavyavasthāyāṃ vijñānavāda eva śaraṇamiti, ubhayathā'pi pramāṇaprameyadvairūpyasiddhāntaḥ
 
 samañjasaḥ | uktaṃ cācāryeṇa -  
-astyeva viduṣāṃ vādo bāhyaṃ tvāśritya varṇyate
-
-\|  
-dvairūpyaṃ sahasaṃvittiniyamāt tacca siddhyati
-
-\| |
+astyeva viduṣāṃ vādo bāhyaṃ tvāśritya varṇyate |  
+dvairūpyaṃ sahasaṃvittiniyamāt tacca siddhyati | |

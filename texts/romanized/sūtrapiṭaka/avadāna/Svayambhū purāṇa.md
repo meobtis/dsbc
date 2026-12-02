@@ -42,7 +42,7 @@ technical_details:
 
 svayambhu purāṇa
 
-### prathama adhyāyaḥ
+prathama adhyāyaḥ
 
 svayambhūdharmadhātusamutpatti nidānakathā
 

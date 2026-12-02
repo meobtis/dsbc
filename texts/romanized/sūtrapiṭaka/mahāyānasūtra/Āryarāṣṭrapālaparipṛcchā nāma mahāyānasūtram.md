@@ -89,7 +89,7 @@ atha khalu prāmodyarājo bodhisattvo mahāsattvo bhagavantamābhirgāthābhirab
 
 tena khalu punaḥ samayena āyuṣmān rāṣṭrapālaḥ śrāvastyāṃ traimāsyaṃ varṣamupagataḥ | traimāsyātyayena kṛtacīvaro niṣṭhitacīvaraḥ sa pātracīvaramādāya bhikṣusaṃghena sārdhaṃ navakairādikarmikairacirapravrajitairanupūrveṇa janapadacārikāṃ caran yena rājagṛhaṃ mahānagaraṃ yena ca gṛdhrakūṭaḥ parvatarājastenopasaṃkrāntaḥ ||
 
-atha khalvāyuṣmān rāṣṭrapālo yena bhagavāṃstenopasaṃkrāmat | upasaṃkramya bhagavataḥ pādau śirasābhivandya bhagavantaṃ triḥ pradakṣiṇikṛtyaikānte'tiṣṭhat | ekāntasthitaścāyuṣmān rāṣṭrapālaḥ kṛtāñjalipuṭo bhagavantamābhirgāthābhirabhyaṣṭavītvandamo naravaraṃ prabhaṃkaraṃ vandamo gaganatulyamānasam || 14 ||
+atha khalvāyuṣmān rāṣṭrapālo yena bhagavāṃstenopasaṃkrāmat | upasaṃkramya bhagavataḥ pādau śirasābhivandya bhagavantaṃ triḥ pradakṣiṇikṛtyaikānte'tiṣṭhat | ekāntasthitaścāyuṣmān rāṣṭrapālaḥ kṛtāñjalipuṭo bhagavantamābhirgāthābhirabhyaṣṭavīt- vandamo naravaraṃ prabhaṃkaraṃ vandamo gaganatulyamānasam || 14 ||
 
 kīrtayanti tava varṇa nāyakāḥ kṣetrakoṭiprasarātsamantataḥ |  
 śrutva buddhasuta enti harṣitāḥ pūjanāya guṇasāgaraṃ munim || 15 ||
@@ -165,7 +165,7 @@ puṇyamatra yadupārjitaṃ mayā tena bodhimabhibudhyatāṃ jagat || 38 ||
 
 atha khalvāyuṣmān rāṣṭrapālo bhagavantamābhirgāthābhirabhiṣṭutya kṛtāñjalipuṭa utthāyāsanādekāṃsamuttarāsaṅgaṃ kṛtvā dakṣiṇaṃ jānumaṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavāṃstenāñjaliṃ praṇamya bhagavantametadavecat-pṛccheyamahaṃ bhagavantaṃ tathāgatamarhantaṃ samyaksaṃbuddhaṃ kaṃcideva pradeśam, sacenme bhagavānavakāśaṃ kuryātpṛṣṭaḥ praśnavyākaraṇāya | evamukte bhagavānāyuṣmāntaṃ rāṣṭrapālametadavocat-pṛccha tvaṃ rāṣṭrapāla yadyadevākāṅkṣasi | ahaṃ te tasyaiva praśnasya pṛṣṭasya vyākaraṇena cittamārādhayiṣyāmi ||
 
-evamukte āyuṣmān rāṣṭrapālo bhagavantametadavocat-katamairbhagavan dharmaiḥ samanvāgato bodhisattvo mahāsattvaḥ sattvadharmaguṇaviśeṣatāmanuprāpnoti, aparādhīnajñānatāṃ ca pratilabhate, āśuprajñatāṃ cānuprāpnoti, viniścayapratibhānatāṃ ca pratilabhate, ālokatāṃ ca pratilabhate, sarvajñatāpraveśaṃ sattvaparipākaṃ vimatiprahāṇaṃ kāṅkṣaprahāṇaṃ sarvajñatāviniścayaṃ pratilabhate, sattvāvatārakauśalyaṃ yathā vāditathākāritāṃ ca bhūtasaṃdhāyavacanaṃ sattvakauśalyatāṃ ca, buddhānusmṛtipratilābhaṃ sarvapraśnaparipṛcchanatāṃ ca, sarvadharmadhāraṇatāṃ ca kṣipraṃ ca sarvajñatā manuprāpnoti ? atha khalvāyuṣmān rāṣṭrapālastasyāṃ velāyāmimā gāthā abhāṣatabodhisattvacaryā suniścitā tattvato bhavati yo'sya saṃbhavaḥ |
+evamukte āyuṣmān rāṣṭrapālo bhagavantametadavocat-katamairbhagavan dharmaiḥ samanvāgato bodhisattvo mahāsattvaḥ sattvadharmaguṇaviśeṣatāmanuprāpnoti, aparādhīnajñānatāṃ ca pratilabhate, āśuprajñatāṃ cānuprāpnoti, viniścayapratibhānatāṃ ca pratilabhate, ālokatāṃ ca pratilabhate, sarvajñatāpraveśaṃ sattvaparipākaṃ vimatiprahāṇaṃ kāṅkṣaprahāṇaṃ sarvajñatāviniścayaṃ pratilabhate, sattvāvatārakauśalyaṃ yathā vāditathākāritāṃ ca bhūtasaṃdhāyavacanaṃ sattvakauśalyatāṃ ca, buddhānusmṛtipratilābhaṃ sarvapraśnaparipṛcchanatāṃ ca, sarvadharmadhāraṇatāṃ ca kṣipraṃ ca sarvajñatā manuprāpnoti ? atha khalvāyuṣmān rāṣṭrapālastasyāṃ velāyāmimā gāthā abhāṣata- bodhisattvacaryā suniścitā tattvato bhavati yo'sya saṃbhavaḥ |
 
 jñāgasāgarakathāviniścayaṃ bhāṣatāṃ mama jino narottamā || 39 ||
 
@@ -805,7 +805,7 @@ nidānaparivartaḥ prathamaḥ ||
 
 ## Dvitīyaḥ parivartaḥ
 
-### dvitīyaḥ parivartaḥ |
+dvitīyaḥ parivartaḥ |
 
 yadbhūyasā rāṣṭrapāla bodhisattvayānīyānāṃ pudgalānāmime doṣā bhaviṣyanti-anabhiyuktā anabhiyuktān pūjayiṣyanti, śaṭhāḥ śaṭhān pūjayiṣyanti, ajñā ajñān satkartavyān manyante, āmiṣapriyāśca bhaviṣyanti| adhyavasāne bahulāḥ kulamatsarāḥ śaṭhā dhvāṅkṣā mukharāḥ kuhakāḥ kṣātragurukāḥ | anyonyavarṇabhāṣaṇatayā lābhaṃ niṣpādayiṣyanti | lābhaparyeṣṭyarthaṃ ca te grāmaṃ pravekṣyanti, na sattvaparipākārthaṃ na sattvānukampārtham | te ajñānino jñānanimittamātmānaṃ pratijñāsyanti-kathaṃ māṃ pare vijānīyuḥ ? bahuśrutaḥ kalyāṇadharma iti | agauravāśca bhaviṣyanti yathātrānabhiyuktāḥ | bhinnabhājanībhūtā bhaviṣyanti anyonyaskhalitagaveṣiṇaḥ |
 
@@ -858,8 +858,9 @@ bhūtapūrvaṃ rāṣṭrapāla atīte'dhvanyasaṃkhyaeyaiḥ kalpairasaṃkhy
 
 tena ca samayena daśavarṣakoṭiniyutāni sattvānāmāyuḥpramāṇamabhūt | rājñaḥ punā rāṣṭrapāla arciṣmataḥ puṇyaraśmirnāma putro'bhūdabhirūpaḥ prāsādiko darśanīyaḥ paramaśubhavarṇapuṣkalatayā samanvāgataḥ | tasya jātamātrasyaiva nidhānasahasraṃ prādurbhūtam | saptānāṃ ratnānāmekaṃ cātra nidhānaṃ rājñaḥ prāsāde prādurbhūtaṃ daśapauruṣapramāṇaṃ saptānāṃ ratnānām | tasya khalu punā rāṣṭrapāla puṇyaraśme rājakumārasya jātāmātrasyaiva sarve jāmbūdvīpakāḥ sattvā āttamanaso'bhūvan | ye ca sattvā bandhanagatāsteṣāṃ bandhanamokṣo'bhūt | tena khalu punā rāṣṭrapāla puṇyaraśminā rājakumāreṇa saptabhirdivasaiḥ sarvaśilpānyadhigatāni yāvanti laukikāni ||
 
-atha khalu rāṣṭrapāla puṇyaraśme rājakumārasya śuddhāvāsakāyikā devatā ardharātrakālasamaye saṃcodayanti sma-apramattena te kumāra sadā bhavitavyam | anityatāpratyavekṣaṇakuśalena bhavitavyam | alpaṃ hi kumāra jīvitaṃ manuṣyāṇām | gamanīyaḥ saṃparāyaḥ | paralokabhayadarśinā ca te bhavitavyaṃ na sarmakriyoddhureṇa | tasyāṃ velāyāmimā gāthā abhāṣatamā kumāra bhava supramattako mā pramādavaśamabhyupeṣyase |
+atha khalu rāṣṭrapāla puṇyaraśme rājakumārasya śuddhāvāsakāyikā devatā ardharātrakālasamaye saṃcodayanti sma-apramattena te kumāra sadā bhavitavyam | anityatāpratyavekṣaṇakuśalena bhavitavyam | alpaṃ hi kumāra jīvitaṃ manuṣyāṇām | gamanīyaḥ saṃparāyaḥ | paralokabhayadarśinā ca te bhavitavyaṃ na sarmakriyoddhureṇa | tasyāṃ velāyāmimā gāthā abhāṣata-
 
+mā kumāra bhava supramattako mā pramādavaśamabhyupeṣyase |  
 apramāda sugatena varṇito ninditā hi sugataiḥ pramattakāḥ || 229 ||
 
 apramatta iha ye ca sūratā dānasaṃyamaratā amatsarāḥ |  

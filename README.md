@@ -15,7 +15,7 @@ The **Digital Sanskrit Buddhist Canon (DSBC)** is an ambitious project initiated
 - **Dual-Script Master Corpus:**
   - **Romanized (IAST):** 486 digitized texts available via `/canon-text/browse-by-list/1`.
   - **Devanāgarī:** 475 digitized texts available via `/canon-text/browse-by-list/77`.
-  - **Total corpus:** 961 indexed books containing **2,893 distinct chapters/sections**. (58 entries are placeholders or bibliographic stubs without uploaded text).
+  - **Total corpus:** 961 indexed books containing **2,893 distinct chapters/sections**. (60 books have no text: 58 entries without any chapter, and books 102 and 467, whose pages are empty). DSBC also serves books 1 to 4 (the romanised Aśokāvadāna, Avadānakalpalatā, Avadānaśataka and Divyāvadāna), which are not in its lists and not yet in the manifest; see [`data/extra_books.json`](data/extra_books.json).
 - **Piṭaka Hierarchy:**
   - *Sūtrapiṭaka / सूत्रपिटक* (Avadāna, Dhāraṇī, Jātaka, Mahāyānasūtra, Prajñāpāramitā, etc.)
   - *Śāstrapiṭaka / शास्त्रपिटक* (Abhidharma, Madhyamaka, Yogācāra, Pramāṇa, Tantra commentaries, Stotras, etc.)
@@ -101,6 +101,10 @@ uv run dsbc index --script devanagari
 uv run dsbc index --limit 10
 ```
 
+`index` also adds the books of [`data/extra_books.json`](data/extra_books.json). With `--script` or `--limit` it
+updates only those books and keeps the rest of the manifest; a book that cannot be fetched keeps its entry. `--force`
+fetches the book lists again too.
+
 ### 2. Scrape Raw Content Pages
 Downloads content pages into `data/raw/content/` (fully resumable):
 ```bash
@@ -140,21 +144,26 @@ uv run dsbc convert --split-chapters
 
 ### 4. Transliterate Devanāgarī books that have no romanised version
 
-Most Devanāgarī books in DSBC also exist in a romanised (IAST) edition, which was keyed in separately. Ten do not, and
-for those `dsbc transliterate` writes an IAST version with [Aksharamukha](https://www.aksharamukha.com/python), listed
-in [`data/transliterate.json`](data/transliterate.json):
+Most Devanāgarī books in DSBC also exist in a romanised (IAST) edition, which was keyed in separately. For those listed
+in [`data/transliterate.json`](data/transliterate.json), which have no converted romanised edition,
+`dsbc transliterate` writes an IAST version with [Aksharamukha](https://www.aksharamukha.com/python):
 
 ```bash
 uv run dsbc transliterate              # the books listed in data/transliterate.json
 uv run dsbc transliterate --book-id 364
 ```
 
+Books 360, 361, 362 and 364 are listed only because DSBC's romanised editions of them (books 1 to 4) have not been
+scraped. To replace the transliterations with DSBC's own text: run `dsbc index` and `dsbc scrape`; remove the four ids
+from `data/transliterate.json` and delete their four transliterated files (the converted books may take the same
+names); then run `dsbc convert` and `dsbc transliterate`.
+
 The files go to `texts/romanized/<category>/`, listed in [`texts/TRANSLITERATED.md`](texts/TRANSLITERATED.md). They are
 **machine transliterations**, and the Devanāgarī book remains the authoritative text. The front matter says so
 (`transliterated_from`, `transliteration`), and gives the book id as `<id>-iast`. Only Devanāgarī characters are
 transliterated (and each line is escaped again for Markdown), so the structure of the file is unchanged. Conventions: dandas `।` `॥` are written `|` `||` (not
 Aksharamukha's `.` `..`), and a nukta is dropped, because in Sanskrit texts it is a typing artefact (`स्फ़ुट` is
-*sphuṭa*, not "sfuṭa"). To check that Aksharamukha follows the IAST of DSBC's own romanised editions, I compared it
+*sphuṭa*, not "sfuṭa"; `ऱ` is *r*). `ळ` is written *ḻ*, as in DSBC's romanised books. To check that Aksharamukha follows the IAST of DSBC's own romanised editions, I compared it
 with the 338 books that exist in both scripts: the median agreement is 0.999 word for word, ignoring spelling of
 nasals and punctuation.
 
@@ -236,7 +245,7 @@ The files are written to be read as they stand, in the same way in every MEOBTIS
   between stanzas.
 - Section and verse numbers are kept. Line numbers, printed page numbers and manuscript folio numbers are left out;
   cite from the printed edition or the source.
-- Words divided at a line end are joined.
+- Words divided at a line end are joined; a dash that introduces a quotation at a line end is kept.
 - Ordinary Markdown: signs in the text that Markdown would read as markup are escaped with a backslash.
 
 ## Conversion
@@ -248,17 +257,33 @@ uv run dsbc convert && uv run dsbc transliterate
 Both commands work offline from `data/raw`, and running them again changes nothing. Specific to this repository:
 
 - **Paragraphs and verse** come from DSBC's own line and paragraph breaks ([`layout.py`](src/dsbc/layout.py)). Pages
-  whose prose was wrapped at a fixed width have their lines joined. A double danda with more text after it starts a
-  new stanza only where it is numbered inside verse, or where two half-verses of matching length show verse. A hyphen
-  at a line end that introduces a quotation is kept, as is a hyphen between two verse lines. Very long paragraphs are
-  divided after a danda. A line becomes a chapter heading only where it is certainly one.
+  whose prose was wrapped at a fixed width have their lines joined; lengths are measured as IAST would write them, so
+  that both scripts of a book are treated alike. A double danda with more text after it starts a new stanza only where
+  it is numbered, with half-verses of verse length (not in the prose of the listed commentaries), or where two
+  half-verses of matching length show verse. A verse number in `<>`, `()` or `[]` after the double danda stays with its
+  verse. A hyphen between two verse lines is kept. Very long paragraphs are divided after a danda. A line becomes a
+  chapter heading only where it is certainly one.
+- **Hyphens at line ends** ([`data/hyphens.json`](data/hyphens.json)): in most books they divide words; in the books
+  listed there they are mostly the dash before a quotation. Single cases are listed pair by pair.
+- **Layout of particular books** ([`data/layout.json`](data/layout.json)): wrapped pages, commentaries, headings for
+  parts of a page that belong to another text, pages that repeat another (left out), books holding two works (the
+  second is written as `<id>-2`), and the `content_note` that says what a file holds where that differs from its title.
 - **Numbers** ([`numbers.py`](src/dsbc/numbers.py)): printed page numbers (`p. 12`, `(p 226)`, `-12-`, and the
   sequences of bare or bracketed numbers listed there book by book), folio numbers (`[43a]`, `82a`) and the line
   numbers of Amoghapāśakalparāja VI–VII and Udayananirākaraṇam are left out. Where it is not clear what a number
   counts, it is kept.
+- **Characters** ([`parser.py`](src/dsbc/parser.py)): three private-use characters of a legacy font are replaced
+  (U+F141 by *m̐*, U+F157 by *r*, or *ṛ* between consonants, U+F148 by *k*), a double-encoded ellipsis is repaired and
+  soft hyphens are resolved.
 - **Editorial angle brackets** such as `<na>` or `<adhivāsayet>` are text, not HTML, and are kept.
+- **Front matter**: `language: sa` and `buddhist: true` unless [`data/text_facts.json`](data/text_facts.json) says
+  otherwise (`language: mixed` with `language_note`, `buddhist: false` with `buddhist_note`). Further keys where they
+  apply: `chapter_title` (a one-chapter book whose page has another title), `script_note` (a book listed under
+  Devanāgarī whose text is in IAST; its `script` is `iast`), `no_text` (DSBC's pages are empty), `content_note`,
+  `part_of_book_id`.
+- **Corrections** ([`data/corrections.json`](data/corrections.json)): titles, authors named only in a colophon and
+  bibliographic fields that DSBC has wrong, by book id, each with its evidence. File names do not change.
+- A book with a raw page missing or incomplete is not rewritten.
 - Where two books of one category have the same title, the earlier one in DSBC's list has its book id in the file name.
 - [`data/split_chapters.json`](data/split_chapters.json) lists the books also written one file per chapter.
-- [`data/text_facts.json`](data/text_facts.json) lists the books whose front matter does not state `language` or
-  `buddhist`.
 - [`readable.py`](src/dsbc/readable.py) holds the Markdown rules shared with the other MEOBTIS source repositories.

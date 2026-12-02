@@ -7,6 +7,7 @@ category: śāstrapiṭaka/nāṭaka
 category_path: Romanized»śāstrapiṭaka»nāṭaka
 book_id: 270
 source_url: https://www.dsbcproject.org/canon-text/book/270
+content_note: DSBC's page opens with a paragraph on dramatic art ('nāṭyam') from another essay; the essay Buddhamatam follows under its own heading.
 chapters_count: 1
 bibliography:
   Title: ''
@@ -29,11 +30,11 @@ technical_details:
 
 buddhamatam
 
-nāṭyam
+## nāṭyam
 
 nṛttaṃ gītaṃ vādyam iti trayaṃ 'nāṭyam' ityucyate; tauryatrikam iti ca| jarattamāryāḥ sāhityavidyāyā iva nāṭyavidyāyā api rasajñā babhūvuḥ| asyā ākaragrantho nāṭyaveda ityucyate| sa dvisahasravarṣaprācīnena bharatamuninā praṇītaḥ| abhinavaguptācāryaḥ 4100 tamavarṣajīvī vistṛtām asya vivṛtiṃ viracitavān abhinavabhāratīṃ nāma ||
 
-buddhamatam
+## buddhamatam
 
 ukte jātiniyame niraṅkuśam anuvartamāne gateṣu parassahastreṣu vatsareṣu kṣatriyā vīravṛttau vaiśyā vāṇijyavṛttau cāsaktāḥ santo vaidikeṣu yajñakarmasu brāhmaṇān prāyaḥ pratinidhātum ārebhire| pracīyamāne pratinidhānapakṣe teṣāṃ brāhmaṇeṣvatibahumāna āsīt; vedādhyayane cāvaśyakatvabuddhyabhāvād apravṛttirāsīt|
 
@@ -47,7 +48,7 @@ aihikasukhavairāgyam, ahiṃsā, satyam, asteyaṃ, śāntiḥ, samadṛṣṭi
 
 idaṃ mataṃ kalivarṣīyasya ṣaḍviṃśaśatakasyottarārdhe'ṅkuritaṃ bhikṣusaṅghasya mahatāṃ rājñāṃ ca prayatnād bhāratam akhilam ākramya cīneṣu jāpānadeśe laṅkāyāṃ ca pracāram alabhata| tad adhyatve bhārate paraṃ viralaṃ pracarati||
 
-buddhamuniḥ
+## buddhamuniḥ
 
 purā nepāleṣu kapilavastunagare śākyānāṃ kṣatriyāṇāṃ vaṃśe śuddhodano nāma rājā babhūva| tasya cirāya santatim abhilaṣato māyādevyāṃ siddhārtho nāma sūnuḥ kalivarṣe 2544 tame'jāyata| ayaṃ vaṃśanāmnā "gautama" iti jātināmnā " śākyamuni" riti, matadarśanād "buddha" iti ca prasiddha āsīt| saptame'hni mātrā viyuktam enaṃ mātṛṣvasā gautamī parivardhayāmāsa| ayam adhītavidyaḥ prāpte yauvane gopāṃ nāma śākyakanyakāṃ pariṇīya tasyāṃ rāhulābhidhaṃ putraṃ janayāmāsa|
 

@@ -816,7 +816,7 @@ na cāyatyāṃ duḥkhaprahāṇāya bhavati || tatra sabhayamanāgatāyā du�
 
 tatra kāmināṃ kāmasukhaṃsaumanasyasthānīyamanunayānugataṃ daurmanasyasthānāyaṃ pratighānugatamupekṣāsthānīyamapratisaṃkhyāyopekṣānugataṃ | natu tathāryaprajñājīvināṃ dharmaparibhogaḥ ||
 
-punaraparaṃ kāmināṃ kāmopabhogasya pūrvā koṭī na prajñāyate | anityatayānyānkāmāṃstyajantyanyān kāmāllabhante | ekadā ca na labhante | na tu tathāryaprajñājīvināṃ dharmopabhogaḥ punaraparaṃ kāmināṃ kāmopabhoge vartamānānāṃ tadeva vastvekatyānāṃ saumanasyasthānīyaṃ bhavati | tadevaikatyānāṃ daurmanasyasthānīyāni vā | punaḥ kiñcitkālaṃ saumanasyasthānīyāni bhavanti | kiñcitkālaṃ daurmanasyasthānīyāni | na tu tathāryaprajñājīvināṃ dharmopabhogaḥ | punaraparaṃ ito bāhyānāṃ saṃtyaktakāmānāṃ prajñājīvināṃ teṣu teṣu dṛṣṭigateṣu svavikalpasamutthāpiteṣu mithyādhimuktipadeṣu sthāmaśaḥ parāmṛśyābhiniviṣṭacetasāṃ sakāmasaṃkleśo'nuṣakta eva bhavati |
+punaraparaṃ kāmināṃ kāmopabhogasya pūrvā koṭī na prajñāyate | anityatayānyānkāmāṃstyajantyanyān kāmāllam̐bhante | ekadā ca na labhante | na tu tathāryaprajñājīvināṃ dharmopabhogaḥ punaraparaṃ kāmināṃ kāmopabhoge vartamānānāṃ tadeva vastvekatyānāṃ saumanasyasthānīyaṃ bhavati | tadevaikatyānāṃ daurmanasyasthānīyāni vā | punaḥ kiñcitkālaṃ saumanasyasthānīyāni bhavanti | kiñcitkālaṃ daurmanasyasthānīyāni | na tu tathāryaprajñājīvināṃ dharmopabhogaḥ | punaraparaṃ ito bāhyānāṃ saṃtyaktakāmānāṃ prajñājīvināṃ teṣu teṣu dṛṣṭigateṣu svavikalpasamutthāpiteṣu mithyādhimuktipadeṣu sthāmaśaḥ parāmṛśyābhiniviṣṭacetasāṃ sakāmasaṃkleśo'nuṣakta eva bhavati |
 
 vītarāgāṇāmapi punaḥ pratyudāvṛttirbhavati | natu tathāryaprajñājīvināṃ dharmopabhogaḥ || punaraparaṃ dharmopabhogināṃ tadvītarāgāṇāṃ ca laukikānāmapi pariniṣpannaṃ kāmasukhaṃ vivekasukhaṃ ca bhavati | mārapratyarthikānugataṃ ca māyopamaṃ pratiśrutkopamaṃ pratibimbopamaṃ marīcikopamaṃ stapnopamaṃ māyākṛtālaṅkāropamaṃ ca yatsukhaṃ tad bālāḥ kāmopabhogino laukikavītarāgāśconmattakopamāḥ pratiniṣevante | mattakādyupamāśca nirjitamārasaṃgrāmāśca paribhuñjate | tasmādapariniṣpannaśca bhavati anihitamārapratyarthikaśca | natu tathāryaprajñājīvināṃ dharmopabhogaḥ ||
 
@@ -1251,11 +1251,11 @@ yacca na dharmāya kalpate tasya lakṣaṇaṃ vakṣyāmi | yatparavyābādhak
 
 [antānantikavādaḥ]
 
-antānantikavādaḥ katamaḥ | tadyathāpīhaikatyaḥ śramaṇo vā brāhmaṇo vā laukikadhyānasaṃniśrayeṇāntasaṃjñī lokasya viharatyanantakasaṃjñī ubhayasaṃjñī nobhayasaṃjñī | yathāsūtrameva vistareṇa | evaṃdṛṣṭirbhavatyevaṃvādī antavālloko yāvannaivāntavān nānanta iti | atra kāraṇamuktarūpameva veditavyaṃ | pudgalaśca ||
+antānantikavādaḥ katamaḥ | tadyathāpīhaikatyaḥ śramaṇo vā brāhmaṇo vā laukikadhyānasaṃniśrayeṇāntasaṃjñī lokasya viharatyanantakasaṃjñī ubhayasaṃjñī nobhayasaṃjñī | yathāsūtrameva vistareṇa | evaṃdṛṣṭirbhavatyevaṃvādī antavāllom̐ko yāvannaivāntavān nānanta iti | atra kāraṇamuktarūpameva veditavyaṃ | pudgalaśca ||
 
 tatrocchedaparyavasānato lokasyāntaṃ samanveṣamāṇo yadā saṃvartakalpaṃ samanusmarati tadāntakasaṃjñī bhavati | yadā vivartakalpaṃ tadānantakasaṃjñī | deśavaipulyaparyavasānato vā punaḥ samanveṣamāṇo yadādho'vīceḥ pareṇa nopalabhate | ūrdhvaṃ ca caturthadhyānātpareṇa nopalabhate | tiryak sarvatra pareṇopalabhate | tadordhvamadhaścāntakasaṃjñī tiryaganantasaṃjñī | tadvipakṣeṇa vā punarvyañjanaviśeṣābhiniveśo na tvarthābhiniveśo naivāntakasaṃjñī nāpyanantakasaṃjñī ||
 
-sa idaṃ syādvacanīyaḥ | kimicchasi tataḥ saṃvartakalpādarvāgasti lokapravṛttirnaveti | sacedasti | antavālloka iti na yujyate || sacennāsti | tena lokesthito'ntaṃ lokasyānusmaratīti na yujyate |
+sa idaṃ syādvacanīyaḥ | kimicchasi tataḥ saṃvartakalpādarvāgasti lokapravṛttirnaveti | sacedasti | antavāllom̐ka iti na yujyate || sacennāsti | tena lokesthito'ntaṃ lokasyānusmaratīti na yujyate |
 
 ityarvāgbhāvato'pi na yujyate | tasmādeṣo'pi vādo'yogavihitaḥ ||
 

@@ -7,11 +7,11 @@ category: śāstrapiṭaka/vividha
 category_path: Romanized»śāstrapiṭaka»vividha
 book_id: 747
 source_url: https://www.dsbcproject.org/canon-text/book/747
-source_edition: 'Śikhisamuccayaḥ. ed. Dragomir Dimitrov, Ulrike Roesler and Roland Stiener. Wien: Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien, 2002.'
+source_edition: 'Śikhisamuccayaḥ. ed. Dragomir Dimitrov, Ulrike Roesler and Roland Steiner. Wien: Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien, 2002.'
 chapters_count: 1
 bibliography:
   Title: Śikhisamuccayaḥ
-  Editor: Dragomir Dimitrov, Ulrike Roesler and Roland Stiener
+  Editor: Dragomir Dimitrov, Ulrike Roesler and Roland Steiner
   Publisher: Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien
   Place of Publication: Wien
   Year: '2002'

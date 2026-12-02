@@ -7,6 +7,7 @@ category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 240
 source_url: https://www.dsbcproject.org/canon-text/book/240
+content_note: On DSBC's page the chapter colophons run into repeated fragments of verses, and the closing verses stand twice.
 source_edition: 'Madhyamakahṛdayaḥ. ed. Christian Lindtner. Adyar Library, Chennai, India: The Adyar Library and Research Center, 2001.'
 chapters_count: 11
 bibliography:
@@ -45,7 +46,7 @@ Madhyamakahṛdayam
 
 bhavyakṛtam
 
-### prathamaḥ paricchedaḥ
+prathamaḥ paricchedaḥ
 
 bodhicittāparityāgaḥ
 

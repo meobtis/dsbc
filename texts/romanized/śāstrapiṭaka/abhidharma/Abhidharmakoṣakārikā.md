@@ -710,7 +710,7 @@ antaḥ kalpo'mitāt yavaddaśavarṣāyuṣaḥ tataḥ|
 utkarṣā apakarṣāśca kalpā aṣṭā daśāpare||91||
 
 utkarṣa ekaḥ te'śītisahasrādyāvadāyuṣaḥ|  
-iti loko vivṛtto'yaṃ kalpāstiṣṭhati viṃśatim||92||
+iti loko vivṛtto'yaṃ kalpām̐stiṣṭhati viṃśatim||92||
 
 vivartate'tha saṃvṛtta āste saṃvartate samam|  
 te hyaśītirmahākalpaḥ tadasaṃkhyatrayodbhavam||93||

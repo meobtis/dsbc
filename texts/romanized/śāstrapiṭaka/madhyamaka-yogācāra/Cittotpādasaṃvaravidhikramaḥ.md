@@ -46,8 +46,9 @@ evaṃ viśiṣṭaṃ śaraṇagamanaṃ kṛttvā bhagavantaṃ śākyamuniṃ
 
 daśadigavasthitāḥ sarve buddhabodhisattvāḥ! mām samanvāharata| ācārya! samanvāhara| ahamevaṃnāmā- asyāṃ jātāvanyāsu vā jātiṣvanavarāgre vā dāna-śīla-bhāvanāyaṃ kuśalamūlaṃ mayā kṛtaṃ syāt kāritaṃ kriyamāṇaṃ vā anumoditaṃ bhavet taiḥ kuśalamūlaiḥ yathā pūrvakaiḥ tathāgatārhatsamyaksambuddhaiḥ mahābhūmipraviṣṭaiḥ mahābodhisattvaiśca anuttarasaṃyaksambodhau cittamutpāditaṃ tathā evaṃnāmā ahamapi etatkālaprabhṛti yāvadbodhimaṇḍaṃ anuttarasamyakmahāsambodhau cittam utpādayeyam| atīrṇān sattvān tārayeyam| amuktasattvān mocayeyam| anāśvastān āśvāsayeyam| aparinirvṛtān parinirvāpayeyam| evaṃ triḥ vadet|
 
-tathaiva ācāryābhāve'pi svayaṃ bodhicittotpādavidhiḥ- tathāgataśākyamuniṃ daśadiksarvatathāgatāṃśca manasā vicintya vandanā-pūjādividhiṃ ca kṛtvā adhyeṣaṇāsahitamācāryapadavirahitaśaraṇagamanādikramaṃ pūrvavad niṣpādayet| evaṃ utpannacittaḥ pudgalaḥ bodhicittavṛddhyartha antaśo divā trivāraṃ rātrau ca trivāraṃbuddhaṃ ca dharmañca gaṇottamaṃ ca yāvaddhi bodhiṃ śaraṇaṃ gato'smi|
+tathaiva ācāryābhāve'pi svayaṃ bodhicittotpādavidhiḥ- tathāgataśākyamuniṃ daśadiksarvatathāgatāṃśca manasā vicintya vandanā-pūjādividhiṃ ca kṛtvā adhyeṣaṇāsahitamācāryapadavirahitaśaraṇagamanādikramaṃ pūrvavad niṣpādayet| evaṃ utpannacittaḥ pudgalaḥ bodhicittavṛddhyartha antaśo divā trivāraṃ rātrau ca trivāraṃ-
 
+buddhaṃ ca dharmañca gaṇottamaṃ ca yāvaddhi bodhiṃ śaraṇaṃ gato'smi|  
 dānādikṛtyaiśca kṛtairmayaibhiḥ buddho bhaveyaṃ jagato hitāya||3||
 
 iti bodhicittamutpādayet| bodhicittavyāghātakebhyaścaturbhyo rdharmebhyo vyāvṛtto bhavet| katame catvāraḥ ? gurudakṣiṇīyavisaṃvādanam, pareṣu akaukṛtyasthānīyeṣu kaukṛtyopādanam, utpannacittebhyo bodhisattvebhyo dveṣeṇa avarṇabhāṣaṇam, sarvasattveṣu māyāśāṭhyācaraṇañca|

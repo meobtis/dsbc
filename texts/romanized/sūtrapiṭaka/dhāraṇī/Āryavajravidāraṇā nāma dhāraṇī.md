@@ -38,9 +38,9 @@ om chinda chinda bhinda bhinda mahākilikīlāya svāhā | om bandha bandha krod
 
 om namaḥ samantavajrāṇām | sarvabalamāvartaya mahābale kaṭabale tatale acale maṇḍalamaye ativajra mahābale vegaraṇa ajite jvala jvala tiṭi tiṭi ti(piṃ)ṅgale daha daha tejovati tili tili bandha bandha mahābale vajrāṅkuśajvālāya svāhā |
 
-om namo ratnatrayāya | namaścaṇḍavajrapāṇaye mahāyakṣasenāpataye | tadyathā - om hara hara vajra matha matha vajra dhuna dhuna vajra daha daha vajra paca paca vajra dhara dhara vajra dhāraya dhāraya vajra dāruṇa dāruṇa vajra chinda chinda vajra bhinda bhinda vajra hū phaṭ |
+om namo ratnatrayāya | namaścaṇḍavajrapāṇaye mahāyakṣasenāpataye | tadyathā - om hara hara vajra matha matha vajra dhuna dhuna vajra daha daha vajra paca paca vajra dhara dhara vajra dhāraya dhāraya vajra dāruṇa dāruṇa vajra chinda chinda vajra bhinda bhinda vajra hūm̐ phaṭ |
 
-om namaścaṇḍavajrakrodhāya | om hulu hulu tiṣṭha tiṣṭha bandha bandha hana hana amṛte hū phaṭ | hṛdayopahṛdayamūlamantraḥ ||
+om namaścaṇḍavajrakrodhāya | om hulu hulu tiṣṭha tiṣṭha bandha bandha hana hana amṛte hūm̐ phaṭ | hṛdayopahṛdayamūlamantraḥ ||
 
 sarvapāpakṣayaṃ kṛtvā sarvaduḥkhavināśanam |  
 mūlaṃ tat sarvamantrāṇāṃ sarvaśrīsamalaṅkṛtam ||

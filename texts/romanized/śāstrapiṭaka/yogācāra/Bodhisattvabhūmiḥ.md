@@ -1383,7 +1383,7 @@ tatra katamā bodhisattvasya viśuddhā'rthacaryā| sā daśavidhā draṣṭavy
 iha bodhisattvaḥ sattvānna duścaritavyāmiśre duścaritapūrvagame sāvadye sakliṣṭe'kuśale sanniyojayati| iyamasyānavadyā bhavatyarthacaryā sattveṣu|  
 punarbodhisattvo nāmokṣe cānekāntaviśuddhe cāyatane mokṣa eṣa ekāntaviśuddha eṣa iti sattvāṃstatraiva samādāpayati| iyamasyāparāvṛttā sattveṣvarthacaryā|
 
-punarbodhisattvaḥ pūrvaṃ bālaprajñānāṃ sattvānāmuttānāṃ dharmadeśanāṃ karoti| uttānāmavavādānuśāsanīmanupravartayati| madhyaprajñāścainā viditvā madhyāṃ dharmadeśanāṃ sūkṣmāmavavādānuśāsanīmanupravartayati anupūrveṇa kuśalapakṣasamudāgamāya| iyamasyānupūrvā sattveṣvarthacaryā|
+punarbodhisattvaḥ pūrvaṃ bālaprajñānāṃ sattvānāmuttānāṃ dharmadeśanāṃ karoti| uttānāmavavādānuśāsanīmanupravartayati| madhyaprajñām̐ścainām̐ viditvā madhyāṃ dharmadeśanāṃ sūkṣmāmavavādānuśāsanīmanupravartayati anupūrveṇa kuśalapakṣasamudāgamāya| iyamasyānupūrvā sattveṣvarthacaryā|
 
 punarbodhisattvaścaturṇāṃ varṇānām ā-devamanuṣyāṇāṃ sarvasattvānāṃ yathāśaktiyathābalamarthamācarati| hitasukhaṃ paryeṣate| tatraiva samādāpayati| imamasya marvatrḥgā sattveṣvarthacaryā|
 

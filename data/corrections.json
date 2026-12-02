@@ -1,0 +1,309 @@
+{
+ "comment": "Corrections to DSBC's metadata, by DSBC book id: 'title' and 'author' for the front matter, 'bibliography' fields that replace DSBC's, and the 'evidence' for them. The text and the file names are not affected.",
+ "books": {
+  "43": {
+   "bibliography": {
+    "Title": "Karuṇāpuṇḍarīka"
+   },
+   "evidence": "Yamada's 1968 book is Karuṇāpuṇḍarīka (library catalogues); the Mahākaruṇāpuṇḍarīka is another sūtra."
+  },
+  "48": {
+   "bibliography": {
+    "Editor": "Ernst Waldschmidt"
+   },
+   "evidence": "Misspelt name."
+  },
+  "82": {
+   "title": "Advayavajrasaṅgrahaḥ",
+   "evidence": "DSBC's own bibliographic title; the book title writes ṇ for ṅ."
+  },
+  "276": {
+   "title": "Abhisamayālaṃkārāloka",
+   "evidence": "Haribhadra's Abhisamayālaṃkārāloka; DSBC's title writes ṇ for ṃ and drops a long ā.",
+   "bibliography": {
+    "Title": "Abhisamayālaṃkārāloka"
+   }
+  },
+  "311": {
+   "bibliography": {
+    "Editor": "N. Aiyaswami Sastri"
+   },
+   "evidence": "The edition of 1975 (Gaekwad's Oriental Series 159) is N. Aiyaswami Sastri's (CiNii BA01299108); Sandesara was not its editor."
+  },
+  "315": {
+   "bibliography": {
+    "Title": "Bauddhalaghugrantha-sangraha"
+   },
+   "evidence": "Misspelling of grantha."
+  },
+  "323": {
+   "bibliography": {
+    "Editor": "Embar Krishnamacharya"
+   },
+   "evidence": "Gaekwad's Oriental Series 94 (1942) was edited by Embar Krishnamacharya (EAST bibliography)."
+  },
+  "348": {
+   "title": "Marmakalikā",
+   "evidence": "The text's colophons read Marmakalikā; so does GRETIL's description of the 2000 edition. DSBC puts the volume's title in the publisher field; book 352 names the publisher of the same volume.",
+   "bibliography": {
+    "Title": "Marmakalikā",
+    "Editor": "Janardan Shastri Pandey",
+    "Publisher": "Central Institute of Higher Tibetan Studies"
+   }
+  },
+  "350": {
+   "bibliography": {
+    "Year": "1938"
+   },
+   "evidence": "P. C. Bagchi's edition of the Dohākoṣa (Calcutta Sanskrit Series) appeared in 1938."
+  },
+  "470": {
+   "bibliography": {
+    "Editor": "Embar Krishnamacharya"
+   },
+   "evidence": "Gaekwad's Oriental Series 94 (1942) was edited by Embar Krishnamacharya (EAST bibliography)."
+  },
+  "585": {
+   "title": "मर्मकलिका",
+   "evidence": "The text's colophons read Marmakalikā; so does GRETIL's description of the 2000 edition."
+  },
+  "590": {
+   "bibliography": {
+    "Year": "1938"
+   },
+   "evidence": "P. C. Bagchi's edition of the Dohākoṣa (Calcutta Sanskrit Series) appeared in 1938."
+  },
+  "728": {
+   "author": "Garbhapāda",
+   "evidence": "Named in the colophon of the text."
+  },
+  "729": {
+   "author": "Garbhapāda",
+   "evidence": "Named in the colophon of the text."
+  },
+  "732": {
+   "title": "Sarvaśabdābhāvacarcā",
+   "evidence": "The bibliographic title of the same record reads Sarvaśabdābhāvacarcā (abhāva)."
+  },
+  "734": {
+   "title": "सर्वशब्दाभावचर्चा",
+   "evidence": "The bibliographic title of the same record reads Sarvaśabdābhāvacarcā (abhāva)."
+  },
+  "737": {
+   "title": "Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā",
+   "evidence": "Samāja: DSBC's title writes a long ā. 'Dhīḥ' is the journal; DSBC's field garbles its name.",
+   "bibliography": {
+    "Title": "Dhīḥ"
+   }
+  },
+  "738": {
+   "title": "गुह्यसमाजतन्त्रप्रदीपोद्योतनटीका षट्कोटिव्याख्या",
+   "evidence": "Samāja: DSBC's title writes a long ā. 'Dhīḥ' is the journal; DSBC's field garbles its name.",
+   "bibliography": {
+    "Title": "Dhīḥ"
+   }
+  },
+  "747": {
+   "bibliography": {
+    "Editor": "Dragomir Dimitrov, Ulrike Roesler and Roland Steiner"
+   },
+   "evidence": "Misspelt name (Steiner)."
+  },
+  "748": {
+   "bibliography": {
+    "Editor": "Dragomir Dimitrov, Ulrike Roesler and Roland Steiner"
+   },
+   "evidence": "Misspelt name (Steiner)."
+  },
+  "751": {
+   "title": "Samāhitā Bhūmiḥ",
+   "evidence": "The Samāhitā bhūmi; DSBC drops the first a (its Devanāgarī book 752 is right).",
+   "bibliography": {
+    "Title": "Samāhitā Bhūmiḥ"
+   }
+  },
+  "807": {
+   "bibliography": {
+    "Editor": "-"
+   },
+   "evidence": "The editor field holds the title (807) or the author, Maheśvara (808). DSBC book 808 names Śrīmān Maheśvara.",
+   "author": "Maheśvara"
+  },
+  "808": {
+   "bibliography": {
+    "Editor": "-"
+   },
+   "evidence": "The editor field holds the title (807) or the author, Maheśvara (808). DSBC book 808 names Śrīmān Maheśvara.",
+   "author": "Maheśvara"
+  },
+  "815": {
+   "author": "Maheśvara",
+   "bibliography": {
+    "Editor": "-"
+   },
+   "evidence": "The editor field holds the author's name, as in books 807 and 808."
+  },
+  "816": {
+   "author": "Maheśvara",
+   "bibliography": {
+    "Editor": "-"
+   },
+   "evidence": "The editor field holds the author's name, as in books 807 and 808."
+  },
+  "818": {
+   "author": "Candrakīrti",
+   "bibliography": {
+    "Year": "2010"
+   },
+   "evidence": "Author named in the colophon; Luo Hong and Toru Tomabechi's edition (Austrian Academy of Sciences Press) is of 2010."
+  },
+  "821": {
+   "author": "Candrakīrti",
+   "bibliography": {
+    "Year": "2010"
+   },
+   "evidence": "Author named in the colophon; Luo Hong and Toru Tomabechi's edition (Austrian Academy of Sciences Press) is of 2010."
+  },
+  "825": {
+   "bibliography": {
+    "Editor": "B. Jinananda"
+   },
+   "evidence": "Upasaṃpadājñaptiḥ, ed. B. Jinananda, Patna 1961, as GRETIL's header of the same text cites it."
+  },
+  "828": {
+   "bibliography": {
+    "Editor": "Ryugen Tanemura",
+    "Place of Publication": "Groningen"
+   },
+   "evidence": "Ryugen Tanemura, Kriyāsaṃgrahapañjikā (Groningen: Egbert Forsten, 2004; CiNii BA71001211); DSBC's fields are shifted."
+  },
+  "829": {
+   "bibliography": {
+    "Editor": "Ryugen Tanemura",
+    "Place of Publication": "Groningen"
+   },
+   "evidence": "Ryugen Tanemura, Kriyāsaṃgrahapañjikā (Groningen: Egbert Forsten, 2004; CiNii BA71001211); DSBC's fields are shifted."
+  },
+  "830": {
+   "title": "Vṛttamālāstutiḥ",
+   "evidence": "Capital letter."
+  },
+  "832": {
+   "author": "Wangchuk Dorje Negi",
+   "bibliography": {
+    "Editor": "Dharmadatta Chaturvedi"
+   },
+   "evidence": "The closing colophon: composed by the monk Wangchuk Dorje Negi, edited by Dharmadatta Chaturvedi."
+  },
+  "833": {
+   "author": "Wangchuk Dorje Negi",
+   "bibliography": {
+    "Editor": "Dharmadatta Chaturvedi"
+   },
+   "evidence": "The closing colophon: composed by the monk Wangchuk Dorje Negi, edited by Dharmadatta Chaturvedi."
+  },
+  "836": {
+   "title": "Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī",
+   "evidence": "DSBC's title writes ṇd for ṇḍ (maṇḍala).",
+   "bibliography": {
+    "Title": "Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī"
+   }
+  },
+  "837": {
+   "title": "आर्यमायाजालमहातन्त्रोद्धृतमण्डलगाथाटिप्पणी",
+   "evidence": "DSBC's title writes ṇd for ṇḍ (maṇḍala).",
+   "bibliography": {
+    "Title": "Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī"
+   }
+  },
+  "848": {
+   "bibliography": {
+    "Editor": "Jatindra Bimal Chaudhuri"
+   },
+   "evidence": "DSBC's Devanāgarī book 849 names the editor of the same edition."
+  },
+  "874": {
+   "author": "Davuldena Jnanesvara",
+   "evidence": "The author of the poem, whom DSBC's record does not name (the editor named is the journal's)."
+  },
+  "875": {
+   "author": "Davuldena Jnanesvara",
+   "evidence": "The author of the poem, whom DSBC's record does not name (the editor named is the journal's)."
+  },
+  "891": {
+   "author": "Dīpaṃkaraśrījñāna (Atiśa)",
+   "evidence": "Named in the colophon of the text."
+  },
+  "892": {
+   "author": "Dīpaṃkaraśrījñāna (Atiśa)",
+   "evidence": "Named in the colophon of the text."
+  },
+  "896": {
+   "bibliography": {
+    "Place of Publication": "-"
+   },
+   "evidence": "The place field holds the year. Named in the colophon of the text.",
+   "author": "Sumatikīrtiśrī (Tsongkhapa)"
+  },
+  "897": {
+   "bibliography": {
+    "Place of Publication": "-"
+   },
+   "evidence": "The place field holds the year. Named in the colophon of the text.",
+   "author": "Sumatikīrtiśrī (Tsongkhapa)"
+  },
+  "902": {
+   "title": "Upāsakasaṁvarāṣṭakavivaraṇam",
+   "evidence": "Capital letter. Named in the colophon of the text.",
+   "author": "Sunayaśrī"
+  },
+  "903": {
+   "author": "Sunayaśrī",
+   "evidence": "Named in the colophon of the text."
+  },
+  "904": {
+   "author": "Dīpaṃkaraśrījñāna (Atiśa)",
+   "evidence": "Named in the colophon of the text."
+  },
+  "905": {
+   "author": "Dīpaṃkaraśrījñāna (Atiśa)",
+   "evidence": "Named in the colophon of the text."
+  },
+  "914": {
+   "title": "निष्पन्नक्रम (वज्राचार्यनयोत्तम)",
+   "evidence": "DSBC's title is the English of book 915's, 'Niṣpannakrama of the Vajrācāryanayottama', written out in Devanāgarī."
+  },
+  "943": {
+   "author": "Bhaṭṭa Varāhasvāmin",
+   "evidence": "Named in the colophon of the text."
+  },
+  "944": {
+   "author": "Bhaṭṭa Varāhasvāmin",
+   "evidence": "Named in the colophon of the text."
+  },
+  "945": {
+   "author": "Candragomin",
+   "evidence": "Named in the colophon of the text."
+  },
+  "946": {
+   "author": "Candragomin",
+   "evidence": "Named in the colophon of the text."
+  },
+  "951": {
+   "author": "Bhadrapāda",
+   "evidence": "Named in the colophon of the text."
+  },
+  "952": {
+   "author": "Bhadrapāda",
+   "evidence": "Named in the colophon of the text."
+  },
+  "959": {
+   "author": "Rāhulagupta",
+   "evidence": "Named in the colophon of the text."
+  },
+  "960": {
+   "author": "Rāhulagupta",
+   "evidence": "Named in the colophon of the text."
+  }
+ }
+}

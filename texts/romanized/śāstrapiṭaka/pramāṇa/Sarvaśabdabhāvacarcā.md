@@ -1,5 +1,5 @@
 ---
-title: Sarvaśabdabhāvacarcā
+title: Sarvaśabdābhāvacarcā
 script: iast
 language: sa
 buddhist: true
@@ -26,7 +26,7 @@ technical_details:
   Other Version: N/A
 ---
 
-# Sarvaśabdabhāvacarcā
+# Sarvaśabdābhāvacarcā
 
 Sarvaśabdabhāvacarcā
 
@@ -129,7 +129,7 @@ bhaṭṭas tu paryudāsapakṣe'pi yathoktaṃ pratiyoginam anapekṣyānyamāt
 
 tasmād upalambhayogyatāprāptasyānupalambha ity eva dṛśyānupa labdher lakṣaṇam| sa ca yathoktapratiyogyupalambharūpatayā siddhasyābhāvasya vyavahārikasyaivāvatiṣṭhata iti na nyāyaśāstrayor uparodhaḥ| ekendriyagrāhyopanyāsas tu ghaṭādyudāharaṇāpekṣa eva mantavya iti sthitam|
 
-tatra, yadā tāvat timirālokasañjñite ākāśapradeśe dśyamāne devakulādau vā bheryādiravābhāvaṃ pratipadyate, tadā tad eva tadekākāroparaktajñānaviṣayībhavajjñānaṃ va tādṛśaṃ niyataprāptikapratyakṣodayasya niṣedhyasya tajjñānasya vā paryudāso'nupalabdhiḥ|
+tatra, yadā tāvat timirālokasañjñite ākāśapradeśe dṛśyamāne devakulādau vā bheryādiravābhāvaṃ pratipadyate, tadā tad eva tadekākāroparaktajñānaviṣayībhavajjñānaṃ va tādṛśaṃ niyataprāptikapratyakṣodayasya niṣedhyasya tajjñānasya vā paryudāso'nupalabdhiḥ|
 
 avyāpṛtacakṣus tu rasādis tajjñānaṃ vā'ntato manaskārākāro jñeyaparyudāsaḥ| tatsaṃvedanaṃ ca paryudāsaḥ|
 

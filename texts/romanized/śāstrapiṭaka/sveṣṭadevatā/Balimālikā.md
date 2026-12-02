@@ -40,7 +40,7 @@ siṃhe bharikṣāddhyuṣitāsu ye ca vasanti ghorāsu mahāṭavīṣu||
 
 dvīpeṣu divyeṣu kritālayaś ca merau śmāśāneni vasanti yo ca| hriṣṭāpasannaḥ| prajāgandhamālyaṃ dhūpaṃ baliṃ dīpavardhañ ca bhaktya| grihṇantu bhuñjantu pipantu cedam idañ ca karmasaphalaṃ ḍuṣantu| mahābaliḥ|
 
-(1) oṃ vajrayoginī hrīḥ| tu ña| khaḥ pheṃ ña a ña| mama manaḥ siddha prayaccha baliṃ grihṇa grihṇa hūṃ hūṃ phaṭ phaṭ svāhā| śuklāgaganakṣapābaliḥ|
+(1) oṃ vajrayoginī hrīḥ| tu ña| khaḥ pheṃ ña am̐ ña| mama manaḥ siddha prayaccha baliṃ grihṇa grihṇa hūṃ hūṃ phaṭ phaṭ svāhā| śuklāgaganakṣapābaliḥ|
 
 (2) oṃ piśaciparṇaśavarisarvo badravanāśini sarvarogapraśamani sarvabhayavināśini idaṃ baliṃ grihṇa grihṇa| kha kha khāhi khāhi| sarvaduṣta mārana mārana vandha vandha| hana hana| daha daha| paca paca| māraya māraya| hūṃ hūṃ phaṭ phaṭ svāhā| parṇaśavaribaliḥ|
 

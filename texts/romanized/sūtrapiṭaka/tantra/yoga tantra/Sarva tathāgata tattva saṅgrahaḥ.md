@@ -672,7 +672,7 @@ buddhasya sarvapārśveṣu maṇḍalānāntu madhyataḥ|
 samayāgr yaścatasro hi saṃlikhedanupūrvaśaḥ||9||
 
 vajravegena cākramya maṇḍalānāṃ catuṣṭaye|  
-akṣobhyādyāstu caturaḥ sarvabuddhānniveśayet||10||
+akṣobhyādyām̐stu caturaḥ sarvabuddhānniveśayet||10||
 
 akṣobhyamaṇḍalaṃ kuryātsamaṃ vajradharādibhiḥ|  
 vajragarbhādibhiḥ pūrṇaṃ ratnasaṃbhavamaṇḍalam||11||
@@ -3222,13 +3222,13 @@ vajrakrodhasamāpattyā hṛdayaṃ svayamātmanā|
 pīḍayed vajrabandhena tasya cittaṃ parisphuṭed|| iti||4||
 
 tatraitāni hṛdayāni bhavanti|  
-hu vajrasphoṭa ṭhaḥ||
+hum̐ vajrasphoṭa ṭhaḥ||
 
-hu mukhavajra ṭhaḥ||
+hum̐ mukhavajra ṭhaḥ||
 
-hu vajranetra ṭhaḥ||
+hum̐ vajranetra ṭhaḥ||
 
-hu manovajra ṭhaḥ||
+hum̐ manovajra ṭhaḥ||
 
 tato mahāvajrakulaguhyamudrājñānaṃ śikṣayet| tatra prathamaṃ tāvanmahāmudrābandho bhavati|  
 kaniṣṭhāṅkuśabandhena vajrakrodhānniveśayet|  
@@ -4209,7 +4209,7 @@ ataḥ paraṃ pravakṣyāmi yathāvadvidhivistaram|| iti||6||
 
 Initiation into the mandala
 
-athatra vajramaṇḍale yathākāmakaraṇīyatayā vajrāṅku śādibhiḥ samayakarma kṛtvā, vajradhārimudrāṃ yathāvad badhvā, brūyān “na kasyacittvayā adṛṣṭasamayastaitāḥ samayamudrāḥ purato vaktavyāḥ, na ca rahasyabhedaḥ kartavyaḥ||” ||
+athatra vajramaṇḍale yathākāmakaraṇīyatayā vajrāṅku śādibhiḥ samayakarma kṛtvā, vajradhārimudrāṃ yathāvad badhvā, brūyān “na kasyacittvayā adṛṣṭasamayastaitāḥ samayamudrāḥ purato vaktavyāḥ, na ca rahasyabhedaḥ kartavyaḥ||”||
 
 tatastatkarmavajraṃ vajradhārimudrāyāmupari sthāpya, yathāvatpraveśayet| praveśya tadvajraṃ tathaiva kṣipet| yatra patati sāsya samayamudrā vaśya bhavati ā|| tayā sarvakarmāṇi karoti||
 
@@ -8168,8 +8168,9 @@ sarvatathāgatatatvasaṃgrahātsarvakulakalpaguhyavidhivistaratantraṃ samāpt
 
 SARVA-KALPA-GUHYOTTARA-TANTRA-VIDHI-VISTARA
 
-atha vajrapāṇirmahābodhisatvaḥ sarvatathāgatadharmottamasiddhitantramudājahāra| tatredaṃ tathāgatadharmottamasiddhitantraṃ buddhadharmasamādhiṃ tu bhāvayan susamāhitaḥ|
+atha vajrapāṇirmahābodhisatvaḥ sarvatathāgatadharmottamasiddhitantramudājahāra| tatredaṃ tathāgatadharmottamasiddhitantraṃ
 
+buddhadharmasamādhiṃ tu bhāvayan susamāhitaḥ|  
 buddhānusmṛtiyogena siddhimāpnotyuttamām||
 
 ityāha bhagavāṃstathāgataḥ|  

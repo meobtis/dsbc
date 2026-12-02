@@ -126,8 +126,7 @@ bāhye kṛṣṇavarṇaṃ ca śuklavarṇaṃ raktaṃ ca|
 sahajasaṃgataṃ hi jagat sarvaṃ yad uta bhuvanatrayam|  
 tenaiva vyāpitaṃ [sarvaṃ] pānamaḥ ya jagat||14||
 
-evaṃ matvā tu yogī ahaṃ etādṛśo dhruvam
-
+evaṃ matvā tu yogī ahaṃ etādṛśo dhruvam  
 vicāryate mahādhīmān surataṃ sahajānandavat||15||
 
 khāne pāne tathā [snāne] jāgratah svapne'pi cintayet|  
@@ -175,8 +174,7 @@ tato yānti sukhāvatyāṃ siddhavīro mahāsukha|
 paramārthaṃ samā[śri]tya sarvākāreṇa tiṣṭhati||12||
 
 [siddhisamaye] pañcabhijño'pi bhavati|  
-divya cakṣuḥ divya śrota divyaghrāṇaḥ divya sparśaḥ divya rasaḥ divya
-
+divya cakṣuḥ divya śrota divyaghrāṇaḥ divya sparśaḥ divya rasaḥ divya  
 manokāyaḥ anyatra sthitā saṃbhogasamanvitaśceti||
 
 śrīḍombiherukapādakṛtāyāṃ sahajasiddhau samaya siddhinirṇay-  

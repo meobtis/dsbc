@@ -132,7 +132,7 @@ bhāvyaṃ gurūpadeśena dadyātīrthombunā (tīrthāmbunā ? ) saha|
 ||tatrāyam mantraḥ||
 
 oṃ amoghapariśuddhaśodhāya samantena dhīra-aśuddhasatva  
-mahāpadye hu|  
+mahāpadye hum̐|  
 aṣṭāviṃśākṣaraṃ mantraṃ aṣṭottaraśataṃ japet|  
 ekaviṃśativārāya āryamahāpātakanāśanam||
 
@@ -162,7 +162,7 @@ kukarmajavipākaśuddhi prāyaścintavidhiḥ samāptamiti||
 
 pratyekādhiṣṭhānamantrāḥ||
 
-oṃ hū trā hrī kha h||
+oṃ hūm̐ trām̐ hrīm̐ kham̐ hm̐||
 
 pūrvoktamantreṇa mīlayediti||
 

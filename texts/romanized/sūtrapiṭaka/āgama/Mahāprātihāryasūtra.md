@@ -1,5 +1,6 @@
 ---
 title: Mahāprātihāryasūtra
+chapter_title: Mahāpratihāryasūtra
 script: iast
 language: sa
 buddhist: true
@@ -45,7 +46,9 @@ tesām ekaikaḥ saṁlakṣayati <|> sarva ete na māhardhikā mahānubhāvā�
 
 athāpareṇa (samaye)na ṣaṇṇāṁ pūraṇādīnāṁ śāstrīṇāṁ kutāhalaśālāyāṁ sanniṣaṇṇānāṁ sannipatitānām ayam evamrūpo 'bhūd antarākathāsamudāhāraḥ <|> pūrva<ṁ> vayam bhavataḥ satkṛtāś cā\<sma> na guru kṛtasya nama + + + kṛtāś ca mānitāś ca pūjitāś ca rājñāṁ rājamāttrāṇāṁ brāhmaṇānāṁ gṛhapatīnāṁ naigamānāṁ jānapadānāṁ dhanināṁ <śreṣṭhināṁ> sārthavāhānāṁ lābhinaś cāsma bhūvaṁś cīvarapiṇḍapātaśayanāsanaglānapratyayabhaiṣajyapari(ṣkārā)ṇāṁ <|> te vyaṁm etarhi na satkṛtā na gurukṛtā<ḥ> pūrvavad yāva\<n> na ca lābhi\<na>ś ca cīvarapiṇḍapātaśayanāsanaglānapratyayabhaiṣajyapariṣkārāṇāṁ| <|> ayaṁ tu bha gavantaḥ śramaṇo gautamaḥ satkṛto guru- (kṛtaḥ) pūrvavad yāval lābhī ca śramaṇo gautamaḥ cīvarapiṇḍapātaśayanāsanaglānapratyayabhaiṣajyapariṣkārāṇāṁ<|>
 
-ete vayaṁ bhavantaḥ śramaṇaṁ gautamam uttaremanuṣyadharmme riddhiprātihā(ryeṇā)hvāyāmahe <|> yady ekaṁ śramaṇo gautama uttaremanuṣyadharmme riddhiprātihāryaṁ vidarśayiṣyati vayaṁ dve <|> dve śramaṇo gautamo vayaṁ catvāri <|> catvāri śramaṇo gautamo vayam aṣṭau <|> śramaṇo gau(tamo) vayaṁ ṣoḍaśa<|> ṣoḍaśa śramaṇo gautamo vayaṁ dvātṛṁśa\<d> iti yāvac chramaṇo gautama uttaremanuṣyadharmme riddhiprātihāryaṁ vidarśayiṣyati vayaṁ taddviguṇaṁ tattṛguṇaṁ \<uttare>manuṣyadharmme (atha pūra)ṇādyāḥ ṣaṭ cchāstāro yena rājā bimbisāras tenopasaṁkrāntā<ḥ|> upasaṁkramya rājānaṁ bimbisāraṁ ca jayenāyuṣā ca vardhayitvā idam avocan <|>
+ete vayaṁ bhavantaḥ śramaṇaṁ gautamam uttaremanuṣyadharmme riddhiprātihā(ryeṇā)hvāyāmahe <|> yady ekaṁ śramaṇo gautama uttaremanuṣyadharmme riddhiprātihāryaṁ vidarśayiṣyati vayaṁ dve <|> dve śramaṇo gautamo vayaṁ catvāri <|> catvāri śramaṇo gautamo vayam aṣṭau <|> śramaṇo gau(tamo) vayaṁ ṣoḍaśa<|> ṣoḍaśa śramaṇo gautamo vayaṁ dvātṛṁśa\<d> iti yāvac chramaṇo gautama uttaremanuṣyadharmme riddhiprātihāryaṁ vidarśayiṣyati vayaṁ taddviguṇaṁ tattṛguṇaṁ \<uttare>manuṣyadharmme
+
+(atha pūra)ṇādyāḥ ṣaṭ cchāstāro yena rājā bimbisāras tenopasaṁkrāntā<ḥ|> upasaṁkramya rājānaṁ bimbisāraṁ ca jayenāyuṣā ca vardhayitvā idam avocan <|>
 
 vayaṁ smo deva riddhimaṁto jñānavādinaḥ <|> śr(amaṇo) 'pi gautamo riddhimantaṁ jñānavādinam ātmānaṁ manyate<|> tad arhati jñānavādī jñānavādinā sārdham uttaremanuṣyadharmme riddhiprātihāryaṁ vidarśayituṁ <|> yady ekaṁ śramaṇo gautama uttare(manu)ṣyadharmme riddhiprātihāryaṁ vidarśayiṣyati vayaṁ dve <|> dve pūrvavad yāvadd vayaṁ ta\<d>dviguṇaṁ ca ta\<t>tṛguṇaṁm uttaremanuṣyadharmme riddhiprātihāryaṁ vidarśayiṣyāmo 'rdhamārgaṁ śramaṇo gautama āgacchatu vayam a(py ardha)- (mārgaṁ gamiṣyāma iti|)
 
@@ -72,16 +75,16 @@ tena khalu samayenānyatamasmiṁ himavatkandare (v)i(vidha-)|| | (pañcamātrā
 yāvad rājñaḥ prasenajitah kauśalasya kālo nāma rājakumāro vai(mā)tro bhrātā  
 sa(gandha-)|||
 
-(kṣi)pto 'ṅse nipatitaḥ <|> so 'parair dṛṣṭo <|> mitrāri madhyamo lokaḥ <|> tair amātyānāṁ niveditaṁ <|> a(mātyā api)|| |
+(kṣi)pto 'ṅse nipatitaḥ <|> so 'parair dṛṣṭo <|> mitrāri madhyamo lokaḥ <|> tair amātyānāṁ niveditaṁ <|> a(mātyā api)|||
 
 (te)ṣāṁ ājñā dattā : gacchantu bhavantaḥ parityakto me kālo rājakumāraḥ  
 karacaraṇavikalaṁ kuru\<vantu> veti|||
 
 (anyenāpi mahā)janakāyena parivaritas tiṣṭhati|
 
-yāvāt tīrthyās tena pradeśana gacchanti <|> te tasya jñātibhir uktā <|> āryāḥ kālasya rāja (kumārasya aṁgapratyaṁgāni satyopayācanam)|| |
+yāvāt tīrthyās tena pradeśana gacchanti <|> te tasya jñātibhir uktā <|> āryāḥ kālasya rāja (kumārasya aṁgapratyaṁgāni satyopayācanam)|||
 
-(yāvad āyuṣmān āna)ndaḥ piṇḍapātam aṭaṁs taṁ pradeśam anuprāptaḥ <|> sa tair uktaḥ <|> ārya kālasya rājakumārasya aṁgapratyaṁg(ā)ni satyopayāca(nam)|| |
+(yāvad āyuṣmān āna)ndaḥ piṇḍapātam aṭaṁs taṁ pradeśam anuprāptaḥ <|> sa tair uktaḥ <|> ārya kālasya rājakumārasya aṁgapratyaṁg(ā)ni satyopayāca(nam)|||
 
 (uttaraṁ māṇavam āmantrayate| ehi tvam māṇava yena bhagavāṁs tenopasaṁkrāma| upasaṁkramyāsmākaṁ vacanena bhagavataḥ pādau śirasā vandi) tvālpābādhatāṁ ca pṛcchālpātaṁkatāṁ ca laghūtthānatāṁ ca yāttrāṁ ca balaṁ ca sukhaṁ cānavadyatāṁ ca sparśavihāratāṁ ca evaṁ ca vada <|> iha bhadanta tīrthyāḥ saṁniṣaṇṇā<ḥ> | sannipatitā<ḥ> | yasyedānīṁ bhagavāṁ kālaṁ manyata iti <|> e(vaṁ deve)ty uttaro māṇavo rājñaḥ prasenajitaḥ kauśalasya pratiśrutya yena bhagavāṁs tenopasaṁkrānta<ḥ> dupasaṁkramya bhagavatā sārdhaṁ saṁmukhaṁ saṁmodanīṁ saṁraṁjanīṁ vividhāṁ kathāṁ vyatisāryaikānte niṣaṇṇaḥ<|>
 

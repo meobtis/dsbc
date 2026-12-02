@@ -7,6 +7,7 @@ category: śāstrapiṭaka/stotra/paṇḍita
 category_path: Romanized»śāstrapiṭaka»stotra»paṇḍita
 book_id: 111
 source_url: https://www.dsbcproject.org/canon-text/book/111
+content_note: 'No verse is numbered 50 in DSBC''s text: 49 is followed by 51.'
 chapters_count: 1
 bibliography:
   Title: ''

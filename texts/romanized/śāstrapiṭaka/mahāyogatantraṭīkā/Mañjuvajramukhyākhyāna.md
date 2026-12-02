@@ -7,6 +7,7 @@ category: śāstrapiṭaka/mahāyogatantraṭīkā
 category_path: Romanized»śāstrapiṭaka»mahāyogatantraṭīkā
 book_id: 854
 source_url: https://www.dsbcproject.org/canon-text/book/854
+content_note: DSBC's page breaks off in the middle of a word.
 source_edition: 'Mañjuvajramukhyākhyāna. ed. Kimiaki Tanaka. Tokyo, Japan: Watanabeshuppan, 2018.'
 chapters_count: 1
 bibliography:
@@ -60,9 +61,7 @@ oṁ svabhāvaśuddhā sarvvadharmmā śubhāvaśuddho 'haṁ|
 tadanu svahṛdi śuklapañcaśucikavajraṁ yavaphalapramāṇaṁ  
 vibhāvya||
 
-oṁ sarvvadharmmanairātmyasvabhāvātmako [']haṁ|| sarvvasatvaddharanaheto maṁjuvajrasvabhāvātmako [']haṁ|| tadanu karasodhanaṁ|| piṇḍikramavat|| śaṁkhādhiṣṭhāna|| oṁ maṁjuvajre hūṁ|| oṁ vighnāntakṛta hūṁ|| oṁ sarvvavighnān u[t]sāraye hūṁ|| prokṣa ma ṇa|| oṁ akāromukhetyādi|| bali|| oṁ āḥ hūṁ maṇḍala
-
-mantrasodhanaṁ|| sthānaṁ me rakṣetyādi|| tato maitrīkaruṇāmuditopekṣām bhāvayet| tadanu svahṛdi rephena sūryopari hūṁkāraṁ pariṇāmena dveṣavajrāhaṁkāraṁ bhāvayet|| nīlavarṇṇaṣaḍbhujaṁ pratyālīḍhaṁ trimukhaṁ dakṣiṇe raktaṁ vā | me śuklaṁ svābhaprajñāliṅgitam| prathamabhujābhyām vajravajraghaṇṭā dvitīyābhyām khaḍgatarjjanīpāśam| tṛtīyābhyām cakrakhaṭvāṅgam| khanmudritaṁ naraśiramālinam ūrdhvapiṅgalakeśatrinetraṁ bhrūbhṛkuṭinaṁ oṣṭāktaṁ [?]bhīṣaṇaṁ pralayānalakiraṇa lakṣmīnārāyanam ākrantaṁ vajrahūṁkāram bhāvayet|
+oṁ sarvvadharmmanairātmyasvabhāvātmako [']haṁ|| sarvvasatvaddharanaheto maṁjuvajrasvabhāvātmako [']haṁ|| tadanu karasodhanaṁ|| piṇḍikramavat|| śaṁkhādhiṣṭhāna|| oṁ maṁjuvajre hūṁ|| oṁ vighnāntakṛta hūṁ|| oṁ sarvvavighnān u[t]sāraye hūṁ|| prokṣa ma ṇa|| oṁ akāromukhetyādi|| bali|| oṁ āḥ hūṁ maṇḍala mantrasodhanaṁ|| sthānaṁ me rakṣetyādi|| tato maitrīkaruṇāmuditopekṣām bhāvayet| tadanu svahṛdi rephena sūryopari hūṁkāraṁ pariṇāmena dveṣavajrāhaṁkāraṁ bhāvayet|| nīlavarṇṇaṣaḍbhujaṁ pratyālīḍhaṁ trimukhaṁ dakṣiṇe raktaṁ vā | me śuklaṁ svābhaprajñāliṅgitam| prathamabhujābhyām vajravajraghaṇṭā dvitīyābhyām khaḍgatarjjanīpāśam| tṛtīyābhyām cakrakhaṭvāṅgam| khanmudritaṁ naraśiramālinam ūrdhvapiṅgalakeśatrinetraṁ bhrūbhṛkuṭinaṁ oṣṭāktaṁ [?]bhīṣaṇaṁ pralayānalakiraṇa lakṣmīnārāyanam ākrantaṁ vajrahūṁkāram bhāvayet|
 
 tato gagaṇe bhrūṁkāreṇa pītadaśāracakraṁ āreṣu yamāntakādīn  
 hūṁkārobdhūtabhārūsthān pratyālīḍhān sphārayet||

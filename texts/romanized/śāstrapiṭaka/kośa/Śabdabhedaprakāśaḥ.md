@@ -6,11 +6,11 @@ category: śāstrapiṭaka/kośa
 category_path: Romanized»śāstrapiṭaka»kośa
 book_id: 807
 source_url: https://www.dsbcproject.org/canon-text/book/807
-source_edition: Śabdabhedaprakāśaḥ. ed. Śabdabhedaprakāśaḥ.
+author: Maheśvara
 chapters_count: 1
 bibliography:
   Title: Śabdabhedaprakāśaḥ
-  Editor: Śabdabhedaprakāśaḥ
+  Editor: '-'
   Publisher: '-'
   Place of Publication: '-'
   Year: '-'
@@ -622,7 +622,7 @@ vātsyāyanotsāraṇamatsyaditsugutsotsavotsāhavivitsukutsāḥ | | 59 | |
 kṛtsnaṁ ca lipsurūtsṛjyamutsanirbhatsanotsmayāḥ |  
 vībhatsā'bhīpsitotpitsusamutsekotsukā api | | 60 | |
 
-saṁsārasārasasarīsopasasyasāsnāsārasvatāni sarasī ca samañjasaṁ ca |  
+saṁsārasārasasarīsropasasyasāsnāsārasvatāni sarasī ca samañjasaṁ ca |  
 svasrā ca sāhasasahasrasahaḥ samāsāḥ sāmastyasaṁsaraṇasīsakammatāni | | 61 | |  
 sasyakaḥ sādhvasaṁ saṅkasukaḥ sārasanaṁ tathā |  
 amī dantyadvayopetā ūṣmabhede'tra darśitāḥ | | 62 | |

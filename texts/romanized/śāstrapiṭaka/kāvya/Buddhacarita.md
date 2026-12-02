@@ -1471,7 +1471,7 @@ niṣpuṣpamiva kānanam||70||
 
 kiṃ vā dākṣiṇyamātreṇa  
 bhāvenāstu parigrahaḥ|  
-viṣayāndurlabhāllabdhvā  
+viṣayāndurlabhām̐llabdhvā  
 na hyavajñātumarhasi||71||
 
 kāmaṃ paramiti jñātvā  

@@ -138,7 +138,7 @@ taṃ vande vandanīyaṃ sakalabhayaharaṃ buddhavīraṃ suvīram|| 21||
 
 saṃpanne'ṅguṣṭhapadme jhaṭiti hṛdi tathā kaṇṭha evopakaṇṭhe  
 ḍhakkāsaṃkāśatālaiḥkalapaṭupaṭahaiḥ śaṅkhanirghoṣighoṣaiḥ|  
-hā hā hu hū kṛtā ye jhaṭiti kaṭakaṭairbhīmanādānumodaiḥ  
+hā hā hum̐ hūm̐ kṛtā ye jhaṭiti kaṭakaṭairbhīmanādānumodaiḥ  
 kṣudraṃ ceto na caitat suravarajayino yasya tasmai namo'stu|| 22||
 
 garjantaṃ vāgviśeṣaṃ prakaṭapaṭuravairdivyagāndharvaśabdai-  

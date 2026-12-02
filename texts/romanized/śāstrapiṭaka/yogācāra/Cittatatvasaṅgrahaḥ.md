@@ -31,10 +31,10 @@ Cittatatvasaṅgrahaḥ
 
 namas tasmai bhagavate'rhate samyaksambuddhāya
 
-agraḥ śreṣṭaś ca jyeṣṭhas tribhuvanajagataś­ śāstṛbhūtaś ca loke  
-yo'bhūl lakṣmīghanas tat padakamalayugam­ mastakenabhivandya  
-lokānāṃ dlrghakālam pihitamaviditaṃ­ cittadharmasya tatvaṃ  
-jijñāsūnām pravakṣye sugatamunimatam­ gauraveṇanugamya|
+agraḥ śreṣṭaś ca jyeṣṭhas tribhuvanajagataś śāstṛbhūtaś ca loke  
+yo'bhūl lakṣmīghanas tat padakamalayugam mastakenabhivandya  
+lokānāṃ dlrghakālam pihitamaviditaṃ cittadharmasya tatvaṃ  
+jijñāsūnām pravakṣye sugatamunimatam gauraveṇanugamya|
 
 ī. sarvā cittakathā dharme - proktaivādityabandhunā  
 caturbhir eva vacanaiḥ - pañcaskandhādidarśane|

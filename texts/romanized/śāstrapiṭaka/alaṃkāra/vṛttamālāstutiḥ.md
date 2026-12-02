@@ -1,5 +1,5 @@
 ---
-title: vṛttamālāstutiḥ
+title: Vṛttamālāstutiḥ
 script: iast
 language: sa
 buddhist: true
@@ -26,7 +26,7 @@ technical_details:
   Other Version: N/A
 ---
 
-# vṛttamālāstutiḥ
+# Vṛttamālāstutiḥ
 
 | | vṛttamālāstutiḥ | |  
 | | vṛttamālāvivṛtyanvitā | |

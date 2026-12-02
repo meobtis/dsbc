@@ -15,6 +15,10 @@ TEXTS_DIR = PROJECT_ROOT / "texts"
 TRANSLITERATE_PATH = DATA_DIR / "transliterate.json"
 SPLIT_CHAPTERS_PATH = DATA_DIR / "split_chapters.json"
 TEXT_FACTS_PATH = DATA_DIR / "text_facts.json"
+HYPHENS_PATH = DATA_DIR / "hyphens.json"
+LAYOUT_PATH = DATA_DIR / "layout.json"
+CORRECTIONS_PATH = DATA_DIR / "corrections.json"
+EXTRA_BOOKS_PATH = DATA_DIR / "extra_books.json"
 
 # Request headers to simulate browser
 DEFAULT_HEADERS = {

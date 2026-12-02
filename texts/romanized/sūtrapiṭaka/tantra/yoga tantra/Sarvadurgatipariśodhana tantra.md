@@ -7,10 +7,10 @@ category: sūtrapiṭaka/tantra/yoga tantra
 category_path: Romanized»sūtrapiṭaka»tantra»yoga tantra
 book_id: 730
 source_url: https://www.dsbcproject.org/canon-text/book/730
-source_edition: 'The Sarvadurgatipariśodhana tantra : elimination of all evil destinies : Sanskrit and Tibetan texts. Delhi: Motilal Banarsidass, 1983.'
+source_edition: 'The Sarvadurgatipariśodhana tantra : elimination of all evil destinies : Sanskrit and Tibetan texts. Delhi: Motilal Banarsidass, 1983.'
 chapters_count: 1
 bibliography:
-  Title: 'The Sarvadurgatipariśodhana tantra : elimination of all evil destinies : Sanskrit and Tibetan texts'
+  Title: 'The Sarvadurgatipariśodhana tantra : elimination of all evil destinies : Sanskrit and Tibetan texts'
   Editor: '-'
   Publisher: Motilal Banarsidass
   Place of Publication: Delhi
@@ -69,9 +69,7 @@ bhavatīti nedaṃ sthānaṃ vidyate|
 
 atha devendraḥ svakīyād āsanād utthāya punar api bhagavato vipulāṃ mahatīṃ pūjāṃ kṛtvā bhagavantam etad avocat| sarvasattvānāṃ hitakaraṇāyānukampākaraṇāya śaraṇakaraṇāya samahākṛpākaraṇāya sarvāśaparipūraṇakaraṇāya bhagavan mama pratibhānam
 
-utpādaya sugata mama pratibhānam utpādaya| bhagavan
-
-itas trayastriṃśaddevanikāyād vimalamaṇiprabhanāmno devaputrasya cyutasya kālagatasya saptadivasā abhūvan| bhagavan sa kutropapannaḥ sukhaṃ duḥkhaṃ vānubhavati| idam bhagavan vyākuru sugata vyākuru| bhagavān āha| devendra prāptakālasamayaṃ jñatvā śroṣyasi| devendra āha| bhagavan ayaṃ kālaḥ| ayaṃ
+utpādaya sugata mama pratibhānam utpādaya| bhagavan itas trayastriṃśaddevanikāyād vimalamaṇiprabhanāmno devaputrasya cyutasya kālagatasya saptadivasā abhūvan| bhagavan sa kutropapannaḥ sukhaṃ duḥkhaṃ vānubhavati| idam bhagavan vyākuru sugata vyākuru| bhagavān āha| devendra prāptakālasamayaṃ jñatvā śroṣyasi| devendra āha| bhagavan ayaṃ kālaḥ| ayaṃ
 
 samayaḥ sugata| bhagavān āha| devendra vimalamaṇīprabhanāmadeva putra itaś cyutvāvīcau mahānaraka utpannas tatra dvādaśavarṣasahasrāṇi tīvraṃ kaṭukaṃ duḥkham anubhavati|
 
@@ -83,9 +81,7 @@ atha khalu śakrādayaḥ sarvadevaputrāḥ śrutvā bhrāntās trastāḥ khin
 
 aham api bhāṣe śṛṇu| atha khalu devendraḥ punar api bhagavantaṃ māndāravamahāmāndāravapuṣpair nānāvidhair ratnamukuṭake yūra karṇalaṃakārahārārdhahāradyanekālaṃkāraviśeṣair abhyarcyānekaśatasahasravāraṃ pradakṣiṇīkṛtya praṇamya sādhu bhagavan
 
-sādhu sugateti| sādhukāreṇa harṣayitvā sadevakasya lokasya hitasukhakaraṇāyānāgatānāṃ sattvānām apāyasantativimokṣaṇāya subhāṣitārthaṃ vijñāpayāmi| atha punar api brahmādayo devagaṇā
-
-evam āhuḥ| sādhu bhagavan sādhu sugata yenānāgatānaṃ sattvānāṃ nāmamātram api śrutavatām apāyatrayamārgavimokṣo bhavati|
+sādhu sugateti| sādhukāreṇa harṣayitvā sadevakasya lokasya hitasukhakaraṇāyānāgatānāṃ sattvānām apāyasantativimokṣaṇāya subhāṣitārthaṃ vijñāpayāmi| atha punar api brahmādayo devagaṇā evam āhuḥ| sādhu bhagavan sādhu sugata yenānāgatānaṃ sattvānāṃ nāmamātram api śrutavatām apāyatrayamārgavimokṣo bhavati|
 
 svargadevaloke vā manuṣyaloke cotpannānām anuttarasamyaksambodhiprāptyarthaṃ
 
@@ -230,9 +226,7 @@ ete bhadrakalpikasya bodhisattvasya| mantrān yathākramam uccārayet|
 
 anena yathoktatantrānusārānukrameṇa vidhānena pratyahaṃ prabhātakāla utpattikrameṇa bhāvayamāno bhāvayet| devatāyogaṃ samādhitrayam uttamaṃ yatnato durgatipariśodhanasiddhir bhavati| punar aparaṃ devendra sarvadurgatipariśodhanatejorājasya tathāgatasya guhyahṛdayam idam| kulaputro vā kuladuhitā yaḥ kaścid nāmamātraṃ śṛṇoti dhārayati vācayati īikhitvā ca śirasi śikhāyāṃ vā bāhau grīvāyāṃ vā baddhvā dhārayati tasyehaiva
 
-janmany aṣṭav akāla maraṇāni maraṇasaṃbandhasvapnaprakārā
-
-vā durgatinimittāni vā tāni sarvāṇi svapnamātrate nopasarpanti maṇḍalañ ca yathāvat praveśyābhiṣikto hṛdayañ ca japtvā mantrārthaṃ ye kecid bhāvayanti kaḥ punar vādas teṣāṃ yāni kānicit pāpāni na nikaṭībhavantīti na durgatiṃ gacchantīti|
+janmany aṣṭav akāla maraṇāni maraṇasaṃbandhasvapnaprakārā vā durgatinimittāni vā tāni sarvāṇi svapnamātrate nopasarpanti maṇḍalañ ca yathāvat praveśyābhiṣikto hṛdayañ ca japtvā mantrārthaṃ ye kecid bhāvayanti kaḥ punar vādas teṣāṃ yāni kānicit pāpāni na nikaṭībhavantīti na durgatiṃ gacchantīti|
 
 puruṣastrīdevanāgayakṣarākṣasapretatiryagnarakādīnāṃ yeṣāṃ keṣāñcit mṛtakāyeṣu maṇḍalaṃ praveśyābhiśikteṣu te narake sūtpannāḥ samanaṅtaram evaṃ vimucyante devanikāyeṣūtpadyante|
 
@@ -302,9 +296,7 @@ vajramuṣṭidvayaṃ baddhvālātacakraṃ bhrāmayitvā śirasopari
 
 tarjanyaṅkuśākāreṇa dhārayet| vajrabhairavanetramudrā| tasyādhastād
 
-vajrayakṣeṇa mudrāsahitena punar bandhaṃ kuryāt
-
-oṃ vajrayakṣa huṃ iti| vajrāñjaler aṅguṣṭhadvayam prasāritaṃ tarjanīdvayaṃ daṃṣṭrā| vajrayakṣamudrā|
+vajrayakṣeṇa mudrāsahitena punar bandhaṃ kuryāt oṃ vajrayakṣa huṃ iti| vajrāñjaler aṅguṣṭhadvayam prasāritaṃ tarjanīdvayaṃ daṃṣṭrā| vajrayakṣamudrā|
 
 vajroṣṇīṣeṇa mudrāyuktena pūrvāṃ diśaṃ bandhayet|
 
@@ -1205,7 +1197,7 @@ utsṛjed hṛdayātīrṇo
 nairṛtyāre niṣaṇṇakaḥ||
 
 padmasthacandrabimbe  
-ca raktakṣṇakavarṇikaḥ||
+ca raktakṛṣṇakavarṇikaḥ||
 
 cintāmaṇidhvajaṃ  
 dhārya sattvamātsaryaśodhakaḥ||
@@ -2138,7 +2130,7 @@ samantāc
 catvāro mahāsamudrān likhet||
 
 śukraṃtu  
-tasya purataḥ somaṃ pṣṭhato likhet||
+tasya purataḥ somaṃ pṛṣṭhato likhet||
 
 dakṣiṇe bṛhaspatiṃ  
 likhed vāmataś ca budhaṃ likhet||
@@ -2193,7 +2185,7 @@ aṣṭapatraṃ
 mahāpadmaṃ saṃlikhec chvetavarṇakam||
 
 tasyamadhye  
-likhed nāthaṃ vajrapāṇiṃ sukṣṇakam||
+likhed nāthaṃ vajrapāṇiṃ sukṛṣṇakam||
 
 samantāt saptaphaṇaṃ tarjayantaṃ mahoragam|
 
@@ -3250,7 +3242,7 @@ uttamakuśalabījam utpāditavato buddhatvaphalasamanvāgatasya dānaśīlakṣa
 
 kaḥ punaḥ vādo nātra saṃśayaḥ|
 
-yaś cānutpāditakuśalamūlo yaś ca nāstikadṝṣṭir bodhimārgād nivṛttas tasya śāsanavidveṣiṇo'pakāriṇaḥ pāpānabhijñasyamātṛ pitṛvipriyacittasya bodhicittanisṛtavītarāgaghātakasya deva tābuddhadharmasaṃghamantramudrāgaṇādināṃ ca nāstitvādṣṭyādīnāṃ ca pāpīyasām
+yaś cānutpāditakuśalamūlo yaś ca nāstikadṝṣṭir bodhimārgād nivṛttas tasya śāsanavidveṣiṇo'pakāriṇaḥ pāpānabhijñasyamātṛ pitṛvipriyacittasya bodhicittanisṛtavītarāgaghātakasya deva tābuddhadharmasaṃghamantramudrāgaṇādināṃ ca nāstitvādṛṣṭyādīnāṃ ca pāpīyasām
 
 eṣāṃ prajñopāyābhāve muktir nāstīti sugatajinair bhāṣitam| atha śakrādaya utpalapadmalocanāḥ sādhv iti toṣayanti sma| saṃtoṣayitvā pūjayanti sma| śakreṇa ca parahitaratena yathāvijñaptam|
 
@@ -3407,9 +3399,9 @@ oṃ vajrasamayaṃ praviśyāmīty udīrayan praviśya sarvatathāgatān vijñ�
 
 tato vajrodakaṃ pītvātmāveśaṃ kṛtvā tāṃ mālāṃ mahāmaṇḍale
 
-prakṣipya svaśirasi baddhvā mukhabandhaṃ muktvā yathāvad maṇḍalaṃ dṛṣtvā tiṣṭha vajretyādinā praveśamudrāmokṣaṃ ca kṛtvā| udakābhiṣekaṃ pañcabuddhamukuṭaṃ paṭṭavajramālādhipativajranā mābhiṣekaṃ
+prakṣipya svaśirasi baddhvā mukhabandhaṃ muktvā yathāvad maṇḍalaṃ dṛṣtvā tiṣṭha vajretyādinā praveśamudrāmokṣaṃ ca kṛtvā| udakābhiṣekaṃ pañcabuddhamukuṭaṃ paṭṭavajramālādhipativajranā mābhiṣekaṃ bhagavataḥ sakāśād bhagavantaṃ praṇamya gṛhītvā| tattvaṃ dharmasamayaṃ siddhivajravrataṃ cādāya| puṣpādibhir lāsyādibhiś cātmānaṃ saṃpūjya| gāthāpañcakenānujñāṃ ca tu huṃkāram udgatāvyākaraṇaṃ cādāya punaḥ svādhiṣṭhānādikaṃ kṛtvā yathābhirucitajāpaṃ ca [ huṃkāravajro'haṃ ] huṃkāravajro'ham iti| svanāmoccāraṇaṃ kṛtvā vairocanamahāmudrāṃ baddhvā| tanmantreṇa aḥkārāntena vairocanasthāne tathāgatavajram ātmānam āveśayet|
 
-bhagavataḥ sakāśād bhagavantaṃ praṇamya gṛhītvā| tattvaṃ dharmasamayaṃ siddhivajravrataṃ cādāya| puṣpādibhir lāsyādibhiś cātmānaṃ saṃpūjya| gāthāpañcakenānujñāṃ ca tu huṃkāram udgatāvyākaraṇaṃ cādāya punaḥ svādhiṣṭhānādikaṃ kṛtvā yathābhirucitajāpaṃ ca [ huṃkāravajro'haṃ ] huṃkāravajro'ham iti| svanāmoccāraṇaṃ kṛtvā vairocanamahāmudrāṃ baddhvā| tanmantreṇa aḥkārāntena vairocanasthāne tathāgatavajram ātmānam āveśayet| vajro'ham iti vajrāhaṃkāraṃ vibhāvya| tad vajraṃ vairocanaṃ bhāvayet| vajradhātur aham iti| evaṃ yāvad vajraveśamahāmudrāṃ baddhvottaradvāre tanmantreṇāḥkārāntena vajrāghaṇṭām ātmānam āveśayet| vajraghaṇṭāham ity ahaṃkāram utpādya tāṃ vajrāveśakrodho'ham iti bhāvayed evaṃ vajreṇa sādhitaṃ bhavati| sattvavajrāṃkuśīṃ baddhvā vajrācāryaḥ tataḥ punaḥ kurvan acchaṭāsamghātaṃ sarvabuddhān samājayet|
+vajro'ham iti vajrāhaṃkāraṃ vibhāvya| tad vajraṃ vairocanaṃ bhāvayet| vajradhātur aham iti| evaṃ yāvad vajraveśamahāmudrāṃ baddhvottaradvāre tanmantreṇāḥkārāntena vajrāghaṇṭām ātmānam āveśayet| vajraghaṇṭāham ity ahaṃkāram utpādya tāṃ vajrāveśakrodho'ham iti bhāvayed evaṃ vajreṇa sādhitaṃ bhavati| sattvavajrāṃkuśīṃ baddhvā vajrācāryaḥ tataḥ punaḥ kurvan acchaṭāsamghātaṃ sarvabuddhān samājayet|
 
 oṃ vajrasamāja jaḥ vaṃ hoḥ iti| ekaviṃśativāraṃ pravartayet| tataḥ śīghraṃ mahāmudrāṃ vajrakrodhasamayam uccārayet| sakṛd vāraṃ nāmāṣṭakaṃ śatam uttamam|
 
@@ -4238,7 +4230,7 @@ caturaś ca
 mahārājāḥ pālayanti maharddhikāḥ||
 
 lokapālāḥ  
-sanakṣatrā yaṣāś cāpi grahādikāḥ||
+sanakṣatrā yakṣāś cāpi grahādikāḥ||
 
 atha śakrabrahmādayo devāḥ praṇipatya muhuḥ||
 

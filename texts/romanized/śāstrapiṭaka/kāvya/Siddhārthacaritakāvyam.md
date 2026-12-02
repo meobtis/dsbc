@@ -565,7 +565,7 @@ iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye dvitīyaḥ sarg
 
 ## Tṛtīyaḥ sargaḥ
 
-### tṛtīyaḥ sargaḥ
+tṛtīyaḥ sargaḥ
 
 dauhṛdaliṅgādhānam
 
@@ -768,7 +768,7 @@ iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye tṛtīyaḥ sar
 
 ## Caturthaḥ sargaḥ
 
-### caturthaḥ sargaḥ
+caturthaḥ sargaḥ
 
 siddhārthavivāhaprastāvaḥ
 
@@ -931,7 +931,7 @@ vivarṇakarṇotpalamānanābjaṃ babhūva dhūmagrahaṇānmṛgākṣyāḥ|
 iti krameṇāhitapāṇipīḍastayā sahaiva śvasurau kumāraḥ|  
 nanāma tāvapyanumodamānāvāśīrbhiretāvanuvardhayetām||53||
 
-anyāśca sarvānapi bandhuvargān sambhāvya jāyāsahitaḥ kumāraḥ|  
+anyām̐śca sarvānapi bandhuvargān sambhāvya jāyāsahitaḥ kumāraḥ|  
 nirgatya tasmānnijarājadhānīpradakṣiṇāya pravaro jagāma||54||
 
 tasmin muhūrte kapilāṅganānāṃ kumāranidhyānaparāyaṇānām|  
@@ -1039,7 +1039,7 @@ iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye caturthaḥ sarg
 
 ## Pañcamaḥ sargaḥ
 
-### pañcamaḥ sargaḥ
+pañcamaḥ sargaḥ
 
 trayo mahāprāsādāḥ
 
@@ -1243,7 +1243,7 @@ iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye pañcamaḥ sarg
 
 ## Ṣaṣṭhaḥ sargaḥ
 
-### ṣaṣṭhaḥ sargaḥ
+ṣaṣṭhaḥ sargaḥ
 
 vasantasamayavarṇanam
 
@@ -1416,7 +1416,7 @@ iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye ṣaṣṭhaḥ 
 
 ## Saptamaḥ sargaḥ
 
-### saptamaḥ sargaḥ
+saptamaḥ sargaḥ
 
 siddhārthasyodyānapraveśaḥ
 
@@ -1487,7 +1487,7 @@ itthaṃ kumārasya sahāvarādhaiḥ salīlamārāmavihārabhājaḥ|
 ālokanāyeva sahasrabhānurākāśamadhyaṃ paramadhyarukṣat||22||
 
 caṇḍātapasparśavivardhamānamarīcikāvāpivihāradakṣaḥ|  
-sandhukṣayastāpamatīva tāsāṃ madhyāhnaśaṃsī marudājagāma||23||
+sandhukṣayam̐stāpamatīva tāsāṃ madhyāhnaśaṃsī marudājagāma||23||
 
 chāyāstarūṇāmabhitaḥ pravṛttāścaṇḍātape kṣantumivāsamarthāḥ|  
 mūlālavālaṃ muhurambusekasañjātaśaityaṃ śanakairupeyuḥ||24||
@@ -1603,7 +1603,7 @@ iti buddhaghoṣacarite padyacuḍāmaṇināmni mahākāvye saptamaḥ sargaḥ
 
 ## Aṣṭamaḥ sargaḥ
 
-### aṣṭamaḥ sargaḥ
+aṣṭamaḥ sargaḥ
 
 sūryāstakālavarṇanam
 
@@ -1752,7 +1752,7 @@ iti buddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye aṣṭamaḥ sa
 
 ## Navamaḥ sargaḥ
 
-### navamaḥ sargaḥ
+navamaḥ sargaḥ
 
 kumārasya nīrājanam
 
@@ -2010,7 +2010,7 @@ iti śrībuddhaghoṣaviracite padyacūḍāmaṇināmni mahākāvye navamaḥ s
 
 ## Daśamaḥ sargaḥ
 
-### daśamaḥ sargaḥ
+daśamaḥ sargaḥ
 
 mārasannaddhatāvarṇanam
 

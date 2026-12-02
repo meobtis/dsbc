@@ -1,5 +1,5 @@
 ---
-title: Pratītyasamutpādastutisubhāṣitahṛdayam  Ācārya
+title: Pratītyasamutpādastutisubhāṣitahṛdayam Ācārya
 script: iast
 language: sa
 buddhist: true
@@ -7,12 +7,14 @@ category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 896
 source_url: https://www.dsbcproject.org/canon-text/book/896
+content_note: A Sanskrit version of Tsongkhapa's Tibetan hymn on dependent arising (rten 'brel bstod pa).
+author: Sumatikīrtiśrī (Tsongkhapa)
 chapters_count: 1
 bibliography:
   Title: Pratītyasamutpādastutisubhāṣitahṛdayam  Ācārya
   Editor: '-'
   Publisher: '-'
-  Place of Publication: '1982'
+  Place of Publication: '-'
   Year: '1982'
   Book in Other version: N/A
 technical_details:

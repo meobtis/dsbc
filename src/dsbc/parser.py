@@ -1,4 +1,5 @@
 import re
+import unicodedata
 from html import unescape
 from typing import Any, Dict, List, Tuple
 
@@ -106,7 +107,7 @@ def parse_content_page(html: str) -> Dict[str, Any]:
 
     # Chapter / section title
     title_el = ns.find("h3", class_="abour")
-    title = title_el.get_text(strip=True) if title_el else ""
+    title = fix_characters(title_el.get_text(strip=True)) if title_el else ""
 
     # Technical details
     tech_details: Dict[str, str] = {}
@@ -138,10 +139,9 @@ HTML_TAG = re.compile(
 BLOCK_TAGS = {"p": ("p", "P"), "pre": ("p", "P"), "center": ("p", "P"), "div": ("d", "D")}
 TEXT_START = "<!-- end of title information -->"
 TEXT_END = '<div class="callout large secondary mycallout">'
-# Page furniture that some pages carry inside the text.
-BOILERPLATE = {"end of title information", "technical details", "book links", "no data available."}
 # One passage where an editor saved "<yathā: "tena ... kṛtaṁ</p>" as a tag with a list of attributes.
-BROKEN_TAG = re.compile(r'<(yathā:) ((?:[^\s<>]+="" )*[^\s<>]+="")></yathā:>')
+# The last "attributes" hold a "<" of their own ("kṛtaṁ<"), so only ">" ends the tag.
+BROKEN_TAG = re.compile(r'<(yathā:) ((?:[^\s>]+="" )*[^\s>]+="")></yathā:>')
 
 
 def _repair_broken_tag(m: re.Match) -> str:
@@ -149,6 +149,60 @@ def _repair_broken_tag(m: re.Match) -> str:
     if words[-2:] != ["kṛtaṁ<", "p"]:
         return m.group(0)
     return f"&lt;{m.group(1)} " + " ".join(words[:-2] + ["kṛtaṁ"]) + "</p>"
+
+
+# DSBC's pages carry three characters of a legacy font (URW Palladio ITU) in Unicode's private-use area. What they
+# stand for is settled from the words they stand in and from the other script's edition of the same book:
+#   U+F141  candrabindu: the Devanāgarī editions have U+0901 in the same places ("hūm̐").
+#   U+F157  an r: the Devanāgarī editions have U+0931 (र with a nukta) in the same places ("pūrva", "krodha"). Between
+#           a consonant and another consonant (not y or r), or before a full stop, it is the vowel ṛ ("kṛṣṇa", "pṛ.");
+#           two together are one such letter ("gṛha", "śruṇotu").
+#   U+F148  k: "mantrākṣarāṇi", "yakṣāś", "yuṣmākaṁ".
+CANDRABINDU = "\uf141"
+LEGACY_R = re.compile("\uf157+")
+LEGACY_K = "\uf148"
+_CONSONANTS = "bcdghjklmnpstvyñśṣṭḍṇṅḻḷ"
+DEVANAGARI_LETTER = re.compile("[\u0900-\u097f]")
+
+
+def _legacy_r(m: re.Match) -> str:
+    before = m.string[m.start() - 1 : m.start()]
+    after = m.string[m.end() : m.end() + 1]
+    if DEVANAGARI_LETTER.match(before):
+        return "\u0931" * len(m.group(0))
+    consonant_before = bool(before) and before.lower() in _CONSONANTS + "r"
+    consonant_after = after == "." or (bool(after) and after.lower() in _CONSONANTS.replace("y", "") + "ṃṁḥ")
+    return "ṛ" if consonant_before and consonant_after else "r"
+
+
+def _candrabindu(m: re.Match) -> str:
+    before = m.group(1)
+    if DEVANAGARI_LETTER.match(before):
+        return before + "ँ"
+    if before in ("m", "M", "ṁ", "ṃ"):  # the m is already there: "om" + mark is "om̐", not "omm̐"
+        return ("M" if before == "M" else "m") + "̐"
+    if before in tuple("lyvLYV"):  # a nasalised semivowel ("vidvāl̐ likhati", "kiy̐ hyaḥ")
+        return before + "̐"
+    return before + "m̐"
+
+
+def fix_characters(text: str) -> str:
+    """The source's text with its private-use and double-encoded characters put right."""
+    text = text.replace("â€¦", "…")  # an ellipsis saved as UTF-8 read as Windows-1252
+    if CANDRABINDU in text:
+        text = re.sub("(.?)" + CANDRABINDU, _candrabindu, text)
+    text = LEGACY_R.sub(_legacy_r, text).replace(LEGACY_K, "k")
+    if "\u00ad" in text:
+        # A soft hyphen is invisible: at a line end it divides a word, anywhere else it says nothing.
+        text = re.sub("\u00ad\\s*$", "-", text)
+        text = text.replace("\u00ad", "")
+    return unicodedata.normalize("NFC", text)
+
+
+def has_text_area(html: str) -> bool:
+    """Whether a content page is whole: it has the markers that enclose its text (which may be empty)."""
+    start = html.find(TEXT_START)
+    return start >= 0 and html.find(TEXT_END, start) >= 0
 
 
 def text_lines(html: str) -> List[Tuple[str, str]]:
@@ -172,8 +226,8 @@ def text_lines(html: str) -> List[Tuple[str, str]]:
         buffer.clear()
         # Closing "tags" of the editor's angle brackets were added by whatever saved the page.
         text = re.sub(r"</(?:na|ii-\d+|yathā:|adhivāsayet)>", "", text) if "</" in text else text
-        text = clean_spaces(re.sub(r"\s+", " ", text))
-        if text and text.lower() not in BOILERPLATE:
+        text = clean_spaces(fix_characters(clean_spaces(re.sub(r"\s+", " ", text))))
+        if text:
             lines.append(("".join(gap), text))
             gap.clear()
 

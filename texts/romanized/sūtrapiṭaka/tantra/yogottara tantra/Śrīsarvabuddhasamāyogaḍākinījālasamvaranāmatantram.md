@@ -764,8 +764,8 @@ svasamaya tvāmparamarahasyādhipateḥ paramarahasyottamādevyaḥ||35||
 
 vividhavicitra santatijagatasphuṭavinayapaṭa| sthiracala-sarvabhāvabhava| sarvabhāvamayaḥ| sarvajinātmayogena sukha-ḍākinījāla,
 
-mahādarśayi siddhye he paramaśāsvatasiddhi haiḥ| jaḥ hū vaṁ hoḥ saṁvarya ho  
-sukhoddharavikurva hū dīpeti a la la la la la hoḥ (ho) śiṣyopaviśa  
+mahādarśayi siddhye he paramaśāsvatasiddhi haiḥ| jaḥ hūm̐ vaṁ hoḥ saṁvarya ho  
+sukhoddharavikurva hūm̐ dīpeti a la la la la la hoḥ (ho) śiṣyopaviśa  
 sarvatathāgata-vicitra-ḍākinījālaiḥ||
 
 asau hi gītarājā vai śrīvajrasattve pratisthitaḥ|  
@@ -774,9 +774,9 @@ siddhyabhyaśeṣaniḥśeṣa-sarvato jālasamvaraiḥ||36||
 anena gīyamānena sarvatoviśvamaṇḍalam|  
 dṛśyabhyaśeṣaniḥśeṣasarvabuddha-vikurvitam|| 37||
 
-bahuvidha-rāgasantatyaśeṣaniḥśeṣasattvavinayavidagdhe| sarvatathāgata-jālapravikurvavikurvasarvasamvarajālaiḥ tena te te hū| bahuvividhasurasantatyaśeṣaniḥśeṣasattvavinayavidagdhe||
+bahuvidha-rāgasantatyaśeṣaniḥśeṣasattvavinayavidagdhe| sarvatathāgata-jālapravikurvavikurvasarvasamvarajālaiḥ tena te te hūm̐| bahuvividhasurasantatyaśeṣaniḥśeṣasattvavinayavidagdhe||
 
-sarvatathāgatajālapravikurvavikurvasarvasamvarajālaiḥ| hū hū hū| bahuvividharaudrasantatyaśeṣaniḥśeṣasattvavinayavidagghaiḥ| sarvatathāgatajālaiḥpravikurvavikurvasarvasamvarajālaiḥ hū rulurulubhyoḥ hū bahuvividhajīvasantatyaśeṣaniḥśeṣasattvavinayavidagdhe sarvatathāgatajālaiḥ pravikurvavikurvasarvasamvarajālaiḥ hū| śiṣyāviśa hū|
+sarvatathāgatajālapravikurvavikurvasarvasamvarajālaiḥ| hūm̐ hūm̐ hūm̐| bahuvividharaudrasantatyaśeṣaniḥśeṣasattvavinayavidagghaiḥ| sarvatathāgatajālaiḥpravikurvavikurvasarvasamvarajālaiḥ hūm̐ rulurulubhyoḥ hūm̐ bahuvividhajīvasantatyaśeṣaniḥśeṣasattvavinayavidagdhe sarvatathāgatajālaiḥ pravikurvavikurvasarvasamvarajālaiḥ hūm̐| śiṣyāviśa hūm̐|
 
 evamādyāḥ tvanantāgrā dharmadhātu-samāsamāḥ|  
 ākāśadhātvaparyantā gītamudrā svayaṁbhuvaḥ|| 38||
@@ -822,9 +822,9 @@ sarvabuddhātma-nṛtyaistu vikurvandṛśyate varaḥ||49||
 tataḥ svaguhya-tattvena yoṣitābhiścatasṛbhiḥ|  
 nṛtyamudropahāreṇa sarvapūjāṁ nivedayet||50||
 
-gaṇaveṣṭiṇu suradāpayet| paramatathāgatasiddha draṁ uṁ ū hū||2||
+gaṇaveṣṭiṇu suradāpayet| paramatathāgatasiddha draṁ uṁ ūm̐ hūm̐||2||
 
-mahusiddhasamayottama| sarvamahāmahusiddha draṁ uṁ ū hū||2||
+mahusiddhasamayottama| sarvamahāmahusiddha draṁ uṁ ūm̐ hūm̐||2||
 
 iyaṁ hi gītamudrā śrīvajrasattve pratiṣṭhitā|  
 pūjyate'śeṣaniḥśeṣapūjā-prasarakarmasu||51||
@@ -1290,7 +1290,7 @@ tāṁ samutkṣipya yogena sodvahantu mahāgrahaḥ|
 parivarttya kapāle tu mūrddhni sarvāṇi veśayet||14||
 
 tatovatārya narttatve sarvāveśapranarttanaiḥ|  
-hūkāragītasubhagaḥ sarvapūjāṁ nivedayet||15||
+hūm̐kāragītasubhagaḥ sarvapūjāṁ nivedayet||15||
 
 sarvabuddhasamāyoga-subhaga-śrīmahāsukhānāmamudrā||
 
@@ -1519,7 +1519,7 @@ athāsya mudrājñānasya sarvakarma-prasādhakam|
 
 śrīmukhavajrasattva subhagastvāmahaṁ pratipadye, buddha he vividhavicitrasantati jagaddhitāyottamasiddhi siddhya mām| sarvatathāgatātma-sukhaḍākinījālavicitrasamvara| a la la la la hoḥ|
 
-pradarśaya vicitra-tathāgatayoga-nāṭakam| jaḥ hū va hoḥ samaya ho sukhoddhara vikurva hū dīpeti| a la la la la hoḥ śiṣyāviśa sarvatathāgatavicitraḍākinījālaḥ sarvatra sarvataḥ sarvaṁ anena suprasiddhyati|
+pradarśaya vicitra-tathāgatayoga-nāṭakam| jaḥ hūm̐ vam̐ hoḥ samaya ho sukhoddhara vikurva hūm̐ dīpeti| a la la la la hoḥ śiṣyāviśa sarvatathāgatavicitraḍākinījālaḥ sarvatra sarvataḥ sarvaṁ anena suprasiddhyati|
 
 sarvabuddhasamāyogaḍākinīyogamaṇḍalamudrājñānam||
 
@@ -1709,7 +1709,7 @@ vividhavicitra-cumbanāliṅganaiḥ pramodhya||94||
 vividhavicitra-sarvasukha-bhojanaiḥ prabhakṣya|  
 vividhavicitrasamvaramaho pradarśayasva||95||
 
-mudrya pramohaya bhakṣaya saṁvārya mahāsukha praviśya hū dīyeti|  
+mudrya pramohaya bhakṣaya saṁvārya mahāsukha praviśya hūm̐ dīyeti|  
 alalalala hoḥ pravikurva vikurva yoga-samvarajālaiḥ|  
 pa i sa du sa a lu sa ma ha sarvā ā su jo u|  
 bha kṣa du sa a lu santā ā sa jo u|| 96||
@@ -1828,7 +1828,7 @@ darśaya vajrasūryanṛpa-samvarajāla-tayā|
 saṁbodhisattva-meghāṁ pradāna-saṁbhāraviśva-varṣavatīm||125||
 
 sarvāśāmeva sādhayet a la la la la hoḥ darśaya āśu| ati se  
-uṇi hāṇu akku-u vimudrama hū| a se su mahilāvara ra-aṇaḥ sukāraṇe su  
+uṇi hāṇu akku-u vimudrama hūm̐| a se su mahilāvara ra-aṇaḥ sukāraṇe su  
 vu i mu visesu sarvacchu ra a la sa rantā| takkara aṇu vidhamahilā vara ra  
 aṇu suddha bhujaḥ| su i mu mullusa thu|
 
@@ -1887,7 +1887,7 @@ surateśvaramākramya prasajyabalasāparākramākramaṇaiḥ|
 sarvātmano ratiṁ kaṭyākaṭya a la la la la hoḥ|| 140||
 
 samāyogaḥ atyantaduṣṭaraudrapracaṇḍasattvāsamuddhara hetoḥ| a la la  
-la la hoḥ sidhyādhiśāstram| oṁ śumbhaniśumbha hū phaṭ| kapyākapya  
+la la hoḥ sidhyādhiśāstram| oṁ śumbhaniśumbha hūm̐ phaṭ| kapyākapya  
 parikhaṇḍa ujāhi priyamāṇḍa(ṇu) sujā-u| taṁ puṇḍaṇa hu vilalima oṁ  
 kotha tahi priyavādu| kajjākajjāparikhaṇḍajaḍi prārambha ujā-u| taṁ  
 prārambha ujā-u| taṁ prārambha vilalima tu kotha tahi sudravīṣu|

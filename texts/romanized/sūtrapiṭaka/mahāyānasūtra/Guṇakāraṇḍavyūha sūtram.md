@@ -4430,7 +4430,7 @@ na dviṣet kastamātmānaṃ śatruvadyo bhayāvahaḥ||
 yo mānyakṣuptipāsādipratīkāracikīrṣayā|  
 pakṣimatsyamṛgān hanti paripanthaṃ ca tiṣṭhati||
 
-yo lābhasatkriyāhatoḥ pitarāvapi mārayet|  
+yo lābhasatkrriyāhatoḥ pitarāvapi mārayet|  
 ratnatryasvamādadyādyenāvīcindhano bhavet||
 
 kaḥ paṇḍitastamātmānamicchedrakṣet prapūjayet|  
@@ -5134,7 +5134,7 @@ prabhuktvaiva yathākāmaṃ saṃcaritvā yathecchayā|
 sādhitaṃ pāpamevaivaṃ dharmaṃ kiṃcinna sādhitam||
 
 bhuktvaiva kevalaṃ bhogyaṃ yathākāmaṃ pramodinā|  
-krīḍītvā paśunevaivaṃ dukha hetu tvayārjitam||
+krīḍītvā paśunevaivaṃ dukkha hetu tvayārjitam||
 
 saddharmasādhanaṃ cittamutsāhitaṃ na te kvacit|  
 tenātraivaṃ mahaddukhaṃ tvayā durātmanā||

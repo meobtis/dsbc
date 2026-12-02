@@ -952,8 +952,9 @@ aṣṭacatvāriṃśad jñānalakṣaṇānyapi triṣu vyākhyātāni | tathā
 
 sarvajñatāsaṃgṛhītāni jñānalakṣaṇāni ṣoḍaśa
 
-tathāgatanirvṛttijñānam, lokālujyatājñānam, sarvasattvacittacaritajñānam, ciattasaṃkṣepajñānam, cittavikṣepajñānam, cittākṣayākārajñānam, sarāgādicittajñānam, vigatarāgādicittajñānam, vipulacittajñānam, mahadgatacittajñānam apramāṇacittajñānam, anidarśanacittajñānam adṛśyacittajñānam, cittonmiñjitādijñānam, unmiñjitāditathatākārajñānam, tathāgatatathatāvabodhatatparasamākhyānaprajñapanajñānaṃ ceti ṣoḍaśa | tathoktam abhisamayālaṅkāretathāgatasya nirvṛtau loke cālujyanātmake |
+tathāgatanirvṛttijñānam, lokālujyatājñānam, sarvasattvacittacaritajñānam, ciattasaṃkṣepajñānam, cittavikṣepajñānam, cittākṣayākārajñānam, sarāgādicittajñānam, vigatarāgādicittajñānam, vipulacittajñānam, mahadgatacittajñānam apramāṇacittajñānam, anidarśanacittajñānam adṛśyacittajñānam, cittonmiñjitādijñānam, unmiñjitāditathatākārajñānam, tathāgatatathatāvabodhatatparasamākhyānaprajñapanajñānaṃ ceti ṣoḍaśa | tathoktam abhisamayālaṅkāre-
 
+tathāgatasya nirvṛtau loke cālujyanātmake |  
 sattvānāṃ cittacaryāsu tatsaṃkṣepe bahirgatau ||
 
 akṣayākāratāyāṃ ca sarāgādau pravistṛte |  
@@ -967,8 +968,9 @@ sarvajñatādhikāreṇa jñānalakṣaṇasaṃgrahaḥ ||
 
 mārgajñatāsaṃgṛhītāni jñānalakṣaṇāni ṣoḍaśa
 
-śūnyatājñānam, animittajñānam, apraṇihitajñānam, paramārthato'nutpādajñānam, anirodhajñānam, ādiśabdenāsaṃkleśajñānam, avyavadānajñānam, abhāvajñānam, svabhāvajñānam, aniśritajñānam, ākāśalakṣaṇajñānamiti ṣaṭ saṃgṛhīttāni; dharmatā'vikopanajñānam, asaṃskārajñānam, avikalpajñānam, prabhedajñānam, alakṣaṇajñānamiti ṣoḍaśa| tathā coktam abhisamayālaṅkāreśūnyatve sānimitte ca praṇidhānavivarjite |
+śūnyatājñānam, animittajñānam, apraṇihitajñānam, paramārthato'nutpādajñānam, anirodhajñānam, ādiśabdenāsaṃkleśajñānam, avyavadānajñānam, abhāvajñānam, svabhāvajñānam, aniśritajñānam, ākāśalakṣaṇajñānamiti ṣaṭ saṃgṛhīttāni; dharmatā'vikopanajñānam, asaṃskārajñānam, avikalpajñānam, prabhedajñānam, alakṣaṇajñānamiti ṣoḍaśa| tathā coktam abhisamayālaṅkāre-
 
+śūnyatve sānimitte ca praṇidhānavivarjite |  
 anutpādānirodhādau dharmatāyā akopane ||
 
 asaṃskāre'vikalpe ca prabhedālakṣaṇatvayoḥ |  

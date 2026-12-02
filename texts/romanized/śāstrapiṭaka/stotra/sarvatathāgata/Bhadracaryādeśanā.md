@@ -32,8 +32,6 @@ Bhadracaryādeśanā I
 
 yāvata keci daśad-diśi loke sarva-triyadhva-gatā nara-siṁhāḥ tān ahu vandami sarvi aśeṣān kāyatu vāca manena prasannaḥ|
 
-(1)
-
 II
 
 kṣetra-rajopana-kāya-pramāṇaiḥ sarva-jināna karomi praṇāmam sarva-jinābhimukhena manena bhadra-carī-praṇidhāna-balena|
@@ -42,19 +40,13 @@ III
 
 eka-rajāgri rajopama-buddhā buddha-sutāna niṣaṇṇaku madhye evam aśeṣata dharmata-dhātuṁ sarvādhimucyami pūrṇa jinebhiḥ|
 
-(2)
-
 IV
 
 teṣu ca akṣaya-varṇa-samudrān sarva-svarāṅga-samudra-rutebhiḥ sarva-jināna guṇān bhaṇamānas tān sugatān stavamī ahu sarvān|
 
 V
 
-puṣpa-varebhi ca mālya-varebhir vādya-vilepana-chatra-varebhiḥ
-
-(3)
-
-dīpa-varebhi ca dhūpa-varebhiḥ pūjana teṣu jināna karomi|
+puṣpa-varebhi ca mālya-varebhir vādya-vilepana-chatra-varebhiḥ dīpa-varebhi ca dhūpa-varebhiḥ pūjana teṣu jināna karomi|
 
 VI
 
@@ -64,8 +56,6 @@ VII
 
 yā ca anuttara pūja udārā tān adhimucyami sarva-jinānām bhadra-carī-adhimukti-balena vandami pūjayamī jina sarvān|
 
-(4)
-
 VIII
 
 yac ca kṛtaṁ mayi pāpu bhaveyyā rāgatu dveṣatu moha-vaśena kāyatu vāca manena tathaiva taṁ pratideśayamī ahu sarvam|
@@ -73,8 +63,6 @@ yac ca kṛtaṁ mayi pāpu bhaveyyā rāgatu dveṣatu moha-vaśena kāyatu vā
 IX
 
 yac ca daśad-diśi puṇya jagasya śaikṣa-aśaikṣa-pratyekajinānām buddha-sutān' atha sarva-jinānāṁ taṁ anumodayamī ahu sarvam|
-
-(5)
 
 X
 
@@ -84,13 +72,9 @@ XI
 
 ye'pi ca nirvṛti darśitu-kāmās tān abhiyācami prāñjali-bhūtaḥ kṣetra-rajopama-kalpa sthihantu sarva-jagasya hitāya sukhāya|
 
-(6)
-
 XII
 
 vandana-pūjana-deśanatāya modan'-adhyeṣana-yācanatāya yac ca śubhaṁ mayi saṁcitu kiṁcid bodhayi nāmayamī ahu sarvam|
-
-(7)
 
 XIII
 
@@ -100,8 +84,6 @@ XIV
 
 yāvata keci daśad-diśi kṣetrās te pariśuddha bhavantu udārāḥ bodhi-drumendra-gatebhi jinebhir buddha-sutebhi ca bhontu prapūrṇāḥ|
 
-(8)
-
 XV
 
 yāvata keci daśad-diśi sattvās te sukhitāḥ sada bhontu arogāḥ sarva-jagasya ca dharmiku artho bhontu pradakṣiṇu ṛdhyatu āśā|
@@ -110,15 +92,11 @@ XVI
 
 bodhi-cariṁ ca ahaṁ caramāṇo bhavi jāti-smaru sarva-gatīṣu sarvasu janmasu cyuty-upapattī pravrajito ahu nityu bhaveyyā|
 
-(9)
-
 XVII sarva-jinān' anuśikṣayamāṇo bhadra-cariṁ paripūrayamāṇaḥ śila-cariṁ vimalāṁ pariśuddhāṁ nityam akhaṇḍam acchidra careyam|
 
 XVIII
 
 deva-rutebhi ca nāga-rutebhir yakṣa-kumbhāṇḍa-manuṣya-rutebhiḥ yāni ca sarva-rutāni jagasya sarva-ruteṣv ahu deśayi dharmam|
-
-(10)
 
 XIX
 
@@ -128,8 +106,6 @@ XX
 
 karmatu kleśatu māra-pathāto loka-gatīṣu vimuktu careyam padma yathā salilena aliptaḥ sūrya śaśī gagane'va asaktaḥ|
 
-(11)
-
 XXI
 
 sarvi apāya-dukhāṁ praśamanto sarva-jagat sthāpayamānaḥ sarva-jagasya hitāya careyaṁ yāvata kṣetra-pathā diśa tāsu|
@@ -137,8 +113,6 @@ sarvi apāya-dukhāṁ praśamanto sarva-jagat sthāpayamānaḥ sarva-jagasya h
 XXII
 
 sattva-cariṁ anuvartayamāno bodhi-cariṁ paripūrayamāṇaḥ bhadra-cariṁ ca prabhāvayamānaḥ sarvi anāgata-kalpa careyam|
-
-(12)
 
 XXIII
 
@@ -148,8 +122,6 @@ XXIV
 
 ye'pi ca mitrā mama hita-kāmā bhadra-carīya nidarśayitāraḥ tebhi samāgamu nityu bhaveyyā tāṁś ca ahaṁ na virāgayi jātu|
 
-(13)
-
 XXV
 
 dhārayamāṇu jināna sad-dharmaṁ bodhi-cariṁ paridīpayamānaḥ bhadra-cariṁ ca viśodhayamānaḥ sarvi anāgata-kalpa careyam|
@@ -157,8 +129,6 @@ dhārayamāṇu jināna sad-dharmaṁ bodhi-cariṁ paridīpayamānaḥ bhadra-c
 XXVI
 
 saṁmukha nityam ahaṁ jina paśye buddha-sutebhi parīvṛtu nāthān teṣu ca pūja kareya udārāṁ sarvi anāgata-kalpa-m-akhinnāḥ|
-
-(14)
 
 XXVII
 
@@ -168,8 +138,6 @@ XXVIII
 
 eka-rajāgri rajopama-kṣetrā tatra ca kṣetri acintiya buddhān buddha-sutāna niṣaṇṇaku madhye paśyiya bodhi-cariṁ caramāṇaḥ|
 
-(15)
-
 XXIX
 
 evam aśeṣata sarva-diśāsu vāla-patheṣu triyadhva-pramāṇān buddha-samudr' atha kṣetra-samudrān otari cārika-kalpa samudrān|
@@ -178,15 +146,11 @@ XXX
 
 eka-svarāṅga-samudra-rutebhiḥ sarva-jināna svarāṅga-viśuddhim sarva-jagasya yath' āśaya-ghoṣān buddha-sarasvatim otari nityam|
 
-(16)
-
 XXXI teṣu ca akṣaya-ghoṣa-ruteṣu sarva-triyadhva-gatāna jinānām cakra-nayaṁ parivartayamāno buddhi-balena ahaṁ praviśeyam|
 
 XXXII
 
 eka-kṣaṇena anāgata sarvān kalpa-praveśa ahaṁ praviśeyam ye'pi ca kalpa triyadhva-pramāṇās tān kṣaṇa-koṭi-praviṣṭa careyam|
-
-(17)
 
 XXXIII
 
@@ -196,27 +160,19 @@ XXXIV
 
 ye ca triyadhvasu kṣetra-viyūhāṁs tān abhinirhari eka-rajāgre evam aśeṣata sarva-diśāsu otari kṣetra-viyūha jinānām|
 
-(18)
-
 XXXV
 
 ye ca anāgata loka-pradīpās teṣu vibudhyana cakra-pravṛttim nirvṛti-darśana niṣṭha-praśāntiṁ sarvi ahaṁ upasaṁkrami nāthān|
 
 XXXVI
 
-ṛddhi-balena samanta-javena yāna-balena samanta-mukhena carya-balena samanta-guṇena maitra-balena samanta-gatena
-
-(19)
-
-XXXVII
+ṛddhi-balena samanta-javena yāna-balena samanta-mukhena carya-balena samanta-guṇena maitra-balena samanta-gatena XXXVII
 
 puṇya-balena samanta-śubhena jñāna-balena asaṅga-gatena prajña-upāya-samādhi-balena bodhi-balaṁ samudānayamānaḥ|
 
 XXXVIII
 
 karma-balaṁ pariśodhayamānaḥ kleśa-balaṁ parimardayamānaḥ māra-balaṁ abalaṁ karamāṇaḥ pūrayi bhadra-carī-bala sarvān|
-
-(20)
 
 XXXIX
 
@@ -226,8 +182,6 @@ XL
 
 carya-samudra viśodhayamānaḥ praṇidhi-samudra prapūrayamāṇaḥ buddha-samudra prapūjayamānaḥ kalpa-samudra careyam akhinnaḥ|
 
-(21)
-
 XLI
 
 ye ca triyadhva-gatāna jinānāṁ bodhi-cari-praṇidhāna-viśeṣāḥ tān ahu pūraya sarvi aśeṣān bhadra-carīya vibudhyiya bodhim|
@@ -235,8 +189,6 @@ ye ca triyadhva-gatāna jinānāṁ bodhi-cari-praṇidhāna-viśeṣāḥ tān 
 XLII
 
 jyeṣṭhaku yaḥ sutu sarva-jinānāṁ yasya ca nāma samantatabhadraḥ tasya vidusya sabhāga-carīye nāmayamī kuśalaṁ imu sarvam|
-
-(22)
 
 XLIII
 
@@ -246,8 +198,6 @@ XLIV
 
 bhadra-carīya samanta-śubhāye mañjuśirī-praṇidhāna careyam sarvi anāgata-kalpa-m -akhinnaḥ pūrayi tāṁ kriya sarvi aśeṣām|
 
-(23)
-
 XLV
 
 no ca pramāṇu bhaveyya carīye no ca pramāṇu bhaveyya guṇānām apramāṇa cariyāya sthihitvā jānayi sarvi vikurvitu teṣām|
@@ -255,8 +205,6 @@ no ca pramāṇu bhaveyya carīye no ca pramāṇu bhaveyya guṇānām apramā�
 XLVI
 
 yāvata niṣṭha nabhasya bhaveyyā sattva aśeṣata niṣṭha tathaiva karmatu kleśatu yāvata niṣṭhā tāvata-niṣṭha mama praṇidhānam|
-
-(24)
 
 XLVII
 
@@ -266,8 +214,6 @@ XLVIII
 
 yaś ca imaṁ pariṇāmana-rājaṁ śrutva sakṛj janayed adhimuktim bodhi-varām anuprārthayamāno agru viśiṣṭa bhaved imu puṇyam|
 
-(25)
-
 XLIX
 
 varjita tena bhavanti apāyā varjita tena bhavanti kumitrāḥ kṣipru sa paśyati taṁ amitābhaṁ yasy imu bhadra-cari-praṇidhānam|
@@ -275,8 +221,6 @@ varjita tena bhavanti apāyā varjita tena bhavanti kumitrāḥ kṣipru sa paś
 L
 
 lābha sulabdha sujīvitu teṣāṁ sv-āgata te imu mānuṣa janma yādṛśa so hi samantatabhadras te'pi tathā na-cireṇa bhavanti|
-
-(26)
 
 LI
 
@@ -290,8 +234,6 @@ LIII
 
 kṣipru sa gacchati bodhi-drumendra gatva niṣīdati sattva-hitāya budhyati bodhi pravartayi cakra dharṣayi māru sa-sainyaku sarvam|
 
-(27)
-
 LIV
 
 yo imu bhadra-cari-praṇidhānaṁ dhārayi vācayi deśayito vā buddha vijānati yo'tra vipāko bodhi viśiṣṭa ma kāṅkṣa janetha|
@@ -300,13 +242,9 @@ LVI
 
 sarva-triyadhva-gatebhi jinebhir yā pariṇāmana varṇita agrā tāya ahaṁ kuśalaṁ imu sarvaṁ nāmayamī vara-bhadra-carīye|
 
-(28)
-
 LVII
 
 kāla-kṛyāṁ ca ahaṁ karamāṇo āvaraṇān vinivartiya sarvān saṁmukha paśyiya taṁ amitābhaṁ taṁ ca sukhāvati-kṣetra vrajeyam|
-
-(29)
 
 LVIII
 
@@ -320,8 +258,6 @@ LX
 
 vyākaraṇaṁ pratilabhya ca tasmin nirmita-koṭi-śatebhir anekaiḥ sattva-hitāni bahūny ahu kuryāṁ dikṣu daśasv api buddhi-balena|
 
-(30)
-
 LXII
 
 bhadra-cariṁ pariṇāmya yad-āptaṁ puṇyam anantam atīva viśiṣṭam tena jagad vyasanaugha-nimagnaṁ yātv amitābha-puriṁ varam eva|
@@ -329,5 +265,3 @@ bhadra-cariṁ pariṇāmya yad-āptaṁ puṇyam anantam atīva viśiṣṭam t
 LXI
 
 bhadra-cari-praṇidhāna paṭhitvā yat kuśalaṁ mayi saṁcitu kiṁcit eka-kṣaṇena samṛdhyatu sarvaṁ tena jagasya śubhaṁ praṇidhānam|
-
-(31)

@@ -7,10 +7,10 @@ category: sūtrapiṭaka/mahāyānasūtra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 43
 source_url: https://www.dsbcproject.org/canon-text/book/43
-source_edition: 'Mahakarunapundarika Sutra. ed. Yamada, Isshi. London: School of Oriental and African Studies, 1968.'
+source_edition: 'Karuṇāpuṇḍarīka. ed. Yamada, Isshi. London: School of Oriental and African Studies, 1968.'
 chapters_count: 6
 bibliography:
-  Title: Mahakarunapundarika Sutra
+  Title: Karuṇāpuṇḍarīka
   Editor: Yamada, Isshi
   Publisher: School of Oriental and African Studies
   Place of Publication: London

@@ -43,23 +43,28 @@ vairocanaḥ | 1 akṣobhyaḥ | 2 amitābhaḥ | 3 ratnasaṃbhavaḥ | 4 amogh
 
 ||3||
 
-samattaprabhā buddhabhūmiḥ | 1  
+samattaprabhā buddhabhūmiḥ | 1
+
 ||4||
 
-śīlaskandhaḥ | 1 samādhiskandhaḥ | 2 prajñāskandhaḥ | 3 vimuktiskandhaḥ | 4 vimuktijñānadarśanaskandhaḥ | 5 dharmadhātuviśuddhiḥ |6  
+śīlaskandhaḥ | 1 samādhiskandhaḥ | 2 prajñāskandhaḥ | 3 vimuktiskandhaḥ | 4 vimuktijñānadarśanaskandhaḥ | 5 dharmadhātuviśuddhiḥ |6
+
 ||5||
 
-ādarśajñānaṃ | 1 samatājñānaṃ | 2 kṛtyānuṣṭhānajñānaṃ | 3 pratyavekṣaṇājñānaṃ | 4  
+ādarśajñānaṃ | 1 samatājñānaṃ | 2 kṛtyānuṣṭhānajñānaṃ | 3 pratyavekṣaṇājñānaṃ | 4
+
 ||6||
 
-dharmakāyaḥ | 1 saṃbhogakāyaḥ | 2 nirmāṇakāyaḥ |3  
+dharmakāyaḥ | 1 saṃbhogakāyaḥ | 2 nirmāṇakāyaḥ |3
+
 ||7||
 
 sthānāsthānajñānabalaṃ | 1 karmavipākajñānabalaṃ | 2 nānādhimuktijñānabalaṃ | 3 nānādhātujñānabalaṃ | 4 indriyaparāparajñānabalaṃ | 5 sarvatragāmanīpratipajjñānabalaṃ | 6 sarvadhyānavimokṣasamādhisamāpattisaṃkleśavyavadānavyutthānajñānabalaṃ | 7 pūrvanivāsānusmṛtijñānabalaṃ | 8 cyutyupapattijñānabalaṃ | 9 āsravakṣayajñānabalaṃ |10
 
 ||8||
 
-sarvadharmābhisaṃbodhivaiśāradyaṃ | 1 sarvāsravakṣayajñānavaiśāradyaṃ | 2 attarāyikadharmānanyathātvaniścitavyākaraṇavaiśāradyaṃ | 3 sarvasaṃpadadhigamāya nairyāṇikapratipattathātvavaiśāradyaṃ | 4  
+sarvadharmābhisaṃbodhivaiśāradyaṃ | 1 sarvāsravakṣayajñānavaiśāradyaṃ | 2 attarāyikadharmānanyathātvaniścitavyākaraṇavaiśāradyaṃ | 3 sarvasaṃpadadhigamāya nairyāṇikapratipattathātvavaiśāradyaṃ | 4
+
 ||9||
 
 nāsti tathāgatasya skhalitaṃ | 1 nāsti ravitaṃ | 2 nāsti muṣitasmṛtitā | 3 nāstyamamāhitacittaṃ | 4 nāsti nānātvasaṃjñā | 5 nāstyapratisaṃkhyāpīpekṣā | 6 nāsti mandasya manāniḥ | 7 nāsti mīryasma kāmiḥ | 8 nāsti ragaterhāniḥ | 9 nāsti samādherhāniḥ | 10 nāsti prajñāpāhāniḥ | 11 nāsti vimuktirhāniḥ | 12 gartrakāmakarma jñāna pūrvagamaṃ jñānānuparivarti | 13 sarvavākkarma jñānapūrvaṃgamaṃ jñānānuparivarti | 14 sarvamanaskarma jñānapūrvagamaṃ jñānānuparivarti | 15 atīte 'dhvanyasaṅgamapratihataṃ jñānadarśanaṃ pravartate | 16 anāgate'dhvanyasaṅgamapratihataṃ jñānadarśanaṃ pravartate | 17 pratyutpanne'dhvanyasaṅgamapratihataṃ jñānadarśanaṃ pravartate | 18
@@ -74,17 +79,20 @@ gṛhāvāse | 30 kāraṇopagāḥ punaḥ sarvadharmā viṭhapanapratyupasth�
 
 ||11||
 
-śuśrūṣamāṇeṣu samacittatā | 1 aśuśrūṣamāṇeṣu samacittatā | 2 śruśrūṣamāṇāśuśrūṣamāṇeṣu samacittatā | 3  
+śuśrūṣamāṇeṣu samacittatā | 1 aśuśrūṣamāṇeṣu samacittatā | 2 śruśrūṣamāṇāśuśrūṣamāṇeṣu samacittatā | 3
+
 ||12||
 
 pariśuddhakāyasamudācārastathāgataḥ | 1 nāsti tathāgatasyāpariśuddhakāyasamudācāratā | 2 pariśuddhavākyasamudācārastathāgataḥ | 3 nāsti tathāgatasyāpariśuddhavāksamudācāratā | 4 pariśuddhamanaḥ samudācārastathāgataḥ | 5 nāsti tathāgatsyāpariśuddhamanaḥsamudācāratā | 6 paruśuddhajīvastathāgataḥ | 7 nāsti tathāgatasyāpariśuddhajīvatā | 8
 
 ||13||
 
-dharmapratisaṃvit | 1 arthapraisaṃvit | 2 niruktāpratisaṃvit | 3 pratibhānapratisaṃvit | 4  
+dharmapratisaṃvit | 1 arthapraisaṃvit | 2 niruktāpratisaṃvit | 3 pratibhānapratisaṃvit | 4
+
 ||14||
 
-divyaṃ cakṣuḥ | 1 divyaṃ śrotraṃ | 2 paracittajñānaṃ | 3 cetaḥparyāyajñānaṃ | 4 pūrvanivāsānusmṛtijñānaṃ | 5 ṛddhividhijñānaṃ | 6 āsravakṣayajñānaṃ | 7  
+divyaṃ cakṣuḥ | 1 divyaṃ śrotraṃ | 2 paracittajñānaṃ | 3 cetaḥparyāyajñānaṃ | 4 pūrvanivāsānusmṛtijñānaṃ | 5 ṛddhividhijñānaṃ | 6 āsravakṣayajñānaṃ | 7
+
 ||15||
 
 yathā samāhite citte svīya āsane 'ttarhitaḥ | 1 vihāyasābhyudgamya caturvidhamīryāpathaṃ kalpayati | 2 uparimaḥ kāyaḥ prajvalati | 3 adhaḥ kāyācchītalā vāridhārāḥ syandate | 4 anekavidhamṛddhiviṣayaṃ pratyanubhavati | 5 eko bhūtvā bahudhā bhavati | 6 bahudhā bhūtvā eko bhavati | 7 āvirbhavati tirobhāvamapi pratyanubhavati | 8 tiraḥ kuḍyaṃ tiraḥprākāraṃ | 9 parvatamapyasajjamāno gacchati | 10 ākāśe vikramate tadyathā pakṣī śakuniḥ | 11 pṛthivyāmunmajjananimajjanaṃ karoti tadyathāpi nāmodake | 12 udake'pyabhidyamāno gacchati tadyathāpi nāma mahāpṛthivyāṃ | 13 dhūmāpatyapi prajvalatyapi tadyathāpi nāma mahānagniskandhaḥ |
@@ -93,7 +101,8 @@ yathā samāhite citte svīya āsane 'ttarhitaḥ | 1 vihāyasābhyudgamya catur
 
 ||16||
 
-ṛddhiprātihāryaṃ | 1 ādeśanāprātihāryaṃ | 2 anuśāsanīprātihāryaṃ | 3  
+ṛddhiprātihāryaṃ | 1 ādeśanāprātihāryaṃ | 2 anuśāsanīprātihāryaṃ | 3
+
 ||17 ||
 
 uṣṇīṣaśiraskatā | 1 pradakṣiṇāvartakeśaḥ | 2 samalalāṭaḥ | 3 ūrṇākeśaḥ | 4 abhinīlanetragopakṣmā | 5 catvāriṃśadvattaḥ | 6 samadattaḥ | 7 aviraladattaḥ | 8 suśukladattaḥ | 9 rasarasāgratā | 10 siṃhahanuḥ | 11 prabhūtatanujihvaḥ | 12 brahmasvaraḥ | 13 susaṃvṛttaskandhaḥ | 14 saptotsadaḥ | 15 citāttarāṃsaḥ | 16 sūkṣmasuvarṇacchaviḥ | 17 sthitānavanatapralambabāhutā | 18 siṃhapūrvārdhakāyaḥ | 19 nyagrodhaparimaṇḍalaḥ | 20 ekaikaromapradakṣiṇāvartaḥ | 21 ūrdhvagaromaḥ | 22 kośagatavastiguhyaḥ | 23 suvartitoruḥ | 24 ucchaṅkhapādaḥ | 25 mṛdutaruṇahastapādatalaḥ | 26 jālāvanadbahastapādaḥ | 27 dīrghāṅguliḥ | 28 cakrāṅkitahastapādatalaḥ | 29 supratiṣṭhitapādaḥ | 30 āyatapādapārliḥ | 31 aiṇoyajñaṅgaḥ | 32
@@ -152,17 +161,20 @@ avalokiteśvaraḥ | 1 maitreyaḥ | 2 ākāśagarbhaḥ | 3 samattabhadraḥ | 
 
 ||24||
 
-ratnasamudgataḥ | 1 supratiṣṭhitaḥ | 2 ākampyaḥ | 3 avinivartanīyaḥ | 4 ratnākaraḥ | 5 sūryaprabhatejah | 6 sarvārthasiddhaḥ | 7 jñānolkaḥ | 8 pratyutpannabuddhasaṃmukhāvasthitaḥ | 9  
+ratnasamudgataḥ | 1 supratiṣṭhitaḥ | 2 ākampyaḥ | 3 avinivartanīyaḥ | 4 ratnākaraḥ | 5 sūryaprabhatejah | 6 sarvārthasiddhaḥ | 7 jñānolkaḥ | 8 pratyutpannabuddhasaṃmukhāvasthitaḥ | 9
+
 ||25||
 
 abhiṣecanī | 1 jñānavatī | 2 viśuddhasvaranirghoṣā | 3 akṣayakaraṇḍā | 4 anattāvartā | 5 sāgaramudrā | 6 padmavyūhā | 7 asaṃgamukhapraveśā | 8 pratisaṃvinniścayāvatārā | 9 buddhālaṃkārādhiṣṭhitā | 10 anattavarṇā | 11 buddhakāyavarṇapariniṣpattyabhinirhārā | 12
 
 ||26|
 
-āśayabalaṃ | 1 adhyāśayabalaṃ | 2 prayogabalaṃ | 3 prajñābalaṃ | 4 praṇidhānabalaṃ | 5 yānabalaṃ | 6 caryābalaṃ | 7 vikurvaṇabalaṃ | 8 bodhibalaṃ | 9 dharmacakrapravartanabalaṃ | 10  
+āśayabalaṃ | 1 adhyāśayabalaṃ | 2 prayogabalaṃ | 3 prajñābalaṃ | 4 praṇidhānabalaṃ | 5 yānabalaṃ | 6 caryābalaṃ | 7 vikurvaṇabalaṃ | 8 bodhibalaṃ | 9 dharmacakrapravartanabalaṃ | 10
+
 ||27||
 
-āyurvaśitā | 1 cittavaśitā | 2 pariṣkāravaśitā | 3 karmavaśitā | 4 upapattivaśitā | 5 adhimuktivaśitā | 6 dharmavaśitā | 7 praṇidhānavaśitā | 8 ṛddhivaśitā | 9 jñānavaśitā | 10  
+āyurvaśitā | 1 cittavaśitā | 2 pariṣkāravaśitā | 3 karmavaśitā | 4 upapattivaśitā | 5 adhimuktivaśitā | 6 dharmavaśitā | 7 praṇidhānavaśitā | 8 ṛddhivaśitā | 9 jñānavaśitā | 10
+
 ||28||
 
 dhāraṇīśrutodgrahaṇārthanirdeśavaiśāṃradyaṃ | 1 nairātmyādhigamātparaviheṭhanānimittasamudācārasahajānadhigateryāpathatrikarmapariśuddhamahārakṣasaṃpannavaiśāradyaṃ | 2 sadodgṛhītadharmāvismaraṇaprajñopāyaniṣṭhāgatasattvanistāraṇaprasādasaṃdarśanaśubhānattarāyikavaiśāradyaṃ | 3 sarvajñātācittāsaṃpramoṣānyaṣānāniryāṇasaṃpūrṇavaśitāsarvaprakārasattvārthasaṃprāpaṇavaiśāradyaṃ | 4
@@ -183,29 +195,36 @@ ekajātipratibaddhaḥ | 1 sarvajātabhimukhaḥ | 2 sarvajñātānimnaḥ | 3 s
 
 ||31||
 
-pramuditā | 1 vimalā | 2 prabhākarī | 3 arciṣmatī | 4 sudurjayā | 5 abhimukhī | 6 dūraṃgamā | 7 acalā | 8 sādhumatī | 9 dharmameghā | 10  
+pramuditā | 1 vimalā | 2 prabhākarī | 3 arciṣmatī | 4 sudurjayā | 5 abhimukhī | 6 dūraṃgamā | 7 acalā | 8 sādhumatī | 9 dharmameghā | 10
+
 ||32||
 
-adhimukticaryābhūmiḥ | 1 ālokalabdhaḥ | 2 ālokavṛddhiḥ | 3 tattvārthaikadeśānupraveśaḥ | 4 ānattaryasamādhiḥ | 5  
+adhimukticaryābhūmiḥ | 1 ālokalabdhaḥ | 2 ālokavṛddhiḥ | 3 tattvārthaikadeśānupraveśaḥ | 4 ānattaryasamādhiḥ | 5
+
 ||33||
 
-lekhanā | 1 pūjanā | 2 dānaṃ | 3 śravaṇaṃ | 4 vācanaṃ | 5 udgrahaṇaṃ | 6 prakāśanā | 7 svādhyāpanaṃ | 8 cittanaḥ | 9 bhāvanā | 10  
+lekhanā | 1 pūjanā | 2 dānaṃ | 3 śravaṇaṃ | 4 vācanaṃ | 5 udgrahaṇaṃ | 6 prakāśanā | 7 svādhyāpanaṃ | 8 cittanaḥ | 9 bhāvanā | 10
+
 ||34||
 
-dānapāramitā | 1 śīlapāramitā | 2 kṣāttipāramitā | 3 vīryapāramitā | 4 dhyānapāramitā | 5 prajñāpāramitā | 6 upāyapāramitā | 7 praṇidhānapāramitā | 8 balapāramitā | 9 jñānapāramitā | 10  
+dānapāramitā | 1 śīlapāramitā | 2 kṣāttipāramitā | 3 vīryapāramitā | 4 dhyānapāramitā | 5 prajñāpāramitā | 6 upāyapāramitā | 7 praṇidhānapāramitā | 8 balapāramitā | 9 jñānapāramitā | 10
+
 ||35||
 
-dānaṃ | 1 prīyavāditā | 2 arthacaryā | 3 samānārthatā | 4  
+dānaṃ | 1 prīyavāditā | 2 arthacaryā | 3 samānārthatā | 4
+
 ||36||
 
-adhiśīlaṃ | 1 adhicittaṃ | 2 adhiprajñā | 3  
+adhiśīlaṃ | 1 adhicittaṃ | 2 adhiprajñā | 3
+
 || 37 ||
 
 adhyātmaśūnyatā | 1 bahirdhāśūnyatā | 2 adhyātmabahirdhāśrūnyatā | 3 śūnyatāśūnyatā | 4 mahāśūnyatā | 5 paramārthaśūnyatā | 6 saṃskṛtaśūnyatā | n7 asaṃskṛtaśūnyatā | 8 atyattaśūnyatā | 9 anavarāyaśūnyatā | 10 anavakāraśūnyatā | 11 prakṛtiśūnyatā | 12 sarvadharmaśūnyatā | 13 svalakṣaṇaśūnyatā | 14 anupalambhaśūnyatā | 15 abhāvaśūnyatā | 16 svabhāvaśūnyatā | 17 abhāvasvabhāvaśūnyatā | 18
 
 ||38||
 
-kāyasmṛtyupasthānaṃ | 1 vedanāsmṛtyupasthānaṃ | 2 cittasmṛtyupasthānaṃ | 3 dharmasmṛtyupasthānaṃ | 4  
+kāyasmṛtyupasthānaṃ | 1 vedanāsmṛtyupasthānaṃ | 2 cittasmṛtyupasthānaṃ | 3 dharmasmṛtyupasthānaṃ | 4
+
 ||39||
 
 anutpannānāṃ pāpakānāmakuśalānāṃ dharmāṇāmanutpādāya chandaṃ janayati | 1 utpannānāṃ pāpakānāmakuśalānā dharmāṇāṃ prahāṇāya chandaṃ janayati | 2 anutpannānāṃ kuśalānāṃ dharmāṇāmutpādāya chandaṃ janayati | 3 utpannānāṃ kuśalānāṃ dharmāṇāṃ sthitāya bhūyobhāvāya asaṃpramoṣāya paripūraṇāya chandaṃ janayati | vyāyacchate | vīryamārabhati | cittaṃ pragṛhṇāti | samyakpradadhāti | 4
@@ -216,19 +235,24 @@ chandasamādhiprahāṇasaṃskārasamanvāgato ṛddhipādaḥ | 1 cittasamādh
 
 ||41||
 
-śraddhendriyaṃ | 1 vīryendriyaṃ | 2 smṛtīndriyaṃ | 3 samādhīndriyaṃ | 4 prajñendriyaṃ | 5  
+śraddhendriyaṃ | 1 vīryendriyaṃ | 2 smṛtīndriyaṃ | 3 samādhīndriyaṃ | 4 prajñendriyaṃ | 5
+
 ||42||
 
-śraddhābalaṃ | 1 vīryabalaṃ | 2 smṛtibalaṃ | 3 samādhibalaṃ | 4 prajñābalaṃ | 5  
+śraddhābalaṃ | 1 vīryabalaṃ | 2 smṛtibalaṃ | 3 samādhibalaṃ | 4 prajñābalaṃ | 5
+
 ||43||
 
-smṛtisaṃbodhyaṅgaṃ | 1 dharmapravicayasaṃbodhyaṅgaṃ | 2 vīryasaṃbodhyaṅgaṃ | 3 prītisaṃbodhyaṅgaṃ | 4 prasrabdhisaṃbodhyaṅgaṃ | 5 samādhisaṃbodhyaṅgaṃ | 6 upekṣāsaṃbodhyaṅgaṃ | 7  
+smṛtisaṃbodhyaṅgaṃ | 1 dharmapravicayasaṃbodhyaṅgaṃ | 2 vīryasaṃbodhyaṅgaṃ | 3 prītisaṃbodhyaṅgaṃ | 4 prasrabdhisaṃbodhyaṅgaṃ | 5 samādhisaṃbodhyaṅgaṃ | 6 upekṣāsaṃbodhyaṅgaṃ | 7
+
 ||44||
 
-samyagdṛṣṭiḥ | 1 samyaksaṃkalpaḥ | 2 samyagvāk | 3 samyakkarmāttaḥ | 4 samyagājīvaḥ | 5 samyagvyāyāma | 6 samyaksmṛtiḥ | 7 samyaksamādhiḥ | 8  
+samyagdṛṣṭiḥ | 1 samyaksaṃkalpaḥ | 2 samyagvāk | 3 samyakkarmāttaḥ | 4 samyagājīvaḥ | 5 samyagvyāyāma | 6 samyaksmṛtiḥ | 7 samyaksamādhiḥ | 8
+
 ||45||
 
-khaṅgaviṣāṇakalpaḥ | 1 vargacārī | 2  
+khaṅgaviṣāṇakalpaḥ | 1 vargacārī | 2
+
 ||46||
 
 śrotaāpannaḥ | 1 saptakṛddhavaparamaḥ | 2 kulaṃkulaḥ | 3 sakṛdāgāmī | 4 ekavīcikaḥ | 5 anāgāmī | 6 anattarāparinirvāpī | 7 upapadyaparinirvāpī | 8 sābhisaṃskāraparinirvāpī | 9 anabhisaṃskāraparinirvāpī | 10 ūrdhvasrotāḥ | 11 kāyasākṣī | 12 śraddhānusārī | 13 dharmānusārī | 14 śraddhādhimuktaḥ | 15 dṛṣṭiprāptaḥ | 16 samayavimuktaḥ | 17 asamayavimuktaḥ | 18 prajñāvimuktaḥ | 19 ubhayatobhāgavimuktaḥ | 20
@@ -249,13 +273,16 @@ pāṃsukūlikaḥ | 1 traicīvarikaḥ |2 nāmatikaḥ | 3 paiṇḍapātikaḥ
 
 ||50||
 
-śuklavidarśanābhūmiḥ | 1 gotrabhūmiḥ | 2 aṣṭamakabhūmiḥ | 3 darśanabhūmiḥ | 4 tanūbhūmiḥ | 5 vītarāgabhūmiḥ | 6 kṛtāvībhūmiḥ | 7  
+śuklavidarśanābhūmiḥ | 1 gotrabhūmiḥ | 2 aṣṭamakabhūmiḥ | 3 darśanabhūmiḥ | 4 tanūbhūmiḥ | 5 vītarāgabhūmiḥ | 6 kṛtāvībhūmiḥ | 7
+
 ||51||
 
-buddhānusmṛtiḥ | 1 dharmānusmṛtiḥ | 2 saṃghānusmṛtiḥ | 3 śīlānusmṛtiḥ | 4 tyāgānusmṛtiḥ | 5 devatānusmṛtiḥ | 6  
+buddhānusmṛtiḥ | 1 dharmānusmṛtiḥ | 2 saṃghānusmṛtiḥ | 3 śīlānusmṛtiḥ | 4 tyāgānusmṛtiḥ | 5 devatānusmṛtiḥ | 6
+
 ||52||
 
-vinīlakasaṃjñā | 1 viyūyakasaṃjñā | 2 vipaḍumakasaṃjñā | 3 vyādhmātakasaṃjñā | 4 vilohitakasaṃjñā | 5 vikhāditakasaṃjñā | 6 vikṣiptakasaṃjñā | 7 vidagdhakasaṃjñā | 8 asthisaṃjñā | 9  
+vinīlakasaṃjñā | 1 viyūyakasaṃjñā | 2 vipaḍumakasaṃjñā | 3 vyādhmātakasaṃjñā | 4 vilohitakasaṃjñā | 5 vikhāditakasaṃjñā | 6 vikṣiptakasaṃjñā | 7 vidagdhakasaṃjñā | 8 asthisaṃjñā | 9
+
 ||53||
 
 ānāpānasmṛtiḥ | 1 gaṇanā | 2 anugamaḥ | 3 sthānaṃ | 4 upalakṣaṇā | 5 vivartanā | 6 pariśuddhiḥ | 7 hrasvamāśvasan hrasvamāśvasāmīti yathābhūtaṃ prajānāti | 8 hrasvaṃpraśvasan hrasvaṃ praśvasāmīti yathābhūtaṃ prajānāti | 9 dīrghamāśvasandīrghamāśrasāmīti yathābhūtaṃ prajānāti | 10 dīrgha praśvasandīrghaṃ praśvasāmīti yathābhūtaṃ prajānāti | 11 sarvakāyapratisaṃvedyāśvasan sarvakāyapratisaṃvedyāśvasāmīti yathābhūtaṃ prajānāti | 12 sarvakāyapratisaṃvedī praśvasan sarvakāyapratisaṃvedī praśvasāmīti yathābhūtaṃ prajānāti | 13 prasrabhya kāyasaṃskārānāśvasanprasrabhya kāyasaṃskārānāśvasāmīti yathābhūtaṃ prajānāti |
@@ -268,29 +295,36 @@ catvāryāryasatyāni | 1 duḥkhaṃ | 2 anityaṃ | 3śūnyaṃ | 4 anātmaka�
 
 ||55||
 
-nirvedhabhāgīyaḥ | 1 uṣmagataḥ | 2 mūrdhānaṃ | 3 kṣāttiḥ | 4 laukikāgradharmaḥ | 5  
+nirvedhabhāgīyaḥ | 1 uṣmagataḥ | 2 mūrdhānaṃ | 3 kṣāttiḥ | 4 laukikāgradharmaḥ | 5
+
 ||56||
 
 duḥkhe dharmajñānakṣāttiḥ | 1 duḥkhe dharmajñānaṃ | 2 duḥkhe 'nvayajñānakṣāttiḥ | 3 duḥkhe'nvayajñānaṃ | 4 samudaye dharmajñānakṣāttiḥ | 5 samudaye dharmajñānaṃ | 6 samuday'nvayajñānakṣāttiḥ | 7 samudaye'nvayajñānaṃ | 8 nirodhe dharmajñānaksāttiḥ | 9 nirodhe dharmajñānaṃ | 10 nirodhe'nvayajñānakṣāttiḥ | 11 nirodhe'nvayajñānaṃ | 12 mārge dharmajñānakṣāttiḥ | 13 mārge dharmajñānaṃ | 14 mārge'nvayajñānakṣāttiḥ | 15 mārge'nvayajñānaṃ | 16
 
 ||57||
 
-dharmajñānaṃ | 1 paracittajñānaṃ | 2 anvayajñānaṃ | 3 saṃvṛtijñānaṃ | 4 duḥkhajñānaṃ | 5 samudayajñānaṃ | 6 nirodhajñānaṃ | 7 mārgajñānaṃ | 8 kṣayajñānaṃ | 9 anutpādajñānaṃ | 10  
+dharmajñānaṃ | 1 paracittajñānaṃ | 2 anvayajñānaṃ | 3 saṃvṛtijñānaṃ | 4 duḥkhajñānaṃ | 5 samudayajñānaṃ | 6 nirodhajñānaṃ | 7 mārgajñānaṃ | 8 kṣayajñānaṃ | 9 anutpādajñānaṃ | 10
+
 ||58||
 
-duḥkhapratipadvandhābhijñā | 1 sukhāpratipadvandhābhijñā | 2 duḥkhāpratipatkṣiprābhijñā | 3 sukhāpratipatkṣiprābhijñā | 4  
+duḥkhapratipadvandhābhijñā | 1 sukhāpratipadvandhābhijñā | 2 duḥkhāpratipatkṣiprābhijñā | 3 sukhāpratipatkṣiprābhijñā | 4
+
 ||59||
 
-mahāyānaṃ | 1 pratyekabuddhayānaṃ | 2 śrāvakayānaṃ | 3 hīnayānaṃ | 4 prādeśikayānaṃ | 5 ekayānaṃ | 6  
+mahāyānaṃ | 1 pratyekabuddhayānaṃ | 2 śrāvakayānaṃ | 3 hīnayānaṃ | 4 prādeśikayānaṃ | 5 ekayānaṃ | 6
+
 ||60||
 
-mṛdvindriyaḥ | 1 madhyendriyaḥ | 2 tīkṣṇondriyaḥ | 3  
+mṛdvindriyaḥ | 1 madhyendriyaḥ | 2 tīkṣṇondriyaḥ | 3
+
 ||61||
 
-śrāvakayānābhisamayagotraḥ | 1 pratyekabuddhayānābhisamayagotraḥ | 2 tathāgatayānābhisamayagotraḥ | 3 aniyatagotraḥ | 4 agotrakaḥ | 5  
+śrāvakayānābhisamayagotraḥ | 1 pratyekabuddhayānābhisamayagotraḥ | 2 tathāgatayānābhisamayagotraḥ | 3 aniyatagotraḥ | 4 agotrakaḥ | 5
+
 ||62||
 
-sūtraṃ | 1 geyaṃ | 2 vyākiaraṇaṃ | 3 gāthā | 4 udānaṃ | 5 nidānaṃ | 6 avadānaṃ | 7 itivṛttakaṃ | 8 jātakaṃ | 9 vaipulyaṃ | 10 adbhutadharmaḥ |11 upadeśaḥ | 12  
+sūtraṃ | 1 geyaṃ | 2 vyākiaraṇaṃ | 3 gāthā | 4 udānaṃ | 5 nidānaṃ | 6 avadānaṃ | 7 itivṛttakaṃ | 8 jātakaṃ | 9 vaipulyaṃ | 10 adbhutadharmaḥ |11 upadeśaḥ | 12
+
 ||63||
 
 brahmacāryaṃ | 1 ādau kalyāṇaṃ | 2 madhye kalyāṇaṃ | 3 paryavasāne kalyāṇaṃ | 4 svartha | 5 suvyañjanaṃ | 6 kevalaṃ | 7 paripūrṇaṃ | 8 pariśuddhaṃ | 9 paryavadātaṃ | 10 abhivadamānā abhivadatti | 11 svākhyāto bhagavato dharmaḥ | 12 sāṃdṛṣṭhikaḥ | 13 nirjvaraḥ | 14 ākālikaḥ | 15 aupanāyikaḥ |16 aihipaśyikaḥ | 17 pratyātmavedanīyo vijñaiḥ | 18 svākhyāto bhagavato dharmavinayaḥ supraveditaḥ | 19 nairyāṇikaḥ | saṃbodhigāmī | 20 abhinnaḥ saṃstūpaḥ | 21 apratiśaraṇaḥ | 22 śāstā cāsya tathāgato'rhan samyaksaṃbuddhaḥ | 23 svākhyāto me bhikṣavo dharmaḥ | 24 uttānaḥ | 25 vivṛtaḥ | 26 chinnaplotikaḥ | 27 yāvaddevamanuṣyebhyaḥ samyaksuprakāśitaḥ | 28
@@ -299,7 +333,8 @@ brahmacāryaṃ | 1 ādau kalyāṇaṃ | 2 madhye kalyāṇaṃ | 3 paryavasān
 
 triprarivartadvādaśākāradharmacakrapravartanaṃ | 1 āryasatyānāṃ prathamaparivarto darśanamārgaḥ | 2 idaṃ duḥkhaṃ | 3 ayaṃ samudayaḥ | 4 ayaṃ nirodhaḥ | 5 iyaṃ duḥkhanirodhagāmīnī pratipat | 6 āryasatyānāṃ dvitīyaparivarto bhāvanāmārgaḥ | 7 duḥkhamāryasatyaṃ parijñāyaṃ | 8 duḥkhasamudayaḥ prahātavyaḥ | 9 duḥkhanirodhaḥ sākṣātkartavyaḥ | 10 duḥkhanirodhagāminī pratipadbhāvayitavyā | 11
 
-āryasatyānāṃ tṛtīyaḥ parivarto'śaikṣamārgaḥ | 12 duḥkhaṃ parijñātaṃ | 13 samudayaḥ prahīṇaḥ | 14 nirodhaḥ sākṣātkṛtaḥ | 15 duḥkhanirodhagāminī pratipadbhāvitā | 16  
+āryasatyānāṃ tṛtīyaḥ parivarto'śaikṣamārgaḥ | 12 duḥkhaṃ parijñātaṃ | 13 samudayaḥ prahīṇaḥ | 14 nirodhaḥ sākṣātkṛtaḥ | 15 duḥkhanirodhagāminī pratipadbhāvitā | 16
+
 ||65||
 
 śatasāhasrikāprajñāpāramitā | 1 pañcaviṃśatisāhasrikā | 2 aṣṭasāhasrikāprajñāpāramitā | 3 buddhāvataṃsakaṃ |4 bodhisattvapiṭakaṃ | 5 lalitavistaraḥ | 6 samādhirājāḥ |7 pitāputrasamāgamaḥ | 8 lokottaraparivartaḥ | 9 saddharmapuṇḍarīkaṃ | 10 gaganagañjaḥ | 11 ratnameghaḥ |12 laṅkāvatāraṃ | 13 suvarṇaprabhāsottamaḥ | 14 vimalakīrtinirdeśaḥ | 15 gaṇḍavyūhaḥ | 16 dhanavyūhaḥ | 17 ākāśagarbhaḥ | 18 akṣayamatinirdeśaḥ | 19 upāyakauśalyaṃ | 20 dharmasaṃgītiḥ | 21 suvikrāttavikrāmī | 22 mahākaruṇāpuṇḍarīkaṃ | 23 ratnaketuḥ | 24 daśabhūmikaṃ | 25 tathāgatamahākaruṇānirdeśaḥ | 26 drumakinnararājaparipṛcchā |
@@ -320,19 +355,22 @@ viviktaṃ kāmairviviktaṃ pāpakairakuśalairdharmaiḥ savitarkaṃ savicār
 sa vitarkavicārāṇāṃ vyupaśamādadhyātmaṃ saṃprasādāścetasa ekotībhāvādavitarkamavicāraṃ samādhijñāṃ prītisukhaṃ dvitīyaṃ dhyānamupasaṃpadya viharati | 2  
 sa prītervirāgādupekṣako viharati smṛtaḥ saṃprajānan sukhaṃ ca kāyena pratisaṃvedayati yattadāryā ācakṣate upekṣakaḥ smṛtimāṃ sukhaṃ vihārīti niṣprītikaṃ tṛtīyaṃ dhyānamupasaṃpadya viharati | 3  
 sa sukhasya ca prahāṇādduḥkhasya ca prahāṇātpūrvameva ca saumanasyadaurmanasyayorastaṃgamādaduḥkhāsukhamupekṣāsmṛtipariśuddhaṃ caturthaṃ dhyānamupasaṃpadya viharati | 4  
-prāttakoṭikaṃ dhyānaṃ | 5 anāgamyaṃ | 6 dhyānāttaraṃ | 7 sāmattakaṃ | 8 maulaṃ | 9 āspharaṇakasamādhiḥ | 10 pratisaṃlayanaḥ | 11 samāhitaḥ | 12 satatasamitasamāhitacittaḥ | 13  
+prāttakoṭikaṃ dhyānaṃ | 5 anāgamyaṃ | 6 dhyānāttaraṃ | 7 sāmattakaṃ | 8 maulaṃ | 9 āspharaṇakasamādhiḥ | 10 pratisaṃlayanaḥ | 11 samāhitaḥ | 12 satatasamitasamāhitacittaḥ | 13
+
 ||68||
 
 sa sarvaśo nūpasaṃjñānāṃ samatikramātpratighasaṃjñānāmastaṃgamānnānātvasaṃjñānāmamanasikārādanattamākāśamityākāśānattyāyatanamupasaṃpadya viharati | 1  
 sa sarvaśa ākāśānattyāyatanaṃ samatikramyānattavijñānamiti vijñānānattyāyatanamupasaṃpadya viharati | 2  
 sa sarvaśo vijñānānattyāyatanaṃ samatikramya nāsti kiñcidityākiñcanyāyatanamupasaṃpadya viharati | 3  
 sa sarvaśa ākiñcanyāyātanaṃ samatikramya naivasaṃjñānāsaṃjñāyatanamupasaṃpadya viharati | 4  
-vyutkrāttakasamāpattiḥ | 5 vyaskandhakasamāpattiḥ | 6 navānupūrvāvihārasamāpattiḥ | 7 nirodhasamāpattiḥ | 8 mahābhūtasamatāpādānaṃ | 9 asaṃjñāsamāpattiḥ | 10  
+vyutkrāttakasamāpattiḥ | 5 vyaskandhakasamāpattiḥ | 6 navānupūrvāvihārasamāpattiḥ | 7 nirodhasamāpattiḥ | 8 mahābhūtasamatāpādānaṃ | 9 asaṃjñāsamāpattiḥ | 10
+
 ||69||
 
 maitrī | 1 karuṇā | 2 muditā | 3 upekṣā | 4  
 sa maitrīsahagatena cittenāvaireṇāsaṃpannenāvyābādhena vipulena mahadgatenāpramāṇenādvayena subhāvitenaikā diśamadhimucya sphāritvopasaṃpadya viharati | 5  
-tathā dvitīyaṃ tathā tṛtīyaṃ tathā caturthamityūrdhamadhastiryaksarvaśaḥ sarvāvattamimaṃ lokaṃ | 6  
+tathā dvitīyaṃ tathā tṛtīyaṃ tathā caturthamityūrdhamadhastiryaksarvaśaḥ sarvāvattamimaṃ lokaṃ | 6
+
 ||70||
 
 nūpī nūpāṇi paśyatyayaṃ prathamo vimokṣaḥ | 1 adhyātmamanūpasaṃjñī bahirdhā nūpāṇi paśyatyayaṃ dvitīyo vimokṣaḥ | 2 śubhaṃ vimokṣaṃ kāyena sākṣātkṛtvopasaṃpadya viharatyayaṃ tṛtīyo vimokṣaḥ | 3  
@@ -340,7 +378,8 @@ sa sarvaśo nūpasaṃjñānāṃ samatikramātpratighasaṃjñānāmastaṃgam�
 sa sarvaśa ākāśānattyāyatanaṃ samatikramyānattaṃ vijñānamiti vijñānānattyāyatanamupasaṃpadya viharatyayaṃ pañcamo vimokṣaḥ | 5  
 sa sarvaśo vijñānānattyāyatanaṃ samatikramya nāsti kiñcidityākiñcanyāyatanamupasaṃpadya viharatyayaṃ ṣaṣṭo vimokṣaḥ | 6  
 sa sarvaśa ākiñcanyāyatanaṃ samatikramya naivasaṃjñānāsaṃjñāyatanamupasaṃpadya viharatyayaṃ saptamo vimokṣaḥ | 7  
-sa sarvaśo naivasaṃjñānāsaṃjñāyatanaṃ samatikramya saṃdjñāveditanirodhaṃ kāyena sākṣātkṛtvopasaṃpadya viharatyayamaṣṭamo vimokṣaḥ | 8  
+sa sarvaśo naivasaṃjñānāsaṃjñāyatanaṃ samatikramya saṃdjñāveditanirodhaṃ kāyena sākṣātkṛtvopasaṃpadya viharatyayamaṣṭamo vimokṣaḥ | 8
+
 ||71||
 
 adhyātmanūpasaṃjñī bahirdhā nūpāṇi paśyati parīttāni suvarṇadurvarṇāni tāni khalu nūpāṇyabhibhūya jānātyabhibhūya paśyati evaṃsaṃjñī ca bhavati idaṃ prathamamabhibhvāyatanam | 1  
@@ -355,46 +394,56 @@ adhyātmamanūpasaṃjñī bahirdhā nūpāṇi paśyati lohitāni lohitavarṇ�
 adhyātmamanūpasaṃjñī bahirdhā nūpāṇi paśyati avadātāni avadātavarṇāni avadātanidarśanāni avadātanirbhāsāni tadyathā uśanastārakāyavarṇa avadāta avadātavarṇa avadātanidarśana avadātanirbhāsaḥ evamevādhyātmamanūpasaṃjñī bahirdhā nūpāṇi paśyati avadātāni avadātavarṇāni avadātanidarśanāni avadātanirbhāsāni idaṃ ṣaṣṭhabhibhvāyatanam | 6
 
 sa sarvaśo nūpasaṃjñānāṃ samatikramātpratighasaṃjñānāmastaṃgamānnānātvasaṃjñānāmamanasikārādanattamākāśamityākāśānattyāyatanamupasaṃpadya viharati idaṃ saptamamabhibhvāyatanam | 7  
-sa sarvaśa ākāśānattyāyatanaṃ samatikramyānattaṃ vijñānamiti vijñānānattyāyatanamupasaṃpadya viharati idamaṣṭamamabhibhvāyatanaṃ | 8  
+sa sarvaśa ākāśānattyāyatanaṃ samatikramyānattaṃ vijñānamiti vijñānānattyāyatanamupasaṃpadya viharati idamaṣṭamamabhibhvāyatanaṃ | 8
+
 ||72||
 
 nīlakṛtsnāyatanaṃ | 1 pītakṛtsnāyatanaṃ | 2 lohitakṛtsnāyatanaṃ | 3 avadātakṛtsnāyatanaṃ | 4 pṛthivīkṛtsnāyatanaṃ | 5 apkṛtsnāyatanaṃ | 6 tejaskṛtsnāyatanaṃ | 7 vāyukṛtsnāyatanaṃ | 8 ākāśakṛtsnāyatanaṃ | 9 vijñānakṛtsnāyatanaṃ | 10 pṛthivīkṛtsnāmityeke saṃdjñānate ityūrdhamadhastiryagadvayamapramāṇaṃ | 11 aptejovāyunīlapītalohitāvadātakṛtsnāmityeke saṃjānate ityūrdhamadhastiryagadvayamapramāṇaṃ | 12
 
 ||73||
 
-śūnyatā | 1 animittaṃ | 2 apraṇihitaṃ | 3  
+śūnyatā | 1 animittaṃ | 2 apraṇihitaṃ | 3
+
 ||74||
 
 arthapratisaraṇena bhavitavyaṃ na vyañjanapratisaraṇena | 1 dharmapratisaraṇena bhavitavyaṃ na pudgalapratisaraṇena | 2 jñānapratisaraṇena bhavitavyaṃ na vijñānapratisaraṇena | 3 nītārthasūtrapratisaraṇena bhavitavyaṃ na neyārthasūtrapratisaraṇena | 4
 
 ||75||
 
-śrutamayī prajñā | 1 cittāmayī prajñā | 2 bhāvanāmayī prajñā | 3  
+śrutamayī prajñā | 1 cittāmayī prajñā | 2 bhāvanāmayī prajñā | 3
+
 ||76||
 
-śabdavidyā | 1 hetuvidyā | 2 adhyātmavidyā | 3 cikitsāvidyā | 4 śilpakarmasthānavidyā | 5  
+śabdavidyā | 1 hetuvidyā | 2 adhyātmavidyā | 3 cikitsāvidyā | 4 śilpakarmasthānavidyā | 5
+
 ||77||
 
-pratyutpannasukhamāpattyāṃ duḥkhavipāka | 1 pratyutpannaduḥkhamāyatyāṃ | sukhavipākaṃ | 2 pratyutpannaduḥkhamāyatyāṃ duḥkhavipākaṃ | 3 pratyutpannasukhamāyatyāṃ sukhavipākaṃ | 4  
+pratyutpannasukhamāpattyāṃ duḥkhavipāka | 1 pratyutpannaduḥkhamāyatyāṃ | sukhavipākaṃ | 2 pratyutpannaduḥkhamāyatyāṃ duḥkhavipākaṃ | 3 pratyutpannasukhamāyatyāṃ sukhavipākaṃ | 4
+
 || 78||
 
-śraddhādhanaṃ | 1 śīladhanaṃ | 2 hrīdhanaṃ | 3 apatrāpyadhanaṃ | 4 śrutadhanaṃ | 5 tyāgadhanaṃ | 6 prajñādhanaṃ | 7  
+śraddhādhanaṃ | 1 śīladhanaṃ | 2 hrīdhanaṃ | 3 apatrāpyadhanaṃ | 4 śrutadhanaṃ | 5 tyāgadhanaṃ | 6 prajñādhanaṃ | 7
+
 ||79||
 
-darśanānuttaryaṃ | 1 śravaṇānuttaryaṃ | 2 lābhānuttaryaṃ | 3 śikṣānuttaryaṃ | 4 paricaryānuttaryaṃ | 5 anusmṛtyanuttaryaṃ | 6  
+darśanānuttaryaṃ | 1 śravaṇānuttaryaṃ | 2 lābhānuttaryaṃ | 3 śikṣānuttaryaṃ | 4 paricaryānuttaryaṃ | 5 anusmṛtyanuttaryaṃ | 6
+
 ||80||
 
-satyādhiṣṭhānaṃ | 1 tyāgādhiṣṭhānaṃ | 2 upaśamādhiṣṭhānaṃ | 3 prajñādhiṣṭhānaṃ | 4  
+satyādhiṣṭhānaṃ | 1 tyāgādhiṣṭhānaṃ | 2 upaśamādhiṣṭhānaṃ | 3 prajñādhiṣṭhānaṃ | 4
+
 ||81||
 
 pramuditasya prītirjāyate | 1 prītimanasaḥ kāyaḥ prasrabhyate | 2 prasrabdhakāyaḥ sukhaṃ vedayati | 3 sukhitasya cittaṃ samādhīyate | 4 samāhitacitto yathābhūtaṃ prajānāti yathābhūtaṃ paśyati | 5 yathābhūtadarśī nirvidyate | 6 nirviṇo virajyate | 7 virakto vimucyate | 8 vimuktasya vimukto'smīti jñānadarśanaṃ bhavati | 9
 
 ||82||
 
-vyāpādasyāvyāpado niḥsaraṇaṃ maitrī | 1 vihiṃsāniḥ saraṇaṃ karuṇā | 2 aratitiḥsaraṇaṃ muditā | 3 kāmaniḥsaraṇamupekṣā | 4 vicikitsāniḥsaraṇamasmimānasamuddhātaḥ | 5 nimittaniḥsaraṇamanimittaṃ | 6  
+vyāpādasyāvyāpado niḥsaraṇaṃ maitrī | 1 vihiṃsāniḥ saraṇaṃ karuṇā | 2 aratitiḥsaraṇaṃ muditā | 3 kāmaniḥsaraṇamupekṣā | 4 vicikitsāniḥsaraṇamasmimānasamuddhātaḥ | 5 nimittaniḥsaraṇamanimittaṃ | 6
+
 ||83||
 
-pratinūpadeśavāsaḥ | 1 satpuruṣāpāśrayaṃ | 2 ātmana samyakpraṇidhānaṃ | 3 pūrve ca kṛtapuṇyatā | 4  
+pratinūpadeśavāsaḥ | 1 satpuruṣāpāśrayaṃ | 2 ātmana samyakpraṇidhānaṃ | 3 pūrve ca kṛtapuṇyatā | 4
+
 ||84||
 
 ekadeśakārī | 1 pradeśakārī | 2 padbhūyaskārī | 3 aparipūrṇākārī | 4 paripūrṇakārī | 5 saṃyamaḥ | 6 damaḥ | 7 suvinītaḥ | 8 tapasvī | 9 vratī | 10 yatiḥ | 11 acchidgaṃ | 12 akhaṇḍaṃ | 13 aśabalaṃ | 14 akalmāṣaṃ | 15 bhujiṣyaṃ | 16 aparāmṛṣṭaṃ | 17 susamāptaṃ | 18 susamārabdhaḥ | 19 āryakāttaṃ | 20 upavāsamupavasatti | 21 cāritrasaṃpannaḥ | 22 vāritrasaṃpannaḥ | 23 āyatyāṃ saṃvaramāpadyate | 24 samādāya vartate | 25 sādhu damaḥ | 26 sādhu śamaḥ | 27 sādhu saṃyamaḥ | 28
@@ -405,30 +454,38 @@ yogācāraḥ | 1 yogī | 2 yogaḥ | 3 yoniśo manasikāraḥ | 4 pratisaṃlay
 
 ||86||
 
-ekāṃśavyākaraṇaṃ | 1 vibhajyavyākaraṇaṃ | 2 paripṛcchāvyākaraṇaṃ | 3 śāpanīpavyākaraṇaṃ | 4  
+ekāṃśavyākaraṇaṃ | 1 vibhajyavyākaraṇaṃ | 2 paripṛcchāvyākaraṇaṃ | 3 śāpanīpavyākaraṇaṃ | 4
+
 ||87||
 
-parikalpitalakṣaṇaṃ | 1 parataṃtralakṣaṇāṃ | 2 pariniṣpannalakṣaṇāṃ | 3  
+parikalpitalakṣaṇaṃ | 1 parataṃtralakṣaṇāṃ | 2 pariniṣpannalakṣaṇāṃ | 3
+
 ||88||
 
-samatābhiprāyaḥ | 1 kālāttarābhiprāyaḥ| 2 arthāttarābhiprāyaḥ | 3 pudgalāttarābhiprāyaḥ | 4  
+samatābhiprāyaḥ | 1 kālāttarābhiprāyaḥ| 2 arthāttarābhiprāyaḥ | 3 pudgalāttarābhiprāyaḥ | 4
+
 ||89||
 
-avatāraṇābhisaṃdhiḥ | 1 lakṣaṇābhisaṃdhiḥ | 2 pratipakṣābhisaṃdhiḥ |3 pariṇāmanābhisaṃdhiḥ | 4  
+avatāraṇābhisaṃdhiḥ | 1 lakṣaṇābhisaṃdhiḥ | 2 pratipakṣābhisaṃdhiḥ |3 pariṇāmanābhisaṃdhiḥ | 4
+
 ||90||
 
-śamathaḥ | 1 vipaśyanā | 2 yogaḥ | 3 yoniśo manaskāraḥ | 4  
+śamathaḥ | 1 vipaśyanā | 2 yogaḥ | 3 yoniśo manaskāraḥ | 4
+
 ||91||
 
-trīṇi kāyaduścaritāni | 1 catvāri vāgduścaritāni | 2 trīṇi manuduścaritāni | 3  
+trīṇi kāyaduścaritāni | 1 catvāri vāgduścaritāni | 2 trīṇi manuduścaritāni | 3
+
 ||92||
 
 kāyasucaritaṃ | 1 prāṇātipātādviratiḥ | 2 adattādānādviratiḥ |3 kāmamithyācārādviratiḥ | 4  
 vāksucaritaṃ | 5 mṛṣāvādātprativiratiḥ | 6 pāruṣyātprativiratiḥ | 7 paiśunyātprativiratiḥ | 8 saṃbhinnapralāpātprativiratiḥ | 9  
-manaḥ sucaritaṃ | 10 abhidhyāyāḥ prativiratiḥ | 11 vyāpādātprativiratiḥ | 12 miṣṭhayādṛṣṭeḥ prativiratiḥ | 13  
+manaḥ sucaritaṃ | 10 abhidhyāyāḥ prativiratiḥ | 11 vyāpādātprativiratiḥ | 12 miṣṭhayādṛṣṭeḥ prativiratiḥ | 13
+
 ||93||
 
-puṇyakriyāvastu | 1 dānamayaṃ puṇyakriyāvastu | 2 śīlamayaṃ puṇyakriyāvastu | 3 bhāvanāmayaṃ puṇyakriyāvastu | 4 aupadhikaṃ puṇyakriyāvastu | 5 guṇyaṃ | 6  
+puṇyakriyāvastu | 1 dānamayaṃ puṇyakriyāvastu | 2 śīlamayaṃ puṇyakriyāvastu | 3 bhāvanāmayaṃ puṇyakriyāvastu | 4 aupadhikaṃ puṇyakriyāvastu | 5 guṇyaṃ | 6
+
 ||94||
 
 paramārthaḥ | 1 tattvaṃ | 2 bhūtakoṭiḥ | 3 tathātā | 4 avitathātā | 5 ananyatathātā | 6 śūnyatā | 7 dharmadhātuḥ | 8 dharmaniyāmatā | 9 acittyadhātuḥ | 10 aviparyāsatathātā | 11 advayaṃ | 12 advaidhīkāraṃ | 13 dharmasthititā | 14 sthitaiva dharmadhātusthititā | 15 ekaivaiṣā tathātā | 16 dharmadhātusaṃbhedaḥ | 17 advayametadadvaidhīkāramabhinnamacchinnaṃ | 18
@@ -439,7 +496,8 @@ nirvāṇaṃ | 1 sopadhiśeṣanirvāṇaṃ | 2 nirupadhiśeṣanirvāṇaṃ 
 
 ||96||
 
-śaraṇaṃ | 1 nāthaḥ | 2 parāyaṇaṃ | 3 trāṇaṃ | 4 paritrāṇaṃ | 6 tāpī | 6 lapanaṃ | 7 gatiḥ | 8 dvīpaḥ | 9 tārakaḥ | 10 uttaraṇaṃ | 11 paritrātā | 12  
+śaraṇaṃ | 1 nāthaḥ | 2 parāyaṇaṃ | 3 trāṇaṃ | 4 paritrāṇaṃ | 6 tāpī | 6 lapanaṃ | 7 gatiḥ | 8 dvīpaḥ | 9 tārakaḥ | 10 uttaraṇaṃ | 11 paritrātā | 12
+
 ||97||
 
 vandanaṃ | 1 pūjanā | 2 mānanā | 3 arcanā | 4 apacāyanā | 5 citrīkāraḥ | 6 satkāraḥ | 7 gurukāraḥ | 8 upasthānaṃ | 9 paryupāsanaṃ | 10 ādaraḥ | 11 gauravaṃ | 12 añjalikarma | 13 pratyutthānaṃ | 14 sāmīcī | 15 praṇāmaḥ | 16 abhinamanaṃ | 17 sāmīcīkaraṇīyaḥ |18 āhavanīyaḥ |19 prāhavanīyaḥ | 20 bhaktiḥ | 21 guruśuśrūṣā | 22 sapratīśaḥ | 23 sagauravaḥ | 24 sevanaṃ | 25 bhajanaṃ | 26 paryupāsanaṃ | 27 upāsanaṃ | 28 saṃsevanaṃ | 29 upasevanaṃ | 30 bahumānaḥ | 31 praṇipatyābhivādanaṃ | 32 pūrvābhilāpī | 33
@@ -450,10 +508,12 @@ utsūḍhiḥ | 1 utsāhaḥ | 2 ārambhaḥ | 3 atandritaḥ | 4 satkṛtyakār
 
 ||99||
 
-abhīruḥ | 1 viśāradaḥ | 2 acchambhī | 3 nirbhayaḥ | 4 avivādaḥ | 5 nittasati | 6 na saṃtrasati | 7 na saṃtrāsamāpadyate | 8 na līyate | 9 na saṃlīyate | 10 na jihrīyate | 11 nārtīyate | 12  
+abhīruḥ | 1 viśāradaḥ | 2 acchambhī | 3 nirbhayaḥ | 4 avivādaḥ | 5 nittasati | 6 na saṃtrasati | 7 na saṃtrāsamāpadyate | 8 na līyate | 9 na saṃlīyate | 10 na jihrīyate | 11 nārtīyate | 12
+
 ||100||
 
-nūpaskandhaḥ | 1 vedanāskandhaḥ | 2 saṃjñāskandha | 3 saṃskāraskandhaḥ | 4 vijñānaskandhaḥ | 6  
+nūpaskandhaḥ | 1 vedanāskandhaḥ | 2 saṃjñāskandha | 3 saṃskāraskandhaḥ | 4 vijñānaskandhaḥ | 6
+
 ||101||
 
 catvāri mahābhūtāni | 1 pṛthivīdhātuḥ | 2 abdhātuḥ | 3 tejodhātuḥ | 4 vāyudhātuḥ | 5 khakkhaṭatvaṃ | 6 dravatvaṃ | 7 uṣṇatvaṃ |8 laghusamudīraṇatvaṃ | 9 upādāyanūpaṃ | 10 bhautikanūyaṃ | 11 jānanaṃ |12 niśrayaḥ | 13 sthānaṃ | 14 upastambhaḥ |15 upabṛṃhaṇaṃ | 16 cakṣurindriyaṃ |17 śrotrendriyaṃ | 18 ghrāṇendriyaṃ | 19 jihvendriyaṃ | 20 kāyendriyaṃ | 21 nūpaprasādaḥ | 22 nūpaṃ | 23 śabdaḥ | 24 gandhaḥ | 25 rasaḥ | 26 spraṣṭavyaṃ | 27 varṇanūpaṃ 28 nīlaṃ | 29 pītaṃ | 30 lohitaṃ | 31 avadātaṃ | 32 abhraṃ | 33 dhūmaḥ | 34 rajaḥ | 35 mahikā | 36 chāpā | 37 ātapaḥ | 38 ālokaḥ |39 andhakāraḥ | 40 saṃsthānanūpaṃ |
@@ -462,10 +522,12 @@ catvāri mahābhūtāni | 1 pṛthivīdhātuḥ | 2 abdhātuḥ | 3 tejodhātu�
 
 ||102||
 
-sukhāḥ | 1 duḥkhāḥ | 2 aduḥkhāsukhāḥ |3  
+sukhāḥ | 1 duḥkhāḥ | 2 aduḥkhāsukhāḥ |3
+
 ||103||
 
-parīttā | 1 mahādbutā | 2 apramāṇā | 3  
+parīttā | 1 mahādbutā | 2 apramāṇā | 3
+
 ||104||
 
 caitasikā dharmāḥ | 1 sparśaḥ | 2 saṃjñā | 3 vedanā | 4 manaskāraḥ | 5 cetanā | 6 chandaḥ | 7 adhimokṣaḥ | 8 smṛtiḥ | 9 prajñā | 10 samādhiḥ | 11 śraddhā | 12 hrīḥ | 13 apatrāpyaṃ | 14 alobhaḥ kuśalamūlaṃ | 15 adveṣaḥ kuśalamūlaṃ | 16 amohaḥ kuśalamūlaṃ | 17 vīryaṃ | 18 prasrabdhiḥ | 19 apramādaḥ |20 upekṣā | 21 ahiṃsā | 22 rāgaḥ | 23 pratighaḥ | 24 mānaḥ | 25 adhimānaḥ | 26 mānātimānāḥ | 27 asmimānaḥ | 28 abhimānaḥ | 29 ūnamānaḥ | 30 mithyāmānaḥ | 31 avidyā | 32 dṛṣṭiḥ | 33 satkāyadṛṣṭiḥ | 34 attargrāhadṛṣṭiḥ | 35 mithyādṛṣṭiḥ | 36 dṛṣṭiparāmarśaḥ | 37 śīlavrataparāmarśaḥ | 38 vicikitsā | 39 krodhaḥ |
@@ -474,7 +536,8 @@ caitasikā dharmāḥ | 1 sparśaḥ | 2 saṃjñā | 3 vedanā | 4 manaskāra�
 
 ||105||
 
-ālayavijñānaṃ | 1 ādānavijñānaṃ | 2 kliṣṭamanaḥ | 3 cakṣurvijñānaṃ | 4 śrotravijñānaṃ | 5 ghrāṇavijñānaṃ |6 jihvāvijñānāṃ | 7 kāyavijñānaṃ | 8 manovijñānaṃ | 9  
+ālayavijñānaṃ | 1 ādānavijñānaṃ | 2 kliṣṭamanaḥ | 3 cakṣurvijñānaṃ | 4 śrotravijñānaṃ | 5 ghrāṇavijñānaṃ |6 jihvāvijñānāṃ | 7 kāyavijñānaṃ | 8 manovijñānaṃ | 9
+
 ||106||
 
 cakṣurāyatanaṃ | 1 nūpāyatanaṃ | 2 śrotrāyatanaṃ | 3 śabdāyatanaṃ | 4 ghrāṇāyatanaṃ | 5 gandhāyatanaṃ | 6 jihvāyatanaṃ | 7 rasāyatanaṃ | 8 kāyāyatanaṃ | 9 spraṣṭavyāyatanaṃ |10 manaāyatanaṃ |11 dharmāyatanaṃ | 12
@@ -501,7 +564,8 @@ raktaḥ | 1 saktaḥ | 2 gṛddhaḥ | 3 granthitaṃ | 4 mūrchitaḥ | 5 adhy
 
 ||111||
 
-duḥkhaduḥkhatā | 1 saṃskāraduḥkhatā | 2 vipariṇāmaduḥkhatā | 3  
+duḥkhaduḥkhatā | 1 saṃskāraduḥkhatā | 2 vipariṇāmaduḥkhatā | 3
+
 ||112||
 
 jātirduḥkhaṃ | 1 jarāduḥkhaṃ | 2 vyādhiduḥkhaṃ | 3 maraṇaduḥkhaṃ | 4 priyaviprayogeduḥkhaṃ | 5 apriyasaṃprayoge duḥkhaṃ | 6 yadapīcchayā paryeṣamāṇo na labhate tadapi duḥkhaṃ |7 saṃkṣepeṇa pañcopādānaskandhaduḥkhaṃ | 8
@@ -512,44 +576,55 @@ avidyā | 1 saṃskāraḥ | 2 vijñānaṃ | 3 nāmanūpaṃ | 4 ṣaḍāyatan
 
 ||114||
 
-kāraṇahetuḥ |1 sahabhūhetuḥ | 2 vipākahetuḥ | 3 saṃprayuktakahetuḥ | 4 sarvatragahetuḥ | 5 sabhāgahetuḥ | 6  
+kāraṇahetuḥ |1 sahabhūhetuḥ | 2 vipākahetuḥ | 3 saṃprayuktakahetuḥ | 4 sarvatragahetuḥ | 5 sabhāgahetuḥ | 6
+
 ||115||
 
-hetupratyayaḥ | 1 samanattarapratyayaḥ | 2 ālambanapratyayaḥ | 3 adhipratipratyayaḥ | 4  
+hetupratyayaḥ | 1 samanattarapratyayaḥ | 2 ālambanapratyayaḥ | 3 adhipratipratyayaḥ | 4
+
 ||116||
 
-niṣyandaphalaṃ | 1 adhipatiphalaṃ | 2 puruṣakāraphalaṃ| 3 vipākaphalaṃ | 4 visaṃyogaphalaṃ | 5  
+niṣyandaphalaṃ | 1 adhipatiphalaṃ | 2 puruṣakāraphalaṃ| 3 vipākaphalaṃ | 4 visaṃyogaphalaṃ | 5
+
 ||117||
 
-jarāyujāḥ | 1 aṇḍajāḥ| 2 saṃdvedajāḥ | 3 upapādukāḥ | 4  
+jarāyujāḥ | 1 aṇḍajāḥ| 2 saṃdvedajāḥ | 3 upapādukāḥ | 4
+
 ||118||
 
-kavaḍiṃkārāhāraḥ | 1 sparśāhāraḥ | 2 manaḥsaṃcetanāhāraḥ | 3 vijñānāhāraḥ| 4  
+kavaḍiṃkārāhāraḥ | 1 sparśāhāraḥ | 2 manaḥsaṃcetanāhāraḥ | 3 vijñānāhāraḥ| 4
+
 ||119||
 
 nānātvakāyā nānātvasaṃjñinaḥ | tadyathā manuṣyā ekatyāśca devāḥ| 1 nānātvakāyā ekatvasaṃdjñinaḥ | tadyathā devā brahmakāyikāḥ | prathamābhinirvṛttāḥ | 2
 
 ekatvakāyā nānātvasaṃjñinaḥ | tadyathā ābhāsvarāḥ| 3  
-ekatvakāyā ekatvasaṃjñinaḥ | tadyathā devāḥ śubhakṛtsnāḥ | 4 ākāśānattyāyatanaṃ | 6 vijñānānattyāyatanaṃ| 6 ākiñcanyāyatanaṃ| 7 naivasaṃjñānāsaṃjñāyatanaṃ | 8 āsaṃjñisattvāḥ | 9  
+ekatvakāyā ekatvasaṃjñinaḥ | tadyathā devāḥ śubhakṛtsnāḥ | 4 ākāśānattyāyatanaṃ | 6 vijñānānattyāyatanaṃ| 6 ākiñcanyāyatanaṃ| 7 naivasaṃjñānāsaṃjñāyatanaṃ | 8 āsaṃjñisattvāḥ | 9
+
 ||120 ||
 
-narakāḥ | 1 tiryañcaḥ| 2 pretāḥ| 3 dīrghāyuṣo devāḥ| 4 pratyattajanapadaṃ | 5 indriyavaikalyaṃ | 6 mithyādarśanaṃ| 7 tathāgatānāmanutpādaḥ | 8  
+narakāḥ | 1 tiryañcaḥ| 2 pretāḥ| 3 dīrghāyuṣo devāḥ| 4 pratyattajanapadaṃ | 5 indriyavaikalyaṃ | 6 mithyādarśanaṃ| 7 tathāgatānāmanutpādaḥ | 8
+
 ||121||
 
 dṛṣṭadharmavedanīyaṃ |1 upapadya vedanīyaṃ| 2 aparaparyāyavedanīyaṃ | 3 niyatavedanīyaṃ | 4 aniyatavedanāyaṃ | 5 karmasvakaḥ | 6 karmadāpādaḥ| 7 karmayoniḥ | 8 karmapratisaraṇaṃ | 9 prayogaḥ| 10 maulaṃ| 11 pṛṣṭhaṃ | 12 āsevitaṃ | 13 bhāvitaṃ| 14 bahulīkṛtaṃ | 15
 
 ||122||
 
-mātṛghātaḥ| 1 arhadbadhaḥ | 2 pitṛghātaḥ | 3 saṃghabhedaḥ | 4 tathāgatasyāttike duṣṭacittarudhirotpādanaṃ | 5  
+mātṛghātaḥ| 1 arhadbadhaḥ | 2 pitṛghātaḥ | 3 saṃghabhedaḥ | 4 tathāgatasyāttike duṣṭacittarudhirotpādanaṃ | 5
+
 ||123||
 
-māturarhatyā dūṣaṇaṃ | 1 niyatabhūmisthitasya bodhisattvasya māraṇaṃ | 2 śaikṣasya māraṇaṃ | 3 saṃghāya dvāraharaṇaṃ | 4 stūpabhedanaṃ | 5  
+māturarhatyā dūṣaṇaṃ | 1 niyatabhūmisthitasya bodhisattvasya māraṇaṃ | 2 śaikṣasya māraṇaṃ | 3 saṃghāya dvāraharaṇaṃ | 4 stūpabhedanaṃ | 5
+
 ||124||
 
-āyuṣkaṣāyaḥ | 1 dṛṣṭikaṣāyaḥ | 2 kleśakaṣāyaḥ | 3 sattvakaṣāyaḥ | 4 kalpakaṣāyaḥ | 5  
+āyuṣkaṣāyaḥ | 1 dṛṣṭikaṣāyaḥ | 2 kleśakaṣāyaḥ | 3 sattvakaṣāyaḥ | 4 kalpakaṣāyaḥ | 5
+
 ||125||
 
-lābhaḥ | 1 alābhaḥ | 2 yaśaḥ | 3 ayaśaḥ | 4 nindā | 5 praśaṃsā | 6 sukhaṃ | 7 duḥkhaṃ | 8  
+lābhaḥ | 1 alābhaḥ | 2 yaśaḥ | 3 ayaśaḥ | 4 nindā | 5 praśaṃsā | 6 sukhaṃ | 7 duḥkhaṃ | 8
+
 ||126||
 
 dharmārthikaḥ | 1 bodhicittāsaṃpramoṣaḥ | 2 aniśritaḥ | 3 udārādhimuktikaḥ | 4 ācāraśīlaḥ| 5 ācārasthaḥ | 6 kṛtavedī | 7 kṛtajñāḥ | 8 ājñākāraḥ| 9 sukhasaṃvāsaḥ| 10 sūrataḥ | 11 peśalaḥ | 12 ṛjucittaḥ | 13 ārjavaḥ |14 mārdavaḥ| 15 prdakṣiṇagrāhī | 16 suvacāḥ |17 praticchandakalyāṇaḥ| 18 alpakaraṇīyaḥ | 19 alakṛtyaḥ | 20 alpecchaḥ | 21 āryavaṃśasaṃtuṣṭaḥ| 22 dharmalābhasaṃtuṣṭaḥ | 23 cīvarasaṃtuṣṭaḥ| 24 piṇḍapātasaṃtuṣṭaḥ | 25 śayanāsanasaṃtuṣṭaḥ| 26 supoṣatā | 27 subharatā | 28 mandabhāṣyo bhavati | 29 na ca pareṣāṃ doṣāttaraskhalitagaveṣī | 30 kalyāṇamitraparigṛhītaḥ| 31 bahuśrutaḥ | 32 iṅgitajñāḥ |
@@ -570,7 +645,8 @@ anuttaraḥ | 1 niruttaraḥ | 2 anuttamaḥ | 3 uttaraḥ | 4 uttamaḥ | 5 jye
 
 ||129||
 
-supariśuddhaṃ | 1 trimaṇḍalapariśuddhaṃ | 2 anupādāya āsravebhyaścittāni vimuktāni | 3 parimocayitavyaṃ | 4 vimucyate | 5 śītībhavati | 6 kṛtaparikarma | 7 niryāṇaṃ| 8 niryātaḥ| 9 niryāti | 10  
+supariśuddhaṃ | 1 trimaṇḍalapariśuddhaṃ | 2 anupādāya āsravebhyaścittāni vimuktāni | 3 parimocayitavyaṃ | 4 vimucyate | 5 śītībhavati | 6 kṛtaparikarma | 7 niryāṇaṃ| 8 niryātaḥ| 9 niryāti | 10
+
 ||130||
 
 pratinisṛjyaṃ | 1 vāttīkṛtaṃ | 2 sarvopadhipratinisargaḥ |3 vyatikṛtaṃ | 4 viṣkambhaṇaṃ | 5 riñcati | 6 choritā | 7 vāhitapāpaḥ| 8 jyativṛttaḥ | 9 pratinisṛjati | 10 prativinisṛjati | 11 utsṛjyati | 12 parityāgaḥ | 13 jahāti | 14 pratikṣepaḥ | 15 apakarṣaṇaṃ | 16 pratikrāttaḥ | 17 apakarṣaḥ| 18 ūnatvaṃ | 19 ayogaḥ | 20 viyogaḥ | 21visaṃyogaḥ | 22 viśleṣaḥ| 23 vigacchet | 24 vibhūtaṃ | 25 attardhānaṃ | 26 aprakāttaḥ | 27 vipariṇataṃ | 28 āśrayaparāvṛttaṃ | 29 pariṇataṃ | 30 pariṇāmaḥ |31 jīvitādyaparopapet | 32 paryādānaṃ | gacchati | 33 vihīnaṃ | 34 paribhuktaṃ| 35 astaṃ gacchati | 36 vidhamati |
@@ -599,7 +675,8 @@ anukūlaḥ | 1 pratikūlaḥ | 2 pratilomaṃ | 3 anulomaṃ | 4 anusrotogāmī
 
 ||136||
 
-amitraṃ | 1 pratyamitraḥ | 2 kumitraḥ | 3 parapravādī | 4 pratyarthikaḥ | 5 pratyanīkaḥ | 6 paracakraṃ | 7 vairī | 8 śatruḥ | 9 kusahāyaḥ | 10  
+amitraṃ | 1 pratyamitraḥ | 2 kumitraḥ | 3 parapravādī | 4 pratyarthikaḥ | 5 pratyanīkaḥ | 6 paracakraṃ | 7 vairī | 8 śatruḥ | 9 kusahāyaḥ | 10
+
 ||137||
 
 āśīrvādaḥ |1 āśiśaḥ | 2 varṇavādī | 3 śrīḥ | 4 lakṣmīḥ | 5 maṅgalaṃ | 6 kutūhalaṃ | 7 praśastaḥ | 8 svasti | 9 svastyāyanaṃ | 10 sauvastikaṃ | 11 kalyāṇaṃ | 12 ślādhyaḥ | 13 kuśalaṃ | 14 śreyān | 15 jyāyān | 16 svadhā | 17 vaṣaṭ | 18 oṃ | 19 svāhā | 20
@@ -618,10 +695,12 @@ muktatyāgaḥ | 1 pratatapāṇiḥ | 2 vyavasargarataḥ | 3 yāyajūkaḥ | 4
 
 ||141||
 
-hitaṃ | 1 ātmahitaṃ | 2 parahitaṃ | 3 upakāraḥ | 4 upayujyati | 5 pratyupakāra kāṅkṣaḥ | 6 apratyupakāraḥ | 7  
+hitaṃ | 1 ātmahitaṃ | 2 parahitaṃ | 3 upakāraḥ | 4 upayujyati | 5 pratyupakāra kāṅkṣaḥ | 6 apratyupakāraḥ | 7
+
 ||142||
 
-buddhiḥ | 1 matiḥ | 2 gatiḥ | 3 mataṃ | 4 dṛṣṭaṃ | 5 abhisamitāvī | 6 samyagavabodhaḥ | 7 supratividdhaḥ | 8 abhilakṣitaḥ | 9 gatiṃgataḥ | 10 avabodhaḥ | 11 pratyabhijñā | 12 menire | 13  
+buddhiḥ | 1 matiḥ | 2 gatiḥ | 3 mataṃ | 4 dṛṣṭaṃ | 5 abhisamitāvī | 6 samyagavabodhaḥ | 7 supratividdhaḥ | 8 abhilakṣitaḥ | 9 gatiṃgataḥ | 10 avabodhaḥ | 11 pratyabhijñā | 12 menire | 13
+
 ||143||
 
 paṇḍitaḥ | 1 vicakṣaṇaḥ | 2 paṇḍitajātīyaḥ | 3 pravīṇaḥ | 4 niṣṇātaḥ | 5 vyaktaḥ | 6 medhāvī | 7 buddhaḥ | 8 buddhimān | 9 prājñaḥ | 10 boddhā | 11 prajñāvān | 12 vidvān | 13 nipuṇaḥ | 14 vijñaḥ | 15 ākṛṣṭimān | 16 paṭuḥ | 17 caturaḥ | 18 dakṣaḥ | 19
@@ -640,69 +719,84 @@ raudraḥ | 1 caṇḍaḥ | 2 ugraḥ | 3 krūraḥ | 4 duṣṭacittaḥ | 5 r
 
 ||147||
 
-tamastamaḥ parāpaṇaḥ | 1 tamojyotiṣparāyaṇaḥ | 2 jyotistagaḥparāyaṇaḥ | 3 jyotirjyotiṣparāyaṇaḥ | 4  
+tamastamaḥ parāpaṇaḥ | 1 tamojyotiṣparāyaṇaḥ | 2 jyotistagaḥparāyaṇaḥ | 3 jyotirjyotiṣparāyaṇaḥ | 4
+
 ||148||
 
 dṛṣṭadharmaḥ | 1 ihatraḥ | 2 amutraḥ | 3 ihajanmaḥ | 4 āyatyāṃ | 5 pārajanmikaḥ | 6 jātivyativṛttaṃ | 7 sāṃparāyikaḥ | 8 saṃparāyaḥ | 9 jātiparivartaḥ | 10 cyutiḥ | 11 cyāvanaṃ | 12 cyutisaṃkramaḥ | 13
 
 ||149||
 
-prāttaṃ | śayyāsanaṃ | 1 prāttavanaprasthā | 2 prāttaḥ | 3 araṇyaṃ | 4 kāttāraṃ | 5 vanaṃ | 6 upavanaṃ | 7  
+prāttaṃ | śayyāsanaṃ | 1 prāttavanaprasthā | 2 prāttaḥ | 3 araṇyaṃ | 4 kāttāraṃ | 5 vanaṃ | 6 upavanaṃ | 7
+
 ||150||
 
-gārhasthaḥ | 1 brahmacāryāśramaḥ | 2 vānaprasthaḥ | 3 bhaikṣukaḥ | 4  
+gārhasthaḥ | 1 brahmacāryāśramaḥ | 2 vānaprasthaḥ | 3 bhaikṣukaḥ | 4
+
 ||151||
 
 kampitaḥ | 1 prakampitaḥ | 2 saṃprakampitaḥ | 3 calitaḥ | 4 pracalitaḥ | 5 saṃpracalitaḥ | 6 vedhitaḥ | 7 pravedhitaḥ | 8 saṃpravedhitaḥ | 9 kṣubhitaḥ |10 prakṣubhitaḥ |11 saṃprakṣubhitaḥ | 12 raṇitaḥ | 13 praraṇitaḥ |14 saṃpraraṇitaḥ | 15 garjitaḥ | 16 pragarjitaḥ | 17 saṃpragarjitaḥ | 18 pūrvā digavanamati paścimā digunnamati | 19 paścimā digavanamati pūrvā digunnamati | 20 dakṣiṇā digavanamati uttarā digunnamati | 21 uttarā digavanamati dakṣiṇā digunnamati | 22 attādavanamati madhyādunnamati | 23 madhyādavanamati attādunnamati | 24 aprakampyaḥ | 25
 
 ||152||
 
-prabhāḥ | 1 raśmiḥ | 2 ālokaḥ | 3 marīciḥ | 4 aṃśuḥ | 5 tejaḥ | 6 jvālaḥ | 7 dyutiḥ | 8  
+prabhāḥ | 1 raśmiḥ | 2 ālokaḥ | 3 marīciḥ | 4 aṃśuḥ | 5 tejaḥ | 6 jvālaḥ | 7 dyutiḥ | 8
+
 ||153||
 
-sāhasracūḍiko lokadhātuḥ | 1 dvisāhasro madhyamo lokadhātuḥ | 2 trisāhasramahāsāhasro lokadhātuḥ | 3  
+sāhasracūḍiko lokadhātuḥ | 1 dvisāhasro madhyamo lokadhātuḥ | 2 trisāhasramahāsāhasro lokadhātuḥ | 3
+
 ||154||
 
 cāturdvīpako lokadhātuḥ | 1 pūrvavidehaḥ | 2 dehaḥ | 3 videhaḥ | 4 jambudvīpaḥ | 5 jambukhaṇḍaḥ | 6 cāmāraḥ | 7 avācāmaraḥ | 8 avaragodānīyaḥ | 9 śāṭhā | 10 uttaramatriṇaḥ | 11 uttarakuruḥ | 12 kuravaḥ |13 kauravaḥ | 14 lokadhātuḥ | 15 lujyata iti lokaḥ | 16 lokāttarikāḥ | 17 sarvalokadhātuprasaraḥ | 18 buddhaviṣayaḥ | 19 buddhakṣetraṃ | 20 sahālokadhātuḥ | 21 sukhavatī | 22 avamūrdhaḥ | 23 vyatyastaḥ | 24 tiryaglokadhātuḥ | 25
 
 ||155||
 
-kāmadhātuḥ |1 nūpadhātuḥ | 2 anūpyadhātuḥ | 3  
+kāmadhātuḥ |1 nūpadhātuḥ | 2 anūpyadhātuḥ | 3
+
 ||156||
 
-bhaumāḥ | 1 āttarikṣavāsinaḥ | 2 cāturmahārājakāyikāḥ | 3 trāyastriṃśāḥ | 4 yāmāḥ | 5 tuṣitāḥ| 6 nirmāṇaratayaḥ | 7 paramirnitavaśavartinaḥ | 8  
+bhaumāḥ | 1 āttarikṣavāsinaḥ | 2 cāturmahārājakāyikāḥ | 3 trāyastriṃśāḥ | 4 yāmāḥ | 5 tuṣitāḥ| 6 nirmāṇaratayaḥ | 7 paramirnitavaśavartinaḥ | 8
+
 ||157||
 
-brahmakāyikāḥ | 1 brahmapāriṣadyāḥ | 2 brahmapurohitāḥ| 3 mahābrahmāṇaḥ | 4  
+brahmakāyikāḥ | 1 brahmapāriṣadyāḥ | 2 brahmapurohitāḥ| 3 mahābrahmāṇaḥ | 4
+
 ||158||
 
-parīttābhāḥ | 1 apramāṇābhāḥ | 2 ābhāsvarāḥ | 3  
+parīttābhāḥ | 1 apramāṇābhāḥ | 2 ābhāsvarāḥ | 3
+
 ||159||
 
-parīttaśubhāḥ | 1 apramāṇaśubhāḥ | 2 śubhakṛtsnāḥ| 3  
+parīttaśubhāḥ | 1 apramāṇaśubhāḥ | 2 śubhakṛtsnāḥ| 3
+
 ||160||
 
-anabhrakāḥ | 1 puṇyaprasavāḥ | 2 vṛhatphalāḥ | 3  
+anabhrakāḥ | 1 puṇyaprasavāḥ | 2 vṛhatphalāḥ | 3
+
 ||161||
 
-avṛhāḥ | 1 atapāḥ | 2 sudṛśāḥ | 3 sudarśanāḥ | 4 akaniṣṭhāḥ | 5 aghaniṣṭhāḥ | 6 mahāmaheśvarāyatanaṃ | 7  
+avṛhāḥ | 1 atapāḥ | 2 sudṛśāḥ | 3 sudarśanāḥ | 4 akaniṣṭhāḥ | 5 aghaniṣṭhāḥ | 6 mahāmaheśvarāyatanaṃ | 7
+
 ||162||
 
-ākāśānattyāyatanaṃ | 1 vijñānānattyāyatanaṃ | 2 ākiñcanyāyatanaṃ | 3 naivasaṃjñānāsaṃjñāyatanaṃ | 4  
+ākāśānattyāyatanaṃ | 1 vijñānānattyāyatanaṃ | 2 ākiñcanyāyatanaṃ | 3 naivasaṃjñānāsaṃjñāyatanaṃ | 4
+
 ||163||
 
 brahmā hiraṇyagarbhaḥ | 1 brahmā sahāmpatiḥ | 2 aśvinī kumārī | 3 maheśvaraḥ | 4 mahādevaḥ | 5 śambhuḥ | 6 paśupatiḥ | 7 tripuravidhvaṃsakaḥ | 8 śūlapāṇiḥ | 9 tryambakaḥ | 10 śaṃkaraḥ | 11 smaraśatruḥ | 12 śarvaḥ | 13 rudraḥ | 14 īśvaraḥ | 15 viṣṇuḥ |16 kṛṣṇaḥ | 17 vāsudevaḥ | 18 kāmadevaḥ | 19 māraḥ | 20 sunirmāṇaratidevaputraḥ | 21 susīmadevaputraḥ | 22 saṃtuṣitadevaputraḥ | 23 suyāmadevaputraḥ | 24 śakrodevendraḥ | 25 daśaśatanayanaḥ | 26 śakraḥ | 27 kauśikaḥ | 28 śatakratuḥ | 29 puraṃdaraḥ | 30 lokapālaḥ | 31 vaiśravaṇaḥ | 32 dhṛtarāṣṭraḥ | 33 vinūḍhakaḥ | 34 vinūpākṣaḥ | 35 karoṭapāṇayo devāḥ | 36 mālādhārāḥ | 37 sadāmādā | 38 īśānaḥ | 39 nandraḥ | 40 yamaḥ | 41 naiṛtiḥ | 42 varuṇaḥ | 43 vāyuḥ | 44 kuveraḥ | 45 vaiśvānaraḥ | 46 kārttikeyaḥ | 47 mahākālaḥ | 48 nandikeśvaraḥ | 49 bhṛṅgiriṭiḥ | 50 vināekaḥ | 51 dhanadaḥ | 52 devī | 53 surabadhūḥ | 54 apsarā | 55 devakanyā | 56 durgādevī | 57 umā | 58 girisutā | 59 śacī | 60 vighnaḥ | 61
 
 ||164||
 
-ādityaḥ |1 somaḥ | 2 aṅgārakaḥ | 3 budhaḥ | 4 vṛhaspatiḥ | 5 śukraḥ | 6 śanaiścaraḥ | 7 rāhuḥ | 8 ketuḥ | 9  
+ādityaḥ |1 somaḥ | 2 aṅgārakaḥ | 3 budhaḥ | 4 vṛhaspatiḥ | 5 śukraḥ | 6 śanaiścaraḥ | 7 rāhuḥ | 8 ketuḥ | 9
+
 ||165||
 
 kṛttikā | 1 rohiṇī | 2 mṛgaśirāḥ | 3 ārdrā | 4 punarvasuḥ | 5 puṣyaḥ | 6 aśleṣā | 7 maghā | 8 pūrvaphalgunī | 9 uttaraphalgunī | 10 hastā | 11 citrā | 12 svātī | 13 viśākhā | 14 anurādhā | 15 jyeṣṭhā | 16 mūlaṃ | 17 pūrvāṣāḍhā | 18 uttarāṣāḍhā | 19 śravaṇaḥ | 20 abhijit | 21 śatabhiṣā | 22 dhaniṣṭhā | 23 pūrvabhādrapadā | 24 uttarabhādrapadā | 25 revatī | 26 aśvinī | 27 bharaṇī | 28
 
 ||166||
 
-devaḥ | 1 nāgaḥ | 2 yakṣaḥ | 3 gandharvaḥ | 4 asuraḥ | 5 daityaḥ | 6 garuḍaḥ | 7 kiṃnaraḥ | 8 mahoragaḥ | 9 kumbhāṇḍaḥ | 10  
+devaḥ | 1 nāgaḥ | 2 yakṣaḥ | 3 gandharvaḥ | 4 asuraḥ | 5 daityaḥ | 6 garuḍaḥ | 7 kiṃnaraḥ | 8 mahoragaḥ | 9 kumbhāṇḍaḥ | 10
+
 ||167||
 
 śaṅkhapālo nāgarājā | 1 karkoṭako nāgarājā | 2 kuliko nāgarājā | 3 padmo nāgarājā | 4 mahāvanmo nāgarājā | 5 vāsukirnāgarājā | 6 anatto nāgarājā | 7 takṣako nāgarājā | 8 varuṇo nāgarājā | 9 makaro nāgarājā | 10 sāgaro nāgarājā | 11 anavatapto nāgarājā | 12 piṅgalo nāgarājā | 13 nando nāgarājā | 14 subāhurnāgarājā | 15 nardano nāgarājā | 16 citrākṣo nāgarājā | 17 rāvaṇo nāgarājā | 18 pāṇḍurnāgarājā | 19 lambuko nāgarājā | 20 kṛmirnāgarājā | 21 śaṅkho nāgarājā | 22 pāṇḍarako nāgarājā | 23 kālo nāgarājā | 24 upakālo nāgarājā | 25 giriko nāgarājā | 26 avalo nāgarājā | 27 śaṃkāro nāgarājā | 28 bhāṇḍī nāgarājā |
@@ -725,7 +819,8 @@ dhṛtarāṣṭraḥ | 1 drumakiṃnaraprabhaḥ | 2 śucinetraratisaṃbhava�
 
 ||171||
 
-rāhuḥ | 1 vemacitraḥ | 2 śambaraḥ | 3 bandhiḥ | 4 vairocanaḥ | 5 dṛḍhavajraḥ | 6 citrāṅgaḥ |7 bṛhadāraḥ | 8 valavipulahetumatiḥ | 9 vatsaśrīsaṃbhavaḥ | 10 suvratasvaraḥ | 11  
+rāhuḥ | 1 vemacitraḥ | 2 śambaraḥ | 3 bandhiḥ | 4 vairocanaḥ | 5 dṛḍhavajraḥ | 6 citrāṅgaḥ |7 bṛhadāraḥ | 8 valavipulahetumatiḥ | 9 vatsaśrīsaṃbhavaḥ | 10 suvratasvaraḥ | 11
+
 ||172||
 
 mahāvegalabdhasthamā | 1 abhedyaratnacūḍaḥ | 2 vimalavegaśrīḥ | 3 anivartanīyacittabhūṣaṇaḥ | 4 mahāsāgaraprabhāgambhīradharaḥ | 5 dharmadṛḍhābhedyasunilambhaḥ | 6 vicitramauliśrīcūḍaḥ | 7 samattaspharaṇamukhadarśanaḥ | 8 samattavyūhasāgaracaryāvyavalokanaḥ | 9
@@ -756,7 +851,8 @@ tīrthyakaraḥ | 1 tīrthikaḥ | 2 ārāḍakālāmaḥ | 3 udrako rāgaputra�
 
 ||179||
 
-pūraṇaḥ kāśyapaḥ | 1 maskarī gośalīputraḥ | 2 sañjapī vairatīputraḥ | 3 ajitakeśakambalaḥ | 4 kakudaḥ kātyāyanaḥ | 5 nirgrantho jñātiputraḥ | 6  
+pūraṇaḥ kāśyapaḥ | 1 maskarī gośalīputraḥ | 2 sañjapī vairatīputraḥ | 3 ajitakeśakambalaḥ | 4 kakudaḥ kātyāyanaḥ | 5 nirgrantho jñātiputraḥ | 6
+
 ||180||
 
 mahāsaṃmataḥ | 1 rocaḥ | 2 kalyāṇaḥ | 3 varakalyāṇaḥ| 4 upoṣadhaḥ | 5 mūrdhagataḥ | 6 māndhātaḥ | 7 cāruḥ | 8 upacāruḥ | 9 cārumattaḥ | 10 muciḥ | 11 mucilindaḥ | 12 śakuniḥ | 13 mahāśakuniḥ | 14 kuśaḥ | 15 upakuśaḥ | 16 mahākuśaḥ | 17 sudarśanaḥ | 18 mahāsudarśanaḥ | 19 vāmakaḥ | 20 aṅgirāḥ | 21 bhṛguḥ | 22 meruḥ | 23 nyaṅkuḥ | 24 praṇādaḥ | 25 mahāpraṇādaḥ | 26 śaṃkaraḥ | 27 viśāṃpatiḥ | 28 sureṇuḥ | 29 bharataḥ | 30 mahādevaḥ | 31 nemiḥ | 32 bhīmaḥ | 33 bhīmarathaḥ | 34 śatarathaḥ | 35 daśarathāḥ | 36 pāñcālarājā | 37 kaliṅgarājā | 38 aśmakarājā | 39 kauravarājā | 40 kapālarājā | 41 geparājā | 42 magadharājā | 43 tāmaliptakarājā | 44 ikṣvākurnāma rājā | 45 vinūḍhakaḥ | 46 siṃhahanuḥ | 47 śuddhodanaḥ | 48 śuklodanaḥ | 49 droṇodanaḥ | 50 amṛtodanaḥ | 51 siddhārthaḥ | 52 nandaḥ | 53 tiṣyaḥ | 54 bhadrikaḥ | 55 mahānāmaḥ | 56 aniruddhaḥ | 57 ānandaḥ | 58 devadattaḥ | 59 rāhulaḥ | 60
@@ -771,14 +867,16 @@ svayaṃyānaṃ | 1 pratyudyānaṃ | 2 kalahajitaḥ |3 astrajitaḥ | 4 catur
 
 ||183||
 
-hastikāyaḥ | 1 aśvakāyaḥ | 2 rathakāyaḥ| 3 pattikāyaḥ | 4  
+hastikāyaḥ | 1 aśvakāyaḥ | 2 rathakāyaḥ| 3 pattikāyaḥ | 4
+
 ||184||
 
 rājā sahasrānīkaḥ | 1 rājā śatānīkaḥ | 2 rājā brahmadattaḥ | 3 rājā anattanemiḥ | 4 rājā bimbisāraḥ | 5 rājā pradyotaḥ | 6 rājā prasenajit | 7 udayanavatsarājā | 8 kṛkī rājā | 9 śreṇikaḥ |śraiṇyaḥ |10 aśokaḥ | 11 sātavāhanaḥ |12 kaniṣkaḥ | 13
 
 ||185||
 
-pāṇḍavāḥ | 1 yudhiṣṭhiraḥ | 2 bhīmasenaḥ | 3 nakulaḥ | 4 sahadevaḥ | 5 arjunaḥ | 6 karakarṇī | 7 hastiniyaṃsaḥ | 8 prakatirmātaṅgadārikā | 9 triśaṅkuḥ | 10 sthapatiḥ | 11 mṛgāramātā | 12  
+pāṇḍavāḥ | 1 yudhiṣṭhiraḥ | 2 bhīmasenaḥ | 3 nakulaḥ | 4 sahadevaḥ | 5 arjunaḥ | 6 karakarṇī | 7 hastiniyaṃsaḥ | 8 prakatirmātaṅgadārikā | 9 triśaṅkuḥ | 10 sthapatiḥ | 11 mṛgāramātā | 12
+
 ||186||
 
 rājā | 1 pārthivaḥ | 2 rājā kṣatriyo mūrdhābhiṣiktaḥ | 3 yuvarājā | 4 māṇḍalikarājā | 5 sāmattaḥ | 6 rājāmātyaḥ | 7 koṭvarājā | 8 matriparṣadadhyakṣaṃ | 9 mahāmātraḥ | 10 matrī | 11 amātyaḥ | 12 purohitaḥ | 13 rājānakaḥ | 14 daṇḍamukhyaḥ | 15 daṇḍanāyakaḥ | 16 senāpatiḥ | 17 vikṣepādhipatiḥ | 18 adhyakṣaḥ| 19 āṭavikaḥ | 20 attarvaśikaḥ | 21 sāṃdhivigrāhikaḥ | 22 gaṇanāpatiḥ |23 gaṇakamahāmātraḥ | 24 ākṣapaṭalikaḥ | 25 pratihāraḥ |26 dharmādhikaraṇaḥ | 27 pradeṣṭā | 28 nāyakaḥ | 29 aśvapatiḥ | 30 pīlupatiḥ | 31 gañjapatiḥ | 32 khambhīrayatiḥ | 33 narapatiḥ | 34 koṭvapālaḥ | 35 attapālaḥ| 36 durgapālaḥ |
@@ -809,10 +907,12 @@ kāyaḥ | 1 śarīraṃ | 2 gātraṃ | 3 kaḍevaraṃ | 4 śiraḥ | 5 mastak
 
 ||190||
 
-kalalaṃ | 1 arbudaṃ| 2 peśī | 3 dhanaḥ | 4 praśākhā | 5  
+kalalaṃ | 1 arbudaṃ| 2 peśī | 3 dhanaḥ | 4 praśākhā | 5
+
 ||191||
 
-vayaḥ |1 garbhanūyaḥ | 2 bālaḥ | 3 lāḍikaḥ | 4 kumāraḥ| 5 taruṇaḥ |6 yauvanaṃ | 7 yuvā | 8 dahraḥ | 9 yuvatiḥ | 10 kumārī | 11  
+vayaḥ |1 garbhanūyaḥ | 2 bālaḥ | 3 lāḍikaḥ | 4 kumāraḥ| 5 taruṇaḥ |6 yauvanaṃ | 7 yuvā | 8 dahraḥ | 9 yuvatiḥ | 10 kumārī | 11
+
 ||192||
 
 kubjaḥ | 1 jīrṇatā | 2 valīpracuratā | 3 pālityaṃ | 4 daṇḍa avaṣṭambhanatā | 5 khālityaṃ | 6 kāmaḥ | 7 kharukharāvasaktakaṇṭhaḥ | 8 prāgbhāreṇa kāyena daṇḍamavaṣṭabdhaḥ | 9 dhamanīsaṃtatagājñaḥ | 10 jīrṇaḥ | 11 vṛddhaḥ |12 mahachākaḥ | 13 gatayauvanaḥ |14 valīnicitakāyaḥ | 15 vibhugnaḥ |16 āturaḥ |17
@@ -877,10 +977,11 @@ dravyaṃ | 1 guṇaḥ | 2 karma | 3 viśeṣaḥ | 4 sāmānyaṃ | 4 sāmavā
 
 ||204||
 
-aitihyaṃ | 1 prātibhaṃ | 2  
+aitihyaṃ | 1 prātibhaṃ | 2
+
 ||205||
 
-ātmagrāhaḥ | 1 ekatvagrāhaḥ | 2 kartṛtvagrāhaḥ | 3 piṇḍagrāhaḥ | 4 dṛṣṭipraskāttaḥ | 5 dṛṣṭigahanaṃ| 6 dṛṣṭikāttāraṃ | 7 viṣamadṛṣṭiḥ | 8 kudṛṣṭiḥ| 9 driṣṭisaṃkaṭaḥ| 10 dṛṣṭikṛtaṃ | 11 dṛṣṭigataṃ | 12
+ātmagrāhaḥ | 1 ekatvagrāhaḥ | 2 kartṛtvagrāhaḥ | 3 piṇḍagrāhaḥ | 4 dṛṣṭipraskāttaḥ | 5 dṛṣṭigahanaṃ| 6 dṛṣṭikāttāraṃ | 7 viṣamadṛṣṭiḥ | 8 kudṛṣṭiḥ| 9 drriṣṭisaṃkaṭaḥ| 10 dṛṣṭikṛtaṃ | 11 dṛṣṭigataṃ | 12
 
 ||206 ||
 
@@ -888,7 +989,8 @@ aitihyaṃ | 1 prātibhaṃ | 2
 
 ||207||
 
-ātmā | 1 sattvaḥ | 2 jīvaḥ | 3 jattuḥ | 4 poṣaḥ | 5 puruṣaḥ | 6 pudgalaḥ | 7 manujaḥ | 8 mānavaḥ | 9 kārakaḥ | 10 vedakaṣḥ | 12 janakaḥ | 13 paśyakaḥ | 14 utthāpakaḥ | 15 samutthāpakaḥ | 16  
+ātmā | 1 sattvaḥ | 2 jīvaḥ | 3 jattuḥ | 4 poṣaḥ | 5 puruṣaḥ | 6 pudgalaḥ | 7 manujaḥ | 8 mānavaḥ | 9 kārakaḥ | 10 vedakaṣḥ | 12 janakaḥ | 13 paśyakaḥ | 14 utthāpakaḥ | 15 samutthāpakaḥ | 16
+
 ||208||
 
 nūpamātmā svāmivat | 1 nūpavānātmā alaṃkāravat | 2 ātmīyaṃ nūpaṃ bhṛyavat | 3 nūpe ātmā bhājanavat | 4 vedanātmā | 5 vedanāvānātmā | 6 ātmīyā vedanā | 7 vedanāyāmātmā | 8 saṃjñātmā | 9 saṃjñāvānātmā | 10 ātmīyā saṃjñā | 11 saṃjñāyāmātmā |12 saṃskārā ātmā | 13 saṃskāravānātmā | 14 ātmīyāḥ saṃskārāḥ | 15 saṃskāreātmā | 16 vijñanamātmā | 17 vijñānavānātmā | 18 ātmīyaṃ | vijñānaṃ | 19 vijñāne ātmā | 20
@@ -899,25 +1001,22 @@ sūtraṃ | 1 dhātuḥ | 2 nipātaḥ | 3 anyākhyānaṃ | 4 upasargaḥ | 5 v
 
 ||210||
 
-vṛkṣaḥ vṛkṣau vṛkṣāḥ
+vṛkṣaḥ vṛkṣau vṛkṣāḥ  
+vṛkṣaṃ vṛkṣau vṛkṣāṃ  
+vṛkṣeṇa vṛkṣābhyāṃ vṛkṣeḥ  
+vṛkṣāya vṛkṣābhyāṃ vṛkṣebhyaḥ  
+vṛkṣāt vṛkṣābhyāṃ vṛkṣebhyaḥ  
+vṛkṣasya vṛkṣayoḥ vṛksāṇāṃ  
+vṛkṣe vṛkṣayoḥ vṛkṣeṣu
 
-vṛkṣaṃ vṛkṣau vṛkṣāṃ
-
-vṛkṣeṇa vṛkṣābhyāṃ vṛkṣeḥ
-
-vṛkṣāya vṛkṣābhyāṃ vṛkṣebhyaḥ
-
-vṛkṣāt vṛkṣābhyāṃ vṛkṣebhyaḥ
-
-vṛkṣasya vṛkṣayoḥ vṛksāṇāṃ
-
-vṛkṣe vṛkṣayoḥ vṛkṣeṣu  
 ||211||
 
-durgatiḥ | 1 apāyaḥ | 2 vinipātaḥ | 3 narakaḥ | 4 yamalokaḥ | 5 pitṛviṣayaḥ | 6 tiryagyonigataḥ | 7  
+durgatiḥ | 1 apāyaḥ | 2 vinipātaḥ | 3 narakaḥ | 4 yamalokaḥ | 5 pitṛviṣayaḥ | 6 tiryagyonigataḥ | 7
+
 ||212||
 
-pretaḥ | 1 kumbhāṇḍaḥ | 2 piśācaḥ | 3 bhūtaḥ | 4 pūtanaḥ | 5 kaṭapūtanaḥ | 6 unmadaḥ | 7 skandaḥ | 8 apasmāraḥ | 9 chāpā | 10 rākṣasaḥ | 11 revatīgrahaḥ | 12 śakunigrahaḥ | 13 brahmarakṣasaḥ | 14  
+pretaḥ | 1 kumbhāṇḍaḥ | 2 piśācaḥ | 3 bhūtaḥ | 4 pūtanaḥ | 5 kaṭapūtanaḥ | 6 unmadaḥ | 7 skandaḥ | 8 apasmāraḥ | 9 chāpā | 10 rākṣasaḥ | 11 revatīgrahaḥ | 12 śakunigrahaḥ | 13 brahmarakṣasaḥ | 14
+
 ||213||
 
 siṃhājāneyaḥ | 1 airāvaṇahastī | 2 hastyājāneyaḥ | 3 kanthakaḥ | 4 aśvājāneyaḥ | 5 valāhakāśvarājā | 6 śvāpadaḥ | 7 siṃhaḥ | 8 śārdūlaḥ| 9 vyāgraḥ | 10 dvoṣī | 11 ṛkṣaḥ |12 bhachukaḥ | 13 tarakṣuḥ | 14 vṛkaḥ | 15 sṛgālaḥ | 16 bheruṇḍakaḥ | 17 lomāśī | 18 kroṣṭakaḥ | 19 biḍālaḥ | 20 mārjaraḥ | 21 nakulaḥ | 22 mṛgaḥ | 23 gaṇḍaḥ | 24 varāhaḥ | 25 āraṇyavarāhaḥ | 26 hariṇaḥ | 27 gaurakharaḥ | 28 ghoṭakamṛgaḥ | 29 śarabhaḥ | 30 śaśaḥ | 31 paśuḥ | 32 hastī | 33 kuñjaraḥ | 34 kariṇī | 35 kareṇuḥ | 36 aśvaḥ | 37 haṣaḥ | 38 turaṃgaḥ | 39 vaḍavā | 40 uṣṭraḥ | 41 camaraḥ | 42 gauḥ | 43 kalabhaḥ | 44 mahiṣaḥ |
@@ -930,7 +1029,8 @@ siṃhājāneyaḥ | 1 airāvaṇahastī | 2 hastyājāneyaḥ | 3 kanthakaḥ |
 
 ||214||
 
-saṃjīvaḥ | 1 kālasūtraḥ | 2 saṃghātaḥ | 3 rauravaḥ | 4 mahārauravaḥ | 5 tapanaḥ | 6 pratāpanaḥ | 7 avīciḥ | 8  
+saṃjīvaḥ | 1 kālasūtraḥ | 2 saṃghātaḥ | 3 rauravaḥ | 4 mahārauravaḥ | 5 tapanaḥ | 6 pratāpanaḥ | 7 avīciḥ | 8
+
 ||215||
 
 arbudaḥ | 1 nirarbudaḥ | 2 aṭaṭaḥ | 3 hahavaḥ | 4 duduvaḥ | 5 utpalaḥ | 6 padmaḥ | 7 mahāpadmaḥ | 8 kukūlaṃ | 9 kuṇayaṃ | 10 kṣuradhāraḥ | 11 asidhāraḥ | 12 ayaḥśalmalīvanaṃ | 13 asipatnavanaṃ | 14 ayoguḍaḥ | 15 pratyekanarakaḥ | 16 saṃchidyate | 17 bhindatti | 18 viśīryate | 19 nyuṭkuṭā nāma prāṇī | 20 ayastuṇḍanāmāno vāyasāḥ | 21 mastakaṃ nirlikhatti | 22 ārtasvaraṃ krandati | 23 dhāvati | 24
@@ -949,17 +1049,20 @@ nartakaḥ | 1 naṭaḥ | 2 bherī | 3 mṛdaṅgaḥ | 4 dundubhiḥ | 5 muraj
 
 ||219 ||
 
-madhyamaḥ | 1 ṛṣabhaḥ | 2 gandhāraḥ | 3 ṣaḍjaḥ | 4 pañcamaḥ | 5 dhaivataḥ | 6 niṣādaḥ | 7  
+madhyamaḥ | 1 ṛṣabhaḥ | 2 gandhāraḥ | 3 ṣaḍjaḥ | 4 pañcamaḥ | 5 dhaivataḥ | 6 niṣādaḥ | 7
+
 ||220||
 
-śṛṅgāraḥ | 1 vīraḥ | 2 bībhatsaḥ | 3 raudraṃ | 4 hāsyaṃ | 6 bhayānakaḥ | 6 karuṇā | 7 adbhutaḥ | 8 śāttaḥ | 9 tāṇḍavaḥ | 10  
+śṛṅgāraḥ | 1 vīraḥ | 2 bībhatsaḥ | 3 raudraṃ | 4 hāsyaṃ | 6 bhayānakaḥ | 6 karuṇā | 7 adbhutaḥ | 8 śāttaḥ | 9 tāṇḍavaḥ | 10
+
 ||221||
 
 ṛgvedaḥ | 1 yajurvedaḥ | 2 sāmavedaḥ | 3 atharvavedaḥ | 4 nirghaṇṭuḥ | 5 kaiṭabhaḥ | 6 āyurvedaḥ | 7 vastuvidyā | 8 adramaṇividyā | 9 śilpādhyāyaḥ | 10 vāyasavidyā | 11 śakunavidyā | 12 jyotirvidyā | 13 sāmudralakṣaṇaṃ | 14 aśvameghayajñaḥ | 15 puruṣameghayajñaḥ | 16 yājñā iṣṭiḥ | 17
 
 ||222||
 
-yajanaṃ | 1 yājanaṃ | 2 adhyayanaṃ | 3 adhyāyanaṃ | 4 dānaṃ | 5 pratigrahaḥ | 6  
+yajanaṃ | 1 yājanaṃ | 2 adhyayanaṃ | 3 adhyāyanaṃ | 4 dānaṃ | 5 pratigrahaḥ | 6
+
 ||223||
 
 anekaṃ | 1 vargaṃ | 2 nicayaḥ | 3 sainyaṃ | 4 senā | 5 pūgaḥ | 6 gaṇaḥ | 7 saṃghaḥ | 8 vṛndaḥ | 9 bhūyiṣṭhaḥ | 10 saṃkhyāmapi 11 kalāmapi | 12 gaṇanāmapi | 13 upamāmapi | 14 upaniṣadamapi | 15 nopaiti | 16 na kṣamate | 17 lakṣyaṃ | 18 senākathā | 19 kāṇḍamūrdhamukhaṃ kṣipta | 20 svargopagaḥ | 21 gacchati | 22 āgacchati | 23 āgamanirgamau | 24 pratikragati | 25 atikramati | 26 apratyudāvartanīyaḥ |27 apakramitavyaṃ | 28 saṃnikṛṣṭaḥ | 29 viprakṛṣṭaḥ | 30 saṃcarati | 31 upasaryati | 32 anuyātrikāḥ | 33 pratyudāvṛttaḥ |34 pārāyaṇaṃ | 35 bhrāmayatti | 36 āsannībhūtaḥ | 37 apratinirvāti | 38 uparataḥ |
@@ -1000,14 +1103,16 @@ koṭṭaḥ |1 durgaḥ | 2 pūrvajinādhyuṣitaṃ | 3 vaijayattaḥ | prās�
 
 ||227||
 
-rathaḥ | 1 śakaṭaḥ | 2 akṣaḥ| 3 cakraṃ | 4 nābhiḥ | 5 araḥ | 6 nemiḥ | 7 īṣā | 8 raśmiḥ | 9 yugaḥ | 10 halaḥ | 11 haladaṇḍaḥ | 12 halavaṃśaḥ | 13 sphālaḥ | 14 lāṅgalaṃ |15 kṛṣati | 16  
+rathaḥ | 1 śakaṭaḥ | 2 akṣaḥ| 3 cakraṃ | 4 nābhiḥ | 5 araḥ | 6 nemiḥ | 7 īṣā | 8 raśmiḥ | 9 yugaḥ | 10 halaḥ | 11 haladaṇḍaḥ | 12 halavaṃśaḥ | 13 sphālaḥ | 14 lāṅgalaṃ |15 kṛṣati | 16
+
 ||228||
 
 rājabhāṣaḥ | 1 mudraḥ | 2 masūraḥ | 3 māṣaḥ | 4 makuṣṭaḥ | 5 kalāvaḥ | 6 vartuliḥ | 7 caṇakaḥ | 8 tilaḥ | 9 śāliḥ | 10 aṇuphalaḥ | 11 sarṣapaḥ |12 yavaḥ | 13 godhūmaḥ | 14 priyaṅguḥ | 15 kaṅguḥ | 16 taṇḍulaḥ | 17 rājikā | 18 atasī | 19 eraṇḍaḥ | 20 śyāmākaṃ | 21 vachāḥ | 22 kāraṇḍavaḥ | 23 kodravaḥ | 24
 
 ||229||
 
-mahāmahaḥ | 1 jātimahaḥ | 2 jaṭāmahaḥ | 3 cūḍāmahaḥ | 4 pañcavārṣikamahaḥ | 5 ṣaḍvārṣikamahaḥ | 6 kuṭimahah | 7 utsavaḥ | 8 parva | 9  
+mahāmahaḥ | 1 jātimahaḥ | 2 jaṭāmahaḥ | 3 cūḍāmahaḥ | 4 pañcavārṣikamahaḥ | 5 ṣaḍvārṣikamahaḥ | 6 kuṭimahah | 7 utsavaḥ | 8 parva | 9
+
 ||230||
 
 dhṛtaṃ | 1 sarpirmaṇḍaḥ | 2 navanītaṃ | 3 kṣīraṃ | 4 dadhi | 5 gholaṃ | 6 annaṃ | 7 pānaṃ |8 kilāḍaḥ | 9 pīyūṣaṃ | 10 dadhimaṇḍaḥ |11 ārdrakaṃ | 12 ikṣuḥ | 13 guḍaḥ | 14 saktuḥ |15 kaṇikaḥ | 16 laḍukaṃ |17 maṇḍaḥ | 18 peyaḥ | 19 pejāḥ | 20 temanaṃ | 21 vyañjanaṃ | 22 sūpaḥ | 23 kṛsaraḥ | 24 parivyayaḥ | 25 veśavāraḥ | 26 lavaṇaṃ | 27 śuṣṭhī | 28 amlaḥ | 29 śulukaḥ | 30 cukraṃ| 31 dāḍimaṃ | 32 drākṣā | 33 pakkarasaḥ | 34 drākṣāpānakaṃ | 35 mṛdvīkā | 36 surā | 37 maireyaṃ | 38 śīdhuḥ | 39 kañjikā | 40 kiṇṭhaṃ | 41 snigdhaḥ | 42 mākṣikaṃ | 43 madhu | 44 bhrāmaraṃ | 45 kṣaudraṃ | 46 aneḍakaṃ | 47 āluḥ |48 laśunaḥ |
@@ -1036,7 +1141,8 @@ vaidūryaṃ| inddramīlaṃ | 2 marakataṃ | 3 padmarāgaḥ | 4 pravāḍaḥ
 
 ||236||
 
-dakṣiṇāvartaśaṅkhaḥ | 1 śaṅkha | 2 śuktikā | 3 kapardikā | 4 voṇḍaḥ| 5 abhrakaṃ | 6 khaṭikā | 7 pralepakaḥ | 8  
+dakṣiṇāvartaśaṅkhaḥ | 1 śaṅkha | 2 śuktikā | 3 kapardikā | 4 voṇḍaḥ| 5 abhrakaṃ | 6 khaṭikā | 7 pralepakaḥ | 8
+
 ||237||
 
 alaṃkāraḥ | 1 ābharaṇaṃ | 2 vyūhaḥ | 3 vibhūṣaṇaṃ | 4 maṇdanaṃ | 5 hemaniṣkaḥ | 6 maṇiḥ | 7 kaṭakaṃ | 8 valayaṃ| 9 keyūraṃ | 10 aṅgadaḥ | 11 hāraḥ | 12 ardhahāraḥ | 13 nūpuraṃ | 14 kuṇḍalaṃ | 15 mukuṭaṃ | 16 kirīṭi | 17 mauliḥ | 18 paṭaḥ | 19 harṣaḥ| 20 parihāṭakaṃ | 21 tilakaṃ | 22 karṇikaṃ | 23 candrakaṃ | 24 nakulakaḥ | 25 mudrikā | 26 aṅgulīyakaṃ | 27 valakaṃ | 28 pariharakaṃ | 29 tālakaṃ | 30 pārśvasūtrakaṃ | 31 valitakaḥ | 32 niṣkaḥ | 33 mekhalā | 34 raśanā | 35 kāñcī | 36 suvarṇasūtraṃ | 37 goṇāsikaṃ | 38 suvarṇadāma | 39 hastābharaṇaṃ | 40 pādābharaṇaṃ | 41 mūrdhābharaṇaṃ | 42 kaṇṭhābharaṇaṃ |
@@ -1063,10 +1169,12 @@ bisaṃ | 1 vṛttaṃ | 2 mṛṇālaṃ | 3 nālaṃ | 4 daṇḍaḥ| 5 patna
 
 ||242||
 
-śakaṭacakrapramāṇaṃ | 1 caiḍūryadaṇḍaḥ| 2 indranīlakarkaṭikā | 3 aśmagarbhakesaraṃ | 4 guggulaḥ | 5 śālūkaṃ | 6  
+śakaṭacakrapramāṇaṃ | 1 caiḍūryadaṇḍaḥ| 2 indranīlakarkaṭikā | 3 aśmagarbhakesaraṃ | 4 guggulaḥ | 5 śālūkaṃ | 6
+
 ||243||
 
-vayanaṃ | 1 tagaraṃ | 2 candanaṃ | 3 agaruḥ | 4 turuṣkaḥ | 5 kṛṣāgaruḥ | 6 tamālapatnaṃ | 7 uragasāracandanaṃ | 8 kālānusāricandanaṃ | 9 karpūraṃ | 10 kuṅkumaṃ | 11 kunduruḥ | 12 sarjaramaḥ |13  
+vayanaṃ | 1 tagaraṃ | 2 candanaṃ | 3 agaruḥ | 4 turuṣkaḥ | 5 kṛṣāgaruḥ | 6 tamālapatnaṃ | 7 uragasāracandanaṃ | 8 kālānusāricandanaṃ | 9 karpūraṃ | 10 kuṅkumaṃ | 11 kunduruḥ | 12 sarjaramaḥ |13
+
 ||244||
 
 dharmaparyāyaḥ | 1 ardhatrayodaśaśatāni | 2 nānābuddhakṣetrasaṃnipatitā | 3 mahatā ca bodhisattvagaṇena sārdhaṃ | 4 saṃbahulāḥ| 5 evaṃpramukhāḥ | 6 gaṇapramukhaḥ | 7 pūrvaṃgamaḥ | 8 sārdhaṃ | 9 vividhasaṃmodanakathāmupasaāṃskṛtya | 10 parivṛtaḥ |11 puraskṛtaḥ | 12 triḥpradakṣiṇīkṛtya | 13 ekāṃśamuttarāsaṅgaṃ kṛtvā | 14 dakṣiṇaṃ jānamuṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya | 15 yena bhagavāṃstenāñjaliṃ praṇamya | 16 tasminparṣatsaṃnipāte | 17 nyaṣīdat | 18 tena khalu punaḥ samayena | 19 siṃhāsanaṃ prajñāpapatti | 20 nyasīdatparyaṅkamābhujya | 21 alpābādhatā | 22 alpātaṅkatā | 23 yātrā | 24 laghūtthānatā |
@@ -1201,7 +1309,8 @@ paramāṇuḥ | 1 aṇuḥ | 2 loharajaḥ | 3 abrajaḥ | 4 śaśarajaḥ | 5 
 
 ||252||
 
-prākṛtahastibalaṃ| 1 gandhahastibalaṃ| 2 mahānagrabalaṃ | 3 varāṅgabalaṃ | 4 praskandibalaṃ | 5 cāṇūrabalaṃ | 6 nārāyaṇabalaṃ | 7  
+prākṛtahastibalaṃ| 1 gandhahastibalaṃ| 2 mahānagrabalaṃ | 3 varāṅgabalaṃ | 4 praskandibalaṃ | 5 cāṇūrabalaṃ | 6 nārāyaṇabalaṃ | 7
+
 ||253||
 
 kālaḥ | 1 velā | 2 samayaḥ | 3 kṣaṇaṃ | 4 lavaḥ | 5 muhūrtaḥ | 6 ṛgiti | 7 aṭiti | 8 samanattaraṃ | 9 acchaṭāsaṃghātamātraṃ| 10 rajanī | 11 praśāttārātriḥ | 12 pūrvarātraḥ |13 apararātraḥ | 14 prathame yāme | 15 madhyame yāme | 16 paścime yāme | 17 praharaḥ |18 tasyā eva rātryā atyayena | 19 candra udāgacchat | 20 aruṇodrataṃ | 21 ghaṭikā | 22 nāḍī | 23 prathamapraharaḥ | 24 dvitīyapraharaḥ | 25 tṛtīyaḥ praharaḥ | 26 caturthaḥ praharaḥ| 27 pañcamapraharaḥ | 28 sūryodayaḥ | 29 divasaḥ | 30 pūrvāhṇaḥ | 31 madhyāhṇaḥ | 32 aparāhṇaḥ | 33 sāyāhnaḥ | 34 ahorātraṃ | 35 vasataḥ | 36 grīṣmaḥ | 37 varṣā |
@@ -1220,17 +1329,20 @@ saṃghasaṃgrahāya | 1 saṃghasuṣṭhutāyai | 2 saṃghasya sparśavihār
 
 ||256||
 
-catvāraḥ pārājikā dharmāḥ | 1 trayodaśaḥ saṃghāvaśeṣāḥ | 2 pāpattikāḥ | 3 catvārarprātadeśanīyāḥ | 4 saṃbahulāḥ śaikṣadharmāḥ | 5  
+catvāraḥ pārājikā dharmāḥ | 1 trayodaśaḥ saṃghāvaśeṣāḥ | 2 pāpattikāḥ | 3 catvārarprātadeśanīyāḥ | 4 saṃbahulāḥ śaikṣadharmāḥ | 5
+
 ||257||
 
-abrahmācryaṃ | 1 adattādānaṃ | 2 badhaḥ |3 uttaramanuṣyadharmapralāpaḥ | 4  
+abrahmācryaṃ | 1 adattādānaṃ | 2 badhaḥ |3 uttaramanuṣyadharmapralāpaḥ | 4
+
 ||258||
 
 śukravisṛṣṭiḥ| 1 kāyasaṃsargaḥ | 2 maithunābhāṣaṇaṃ| 3 paricaryāsaṃvarṇanaṃ | 4 saṃcaritraṃ | 5 kuṭikā | 6 mahachākaḥ| 7 amūlakaṃ | 8 laiśikaṃ | 9 saṃghabhedaḥ | 10 tadanuvartakaḥ | 11 kuladūṣakaḥ | 12 daurvacasyaṃ | 13
 
 ||259||
 
-dvāvaniyatau | 1  
+dvāvaniyatau | 1
+
 ||260||
 
 naisargikāḥ pāpattikāḥ | 1 prathamaṃ daśakaṃ | 2 dhāraṇaṃ | 3 vipravāsaḥ | 4 nikṣepaḥ | 5 dhāvanaṃ | 6 pratigrahaḥ | 7 pācñā | 8 sāttarottaraṃ | 9 caitanakāni | 10 pratyekaṃ | 11 preṣaṇaṃ | 12 dvitīyaṃ daśakaṃ | 13 kauśeyaṃ | 14 śuddhakakālakānāṃ | 15 dvibhagaḥ | 16 ṣaḍvarṣāṇi | 17 vitastiḥ | 18 adhvorṇoḍhiḥ | 19 ūrṇāparikarmaṇaḥ | 20 jātanūparajatasparśanaṃ | 21 nūpikavyavahāraḥ | 22 krayavikrayaḥ | 23
@@ -1255,7 +1367,8 @@ kulacaryā | 85 rājakularātricaryā | 86 śikṣāpadadravyatāvyavacāraḥ |
 
 ||262||
 
-pratideśanīyāni |1 bhikṣuṇīpiṇḍakagrahaṇaṃ | 2 paṅktivaiṣamyavādānivāritabhuktiḥ | 3 kulaśikṣābhaṅgapravṛttiḥ | 4 vanavicayagataṃ | 5  
+pratideśanīyāni |1 bhikṣuṇīpiṇḍakagrahaṇaṃ | 2 paṅktivaiṣamyavādānivāritabhuktiḥ | 3 kulaśikṣābhaṅgapravṛttiḥ | 4 vanavicayagataṃ | 5
+
 ||236||
 
 nivāsanena sapta | 1 parimaṇḍalanivāsanaṃ | 2 nātyutkṛṣṭaṃ | 3 nātyapakṛṣṭaṃ | 4 na hastituṇḍāvalambitaṃ | 5 tālavṛndakaṃ | 6 na kulmāṣapiṇḍakaṃ | 7 na nāgaśīrṣaka nivāsanaṃ nivāsayiṣyāmīti śikṣā karaṇīyā | 8 nātyutkṛṣṭaṃ cīvaraṃ | 9 nātyapakṛṣṭaṃ cīvaraṃ | 10 parimaṇḍalacīvarasusaṃvṛtaḥ | 11 supratichannāḥ | 12 susaṃvṛtāḥ | 13 alpaśabdāḥ | 14 anutkṣiptacakṣuṣaḥ | 15 yugamātradarśinaḥ | 16 nodgruṇṭhikayā | 17 notkṛṣṭikayā | 18 notsaktikayā | 19 nodyastikayā | 20 na paryastikayā | 21 noṭṭaṅkikayā | 22 nojjaṅkikayā | 23 nochāṅgikayā | 24 notkuṭukikayā | 25 na skambhākṛtāḥ | 26 na kāyapracālakaṃ |
@@ -1272,7 +1385,8 @@ nivāsanena sapta | 1 parimaṇḍalanivāsanaṃ | 2 nātyutkṛṣṭaṃ | 3 
 
 ||264||
 
-saṃmukhavinayaḥ | 1 smṛtivinayaḥ | 2 amūḍhavinayaḥ| 3 padbhūyasikīyaḥ | 4 tatsvabhavaiṣīyaḥ | 5 tṛṇastārakaḥ |6 pratijñākārakaḥ | 7  
+saṃmukhavinayaḥ | 1 smṛtivinayaḥ | 2 amūḍhavinayaḥ| 3 padbhūyasikīyaḥ | 4 tatsvabhavaiṣīyaḥ | 5 tṛṇastārakaḥ |6 pratijñākārakaḥ | 7
+
 ||265||
 
 vinayātisāriṇī | 1 deśanā karaṇīyā | 2 saṃvarakaraṇīyā | 3 tarjanīyaṃ | 4 nigarhaṇīyaṃ |5 pravāsanīyaṃ | 6 pratisaṃharaṇīyaṃ | 7 utkṣepaṇīyaṃ | 8 nāśanīyaṃ | 9 āpattivyutthānaṃ | 10 parivāsaḥ | 11 mūlaparivāsaḥ | 12 mūlāpakarṣaparivāsaḥ | 13 mānāpyaṃ | 14 mūlamānāpyaṃ | 15 mūlāpakarṣamānāpyaṃ | 16 cīrṇamānāpyaṃ | 17 ābarhaṇaṃ | 18 chandapariśuddhiḥ | 19
@@ -1291,7 +1405,8 @@ prāṇātipātaviratiḥ | 1 adattādānaviratiḥ | 2 abrahmacaryaviratiḥ | 
 
 ||269||
 
-ākruṣṭena na pratyākroṣtavyaṃ| 1 roṣitena na pratiroṣitavyaṃ | 2 bhaṇḍitena na pratibhaṇḍitavyaṃ | 3 tāḍitena na pratitāḍitavyaṃ| 4  
+ākruṣṭena na pratyākroṣtavyaṃ| 1 roṣitena na pratiroṣitavyaṃ | 2 bhaṇḍitena na pratibhaṇḍitavyaṃ | 3 tāḍitena na pratitāḍitavyaṃ| 4
+
 ||270||
 
 pravrajitaḥ | 1 upasaṃpannaḥ | 2 śramaṇaḥ | 3 bhikṣuḥ | 4 bhikṣuṇī | 5 śrāmaṇeraḥ | 6 śrāmaṇerikā | 7 śikṣamāṇaḥ| 8 mahachākaḥ | 9 śikṣādattakaḥ |10 upāsakaḥ | 11 upāsikā | 12 poṣadhikaḥ | 13 upādhyāyaḥ| 14 ācāryaḥ | 15 karmakāraḥ| 16 raho'nuśāsakaḥ | 17 niśrayadāyakaḥ | 18 pāṭhācāryaḥ | 19 sthaviraḥ | 20 dahraḥ | 21 navakarmikaḥ | 22 vaipāvṛtyakaraḥ | 23 śiṣyaḥ | 24 praśiṣyaḥ | 25 attevāsī | 26 paścācchramaṇaḥ | 27 madhyaḥ | 28 navakaḥ | 29 vṛddhāttaḥ | 30 navāttaḥ | 31 naivāsikaḥ | 32 āgattukaḥ | 33 gamikaḥ | 34 āgamikaḥ| 35 kālapātrikaḥ |36 saṃjñābhikṣuḥ | 37 pratijñābhikṣuḥ |38 bhikṣuta iti bhikṣuḥ | 39 bhinnakleśatvādbhikṣuḥ | 40 jñāpticaturthakarmaṇopasaṃpanno bhikṣuḥ | 41
@@ -1334,14 +1449,16 @@ pravrajyāvastu | 1 poṣadhavastu | 2 varṣāvastu | 3 pravāraṇavastu | 4 k
 
 ||277||
 
-saṃghakalpaḥ | 1 pudgalakalpaḥ| 2 parisrāvakalpaḥ| 3 ahorātrakalpaḥ | 4 udapānakalpaḥ| 5  
+saṃghakalpaḥ | 1 pudgalakalpaḥ| 2 parisrāvakalpaḥ| 3 ahorātrakalpaḥ | 4 udapānakalpaḥ| 5
+
 ||278||
 
 abhikṣuḥ| 1 aśramaṇaḥ| 2 aśākyaputrīyaḥ | 3 dhvasyate bhikṣubhāvāt | 4 hatamasya bhavati śrāmaṇyaṃ| 5 dhvastaṃ | 6 mathitaṃ | 7 patitaṃ | 8 parajitaṃ | 9 apratyudvāryamasya bhavati śrāmaṇyaṃ | 10 tadyathā tālo mastakacchinnaḥ| 11 abhavyo haritatvāya | 12 duḥśīlaḥ | 13 pāpadharmaḥ | 14 attapūti avasrutaḥ| 15 kaśaṃbakajātaḥ| 16 śaṅkhasvarasamācāraḥ | 17 aśramaṇaḥ śramaṇapratijñāḥ| 18 abrahmacārī brahmacārīpratijñāḥ| 19 śīlavipannaḥ | 20 dṛṣṭivipannaḥ| 21 ācāravipannaḥ| 22 ājīvavipanaḥ| 23 śikṣābhraṣṭaḥ | 24
 
 ||279||
 
-gandhakuṭī | 1 vihāraḥ| 2 layanaṃ | 3 varṣakaḥ | 4 gaṇḍī | 5 gaṇḍīkoṭanakaṃ | 6 velāskraṃ | 7  
+gandhakuṭī | 1 vihāraḥ| 2 layanaṃ | 3 varṣakaḥ | 4 gaṇḍī | 5 gaṇḍīkoṭanakaṃ | 6 velāskraṃ | 7
+
 ||280||
 
 aurṇakavāsaḥ| 1 śāṇakaṃ | 2 kṣaumakaṃ | 3 dīkūlakaṃ | 4 koṭambakaṃ| 5 karpāskaṃ | 6 kauśeyakaṃ | 7 aṃśukaṃ | 8 paṭṭakaṃ | 9 paṭaḥ | 10 paṭakaḥ| 11 śāṭakaṃ | 12 pravaraḥ | 13 amilaḥ | 14 kṛmilikaḥ| 15 kṛmivarṇā | 16 saumilikā | 17 kāśikasūkṣma | 18 samavarṇaḥ | 19 durvarṇaḥ| 20 aparāttakaḥ | 21erakaṃ | 22 merakaṃ | 23 syandarakaḥ | 24 mandurakaṃ | 25 mṛtapariṣkāraḥ| 26 śamasāmattakaṃ | 27 yugma | 28 dvipuṭasaṃghāṭī | 29 tripuṭasaṃghāṭī | 30 vaṭika | 31 cīvaraśreṇī | 32 ānandapaṭṭikaḥ | 33 phalakaḥ | 34 kaṇḍūmika | 35 upaniśravaḥ| 36 āśrayaṇīyaṃ | 37 kalpikaṃ | 38 utkacaḥ | 39 prakacaḥ | 40 romapādaḥ | 41
@@ -1366,10 +1483,12 @@ jānattaṃ pṛcchatti | 1 jānato'pi na pṛcchatti | 2 kāle pṛcchati | 3 k
 
 ||282||
 
-nandaḥ| 1 upanandaḥ |2 punarvasuḥ | 3 chandaḥ | 4 aśvakaḥ | 5 udāyo | 6  
+nandaḥ| 1 upanandaḥ |2 punarvasuḥ | 3 chandaḥ | 4 aśvakaḥ | 5 udāyo | 6
+
 ||283||
 
-aṅkadhātrī | 1 kṣīradhātrī | 2 maladhātrī | 3 krīḍanikadhātrī | 4  
+aṅkadhātrī | 1 kṣīradhātrī | 2 maladhātrī | 3 krīḍanikadhātrī | 4
+
 ||284||
 
 vyādhirogaḥ| 1 paridāhaḥ | 2 vraṇaṃ | 3 gaṇḍaḥ| 4 śrāvikḥ | 5 kuṣṭhaṃ | 6 visphoṭaḥ |7 kiṭibhaḥ | 8 dardruḥ | 9 kilāsaṃ | 10 vicarcikā | 11 kaṇḍūḥ| 12 pāmā | 13 kacchuḥ | 14 viṣūcikā | 15 ādhmānaḥ| 16 hikkā | 17 rājapakṣmaṃ | 18 kṣayavyādhiḥ | 19 bhramaḥ | 20 kāsaḥ | 21 śvāsaḥ | 22 śoṣaḥ| 23 lohaliṅgaḥ| 24 apasmāraḥ | 25 vaisarpaḥ | 26 aṅgabhedaḥ | 27 gulmaḥ |28 pāṇḍurogaḥ | 29 kṣataḥ |30 saṃbhinnavyañjanaṃ | 31 aṭakkaraḥ | 32 bhagaṃdaraḥ | 33 bhasmakaḥ| 34 arśā | 35 chardiḥ | 36 mutrarodhaḥ | 37 ślīpadaḥ| 38 klamaḥ | 39 aṅgadāhaḥ | 40 pārśvadāhaḥ | 41 asthibhedaḥ | 42 saṃcāravyādhiḥ | 43 jvaraḥ |

@@ -35,7 +35,7 @@ maitreyo vajrapāṇiḥ sukhakarakamalo rāhulo bhadrapālaḥ |
 buddho vairocanādyastribhuvananamitaḥ kṣīṇaniḥśeṣadoṣa-  
 stuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 1||
 
-hṛṣṭo hūkāravajraḥ paśupatidamako vajraghaṇṭā ca hṛṣṭā  
+hṛṣṭo hūm̐kāravajraḥ paśupatidamako vajraghaṇṭā ca hṛṣṭā  
 pīto hālāhalāsyo ripugaṇamathano ṭakkirājo mahātmā |  
 akṣobhyo ratnaketuḥ pratidinamacalo gaṇḍahastiryamāri-  
 stuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 2 ||

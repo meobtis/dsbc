@@ -62,11 +62,11 @@ tataḥ-
 tau ca bhāvau tadanyaśca sarve te svātmani sthitāḥ|  
 ityamiśrāḥ svayaṃ bhāvāstān miśrayati kalpanā||5||
 
-tau ca bhāvau sambandhinau tābhyāmanyaśca sambandhaḥ, sarve te svātmani svasvarūpe sthitāḥ|  
-tenāmiśrā vyāvṛttasvarūpāḥ svayaṃ bhāvāḥ, tathāpi tānmiśrayati yojayati kalpanā||5||
+tau ca bhāvau sambandhinau tābhyāmanyaśca sambandhaḥ, sarve te svātmani svasvarūpe sthitāḥ| tenāmiśrā vyāvṛttasvarūpāḥ svayaṃ bhāvāḥ, tathāpi tānmiśrayati yojayati kalpanā||5||
 
-ata eva tadvāstavasambandhābhāve'pi tāmeva kalpanāmanurundhānairvyavahartṛbhirbhāvānāṃ bhedo'nyāpohaḥ, tasya pratyāyanāya kriyākārakādivācinaḥ śabdāḥ prayojyante-‘devadatta gāmabhyāja śuklāṃ daṇḍena’ ityādayaḥ| na khalu kārakāṇāṃ kriyayā sambandho'sti; kṣaṇikatvena kriyākāle kārakāṇāmasambhavāt| uktañcatāmeva cānurundhānaiḥ kriyākārakavācinaḥ|
+ata eva tadvāstavasambandhābhāve'pi tāmeva kalpanāmanurundhānairvyavahartṛbhirbhāvānāṃ bhedo'nyāpohaḥ, tasya pratyāyanāya kriyākārakādivācinaḥ śabdāḥ prayojyante-‘devadatta gāmabhyāja śuklāṃ daṇḍena’ ityādayaḥ| na khalu kārakāṇāṃ kriyayā sambandho'sti; kṣaṇikatvena kriyākāle kārakāṇāmasambhavāt| uktañca-
 
+tāmeva cānurundhānaiḥ kriyākārakavācinaḥ|  
 bhāvabhedapratītyarthaṃ saṃyojyante'bhidhāyakāḥ||6||
 
 kāryakāraṇabhāvopi tayorasahabhāvataḥ|  

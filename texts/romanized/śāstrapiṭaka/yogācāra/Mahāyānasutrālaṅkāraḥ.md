@@ -571,7 +571,9 @@ asatyātmani śamajanmayoge ślokaḥ|
 ta cāntaraṃ kiṃcana vidyate 'nayoḥ sadarthavṛttyā śamajanmanoriha|  
 tathāpi janmakṣayato vidhīyate śamasya lābhaḥ śubhakarmakāriṇām||5||
 
-na cāsti saṃsāranirvāṇayoḥ kiṃcinnānākaraṇaṃ paramārthavṛttyā nairātmyasya samatayā| tathāpi janmakṣayānmokṣaprāptirbhavatyeva śubhakarmakāriṇāṃ ye mokṣamārgaṃ bhāvayanti| viparyāsaparibhāṣāṃ kṛtvātatpratipakṣapāramārthikajñānapraveśe catvāraḥ ślokāḥ|
+na cāsti saṃsāranirvāṇayoḥ kiṃcinnānākaraṇaṃ paramārthavṛttyā nairātmyasya samatayā| tathāpi janmakṣayānmokṣaprāptirbhavatyeva śubhakarmakāriṇāṃ ye mokṣamārgaṃ bhāvayanti| viparyāsaparibhāṣāṃ kṛtvā-
+
+tatpratipakṣapāramārthikajñānapraveśe catvāraḥ ślokāḥ|
 
 saṃbhṛtya saṃbhāramanantapāraṃ jñānasya puṇyasya ca bodhisattvaḥ|  
 dharmeṣu cintāsuviniśri[ści]tatvājjalpānvayāmarthagatiṃ paraiti||6||
@@ -1372,7 +1374,7 @@ na tu svayaṃ sa bhuñjānastathā puṇyamahodayaḥ||12||
 sūtrokto labhyate dharmātparārthāśrayadeśitāt|  
 na tu svārthāśrayāddharmāddeśitādupalabhyate||13||
 
-yathā bhojanaṃ dadataḥ puṇyamutpadyate parārthādhikārāt| na tu svayaṃ bhuñjānasya svārthādhikārāt| evaṃ parārthāśrayadeśitāt mahāyānadharmātteṣu teṣu [mahāyāna] sūtreṣūktaḥ puṇyodayo mahāllabhyate| na tu svārthāśrayadeśitāt śrāvakayānadharmāt|
+yathā bhojanaṃ dadataḥ puṇyamutpadyate parārthādhikārāt| na tu svayaṃ bhuñjānasya svārthādhikārāt| evaṃ parārthāśrayadeśitāt mahāyānadharmātteṣu teṣu [mahāyāna] sūtreṣūktaḥ puṇyodayo mahām̐llabhyate| na tu svārthāśrayadeśitāt śrāvakayānadharmāt|
 
 adhimuktiphalaparigrahe ślokaḥ|  
 iti vipulagatau mahogha[mahārya]dharme janiya [parijanayan ?] sadā  

@@ -30,10 +30,7 @@ technical_details:
 
 Dvādaśakāranayastotram
 
-namaḥ śākyamunaye buddhāya
-
-(1)
-
+namaḥ śākyamunaye buddhāya  
 upāyakauśalyakṛpāluśākya-  
 vaṃśyaṃ hatānyāhatamārasenam|  
 suvarṇamerūpamacārukāya-  
@@ -44,14 +41,10 @@ yo jñānapuṇyobhayasaṃbhṛtaḥ san|
 udāralīlābhirihādya kāle  
 jātaṃ jagannāthamahaṃ stavīmi||1||
 
-(2)
-
 devān vināyyātha vinītakālaṃ  
 jñātvā'vatīryāpi ca devalokāt|  
 kukṣiṃ viśantaṃ gajavad hi māyā-  
 devyā vilokyaiva kulaṃ namāmi||2||
-
-(3)
 
 janiṃ bhajantaṃ khalu lumbinīvane  
 śākyātmajaṃ vai daśamāsapūrtau|  
@@ -63,8 +56,6 @@ pradarśayantaṃ balinaṃ kumāram|
 nigṛhya cāhaṃkṛtinaḥ samastān  
 atulyakarmāntakaraṃ namāmi||4||
 
-(4)
-
 dharmānuvṛttyai jagato hyavadya-  
 hānyāyupāye kuśalatvapūrvam|  
 antaḥpure yaḥ kṛtasaṃnivāsaḥ  
@@ -74,8 +65,6 @@ niḥsāratāṃ sāṃsṛtikīṃ vilokya
 tyaktvā gṛhaṃ vyomapathena gatvā|  
 pravrājayantaṃ nijamātmanā taṃ  
 viśuddhacaityābhimukhaṃ namāmi||6||
-
-(5)
 
 matvodyamenaiva hi bodhisiddhiṃ  
 varṣāṇi ṣaḍ duṣkaracāriṇaṃ tam|  
@@ -87,8 +76,6 @@ bodhidrumānmāgadhikād adhastāt|
 paryaṅkabaddhaṃ hyacalābhibodhim  
 sambodhisamprāptikaraṃ namāmi||8||
 
-(6)
-
 śīghraṃ jagat kāruṇiko'valokya  
 vārāṇasītyādivarasthaleṣu|  
 vineyakān vartitadharmacakraṃ  
@@ -98,8 +85,6 @@ praveśayantaṃ trinaye namāmi||9||
 yo devadattādyaparān kudṛṣṭīn|  
 vārāṇasīye'damayad hi māraṃ,  
 muniṃ jayantaṃ samare namāmi||10||
-
-(7)
 
 guṇaiḥ pradarśya tribhave'tulārhaṃ  
 śrāvastike prātihāryam mahad yaḥ|  
@@ -111,8 +96,6 @@ pravitrakauśīnagarīyabhūmau|
 tyaktvāmaraṃ vajrasamānakāyaṃ  
 namāmi yātaṃ parinirvṛtiṃ tam||12||
 
-(8)
-
 samyaktayā santamapi hyamartyaṃ,  
 puṇyaṃ labheranniti bhāvisattvāḥ|  
 vikṛtya tatkālamanekadhātūn  
@@ -121,9 +104,5 @@ aṣṭāṃśadhātūn dadataṃ namāmi||13||
 evaṃ prakārairbhagavat praśāstṛ-  
 līlāsamāsastutijātapuṇyaiḥ|
 
-(9)
-
 samastasattvācaraṇaṃ hyapīdaṃ  
 yathaiva bhūyāt sugatasya caryā||14||
-
-(10)

@@ -74,7 +74,7 @@ tuṅganitambaghanastanabhāre galakālambiniraṃśuka(ṅkuśa)hāre |
 saṃvaramadhupavicumbimukhābje tadbhujayugaparirabdhahṛdabje || 13 ||
 
 nirbharasuratasukhāvikalākṣi muktaśiroruhavasananirapekṣe |  
-herukarāhudaṣṭamukhacandre sasmitaracita hū hū kṛtamantre || 14 ||
+herukarāhudaṣṭamukhacandre sasmitaracita hūm̐ hūm̐ kṛtamantre || 14 ||
 
 patimaulisthitavidhumamṛṣantī kimu candrārkau vapu(ra)muṣantī |  
 mātaste jagadanupamarūpaṃ tadvicāraya paramārtha sa(sva)rūpam || 15 ||

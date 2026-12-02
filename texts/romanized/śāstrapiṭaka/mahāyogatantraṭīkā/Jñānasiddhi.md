@@ -466,7 +466,7 @@ nāpamānamato yuktaṁ samyagjñānopadeśakaiḥ|| 46||
 
 jñānasiddhau rūpabhāvanāniṣedho dvitīyaḥ paricchedaḥ|
 
-tṛtīyaḥ paricchedaḥ|
+## tṛtīyaḥ paricchedaḥ|
 
 rūpabhāvanayā tāvat vajrasattvo na midhyati|  
 sākārakalpanā'pyevaṁ vajrasattvaṁ na sādhayet|| 1||
@@ -694,7 +694,7 @@ pratiṣiddhamidaṁ tattvaṁ mithyājñānaṁ tu mohinām|| 10||
 
 jñānasiddhau mūḍhabhāvanāniṣedhaḥ pañcamaḥ paricchedaḥ|
 
-ṣaṣṭhaḥ paricchedaḥ|
+## ṣaṣṭhaḥ paricchedaḥ|
 
 nāśvāsaṁ nāpi praśvāsaṁ tattvaṁ bhavitumarhati|  
 tayormadhye bhavannāpi vāyustattvaṁ kathaṁ bhavet||1||
@@ -722,7 +722,7 @@ na teṣāṁ sugatau janma gatirekaiva nārakī|| 8||
 
 jñānasiddhau āśvāsapratiṣedhaḥ ṣaṣṭhaḥ|
 
-saptamaḥ paricchedaḥ|
+## saptamaḥ paricchedaḥ|
 
 mukhaṁ dvīndriyajaṁ kecit tattvamāhurnarādhamāḥ|  
 [tattvaṁ] mahāsukhaṁ naiva pravadanti jinottamāḥ|| 1||
@@ -744,7 +744,7 @@ yogināṁ cittasaukhyārthaṁ na tattvaṁ paramārthataḥ|| 6||
 
 jñānasiddhau mahāsukhaprativarṇikāpratiṣedhaḥ saptamaḥ|
 
-aṣṭamaḥ paricchedaḥ|
+## aṣṭamaḥ paricchedaḥ|
 
 [svasaṁ]vedyaṁ pratiṣiddhaṁ samyagjñānamato nahi|  
 mithyā tattvāni sarvāṇi kalpitāni sumohinām||1||
@@ -1001,7 +1001,7 @@ laukikī kalpanaivaiṣā śucyaśucyādikalpanā||10||
 
 jñānasiddhau śucyaśucyakalpanāvivikto nāma daśamaḥ||
 
-ekādaśaḥ paricchedaḥ|
+## ekādaśaḥ paricchedaḥ|
 
 agamyāgamanasyāpi vicāraḥ kriyate'dhunā|  
 yogināṁ samanujñātaṁ aviruddhaṁ yathā tu tat||1||
@@ -1213,8 +1213,7 @@ samājaṁ mīlanaṁ proktaṁ sarvabuddhābhidhānakam||6||
 arūpiṇām anādinidhanatvāsambhavāddharmmakāyā eva  
 buddhāḥ| teṣāṁ mīlanaṁ sarvatathāgatajñānavajradharatvameva  
 nirddiṣṭamanyathā rūpakāyena yadi mīlanaṁ syāt paramāṇu-  
-pramāṇādi sarvatathāgatānāṁ mīlane ākāśamapi
-
+pramāṇādi sarvatathāgatānāṁ mīlane ākāśamapi  
 prapūryyādhikatarā bhaveyuḥ| sarvaśabdasya niravaśeṣatvāt  
 cittānāmalpānāṁ mīlanaṁ yujyate| punastatraiva tathā  
 utpannakramāṇāṁ akṣataṁ samyag jñānam| evaṁ ca tatraiva  

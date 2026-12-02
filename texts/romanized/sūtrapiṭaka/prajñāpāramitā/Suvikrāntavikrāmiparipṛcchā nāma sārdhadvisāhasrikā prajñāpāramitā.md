@@ -354,7 +354,7 @@ tadyathāpi nāma suvikrāntavikrāmin pratiśrutkāgocarasthaḥ puruṣaḥ pr
 
 tadyathāpi nāma suvikrāntavikrāmin phenapiṇḍadarśī puruṣaḥ phenapiṇḍasvabhāvaṃ ca nirdiśati, na ca phenapiṇḍasvabhāva upalabhyate adhyātmaṃ vā bahirdhā vā, kutaḥ punastannirdeśasvabhāvopalabdhirbhaviṣyati ? evameva suvikrāntavikrāmin prajñāpāramitā ca nirdiśyate, na ca prajñāpāramitāsvabhāva upalabhyate | tadyathāpi nāma suvikrāntavikrāmin phenapiṇḍo na kasyaciddharmasya abhinirvṛttisvabhāvamupaiti, evameva prajñāpāramitā na kasyaciddharmasya abhinirvṛttasvabhāvamupaiti ||
 
-tadyathāpi nāma suvikrāntavikrāmin budbudadarśī puruṣo budbudasvabhāvaṃ ca nirdiśati, na ca budbudasvabhāvaḥ saṃvidyate, kutaḥ punarbudbudasvabhāvanirdeśo bhaviṣyati ? evameva suvikrāntavikrāmin prajñāpāramitā ca nirdiśyate, na ca prajñāpāramitāyāḥ svabhāvaḥ saṃvidyate | tadyathāpi nāma suvikrāntavikrāmin budbudo na kasyaciddharmasya abhinirvṛttisvabhāvena pratyupasthitaḥ, evameva suvikrāntavikrāmin prajñāpāramitā na kasyaciddharmasya abhinirvittisvabhāvena pratyupasthitā ||
+tadyathāpi nāma suvikrāntavikrāmin budbudadarśī puruṣo budbudasvabhāvaṃ ca nirdiśati, na ca budbudasvabhāvaḥ saṃvidyate, kutaḥ punarbudbudasvabhāvanirdeśo bhaviṣyati ? evameva suvikrāntavikrāmin prajñāpāramitā ca nirdiśyate, na ca prajñāpāramitāyāḥ svabhāvaḥ saṃvidyate | tadyathāpi nāma suvikrāntavikrāmin budbudo na kasyaciddharmasya abhinirvṛttisvabhāvena pratyupasthitaḥ, evameva suvikrāntavikrāmin prajñāpāramitā na kasyaciddharmasya abhinirvrittisvabhāvena pratyupasthitā ||
 
 tadyathāpi nāma suvikrāntavikrāmin puruṣaḥ kadalyāḥ sāraṃ paryeṣamāṇo nopalabhate, atha ca tasyāḥ patraiḥ kāryaṃ karoti, evameva suvikrāntavikrāmin prajñāpāramitāyāḥ sāraṃ na saṃvidyate, prajñāpāramitāyā nirdeśaḥ kāryaṃ ca karoti ||
 

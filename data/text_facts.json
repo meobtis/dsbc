@@ -1,5 +1,25 @@
 {
-  "comment": "Books for which the converter does not state 'language: sa' or 'buddhist: true' in the front matter, because it is not certain: Subodhālaṅkāra gives Pāli beside Sanskrit; the grammars and lexica are not clearly Buddhist works.",
-  "language_not_stated": [103, 469],
-  "buddhist_not_stated": [807, 808, 815, 816, 817, 819, 881, 882]
+  "comment": "What the front matter says of 'language' and 'buddhist', by DSBC book id. Every book is 'language: sa' and 'buddhist: true' unless listed here. 'language' gives another language with a note; 'not_buddhist' gives the reason for 'buddhist: false'; the books in 'buddhist_not_stated' (lexica not clearly Buddhist works) do not state it.",
+  "language": {
+    "103": {
+      "language": "mixed",
+      "note": "Pāli verses, each followed by a Sanskrit rendering."
+    },
+    "579": {
+      "language": "mixed",
+      "note": "A Sanskrit introduction, then songs largely in a vernacular, with the editor's notes in English."
+    },
+    "856": {
+      "language": "mixed",
+      "note": "Songs largely in a vernacular, with Sanskrit and the editor's notes in English."
+    }
+  },
+  "language_not_stated": [],
+  "not_buddhist": {
+    "817": "Pāṇinian grammar with no Buddhist content: Sīradeva's Paribhāṣāvṛtti, on the rules of interpretation of Pāṇini's grammar; it opens with a salutation to Gaṇeśa.",
+    "819": "Pāṇinian grammar with no Buddhist content: Sīradeva's Paribhāṣāvṛtti, on the rules of interpretation of Pāṇini's grammar; it opens with a salutation to Gaṇeśa.",
+    "881": "Pāṇinian grammar with no Buddhist content: Varadarāja's Laghusiddhāntakaumudī, which opens with salutations to Gaṇeśa and Sarasvatī.",
+    "882": "Pāṇinian grammar with no Buddhist content: Varadarāja's Laghusiddhāntakaumudī, which opens with salutations to Gaṇeśa and Sarasvatī."
+  },
+  "buddhist_not_stated": [807, 808, 815, 816]
 }

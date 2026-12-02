@@ -69,7 +69,7 @@ bhairavāliṅgaṇaṃ vīraṃ tanuyugodbhavaṃ name || 12 ||
 triśakunyadbhavaṃ nāthaṃ mahāvīrākhyasaṃvaram |  
 vāyuvegāsamāpannaṃ nābhideśasthitaṃ name || 13 ||
 
-kauśalāyāṃ samudbhūtaṃ vajrahūkārasaṃvaram |  
+kauśalāyāṃ samudbhūtaṃ vajrahūm̐kārasaṃvaram |  
 surābhakṣīsamāpannaṃ namāmi nāsikāgrajam || 14 ||
 
 kaliṅgapīṭhasaṃjātaṃ suprabhānāma saṃvaram |  

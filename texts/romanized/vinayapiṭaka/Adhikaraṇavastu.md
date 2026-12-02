@@ -39,11 +39,9 @@ syād vivādo anadhikaraṇam vivādaṁ katibhiḥ
 
 vivādaṁ \<saṁ>mukhaṁ śamayec calākāgrahaṇena ca |
 
-anavavādaṁ saṁmukhaṁ smṛtyā amūḍhavinayeṇa ca  
-\||
+anavavādaṁ saṁmukhaṁ smṛtyā amūḍhavinayeṇa ca ||
 
-tathaiva tatsvabhāvaiṣīyaṁ tṛṇaprastārakeṇa ca  
-\|
+tathaiva tatsvabhāvaiṣīyaṁ tṛṇaprastārakeṇa ca |
 
 samagreṇa ca saṁghena kṛtyādhikaraṇaṁ tathā ||
 
@@ -122,16 +120,14 @@ iti viditvā ṛddhyā gāthāṁ bhūrjapatre ālikhya dattavān
 
 utpannasya vināśaṁ hi jñātvā kālyāṇi janmani |
 
-yatnam āsthāya kalyāṇaṁ śrotavyaṁ mama bhāṣitam  
-\||
+yatnam āsthāya kalyāṇaṁ śrotavyaṁ mama bhāṣitam ||
 
 iti; atha rohikā dārikā hṛṣṭā tuṣṭā  
 prītisaumanasyajātā gāthāṁ bhāṣate; buddhālambanenaiva cetasā saṁprasthitā;
 
 na pranaśyanti karmāṇy api kalpaśatair api |
 
-sāmagrīṁ prāpya kālaṁ ca phalanti khalu dehinām  
-\||
+sāmagrīṁ prāpya kālaṁ ca phalanti khalu dehinām ||
 
 iti; alpāyuṣkāyāḥ karmaṇaḥ sāmagrī prāptā; gavā taruṇavatsayā jīvitād vyaparopitā; sā bhagavato'ntike cittam abhiprasādya kālagatā|
 
@@ -210,11 +206,9 @@ citrakaraś cāhūtāḥ; bhagavān āha: tathāgatapratimāṁ paṭe lekhayata
 
 ca mārgo likhitaḥ, upariṣṭād dve gāthe
 
-ārabhadhvaṁ niṣkrāmata yujyadhvaṁ buddhaśāsane  
-\|
+ārabhadhvaṁ niṣkrāmata yujyadhvaṁ buddhaśāsane |
 
-dhunīta mṛtyunaḥ sainyaṁ naḍāgāram iva kuñjaraḥ  
-\||
+dhunīta mṛtyunaḥ sainyaṁ naḍāgāram iva kuñjaraḥ ||
 
 yo hy asmin dharmavinaye'pramattaś cariṣyati |
 
@@ -281,8 +275,7 @@ skandhadhātvāyataneṣu karmaṇi kṛtāni vipacyante śubhāny aśubhāni ca
 
 na pranaśyanti karmāṇy api kalpaśatair api |
 
-sāmagrīṁ prāpya kālaṁ ca phalanti khalu dehinām  
-\||
+sāmagrīṁ prāpya kālaṁ ca phalanti khalu dehinām ||
 
 The  
 story of the wife of the guild-leader ( concerning  
@@ -1031,7 +1024,7 @@ tvaddarśanena no tv āgamanena; kiṁ kāraṇam? yasmāt tvām āgamya
 vaiśālakā licchavayaḥ buddhe'bhiprasannā \<dharme> saṁghe'bhiprasannā atyarthaṁ buddhadharmasaṁgheṣu  
 kārān kurvanti iti; sa kathayati: asty etad evam, api tu vaiśālikair bhikṣubhir acodayitvā
 
-asmārayitvā balād utkṣepaṇīyaṁ karma kṛtam iti; etat prakaraṇaṁ bhikṣavo bhagavata ārocayanti; bhagavān āha: tiṣṭha bhikṣu ahaṁ tvāṁ dharmeṇa \<osārayāmi; tato bhagavatā dharmeṇa> osāritaḥ; vaiśālikānāṁ bhikṣūṇām vipratisāro jātaḥ, na śobhanam asmābhiḥ kṛtam yat kālasya bhikṣor adūṣiṇo'napakāriṇo balād utkṣepaṇīyaṁ karma ktitam iti; te samādāya pātracīvaraṁ yena śrāvastī tena
+asmārayitvā balād utkṣepaṇīyaṁ karma kṛtam iti; etat prakaraṇaṁ bhikṣavo bhagavata ārocayanti; bhagavān āha: tiṣṭha bhikṣu ahaṁ tvāṁ dharmeṇa \<osārayāmi; tato bhagavatā dharmeṇa> osāritaḥ; vaiśālikānāṁ bhikṣūṇām vipratisāro jātaḥ, na śobhanam asmābhiḥ kṛtam yat kālasya bhikṣor adūṣiṇo'napakāriṇo balād utkṣepaṇīyaṁ karma kṛtitam iti; te samādāya pātracīvaraṁ yena śrāvastī tena
 
 cārikām prakrāntāḥ; tair antarmārgair bhikṣur  
 dṛṣṭa uktaś ca, kutas tvam āyuṣmann

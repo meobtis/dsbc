@@ -40,7 +40,7 @@ evaṃ tena cittena bhojanamātrājñānam, indriyadvārasaṃvaraṇam, aṇum�
 
 tataḥ pratikāyaṃ anirvacanīyamukhāni pratimukhaṃ cānirvacanīyajihvā nirmāya, svaparapāpān aśeṣān diśet| svaparapuṇyāni cānumodayet| aciram abhisambodhiprāptān buddhān bhagavato dharmacakrapravartanāya adhyeṣayet| ye dharmacakraṃ pravartya āyuḥ saṃskārān parijihīrṣante, ( tān) āsaṃsāram aparinirvāṇāya prārthayeta| teṣāṃ samastakuśalānām anuttarasamyaksambodhau pariṇāmanāṃ kuryāt| yathā sūtre āgatāni tathā pratyaṅgapadāni savistaraṃ paṭhet|
 
-tataḥ saptapūjānantaraṃ sarvasattvān avalambya triśaraṇagamanapadāni triḥ paṭhet| tataḥ bodhicittamutpādayet, yathā vidhau prāpyate tathā ca kuryāt| antaśaśca evambuddhaṃ ca dharmañca gaṇottamaṃ ca
+tataḥ saptapūjānantaraṃ sarvasattvān avalambya triśaraṇagamanapadāni triḥ paṭhet| tataḥ bodhicittamutpādayet, yathā vidhau prāpyate tathā ca kuryāt| antaśaśca evam- buddhaṃ ca dharmañca gaṇottamaṃ ca
 
 yāvaddhi bodhiṃ śaraṇaṃ gato'smi|  
 dānādi-kṛtyaiśca kṛtairmayaibhiḥ  

@@ -7,6 +7,7 @@ category: śāstrapiṭaka/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 97
 source_url: https://www.dsbcproject.org/canon-text/book/97
+content_note: DSBC's text has no eleventh bindu (the tenth is followed by the twelfth), and the seventh ends without a colophon.
 source_edition: 'Abhidharmāmṛta. ed. Shantibhiksu Shastri. Shantiniketan, Calcutta, India: Visvabharati, 1953.'
 chapters_count: 15
 bibliography:

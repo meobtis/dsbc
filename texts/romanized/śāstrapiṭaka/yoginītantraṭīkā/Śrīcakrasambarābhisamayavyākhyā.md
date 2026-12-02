@@ -36,10 +36,9 @@ prathamataraṃ śmaśānaparvatādāvuccasthāneṣu copaviṣṭo muktakeśo d
 
 śrīkāramadvayajñānaṃ he iti hetuśūnyam |
 
-ru itiapagatavyūhaṃ ka iti na kvacit sthitamiti  
-\||
+ru itiapagatavyūhaṃ ka iti na kvacit sthitamiti ||
 
-sarvasattvahitasukhahetave śrīheruko'hamiti triruccārya dvibhujasambaramātmānamadhimucya tadanantaram - oṃkārādi hu hu phaṭ mantramālikālipaṃktiṃ pañcaraśmikāṃ triruccārya pariveṣṭya sthitā spharanti (?) | cakre devatāvṛndamarddhitavipravṛndāṃ(ndaṃ) bhāvayitvā kiṃ kartavyamityāha -
+sarvasattvahitasukhahetave śrīheruko'hamiti triruccārya dvibhujasambaramātmānamadhimucya tadanantaram - oṃkārādi hum̐ hum̐ phaṭ mantramālikālipaṃktiṃ pañcaraśmikāṃ triruccārya pariveṣṭya sthitā spharanti (?) | cakre devatāvṛndamarddhitavipravṛndāṃ(ndaṃ) bhāvayitvā kiṃ kartavyamityāha -
 
 prathamaṃ tāvadyogeśvareṇa caturbrahyāvihāriṇā bhāvavyam| evaṃ sarva kṛtvā caturbrahyāvihārabhāvaneti kuto labhyate? gurupadeśato yogeśvaravacanācca| abhimātrasattvāpekṣayā saṃkṣiptā maitrayādi [saṃ] [a] sāraduḥkhāduddhṛtya tathataikarasamahāsukhe sarvasattvā mayā pratiṣṭhāpayitavyā iti| tatra duḥkhoddharaṇātkaruṇā| sukhe pratiṣṭhā[panā] nmaitrī | tathatā rupatvenopekṣā| sthirasukhatvena mudita| vistārāttu maitryadibhāvanā prasiddhaiva| bhāvyamityanena sarveyaṃ bhāvanāsūcitā| pra yoganamucyatesarvavikalpamalanāśāya śūnyatādhimokṣaḥ| dvibhujasambarāhaṅkāreṇa sarvakāyavyāpāraśuddhiḥ| sarvasya ca jagato'nādisaṃsiddhiprakṛtipariśuddhaśrīherukarupatā ca sūcitā|
 

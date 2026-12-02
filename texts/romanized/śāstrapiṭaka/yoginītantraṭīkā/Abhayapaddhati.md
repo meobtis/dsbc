@@ -299,12 +299,9 @@ iti|
 
 49 katham atāttvikaṃ cittam ity āha- ubhayavicāraṇād iti bhāvābhāvasvarūpanirūpaṇāt|
 
-50 tarhi vicārakaṃ cittaṃ pāramārthikam astīty āha- vicāram iti vicārayatīty acā vicāraṃ vicārakaṃ vijñānaṃ tatrobhayavicāraṇe sati na vidyate, tad uktam ācāryaśāntidevapādaiḥ-
+50 tarhi vicārakaṃ cittaṃ pāramārthikam astīty āha- vicāram iti vicārayatīty acā vicāraṃ vicārakaṃ vijñānaṃ tatrobhayavicāraṇe sati na vidyate, tad uktam ācāryaśāntidevapādaiḥvicārite vicārye tu vicārasyāsti nāśrayaḥ| nirāśrayatvān nodeti tac ca nirvāṇam ucyate||
 
-vicārite vicārye tu vicārasyāsti nāśrayaḥ|  
-nirāśrayatvān nodeti tac ca nirvāṇam ucyate||
-
-51 tathāyadā na bhāvo nābhāvo mateḥ saṃtiṣṭhate puraḥ| tadānyagatyabhāvena nirālambā praśāmyati|| iti|
+51 tathā- yadā na bhāvo nābhāvo mateḥ saṃtiṣṭhate puraḥ| tadānyagatyabhāvena nirālambā praśāmyati|| iti|
 
 52 rājaratnāvalyāṃ coktam-
 
@@ -340,7 +337,9 @@ iti nyāyāt paramāṇumātra eva pratibhāsaḥ syāt|
 
 63 bhavatīti hi bhāvo'sattāpūrvake prādurbhāva eva vyavasthāpyate| ata eva tatpracyutirūpābhāvarūpatāpi nāsti| bhāvābhāvasvabhāvābhāvāc ca sarvaprapañcābhāvas teṣāṃ bhāvābhāvādhiṣṭhānatayā tābhyāṃ vyāptatvāt, vyāpakābhāve ca vyāpyasyāpy abhāvāt| tato'nena vicāreṇa nisprapañcatā śūnyatāvagamyate|
 
-64 idam eva ca tattvadarśanam| yat prajñācakṣuṣā nirūpayataḥ samyagjñānāloke sati sarvadharmāṇām adarśanam iti| yathoktaṃ bhagavatyāmkatamad buddhānāṃ bhagavatāṃ jñānacakṣuḥ? yena na kiṃcit paśyanti|
+64 idam eva ca tattvadarśanam| yat prajñācakṣuṣā nirūpayataḥ samyagjñānāloke sati sarvadharmāṇām adarśanam iti| yathoktaṃ bhagavatyām-
+
+katamad buddhānāṃ bhagavatāṃ jñānacakṣuḥ? yena na kiṃcit paśyanti|
 
 tathā
 
@@ -415,7 +414,7 @@ iti|
 
 84 satyam| na tv etat sahajaṃ sukham| ata eva na mahāsukham, na copāyabhūtam ādikarmikāvasthāyām| na hi sūcichidraṃ chidram ity evākāśenāpi sāmyam anubhavati|
 
-85 nanūktaṃ prajñāpāramitāyāmyac cānuttaraṃ samyaksambodhisukham
+85 nanūktaṃ prajñāpāramitāyām- yac cānuttaraṃ samyaksambodhisukham
 
 iti?
 
@@ -443,7 +442,9 @@ ata ityādi|
 
 96 na kevalaṃ tad ratikrīḍādikaṃ ca mahāmudrāpi mahāmudrārūpaṃ draṣṭavyam, īdṛgbhāvanāyuktaḥ sidhyate|
 
-97 katham? ity āha- pañceti| bhaginyādiyoginyaḥ| lakṣmīmahāmudrāpradāyiketi | svaparārthasampallakṣanā lakṣmīr mahāmudraiva| tāṃ pradadati pūjitāḥ, ata āha-
+97 katham? ity āha- pañceti| bhaginyādiyoginyaḥ| lakṣmīmahāmudrāpradāyiketi
+
+| svaparārthasampallakṣanā lakṣmīr mahāmudraiva| tāṃ pradadati pūjitāḥ, ata āha-
 
 pūjayed iti|
 
@@ -591,7 +592,7 @@ iti paṇḍitābhayākaraguptakṛtāyām abhayapaddhatyāṃ
 
 34 sarvam idam asvabhāvaṃ yatra nopalabhyate sā paramānandagatiḥ| paramānando'tra sahajānanda eva prajñājñānāparanāmā, indriyādyadhyāropavigamāt|
 
-35 tad uktaṃ dvikalpatantreparamānande tu saṃprāpte nānātvavarjite kṣaṇe| iti|
+35 tad uktaṃ dvikalpatantre- paramānande tu saṃprāpte nānātvavarjite kṣaṇe| iti|
 
 36 udayakrameṇaivāsya saṃprāptiḥ pratipattavyā| sa ca prathamapaṭale nirūpitaḥ|
 
@@ -605,10 +606,8 @@ iti paṇḍitābhayākaraguptakṛtāyām abhayapaddhatyāṃ
 
 iti paṇḍitābhayākaraguptakṛtāyām abhayapaddhatyāṃ śrībuddhakapālamahātantraṭīkāyāṃ caturdaśaḥ paṭalaḥ samāptaḥ|
 
-śrīmaddherukavīravartmavivṛter uccairud- añcacchubhāc chittvā saṃsṛtinirvṛtibhramam asau tanmaṇḍale mīlatu| loko'haṃ tu muner amuṣya bibhṛyāṃ mūrtīr anantāḥ prati-
-
-prāṇiprahvam adabhraśarma vidadhad dhvas-  
-taprapañcaṃ ciram||1||
+śrīmaddherukavīravartmavivṛter uccairud- añcacchubhāc chittvā saṃsṛtinirvṛtibhramam asau tanmaṇḍale mīlatu|  
+loko'haṃ tu muner amuṣya bibhṛyāṃ mūrtīr anantāḥ pratiprāṇiprahvam adabhraśarma vidadhad dhvastaprapañcaṃ ciram||1||
 
 sūrir vikramaśīlasyā-  
 bhayo marmaspṛśaṃ girām|  

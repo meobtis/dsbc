@@ -121,8 +121,7 @@ athavāpatyusuhṛdbandhunāśanaṃ ca dhanakṣayam|
 tasya śāntiḥ prakartavyā saptāhaṃ nāpi laṃghayet|  
 tīrthe snātvā prabhātādau maṇḍalāni yathāvidhi||
 
-trimadhu triphalā lohāḥ śirīṣasamidhena tu
-
+trimadhu triphalā lohāḥ śirīṣasamidhena tu  
 homayetsaptavrīhyādi saptaśākasya bījaṃ ca  
 vighnotsādanamantreṇa sahasrahavyaṃ homayet||
 

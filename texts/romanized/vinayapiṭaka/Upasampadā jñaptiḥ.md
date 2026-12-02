@@ -7,11 +7,11 @@ category: vinayapiṭaka
 category_path: Romanized»vinayapiṭaka
 book_id: 825
 source_url: https://www.dsbcproject.org/canon-text/book/825
-source_edition: 'Upasampadā jñaptiḥ. ed. Dr. K.K.Datta. Patna: K.P. Jayaswal Research Institute, 1961.'
+source_edition: 'Upasampadā jñaptiḥ. ed. B. Jinananda. Patna: K.P. Jayaswal Research Institute, 1961.'
 chapters_count: 1
 bibliography:
   Title: Upasampadā jñaptiḥ
-  Editor: Dr. K.K.Datta
+  Editor: B. Jinananda
   Publisher: K.P. Jayaswal Research Institute
   Place of Publication: Patna
   Year: '1961'

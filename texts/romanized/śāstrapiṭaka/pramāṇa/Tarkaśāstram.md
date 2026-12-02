@@ -35,7 +35,7 @@ technical_details:
 
 tarkaśāstram|
 
-### atha prathamaṃ prakaraṇam|
+atha prathamaṃ prakaraṇam|
 
 (śāstramāha) bhavān manyate'smadvacanamanyāyyamiti cedbhavato'pi vacanamanyāyyam| yadi bhavadvacanamanyāyyaṃ, tadāsmadvacanaṃ nyāyyam| yadi [bhavatocyate] bhavadvacanaṃ nyāyyaṃ, paramasmadvacanamanyāyyaṃ tanna yuktam| kiñca yadanyāyyaṃ tadetatsvato nyāyyaṃ, tasmād yadanyāyyaṃ tannāsti| yadi svato 'nyāyyaṃ tadetadanyāyyamasaccaiva, tasmādahamanyāyya[vādī] iti cedbhavatocyate tadayuktam|
 
@@ -87,7 +87,7 @@ iti prathamaṃ prakaraṇam|
 
 ## Atha dvitīyaṃ prakaraṇam
 
-### atha dvitīyaṃ prakaraṇam|
+atha dvitīyaṃ prakaraṇam|
 
 (śāstramāha) khaṇḍanasya trividhadoṣāpattiḥ| viparīnakhaṇḍanamasatkhaṇḍanaṃ viruddhakhaṇḍanañceti| yadi khaṇḍanametattrividhadoṣopetaṃ tadā nigrahasthānam|
 
@@ -269,7 +269,7 @@ iti dvitīyaṃ prakaraṇam|
 
 ## Atha tṛtīyaṃ prakaraṇam
 
-### atha tṛtīyaṃ prakaraṇam|
+atha tṛtīyaṃ prakaraṇam|
 
 dvāviṃśatividhā nigrahasthānāpattiḥ| 1 pratijñāhāniḥ, 2 pratijñāntaram, 3 pratijñāvirodha, 4 pratijñāsaṃnyāsaḥ, 5 hetvantaram, 6 arthāntaram, 7 nirarthakam, 8 avijñātārtham, 9 apārthakam, 10 aprāptakālaṃ, 11 nyūnam, 12 adhikam, 13 punaruktam, 14 ananubhāṣaṇam, 15 ajñānam, 16 apratibhā, 17 vikṣepaḥ (vyājairdūṣaṇaparihāraḥ) 18 matānujñā (paradūṣaṇānujñā), 19 paryanuyojyopekṣaṇam (nigrahasthānaprāptasya nigrahasthānāpattyupekṣaṇam), 20 niranuyojyānuyogaḥ (asthāne nigrahasthānābhiyogaḥ), 21 apasiddhāntaḥ, 22 hetvābhāsāśceti dvāviṃśatibidhāni nigrahasthānāni| yadi kasyacinnigrahasthānāpattirbhavet, na punastena saha vādaḥ kartavyaḥ|
 

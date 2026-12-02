@@ -7,6 +7,7 @@ category: śāstrapiṭaka/kāvya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 874
 source_url: https://www.dsbcproject.org/canon-text/book/874
+author: Davuldena Jnanesvara
 source_edition: 'Buddhist Studies Review. ed. Russel Webb. United Kingdom: UK Association for Buddhist Studies, 2003.'
 chapters_count: 1
 bibliography:

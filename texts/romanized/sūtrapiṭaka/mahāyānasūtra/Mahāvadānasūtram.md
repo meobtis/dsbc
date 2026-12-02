@@ -33,7 +33,7 @@ evaṃ mayā śrutaṃ-ekasmin samaye buddhaḥ śrāvasthyāṃ (deśe)viharati
 
 tasmin samaye saṃbahulā bhikṣavaḥ piṇḍacārāt pratikrāntāḥ,puṣpavanaśālāyāṃ anyonyaṃ kathāṃ saṃvadanti,eke hi āryā bhikṣavaḥ-(yāḥ)anuttarā praṇītā bhavanti atyāścaryakarā ṛddhayaḥ,duraṃgamāni vīryāṇi balāni udārāṇi mahānti,atītāni anekavidhāni jānāti buddho,nirvāṇapraviṣṭānāṃ chinnadṛṣṭisaṃyojanabaṃdhanānāṃ akathaṃkathīnāṃ, jānāti ca teṣāṃ buddhānāṃ saṃkhyāpramāṇaṃ nāma-gotra-śabdaṃ,jātiṃ,vaṃśaṃ,kulaṃ,teṣāṃ pānaṃ bhojanaṃ,dīrgha alpaṃ āyuḥ,sukhāṃ duḥkhā(ca)vedanām | tathā ca te buddhā evaṃśīlā evaṃdharmā evaprajñā evaṃpratibhā evaṃsthitikāḥ yathā ta āryāstathāgatā abhavan kuśalā vyākṛtadharmasvabhāvā (iti)yathāryaṃ jānāti | devā āgatya vadanti (tena)jānāti imaṃ artham |
 
-tasmin kāle bhagavān pratisallayane sthitaḥ divyena śrotreṇa viśuddhena paryavadātenāśrauṣīt teṣāṃ bhikṣūṇāṃ evaṃ saṃvādam | athāsanādutthāya upasaṃkramya puṣpavanaśālāṃ nyaṣīdat ca prajñapta āsane | tasmikāle jānan api arthaṃ vacanaṃ aprākṣīt tān bhikṣūn-
+tasmin kāle bhagavān pratisam̐llayane sthitaḥ divyena śrotreṇa viśuddhena paryavadātenāśrauṣīt teṣāṃ bhikṣūṇāṃ evaṃ saṃvādam | athāsanādutthāya upasaṃkramya puṣpavanaśālāṃ nyaṣīdat ca prajñapta āsane | tasmikāle jānan api arthaṃ vacanaṃ aprākṣīt tān bhikṣūn-
 
 "bhikṣavaḥ,yūyaṃ kasyāṃ kathāyāṃ iha sannipatitāḥ ?"
 
@@ -189,8 +189,9 @@ te bhikṣavaḥ pratyūcuḥ-
 
 buddha uvāca tān -
 
-"sādhu,sādhu, bhikṣavaḥ,suṣṭhu manasi kuruta,tad ahaṃ vo vibhajya bhāṣiṣye | bhikṣavaḥ,vijñātavyā teṣāṃ buddhānāṃ dharmatā | vipaśyī bodhisatvaḥ tuṣitadeva-lokāt cyuto 'vākramat mātṛkukṣau,dakṣiṇapārśvato praviśya saṃprajānan amūḍhaḥ | tatra tadā pṛthvī samakaṃpata,mahānto'vabhāsāḥ prākāśanta,sarvaṃ lokadhātuṃ avabhāsayantaḥ,yatra candrasūryau na prāpnutaḥ,(tat)sarvaṃ sthānaṃ ācchādayanta udāreṇa avabhāsena | niraya-satvā (api)ekaikasyānyonyaṃ paśyanti,saṃjānanti svakīyāṃ sthitiṃ tadā'smin avabhāse | punaścāparaṃ dṛśyante māraprāsādāḥ sarve devāḥ śakro brahmā śramaṇā brāhmaṇāścānye satvāḥ sarve ācchāditā udāreṇāvabhāsena | sarve devalokāḥ svabhāvato'darśanā avabhāsante | buddhastadā gāthābhyāmuvācanabhasyālambate megho bhāti vidyud adhodivi |
+"sādhu,sādhu, bhikṣavaḥ,suṣṭhu manasi kuruta,tad ahaṃ vo vibhajya bhāṣiṣye | bhikṣavaḥ,vijñātavyā teṣāṃ buddhānāṃ dharmatā | vipaśyī bodhisatvaḥ tuṣitadeva-lokāt cyuto 'vākramat mātṛkukṣau,dakṣiṇapārśvato praviśya saṃprajānan amūḍhaḥ | tatra tadā pṛthvī samakaṃpata,mahānto'vabhāsāḥ prākāśanta,sarvaṃ lokadhātuṃ avabhāsayantaḥ,yatra candrasūryau na prāpnutaḥ,(tat)sarvaṃ sthānaṃ ācchādayanta udāreṇa avabhāsena | niraya-satvā (api)ekaikasyānyonyaṃ paśyanti,saṃjānanti svakīyāṃ sthitiṃ tadā'smin avabhāse | punaścāparaṃ dṛśyante māraprāsādāḥ sarve devāḥ śakro brahmā śramaṇā brāhmaṇāścānye satvāḥ sarve ācchāditā udāreṇāvabhāsena | sarve devalokāḥ svabhāvato'darśanā avabhāsante | buddhastadā gāthābhyāmuvāca-
 
+nabhasyālambate megho bhāti vidyud adhodivi |  
 vipaśyī bhāsayan bhāsā kukṣau cāpi samāviśat ||51||
 
 sūryendvanupagatamapyanāvṛtaṃ na prabhāsā |  
@@ -313,7 +314,7 @@ sa cedayaṃ icchati geha(vāsaṃ)rājā bhaviṣyati cakravartī |
 saptaratnalābhī ratnāni svayaṃ rājānaṃ upagamiṣyanti ||72||
 
 satsuvarṇa(mayaṃ)sahastrārasaṃpūrṇaṃ,paritaḥ suvarṇajāladharam |  
-cakraṃ ḍayanasamarthaṃ sarvaṃga tasmāt divyacakraṃ nāmāsti ||73||
+cakraṃ ḍayanasamarthaṃ sarvaṃgam̐ tasmāt divyacakraṃ nāmāsti ||73||
 
 susaṃhataḥ saptapakṣānukūla ucco viśālaḥ śveto yathā himaḥ |  
 kāmaṃ ākāśa utpatanasamarthaḥ dvitīyaṃ nāma hastiratnam ||74||
@@ -347,11 +348,7 @@ tasmin kāle pitā rājā sāgrahaṃ bhūyaḥ triḥpunaḥ aprākṣīt lak�
 
 tadā sarve lakṣaṇācāryāṃ ekavāraṃ vivṛtya kumārasya vastraṃ avādiṣuḥ-
 
-"dvātriṃśat lakṣāṇāni(imāni)-(1)prathamaṃ-pādaḥ samaḥ sukhakaraḥ,pādatalaṃ samaṃ paripūrṇaṃ bhūmau sukhaṃgamam | (2)dvitīyaṃ-pādatalaṃ lāṃchitaṃ cakreṇa sahasrāreṇa paripūrṇena,dīpyamānamanyo'nyam | (3)tṛtīyaṃ-hasta-pādāṃgulayo rājahaṃsasyemāḥ | (4)caturthaṃ ca-hasta-pādau mṛdukī divyavastrasyeva | (5)paṃcamaṃ-hastapādāṃgulayo dīrghāḥ sūkṣmā (līnā)apratimāḥ | (6)ṣaṣṭhaṃ-pādapārṣṇirāyatā dṛsyate klāṃtā | (7)saptamaṃ-eṇijaṃgha ūrdhvamadhaḥ ṛjuḥ | aṣṭamaṃ- kuṃcitanaddhaṃ asthi,asthisaṃdhiranyonya-saṃyuktā argalayojanasyeva | (9)navamaṃ-koṣāvahitaṃ vasti-guhyaṃ aṃgajātaṃ aśva(sya)iva guhyam | (10)daśamaṃ- sthitakaḥ parimṛśati pāṇinā jānukaṃ upari |
-
-(11)ekādaśaṃ-ekaikalomakūpa ekaikāni lomāni jātāni,asya lomāni dakṣiṇāvartīni aṃjananīla-varṇāni | (12)dvādaśaṃ-keśā dakṣiṇāvartakajātāḥ suvarṇavarṇāḥ kuṃḍalitāḥ | (13)trayodaśaṃkāyaḥ suvarṇavarṇaḥ (14)caturdaśaṃ-chaviḥ sūkṣmā mṛdukā nopalipyate rajojalyena | (15)paṃcadaśaṃ-ubhayaskaṃdhaḥ samavartaḥ suparimaṃḍalaḥ | (16)ṣoḍaśaṃ-vakṣo bhavati svastikākṣaram | (17)saptadaśaṃkāyo dīrghaḥ puruṣadviguṇaḥ | (18)aṣṭādaśaṃ-saptasu sthāneṣu sama-paripūrṇaḥ | (19)ūnaviṃśaṃ- kāyo dīrgha āyāmasamāno nyagrodhavṛkṣasyeva | (20)viṃśaṃ-siṃhapūrvāṃga kāyaḥ | (21)ekaviṃśaṃ-samavakṣo bhāgaḥ siṃhasyeva | (22)dvāviṃśaṃ-mukhe catvāriṃśaddantāḥ |
-
-(23)trayoviṃśaṃ-samanaddhasamasamaḥ |(24)caturviṃśaṃ-lagnadanto'vivaradantaḥ |(25)paṃcaviṃśaṃ-śuddhaśvetābhāsvarā dantāḥ | (26)ṣaḍviṃśaṃ-supariśuddhakaṃṭhaḥ,yannānārase bhukte na kimapi aprāśu | (27)saptaviṃśaṃ- prabhūtajihvo vāmaṃ dakṣiṇaṃ karṇaṃ (jihvayā)leḍhi | (28)aṣṭāviṃśaṃ-svacchavispaṣṭa-brahmasvaraḥ | (29)ūnatriṃśaṃ-abhinīlavarṇanetraḥ | (30)triṃśaṃ-vṛṣabharājasyeva ūrdhvamadha ubhayato dīrghanetraḥ | (31)ekatriṃśaṃ-keśā viśālāḥ svacchāḥ bhāsvarāḥ mṛdusnigdhasūkṣmā ekavitastidīrghāyatāḥ,muktāstadā dakṣiṇāvartāḥ karavikāyāḥ sanmuktāyā iva | (32)dvātriṃśaṃ-śīrṣe bhavati māṃsapuṃjaṃ (uṣṇīṣam)|"
+"dvātriṃśat lakṣāṇāni(imāni)-(1)prathamaṃ-pādaḥ samaḥ sukhakaraḥ,pādatalaṃ samaṃ paripūrṇaṃ bhūmau sukhaṃgamam | (2)dvitīyaṃ-pādatalaṃ lāṃchitaṃ cakreṇa sahasrāreṇa paripūrṇena,dīpyamānamanyo'nyam | (3)tṛtīyaṃ-hasta-pādāṃgulayo rājahaṃsasyemāḥ | (4)caturthaṃ ca-hasta-pādau mṛdukī divyavastrasyeva | (5)paṃcamaṃ-hastapādāṃgulayo dīrghāḥ sūkṣmā (līnā)apratimāḥ | (6)ṣaṣṭhaṃ-pādapārṣṇirāyatā dṛsyate klāṃtā | (7)saptamaṃ-eṇijaṃgha ūrdhvamadhaḥ ṛjuḥ | aṣṭamaṃ- kuṃcitanaddhaṃ asthi,asthisaṃdhiranyonya-saṃyuktā argalayojanasyeva | (9)navamaṃ-koṣāvahitaṃ vasti-guhyaṃ aṃgajātaṃ aśva(sya)iva guhyam | (10)daśamaṃ- sthitakaḥ parimṛśati pāṇinā jānukaṃ upari | (11)ekādaśaṃ-ekaikalomakūpa ekaikāni lomāni jātāni,asya lomāni dakṣiṇāvartīni aṃjananīla-varṇāni | (12)dvādaśaṃ-keśā dakṣiṇāvartakajātāḥ suvarṇavarṇāḥ kuṃḍalitāḥ | (13)trayodaśaṃkāyaḥ suvarṇavarṇaḥ (14)caturdaśaṃ-chaviḥ sūkṣmā mṛdukā nopalipyate rajojalyena | (15)paṃcadaśaṃ-ubhayaskaṃdhaḥ samavartaḥ suparimaṃḍalaḥ | (16)ṣoḍaśaṃ-vakṣo bhavati svastikākṣaram | (17)saptadaśaṃkāyo dīrghaḥ puruṣadviguṇaḥ | (18)aṣṭādaśaṃ-saptasu sthāneṣu sama-paripūrṇaḥ | (19)ūnaviṃśaṃ- kāyo dīrgha āyāmasamāno nyagrodhavṛkṣasyeva | (20)viṃśaṃ-siṃhapūrvāṃga kāyaḥ | (21)ekaviṃśaṃ-samavakṣo bhāgaḥ siṃhasyeva | (22)dvāviṃśaṃ-mukhe catvāriṃśaddantāḥ | (23)trayoviṃśaṃ-samanaddhasamasamaḥ |(24)caturviṃśaṃ-lagnadanto'vivaradantaḥ |(25)paṃcaviṃśaṃ-śuddhaśvetābhāsvarā dantāḥ | (26)ṣaḍviṃśaṃ-supariśuddhakaṃṭhaḥ,yannānārase bhukte na kimapi aprāśu | (27)saptaviṃśaṃ- prabhūtajihvo vāmaṃ dakṣiṇaṃ karṇaṃ (jihvayā)leḍhi | (28)aṣṭāviṃśaṃ-svacchavispaṣṭa-brahmasvaraḥ | (29)ūnatriṃśaṃ-abhinīlavarṇanetraḥ | (30)triṃśaṃ-vṛṣabharājasyeva ūrdhvamadha ubhayato dīrghanetraḥ | (31)ekatriṃśaṃ-keśā viśālāḥ svacchāḥ bhāsvarāḥ mṛdusnigdhasūkṣmā ekavitastidīrghāyatāḥ,muktāstadā dakṣiṇāvartāḥ karavikāyāḥ sanmuktāyā iva | (32)dvātriṃśaṃ-śīrṣe bhavati māṃsapuṃjaṃ (uṣṇīṣam)|"
 
 tathā gāthābhiruvāca vacanam |
 
@@ -709,8 +706,9 @@ atha bhagavān uvāca brahmarājaṃ - "anukaṃpāṃ upādāya te deśayiṣy�
 
 atha brahmarājo 'buddhenopagṛhītā prārthanā ma'iti saṃtuṣṭa utthāya pradakṣiṇāṃ kṛtvā buddhasya pādau tribāraṃ śirasā vaṃditvā tatkṣaṇaṃ antaradhāt | aciraprakrānte tasmin atha tathāgataḥ tūṣṇīṃ ātmanyacintayat- 'kaṃ prathamaṃ deśayaṃ dharmam'| athācintayadātmani 'prativasataśca baṃdhumatīnagare kumāro yaśaḥ mahāmātyaputraḥ tiṣyaśca | tābhyo vivṛṇuyāṃ amṛtadharmadvāram |"
 
-atha bhagavān yathā balavān puruṣaḥ samaṃjite vimiṃjeta vā (prasāritaṃ)bāhuṃ,tathā tatkṣaṇaṃ mārga vṛkṣe antardhāya yatra baṃdhumatīnagare baṃdhu (mato)rājño mṛgadāvavanaṃ tatra prajñapta āsane nyaṣīdat | atha buddho gāthayā'bhāṣatasiṃho yathā svacchandaḥ parikramate vane |
+atha bhagavān yathā balavān puruṣaḥ samaṃjite vimiṃjeta vā (prasāritaṃ)bāhuṃ,tathā tatkṣaṇaṃ mārga vṛkṣe antardhāya yatra baṃdhumatīnagare baṃdhu (mato)rājño mṛgadāvavanaṃ tatra prajñapta āsane nyaṣīdat | atha buddho gāthayā'bhāṣata-
 
+siṃho yathā svacchandaḥ parikramate vane |  
 evaṃ buddho'pi parikramate'vyāhatagatiḥ ||145||
 
 (atha)vipaśyī buddha āmaṃtrayate sma udyānapālaṃ -"praviśya nagaraṃ vada rājaputraṃ yaśasaṃ (khaṃḍaṃ)mahāmātyaputraṃ tiṣyaṃ ca kaccit na jānāti (bhavān)vipaśyī buddha idānīṃ vasati mṛgadāvavane,iccheḥ draṣṭum | (yasya idānīṃ )kālo manyate (svāmī)|"
@@ -797,8 +795,9 @@ atha caturāśītijanasahastraṃ alabhata upasaṃpadam | upasaṃpādya ca tat
 
 atha aśrṛṇvan baṃdhumatījanāḥ - "buddho (bhagavān)mṛgadāve prāvarttayad anuttaraṃ dharmacakraṃ kenāpi śramaṇenabrāhmaṇena devena māreṇa ca aprāvartyam |"
 
-tadā baṃdhumatīvāsina upasaṃcakramuḥ tat sthānaṃ,yatra bhagavān sthitaḥ | upasaṃkramya ca śirasā vaṃditvā (bhagavataḥ)pādau ekamantaṃ nyaṣīdan | tadā buddho gāthayā'bhāṣatayathā yācante śaraṇāt pradīpāt śīghraṃ kāmayanto nirodhasthānam |
+tadā baṃdhumatīvāsina upasaṃcakramuḥ tat sthānaṃ,yatra bhagavān sthitaḥ | upasaṃkramya ca śirasā vaṃditvā (bhagavataḥ)pādau ekamantaṃ nyaṣīdan | tadā buddho gāthayā'bhāṣata-
 
+yathā yācante śaraṇāt pradīpāt śīghraṃ kāmayanto nirodhasthānam |  
 eva janā,api śīghraṃ upajammuḥ taṃ tathāgatam ||164||
 
 api caivaṃ ,tasmin kāle baṃdhumatyāṃ abhavat triśatāṣṭacatvāriṃśatsahastraṃ mahābhikṣusaṃghaḥ | yaśo bhikṣustiṣyo bhikṣuśca tasmin saṃghe udgamya ākāśakāyāt niṣkāsayāmāsatuḥ jalaṃ agniṃ (yamakaprātihāryaṃ),adarśayatāṃ ca ṛddhiṃ mahājanāya,deśayāṃcakraturaṇuṃ dharmam |
@@ -826,7 +825,7 @@ evaṃ yāvat ṣaḍ varṣaṃ devaḥ punaruvāca vacanam |
 evaṃ yāvat ṣaṣṭhe saṃvatsare devaḥ punaruvāca vacanam-  
 "paripūrṇāni ṣaṭ saṃvatsarāṇi,pratyāvarttadhvaṃ prātimokṣaṃ uddeṣṭum |"
 
-atha te bhikṣavaḥ pratiśrutya devasya vacanaṃ pātracīvaraṃ ādāya pratyāgaman baṃdhumatīnagare,gatāśca mṛgadāve (yatra)viharaṃti vipaśyī buddhaḥ | śirasā vaṃditvā buddhasya pādau ekamantaṃ nyaṣīdan | tasmin kāle buddho gāthayā'dhyabhāṣatayathā hastī suvinītaḥ kāmanāṃ nānugacchati |
+atha te bhikṣavaḥ pratiśrutya devasya vacanaṃ pātracīvaraṃ ādāya pratyāgaman baṃdhumatīnagare,gatāśca mṛgadāve (yatra)viharaṃti vipaśyī buddhaḥ | śirasā vaṃditvā buddhasya pādau ekamantaṃ nyaṣīdan | tasmin kāle buddho gāthayā'dhyabhāṣata- yathā hastī suvinītaḥ kāmanāṃ nānugacchati |
 
 evaṃ saṃghaḥ (suvinītaḥ)śikṣāṃ anupratyāvarttate ||166||
 

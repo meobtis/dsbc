@@ -1,5 +1,6 @@
 ---
 title: Adhyardhaśatikā prajñāpāramitā (New Edition)
+chapter_title: Adhyardhaśatikā prajñāpāramitā
 script: iast
 language: sa
 buddhist: true
@@ -45,7 +46,12 @@ aṣṭābhirbodhisattvakoṭībhiḥ sārdham| tadyathā - vajrapāṇinā ca b
 
 evamprabhukhābhiraṣṭābhirbodhisattvakoṭībhiḥ parivṛtaḥ puraskṛto dharaṃ deśayati sma| ādau kalyāṇaṃ madhye kalyāṇaṃ paryavasāne kalyāṇaṃ svarthaṃ suvyañjanaṃ kevalaṃ paripūrṇaṃ pariśuddhaṃ paryavadātaṃ sarvadharmaviśuddhimukhaṃ brahmacaryaṃ samprakāśayati sma||
 
-yaduta sarvadharmasvabhāvaviśuddhimukhaṃ nāma prajñāpāramitānayaṃ deśayati sma| tadyathā - (1) surataviśuddhipadameta-dyaduta bodhisattvapadam| (2) rāgavāṇaviśuddhipadametadya-duta bodhisattvapadam| (3) dveṣavahniviśuddhipadametadyaduta bodhisattvapadam| (4) snehabandhanaviśuddhipadametadyaduta bodhisattvapadam| (5) sarvaiśvaryādhipatyaviśuddhipadametadyaduta bodhisattvapadam|| (6) dṛṣṭiviśuddhipadametadyaduta bodhisattvapadam| (7) rativiśuddhipadametadyaduta bodhisattvapadam| (8) tṛṣṇāviśuddhipadametadyaduta bodhisattvapadam| (9)
+yaduta sarvadharmasvabhāvaviśuddhimukhaṃ nāma prajñāpāramitānayaṃ deśayati sma| tadyathā - (1) surataviśuddhipadameta-dyaduta bodhisattvapadam| (2) rāgavāṇaviśuddhipadametadya-duta bodhisattvapadam| (3) dveṣavahniviśuddhipadametadyaduta bodhisattvapadam|
+
+(4) snehabandhanaviśuddhipadametadyaduta bodhisattvapadam|  
+(5) sarvaiśvaryādhipatyaviśuddhipadametadyaduta bodhisattvapadam|| (6)
+
+dṛṣṭiviśuddhipadametadyaduta bodhisattvapadam| (7) rativiśuddhipadametadyaduta bodhisattvapadam| (8) tṛṣṇāviśuddhipadametadyaduta bodhisattvapadam| (9)
 
 garvaviśuddhipadametadyaduta bodhisattvapadam| (10) bhūṣaṇaviśuddhipadametadyaduta bodhisattvapadam| (11) manohlādanaviśuddhipadametadyaduta bodhisattvapadam| (12) ālokaviśuddhipadametadyaduta bodhisattvapadam| (13) kāyaviśuddhipadametadyaduta bodhisattvapadam| (14) kāyasukhaviśuddhipadametadyaduta bodhisattvapadam| (15) rūpaviśuddhipadametadyaduta bodhisattvapadam| (16) śabdaviśuddhipadametadyaduta bodhisattvapadam| (17) gandhaviśuddhipadametadyaduta bodhisattvapadam| (18) rasaviśuddhipadametadyaduta bodhisattvapadam| (19) sparśaviśuddhipadametadyaduta bodhisattvapadam| (20) dharmaviśuddhipadametadyaduta bodhisattvapadam| tatkasya hetoḥ| tathā hi sarvadharmāḥ svabhāvaviśuddhā sarvadharmāsvabhāvatayā prajñāpāramitāviśuddhiteti||
 

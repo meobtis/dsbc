@@ -31,7 +31,7 @@ Buddhagadyaya (buddhagajjaya)
 
 namo buddhāya|
 
-1\. namas samantabhadrāya sarvagocaracakṣue karuṇāmṛtakallola­ sindhave sūryyabandhave|
+1\. namas samantabhadrāya sarvagocaracakṣue karuṇāmṛtakallola sindhave sūryyabandhave|
 
 2.jaya jaya dharmmarāja janakṛtaśarmmapūja asadṛśabuddhalīla atipariśuddhaśila
 

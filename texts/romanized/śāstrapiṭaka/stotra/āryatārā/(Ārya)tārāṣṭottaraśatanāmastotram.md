@@ -150,7 +150,7 @@ jagaddhite sadodyuktā śaraṇyā bhaktavatsalā|| 39||
 vāgīśvarī śivā sūkṣmā nityā sarvakramānugā|  
 sarvārthasādhanī bhadrā goptrī dhātrī dhanapradā|| 40||
 
-abhayā gautamī puṇyā śrīmallokeśvarātmajā|| iti|| (108)
+abhayā gautamī puṇyā śrīmallokeśvarātmajā|| iti||(108)
 
 tārānāmaguṇānantā sarvāśāparipūrakā|| 41||
 

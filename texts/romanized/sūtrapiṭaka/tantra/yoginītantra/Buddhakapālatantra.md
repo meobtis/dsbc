@@ -44,8 +44,7 @@ evaṃ caryā sadā kartavyam||3||
 
 sarvāvaraṇavinirmuktaṃ ākāśatulyatāṃ gataḥ|  
 bhikṣām aṭate prājñaḥ gṛhe gṛhe niḥsaṃśayaḥ|  
-manonukūla sarvaṃ gṛhṇan tu
-
+manonukūla sarvaṃ gṛhṇan tu  
 dhyānālayaḥ niḥsaṃśayaḥ||4||
 
 bhikṣāṃ yadārthayed yogī hṛṣṭacittena mānasaḥ|  
@@ -193,8 +192,7 @@ sarve te micchatāṃ yānti auṣadhyasiddhamātrataḥ||27||
 
 pañcānantaryakāriṇo'pi ye sattvā  
 buddhadharmaviheṭhakāḥ|  
-sidhyante mahauṣadhiṃ divyaṃ
-
+sidhyante mahauṣadhiṃ divyaṃ  
 tatkṣaṇād eva niḥsaṃśayaḥ|  
 kiṃ punar bhāvanāyuktasya sattvārthaikatatparaḥ||28||
 
@@ -296,8 +294,7 @@ ye durlabhāḥ padmotsthālādi|
 pañcadaśa pustake na likhitaṃ  
 gamyate guruprasādataḥ||14||
 
-iti buddhakapālatantre yoginīniruttare guhyātiguhyatare
-
+iti buddhakapālatantre yoginīniruttare guhyātiguhyatare  
 vidyādharakaraṇopadeśaniścayapaṭala ekādaśaḥ|| ||
 
 12 nānāmantraprayogapaṭala
@@ -411,8 +408,7 @@ vṛddhāṅguṣṭhenāñjitamātreṇa
 kajjalaṃ tu mahātmanaḥ||27||
 
 pratimāṃ tu liṅgaparvatavṛkṣaṃ tu anyāni yāni tāni ca|  
-krodhadṛṣṭyāvalokitamātreṇa
-
+krodhadṛṣṭyāvalokitamātreṇa  
 khaṇḍaṃ sahasraṃ tu jāyate||28||
 
 punar vāmena malitamātreṇa svastho bhavati na saṃśayaḥ|  
@@ -691,8 +687,7 @@ so hale paramāṇandagai phuḍa pucchaha gurupā-a||23||
 
 tasmai namo yadudayena samānakālam  
 astaṅgatāni viṣayaiḥ samam indriyāṇi|  
-yaś cābhinandajinasundaramūrtir eko
-
+yaś cābhinandajinasundaramūrtir eko  
 jāgarti ko'pi nibhṛtaṃ hṛdi paṇḍitānām||24||
 
 iti buddhakāpālatantre yoginīniruttare guhyātiguhyatare  

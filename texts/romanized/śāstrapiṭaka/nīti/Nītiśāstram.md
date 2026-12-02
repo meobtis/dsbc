@@ -344,7 +344,7 @@ ghātakāmanayā śatrustoṣṭavyo miṣṭabhāṣaṇaḥ|
 nityaṃ cittavimohena gītamugdho mṛgo yathā ||6||
 
 yasyārthāstasya mitrāṇi yasyārthāstasya bāndhavāḥ|  
-yasyārthāḥ sa pumālloke yasyārthāḥ sa hi paṇḍitaḥ ||7||
+yasyārthāḥ sa pumām̐lloke yasyārthāḥ sa hi paṇḍitaḥ ||7||
 
 tyajanti mitrāṇi dhanairvihīnaṃ puttāṃśca dārāṃśca suhṛjjanāṃśca|  
 tamarthavantaṃ punarāśrayante'pyartho hi loke puruṣasya bandhuḥ ||8||

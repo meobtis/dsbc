@@ -6,11 +6,11 @@ category: śāstrapiṭaka/kośa
 category_path: Romanized»śāstrapiṭaka»kośa
 book_id: 815
 source_url: https://www.dsbcproject.org/canon-text/book/815
-source_edition: Viśvaprakāśaḥ. ed. Śrī Maheśvara. London, 1911.
+author: Maheśvara
 chapters_count: 1
 bibliography:
   Title: Viśvaprakāśaḥ
-  Editor: Śrī Maheśvara
+  Editor: '-'
   Publisher: '-'
   Place of Publication: London
   Year: '1911'
@@ -575,7 +575,7 @@ auṣadhau kañcukī cātha vañcakaḥ khaladhūrttayoḥ ||
 
 jambūke gṛhababhrau ca guhyakaśchekanidhnayoḥ ||127||
 
-bandhakaḥ syādvinimaye puścalyāṁ syācca bandhakī ||
+bandhakaḥ syādvinimaye pum̐ścalyāṁ syācca bandhakī ||
 
 gāndhikaṁ lekhake prāhuḥ sugandhivyavahāriṇi ||128||
 

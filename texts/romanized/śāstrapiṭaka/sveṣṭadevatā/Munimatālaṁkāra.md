@@ -7,6 +7,7 @@ category: śāstrapiṭaka/sveṣṭadevatā
 category_path: Romanized»śāstrapiṭaka»sveṣṭadevatā
 book_id: 846
 source_url: https://www.dsbcproject.org/canon-text/book/846
+content_note: A short passage on the two truths, not the whole work.
 source_edition: Munimatālaṁkāra. ed. Kano Kazuo, Li Xuezhu. 2013.
 chapters_count: 1
 bibliography:
@@ -80,7 +81,9 @@ abhidhānāt pṛthagbhūtam abhidheyaṁ na vidyate||
 
 iti sūtre'bhihitam, tatrāpi ye vastubhūtam evābhidhānam abhidheyaṁ ca tatpṛthagbhūtam api kalpayanti tanmatapratiṣedhāya kalpanāpratiṣṭhitatvam evābhidhānābhidheyayor upadarśitam| saṁjñā hy atra kalpanā| kalpanārūpam evābhidhānaṁ nāmaśabdenābhipretam| na tu śrotrajñānapratibhāsy arthasyāvācakatvāt| tanmātratve ca viśvasya rūpādivaicitryapratibhāso na bhavet| nāpi skandhādivya vasthā||
 
-yathā ca bahuṣu māyānareṣu naro nara iti sāmānyākārarūpaḥ kalpitaḥ śabdārtho vyavasthāpyate, tathā paramārthāsvabhāveṣv api bhāveṣu paramārtho'py adhyāropitarūpeṇa kathyamānaḥ saṁvṛtir eva bhavet, tasya sarvaprapañcātikrāntatvāt| tathā coktaṁ sūtreyadi devaputra paramārthataḥ paramārthasatyaṁ kāyavāṅmanasāṁ viṣayabhāvam āgacchen na paramārthasatyam iti saṁkhyāṁ gacchet saṁvṛtisatyam eva tad bhavet| api tu paramārthataḥ paramārthasatyaṁ sarvavyavahārātikrāntam|
+yathā ca bahuṣu māyānareṣu naro nara iti sāmānyākārarūpaḥ kalpitaḥ śabdārtho vyavasthāpyate, tathā paramārthāsvabhāveṣv api bhāveṣu paramārtho'py adhyāropitarūpeṇa kathyamānaḥ saṁvṛtir eva bhavet, tasya sarvaprapañcātikrāntatvāt| tathā coktaṁ sūtre-
+
+yadi devaputra paramārthataḥ paramārthasatyaṁ kāyavāṅmanasāṁ viṣayabhāvam āgacchen na paramārthasatyam iti saṁkhyāṁ gacchet saṁvṛtisatyam eva tad bhavet| api tu paramārthataḥ paramārthasatyaṁ sarvavyavahārātikrāntam|
 
 iti||
 

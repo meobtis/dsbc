@@ -43,7 +43,7 @@ stutvā samyaksvaśaktyā daśabalabalinaṁ tvāṁ samabhyarcayanti
 śrīma(mā)npūjo(jyo) guṇī syājjagati hi kimuta tvādṛśaḥ sarvaśāstā ||2||
 
 bramhādyā ye madāndhā vigatanijabalā vīkṣitatvatprabhāvā  
-hūrāvāpūrṇakarṇāḥ kalamalitamanovṛttayaḥ sādhvasārtta(rttāḥ)  
+hūm̐rāvāpūrṇakarṇāḥ kalamalitamanovṛttayaḥ sādhvasārtta(rttāḥ)  
 mugdhāste pādamūle navabhirapi rasairnṛtyataste patanti  
 na syuḥ ke sā(śā)ntacintā mahāti paribhavasthānamajñāya nātha ||3||
 
@@ -54,7 +54,7 @@ caryācaryeṇa vajrinnanu citamapi sandarśyate drāktayāryā ||4||
 
 jñāna(nā)darśena dharmān vyavahitapihito dūragān paśyasi tvaṁ  
 so'yaṁ vairoca[na]ste svaparahitarato buddharūpaḥ(pa)svarūpaḥ |  
-sāmyajñānena buddhān diśi diśi viditānvīkṣase'bhinnarūpā(pā)-  
+sāmyajñānena buddhān diśi diśi viditānvīkṣase'bhinnarūpā(pām̐)-  
 staṁ te śrīratnarājatanuvacanahṛdāste dadvavā(?)rirūpaḥ ||5||
 
 yāvantaḥ santi dharmmā matiparamayathāskandhadhātvādirūpāḥ  

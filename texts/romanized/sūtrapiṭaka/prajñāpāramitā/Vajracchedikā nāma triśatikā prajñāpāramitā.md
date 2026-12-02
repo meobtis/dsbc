@@ -161,7 +161,7 @@ dharmatā ca na vijñeyā na sā śakyā vijānitum||2||26||
 
 tatkiṃ manyase subhūte lakṣaṇasaṃpadā tathāgatena anuttarā samyaksaṃbodhirabhisaṃbuddhā? na khalu punaste subhūte evaṃ draṣṭavyam| tatkasya hetoḥ ? na hi subhūte lakṣaṇasaṃpadā tathāgatena anuttarā samyaksaṃbodhirabhisaṃbuddhā syāt| na khalu punaste subhūte kaścidevaṃ vadet-bodhisattvayānasaṃprasthitaiḥ kasyaciddharmasya vināśaḥ prajñaptaḥ ucchedo veti| na khalu punaste subhūte evaṃ draṣṭavyam| tatkasya hetoḥ ? na bodhisattvayānasaṃprasthitaiḥ kasyaciddharmasya vināśaḥ prajñapto nocchedaḥ||27||
 
-yaśca khalu punaḥ subhūte kulaputro vā kuladuhitā vā gaṅgānadīvālukāsamāllokadhātūn saptaratnaparipūrṇaṃ kṛtvā tathāgatebhyo'rhadbhayaḥ samyaksaṃbuddhebhyo dānaṃ dadyāt, yaśca bodhisattvo nirātmakeṣvanutpattikeṣu dharmeṣu kṣāntiṃ pratilabhate, ayameva tatonidānaṃ bahutaraṃ puṇyaskandhaṃ prasavedaprameyamasaṃkhyeyam| na khalu punaḥ subhūte bodhisattvena mahāsattvena puṇyaskandhaḥ parigrahītavyaḥ| āyuṣmān subhūtirāha- nanu bhagavan bodhisattvena puṇyaskandhaḥ parigrahītavyaḥ ? bhagavānāha-parigrahītavyaḥ subhūte no grahītavyaḥ| tenocyate parigrahītavya iti||28||
+yaśca khalu punaḥ subhūte kulaputro vā kuladuhitā vā gaṅgānadīvālukāsamām̐llokadhātūn saptaratnaparipūrṇaṃ kṛtvā tathāgatebhyo'rhadbhayaḥ samyaksaṃbuddhebhyo dānaṃ dadyāt, yaśca bodhisattvo nirātmakeṣvanutpattikeṣu dharmeṣu kṣāntiṃ pratilabhate, ayameva tatonidānaṃ bahutaraṃ puṇyaskandhaṃ prasavedaprameyamasaṃkhyeyam| na khalu punaḥ subhūte bodhisattvena mahāsattvena puṇyaskandhaḥ parigrahītavyaḥ| āyuṣmān subhūtirāha- nanu bhagavan bodhisattvena puṇyaskandhaḥ parigrahītavyaḥ ? bhagavānāha-parigrahītavyaḥ subhūte no grahītavyaḥ| tenocyate parigrahītavya iti||28||
 
 api tu khalu punaḥ subhūte yaḥ kaścidevaṃ vadet-tathāgato gacchati vā āgacchati vā tiṣṭhati vā niṣīdati vā, śayyāṃ vā kalpayati, na me subhūte (sa) bhāṣitasyārthamājānāti| tatkasya hetoḥ ? tathāgata iti subhūte ucyate na kvacidgato na kutaścidāgataḥ| tenocyate tathāgato'rhan samyaksaṃbuddha iti||29||
 
@@ -173,8 +173,9 @@ tatkasya hetoḥ ? yo hi kaścitsubhūte evaṃ vadet-ātmadṛṣṭistathāgat
 
 bhagavānāha-evaṃ hi subhūte bodhisattvayānasaṃprasthitena sarvadharmā jñātavyā draṣṭavyā adhimoktavyāḥ| tathāca jñātavyā draṣṭavyā adhimoktavyāḥ, yathā na dharmasaṃjñāyāmapi pratyupatiṣṭhennādharmasaṃjñāyām| tatkasya hetoḥ ? dharmasaṃjñā dharmasaṃjñeti subhūte asaṃjñaiṣā tathāgatena bhāṣitā| tenocyate dharmasaṃjñeti||31||
 
-yaśca khalu punaḥ subhūte bodhisattvo mahāsattvo'prameyānasaṃkhyeyāṃllokadhātūn saptaratnaparipūrṇaṃ kṛtvā tathāgatebhyo'rhadbhayaḥ samyaksaṃbuddhebhyo dānaṃ dadyāt, yaśca kulaputro vā kuladuhitā vā itaḥ prajñāpāramitāyā dharmaparyāyādantaśaścatuṣpādikāmapi gāthāmudgṛhya dhārayeddeśayedvācayet paryavāpnuyāt, parebhyaśca vistareṇa saṃprakāśayet, ayameva tatonidānaṃ bahutaraṃ puṇyaskandhaṃ prasunuyādaprameyamasaṃkhyeyam| kathaṃ ca saṃprakāśayet ? tadyathākāśetārakā timiraṃ dīpo māyāvaśyāya budbudam|
+yaśca khalu punaḥ subhūte bodhisattvo mahāsattvo'prameyānasaṃkhyeyāṃllokadhātūn saptaratnaparipūrṇaṃ kṛtvā tathāgatebhyo'rhadbhayaḥ samyaksaṃbuddhebhyo dānaṃ dadyāt, yaśca kulaputro vā kuladuhitā vā itaḥ prajñāpāramitāyā dharmaparyāyādantaśaścatuṣpādikāmapi gāthāmudgṛhya dhārayeddeśayedvācayet paryavāpnuyāt, parebhyaśca vistareṇa saṃprakāśayet, ayameva tatonidānaṃ bahutaraṃ puṇyaskandhaṃ prasunuyādaprameyamasaṃkhyeyam| kathaṃ ca saṃprakāśayet ? tadyathākāśe-
 
+tārakā timiraṃ dīpo māyāvaśyāya budbudam|  
 svapnaṃ ca vidyudabhraṃ ca evaṃ draṣṭavya saṃskṛtam||
 
 tathā prakāśayet, tenocyate saṃprakāśayediti||

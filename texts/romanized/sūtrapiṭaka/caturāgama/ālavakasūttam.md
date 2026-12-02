@@ -7,6 +7,7 @@ category: sūtrapiṭaka/caturāgama
 category_path: Romanized»sūtrapiṭaka»caturāgama
 book_id: 893
 source_url: https://www.dsbcproject.org/canon-text/book/893
+content_note: DSBC's page also holds the end of an essay on student conduct ('chatracaryā') before the sūtra and an essay on the Sahara ('sāharāmarubhūḥ') after it. Each has its own heading; the sūtra is under 'ālavakasūttam'.
 chapters_count: 1
 bibliography:
   Title: '-'
@@ -27,7 +28,7 @@ technical_details:
 
 # ālavakasūttam
 
-chatracaryā
+## chatracaryā
 
 jayaṁ prāpnuvantaḥ pitrārjitaṁ dhanaṁ vṛthā vyayīkurvanto na kiñcidapi phalaṁ prāpnuvanti | ata eva hyadyatanā bālā īdṛśacaryāvikalāḥ paṇḍitamahāśayānāmivābhyāsaparipāṭīmalabhamānāḥ svopajīvanāyāpyaprabhaviṣṇavo bhavanti | etādṛśīñca duravasthāṁ katipayānāmapi nirāsayitukāmairvibudhagaṇamaṇimukuṭai rasabharamedureṇa pīyūṣamapyadharīkurvatā svakavitāprapañcena vidvajjanānāmanyeṣāñcātitarāmāhlādaṁ janayadbhiḥ, nānābirudalāñchitairmahāmahimaśālibhiḥ keralavarmadevaiḥ protsāhitenaṁ sakaladharmamūlenānvarthanāmnā paramakāruṇika-śrīmūlakamahārājena sacchātravṛttyadhiṣṭhāpitāyāmasyāṁ pāṭhaśālāyāmadhīyānā vayaṁ kṛtajñatāsūcakamaparaṁ katumakṣamāḥ kevalamidamāśāsmahe -
 
@@ -39,7 +40,8 @@ sūtrāmeva divaṁ bṛhaspatimatiprakrāntadharmotkaraḥ
 padmanābhaśāstrī |  
 trivendram , trivaṅkuram |
 
-ālavakasūttam  
+## ālavakasūttam
+
 ( āḍavakasūtram )
 
 mūlapālibhāṣātaḥ pratyakṣarānuvādarūpam |  
@@ -66,8 +68,7 @@ tṛtīyamapi khalu ālavako yakṣo bhagavantametadevāvocatḥ -
 caturthamapi khalvāṁlaṣako yakṣo bhagavantametadevāvocatḥ -  
 "niṣkrāma śramaṇeti" |  
 "na khalu punarahaṁ bandho niṣkramiṣyāmi, yatte karaṇīyaṁ tatkuru" |  
-" praśnaṁ tvāṁ śramaṇā, prakṣyāmi, sa cenme na vyākariṣyasi, cittaṁ vā
-
+" praśnaṁ tvāṁ śramaṇā, prakṣyāmi, sa cenme na vyākariṣyasi, cittaṁ vā  
 te kṣepsyāmi, hṛdayaṁ vā te phālayiṣyāmi (1), pādeṣu vā gṛhītvā pāraṁ gaṅgāyāḥ kṣepsyāmīti" |
 
 " na khalvahaṁ taṁ bandho, paśyāmi sadevake loke samārake (2) sabrahmake, saśramaṇābrāhmaṇāyāṁ prajāyāṁ sadevamanuṣyāyāṁ yo me cittaṁ vā kṣipet, hṛdayaṁ vā phālayet, pādeṣu vā gṛhītvā pāraṁ gaṅgāyāḥ kṣipet | api ca tvaṁ bandho pṛccha yadākāṅghasīti" |
@@ -134,7 +135,7 @@ iti ālavakasūtram |
 
 vidhuśekharaśarmā |
 
-sāharāmarubhūḥ
+## sāharāmarubhūḥ
 
 priyavācamahābhāgāḥ ! smaryatāṁ bhavadbhirbhuvabhūteḥ sūktiratnaṁ -  
 purā yatra srotaḥ pulinamadhunā tatra saritāṁ  

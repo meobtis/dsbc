@@ -7,11 +7,11 @@ category: sūtrapiṭaka/mahāyānasūtra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 48
 source_url: https://www.dsbcproject.org/canon-text/book/48
-source_edition: 'Mahāparinirvāṇa Sūtra. ed. Ernst Waldsmidt. Berlin: Academie Verlag, 1950.'
+source_edition: 'Mahāparinirvāṇa Sūtra. ed. Ernst Waldschmidt. Berlin: Academie Verlag, 1950.'
 chapters_count: 1
 bibliography:
   Title: Mahāparinirvāṇa Sūtra
-  Editor: Ernst Waldsmidt
+  Editor: Ernst Waldschmidt
   Publisher: Academie Verlag
   Place of Publication: Berlin
   Year: '1950'

@@ -6552,7 +6552,7 @@ balavānasi tvaṃ agrasattva nārāyaṇa iva durdharṣaḥ|
 dṛḍhasamādānastvaṃ lokanātha anutthātā bodhimaṇḍā||145||
 
 anivartyastvaṃ agrasattva indrakarotsṛṣṭa iva vajraḥ|  
-sulabdhalābhastvaṃ agrasattva daśabalasamagyo'cirādbhaviṣyasi||146||
+sulabdhalābhastvaṃ agrasattva daśabalasamagryo'cirādbhaviṣyasi||146||
 
 iti||
 

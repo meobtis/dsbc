@@ -7,11 +7,11 @@ category: śāstrapiṭaka/kāvya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 848
 source_url: https://www.dsbcproject.org/canon-text/book/848
-source_edition: Saṅgītamālikā. ed. saṅgītamālikā. Calcutta, 1960.
+source_edition: Saṅgītamālikā. ed. Jatindra Bimal Chaudhuri. Calcutta, 1960.
 chapters_count: 1
 bibliography:
   Title: Saṅgītamālikā
-  Editor: saṅgītamālikā
+  Editor: Jatindra Bimal Chaudhuri
   Publisher: '-'
   Place of Publication: Calcutta
   Year: '1960'

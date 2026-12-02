@@ -2467,10 +2467,9 @@ antarayituṃ śakto'ntaryaḥ| na tathā anantaryaḥ svārtha'ṇ| ānantarya�
 [164] ālambanamabhāvosyāḥ (sya) smṛtiścādhipatirmataḥ|  
 ākāraḥ śāntatā cā [tra]
 
-ānantaryasamādheḥ 'ālambanamabhāvaḥ' sarvadharmāṇāṃ smṛtiradhipatipratyayaḥ|
+ānantaryasamādheḥ 'ālambanamabhāvaḥ' sarvadharmāṇāṃ smṛtiradhipatipratyayaḥ| 'ākāraḥ śāntatā' sarvadharmākārāstagamaḥ| 'atra' sarvākārajñatāyām-
 
-'ākāraḥ śāntatā' sarvadharmākārāstagamaḥ|  
-'atra' sarvākārajñatāyāmjalpājalpipravādinām||5-39||
+jalpājalpipravādinām||5-39||
 
 vādināṃ jalpaiśca jalpaiśca prahṛtya yuddhaṃ vṛttaṃ 'jalpājalpi'| yathā daṇḍādaṇḍi| ataḥ sūtram| sarvopāyakauśalyāni parigrahītukāmenetyādi| upeyata ityupāyaḥ sarvākārajñatā| tasmiṃ kauśalyāni vipratipattīnāmapohanāni| tāni labdhukāmena prajñāpāramitāyāmiti| ānantaryasamādhilakṣaṇāyām| caritavyaṃ prayogato nirhārataśca| nirhṛtya bhāvayitavyā| bhāvitāyāṃ tasyāmanantarameva sarvākārajñatālābhe sarvavipratipattīnāṃ kṣayāditi bhāvaḥ| abhinirharatīti yathālambanaṃ yathādhipati yathākāraṃ ca saṃmukhīkaroti| abhinirhartavyā iti svarasavāhinaḥ kartavyāḥ| atyayeneti| atyayo'vadhiḥ| abhavyaścetyādinā tathāgatasamanvāhṛtasyānuśaṃsamāha nantvānantaryasamādhisamāpannasya| na hi tasya bhūyo durgatiḥ sugatirvā| anantarameva bodhiprāptaiḥ| śeṣaṃ sugamamāparivartasamāpteḥ|
 

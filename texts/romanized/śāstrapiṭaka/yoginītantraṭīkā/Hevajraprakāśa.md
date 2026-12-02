@@ -7,6 +7,7 @@ category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 960
 source_url: https://www.dsbcproject.org/canon-text/book/960
+author: Rāhulagupta
 chapters_count: 1
 bibliography:
   Title: Hevajraprakāśa
@@ -322,11 +323,7 @@ tipādanāya pādāṇguṣṭhaikatā darśitā || tathaivālāḍhapadadharat�
 śṛṇgāravīrabībhatsaraudrahāsyabhayānakaiḥ |  
 karuṇādbhutaśāntaiś ca navanāṭyarasair yutam ||
 
-iti || tatra nairātmyayā sahaikarasatā śṛṇgāraḥ | śamaśānasthitir vīraḥ | bhṛkuṭīkarālatā bībhatsaḥ | jvalatprabhātā raudraḥ | vikasitavadanatā hāsyaḥ | sārdramuṇḍamālātā bhayānakaḥ | sattvānugra-hacittatā karuṇā | mayārūpatvam adbhutam | prahīṇarāgādikleśatā śāntam iti ebhir yuktam || dviraṣṭavarṣākṛtilalitagātraṁ nairātmyā-samāpannaṁ bhagavantam ātmānaṁ paśyet || yadvad bhagavān | tadvad bhagavatī || kiṁ ca pañcamudropetāṁ śuṣkanaraśiromālālaṁkṛtagātrām | devāsuraraktapūrṇakapālavyagravāmakarām | aśeṣakleśaccedanāya dakṣiṇe kartidhāriṇīm | traidhātukaikamūrtiprati-pādanāyaikamukhīm | bhagavadadhararasam āsvadayantīm | pratyā-
-
-29
-
-līḍhapadena paramamahāsukharasaratyāṁ bhagavatsamāpannāṁ cintayet ||
+iti || tatra nairātmyayā sahaikarasatā śṛṇgāraḥ | śamaśānasthitir vīraḥ | bhṛkuṭīkarālatā bībhatsaḥ | jvalatprabhātā raudraḥ | vikasitavadanatā hāsyaḥ | sārdramuṇḍamālātā bhayānakaḥ | sattvānugra-hacittatā karuṇā | mayārūpatvam adbhutam | prahīṇarāgādikleśatā śāntam iti ebhir yuktam || dviraṣṭavarṣākṛtilalitagātraṁ nairātmyā-samāpannaṁ bhagavantam ātmānaṁ paśyet || yadvad bhagavān | tadvad bhagavatī || kiṁ ca pañcamudropetāṁ śuṣkanaraśiromālālaṁkṛtagātrām | devāsuraraktapūrṇakapālavyagravāmakarām | aśeṣakleśaccedanāya dakṣiṇe kartidhāriṇīm | traidhātukaikamūrtiprati-pādanāyaikamukhīm | bhagavadadhararasam āsvadayantīm | pratyā- līḍhapadena paramamahāsukharasaratyāṁ bhagavatsamāpannāṁ cintayet ||
 
 ṣaḍbhujaṁ tu hevajraṁ ṣaṭpāramitāviśuddhitaḥ | trimukham | mūlamūkhaṁ kṛṣṇaṁ | dakṣiṇaṁ śuklaṁ | vāmaṁ raktam | vāmadvi-bhujābhyāṁ triśūlavajraghaṇṭādharaṁ | dakṣiṇadvibhujābhyāṁ vajrakartidharaṁ | śeṣabhujābhyāṁ kartikapālasahitābhyāṁ vajraśṛṇkhalā-samāpannaṁ mṛtakākrāntaṁ paśyet ||
 
@@ -496,7 +493,7 @@ amha kajja savva sādha khanti khuṇi pheḍa gāda ||
 
 iti asyāḥ pūrvārdhena bhojanaṁ nivedayet | aparārdhena kāryaṁ ca ||
 
-tadanu vajravajraghaṇṭādharo mantrī kamalāvartādyabhinayapūrvakaṁ vajrollālanaṁ ghaṇṭāvādanaṁ cāṣṭasvasthāneṣu kṛtvā | oṁ akāro mukhaṁ sarvadharmāṇām ādyanutpannatvāt | oṁ āḥ pūṇ phaṭ svāheti paṭhan saṁtoṣaṇaṁ cānenaiva kuryād iti | saṁdhyāgītaṁ ca kākalikayā gātvyamkollaire ṭṭhai bolā mummuṇire kakkolā |
+tadanu vajravajraghaṇṭādharo mantrī kamalāvartādyabhinayapūrvakaṁ vajrollālanaṁ ghaṇṭāvādanaṁ cāṣṭasvasthāneṣu kṛtvā | oṁ akāro mukhaṁ sarvadharmāṇām ādyanutpannatvāt | oṁ āḥ pūṇ phaṭ svāheti paṭhan saṁtoṣaṇaṁ cānenaiva kuryād iti | saṁdhyāgītaṁ ca kākalikayā gātvyam- kollaire ṭṭhai bolā mummuṇire kakkolā |
 
 ghanaṁ kibiḍa ho vājjai karuṇe kiai na rolā ||
 
@@ -598,7 +595,7 @@ mātṛgṛhe tathā rātrau athavā vijane prāntare ||
 kiñcid ūṣme tu saṁprāpte caryāṁ kartuṁ yadīṣyate |  
 siddhiṁ gantuṁ yadīccāsti caryayā tv anayā caret ||
 
-ityādivistaraḥ || caryata iti caryācaraṇaṁ | sthitir vyavahāra ācāra iti yāvat | kiñcidūṣmaprāptyapekṣayā coktam || mṛduś ca yogī rātrau svasthāne nibhṛtaṁ caret | yāvat kiñcil lābhaḥ syāt || kuta etatyathā bhedo na jāyate |
+ityādivistaraḥ || caryata iti caryācaraṇaṁ | sthitir vyavahāra ācāra iti yāvat | kiñcidūṣmaprāptyapekṣayā coktam || mṛduś ca yogī rātrau svasthāne nibhṛtaṁ caret | yāvat kiñcil lābhaḥ syāt || kuta etat- yathā bhedo na jāyate |
 
 iti vacanāt || lābhe sati karotu na karotu vā svatantra evāsau | iti caraṇam ||30||
 

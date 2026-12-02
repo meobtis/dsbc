@@ -73,7 +73,7 @@ etaddarśayati-na mama mātāpitṛsaṃbhavena śarīreṇa kiṃcinniṣṭhā
 
 (taṃ ca ) śarīrapūjā kṛtā, na dharmo dhāritaḥ | yāvaddharmo'ntarhitaḥ | evamāpūryamapyevaṃ kari-------(apa) cayitavyaḥ | etanmama śarīram | etaddarśayatimayi parinirvṛte yatkartavyam | dharmaṃ satkariṣyata evoktam | dharmakāyāsta (thāgatāḥ) | mahāparinivāṇe āryānandaḥ pṛcchati-kathamasmābhirbhagavati parinirvṛte bhagavaccharīrapratipattiḥ kāryā ? bhagavānāha-alpotsukairyuṣmābhirbhavitavyam | upāsakāḥ śarīraṃ yathā jñāsyanti, tathā kariṣyanti | etaddarśayati-yadetaddharmaśarīram, etadyuṣmābhiḥ paripālitavyam | upāsakābahuvyagrāḥ | asamartha dharmadhāraṇaṃ kartum | anena cirasthitenāhaṃ cirasthitiko bhaviṣyāmīti |
 
-yathā ca devāvatārasūtre utpalavarṇābhikṣuṇyā cakravartirūpaṃ nirmāya bhagavān devalokāvatīrṇaḥ prathamaṃ vanditaḥ | sā tuṣṭā | mayā bhagavān prathamaṃ vanditaḥ | tasyāśca (-------) taṃ jñātvā srotāpattiphalaṃ prāptam | etaddarśayati-na mātāpitṛsaṃbhavena śarīreṇa varṇitena vandito bhavāmi | yena phalaṃ prāptaṃ vanditaḥ | etadarthameva ca tatra gāthoktāḥmanuṣyapratilābhena svargāṇāṃ gamanena ca |
+yathā ca devāvatārasūtre utpalavarṇābhikṣuṇyā cakravartirūpaṃ nirmāya bhagavān devalokāvatīrṇaḥ prathamaṃ vanditaḥ | sā tuṣṭā | mayā bhagavān prathamaṃ vanditaḥ | tasyāśca (-------) taṃ jñātvā srotāpattiphalaṃ prāptam | etaddarśayati-na mātāpitṛsaṃbhavena śarīreṇa varṇitena vandito bhavāmi | yena phalaṃ prāptaṃ vanditaḥ | etadarthameva ca tatra gāthoktāḥ- manuṣyapratilābhena svargāṇāṃ gamanena ca |
 
 pṛthivyāmekarājyaṃ ca srotāpattiphalaṃ param ||
 

@@ -7,6 +7,7 @@ category: śāstrapiṭaka/stotra/śākyamuni
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 944
 source_url: https://www.dsbcproject.org/canon-text/book/944
+author: Bhaṭṭa Varāhasvāmin
 chapters_count: 1
 bibliography:
   Title: Devātiśayastotra

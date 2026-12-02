@@ -7,6 +7,7 @@ category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 951
 source_url: https://www.dsbcproject.org/canon-text/book/951
+author: Bhadrapāda
 chapters_count: 1
 bibliography:
   Title: Dveśavajrasādhana

@@ -7,6 +7,7 @@ category: śāstrapiṭaka/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 102
 source_url: https://www.dsbcproject.org/canon-text/book/102
+content_note: DSBC's pages for this book (both chapters) hold no text.
 source_edition: 'Jnanaprasthana shastra. ed. Shastri, Shantibhiksu. India: Vishva Bharati-Shanti Niketan, 1955.'
 chapters_count: 2
 bibliography:
@@ -24,6 +25,7 @@ technical_details:
   Supplier: ''
   Sponsor: ''
   Other Version: N/A
+no_text: true
 ---
 
 # Jñānaprasthānam śāstram

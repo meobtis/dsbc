@@ -29,9 +29,11 @@ technical_details:
 
 nānāsiddhopadeśaḥ
 
-padmāṅkurasyaprajñopāyayormahāsukhacakrasthamoṅkārahakārādavatīrṇau(rṇo) jñānacetamaṇisūtravadekīkṛtya dolayā mahāmudropadeśaḥ |
+padmāṅkurasya-
 
-prajñārakṣitasyakamalakuliśānubhavitvasadbinduranakṣaraśikhāgrato mahāmudropadeśastattvapārago mahāsukhacakrāvatīrṇo jñānatantuṃ samarasīkṛtya dolayā sahajayogaḥ |
+prajñopāyayormahāsukhacakrasthamoṅkārahakārādavatīrṇau(rṇo) jñānacetamaṇisūtravadekīkṛtya dolayā mahāmudropadeśaḥ |
+
+prajñārakṣitasya- kamalakuliśānubhavitvasadbinduranakṣaraśikhāgrato mahāmudropadeśastattvapārago mahāsukhacakrāvatīrṇo jñānatantuṃ samarasīkṛtya dolayā sahajayogaḥ |
 
 nelīpādasya-  
 kuliśamaṇiniviṣṭo jñānabinduranakṣaraḥ |  
@@ -52,20 +54,20 @@ sarahapādānām-
 nirmāṇacakradvaye nābhau pañcākṣaravibhāvanā |  
 kartavyā yogayuktena khyāpitaṃ saraheṇa tu ||
 
-mahīdharasyanirmāṇacakre śūnyasvabhāvā caṇḍālī anāhatapriyeti mahīdharaḥ |
+mahīdharasya- nirmāṇacakre śūnyasvabhāvā caṇḍālī anāhatapriyeti mahīdharaḥ |
 
-bhūripādānāmnirmāṇacakrādyākārakamalavaraṭake'karahakārau mṛṇālatantvākāreṇaikībhūyā'nāhatadrāviṇāviti bhūripādāḥ |
+bhūripādānām- nirmāṇacakrādyākārakamalavaraṭake'karahakārau mṛṇālatantvākāreṇaikībhūyā'nāhatadrāviṇāviti bhūripādāḥ |
 
-vīṇāpādasyanirmāṇacakre ravisomasampuṭajñānabindusamutthitau rekhayā ālikālisampuṭasvarūpayā tribhirveṣṭaya punarutthitau rekhādvayaprajñopāyasvabhāvau | ekā śuklā dharmacakrāt pratinivṛtya paśyet , dvitīyā cakraṃ prajñāsvabhāvā anāhataṃ kāntamivāliṅgayatīti vīṇāpādamataṃ kila |
+vīṇāpādasya- nirmāṇacakre ravisomasampuṭajñānabindusamutthitau rekhayā ālikālisampuṭasvarūpayā tribhirveṣṭaya punarutthitau rekhādvayaprajñopāyasvabhāvau | ekā śuklā dharmacakrāt pratinivṛtya paśyet , dvitīyā cakraṃ prajñāsvabhāvā anāhataṃ kāntamivāliṅgayatīti vīṇāpādamataṃ kila |
 
-virūpācāryasyanirmāṇacakre'ntarīkṣacakrasthamoṅkāraṃ mukhena śītkāravāyvapraveśena gaṇayed budha iti virūpācāryeṇa deśitam |
+virūpācāryasya- nirmāṇacakre'ntarīkṣacakrasthamoṅkāraṃ mukhena śītkāravāyvapraveśena gaṇayed budha iti virūpācāryeṇa deśitam |
 
 mukhena gholayet prājño yāvadadvayatāṃ vrajet |  
 akārākṣarahakārau virūpācāryeṇa deśitam ||
 
-nāgabuddheḥnirmāṇapadmasthayonicakrasya karṇikā jvalati dharmacakragatā bhavet, saṃbhogasthānāhatarekhayā ekībhavatīti nāgabuddheḥ |
+nāgabuddheḥ- nirmāṇapadmasthayonicakrasya karṇikā jvalati dharmacakragatā bhavet, saṃbhogasthānāhatarekhayā ekībhavatīti nāgabuddheḥ |
 
-diṅnāgasyamukhena nirgamapraveśavāyunā akārahaṃkārau tāvad gholayed yāvadadvayatāṃ vrajet | tato'dharadaśane saṃsthāpya rasanayā ākramediti diṅnāgaḥ |
+diṅnāgasya- mukhena nirgamapraveśavāyunā akārahaṃkārau tāvad gholayed yāvadadvayatāṃ vrajet | tato'dharadaśane saṃsthāpya rasanayā ākramediti diṅnāgaḥ |
 
 mātaleḥ-  
 mukhe rakta aṃkāro nirgamena ca vāyunā |  
@@ -76,15 +78,17 @@ miktābhaṃ jñānabinduṃ nāsāgre bhāvayet sudhīḥ ||
 
 karṇe vāsati śabdāṃśca mataliḥ saṃpracakṣate ||
 
-matsyendrasyanāgasaṃ(?)kāyamukhākṣikarṇanāsikā api vā vāyuyantraṇādadhigapi- (ko'pi) jvalate vīro matsyendramatamīdṛśam |
+matsyendrasya-
+
+nāgasaṃ(?)kāyamukhākṣikarṇanāsikā api vā vāyuyantraṇādadhigapi- (ko'pi) jvalate vīro matsyendramatamīdṛśam |
 
 uddeśamamuccayaḥ
 
-prajñāśirasi oṅkāramupāyaśirasi hūdvayamadhomukham | antarmadhye ca vajrādimukhe prajñāsthitavāyunā hato bindurupāyaśikhāgraṃ yāti | upāyavāyunā hato binduḥ [prajñā]śikhāgraṃ yāti | jñānabinduḥ sukharūpatvena cintitaḥ san jñānadīpaśikhākāra oṅkāravacoliṅgitaḥ sukhamayatvena vibhāvitaḥ san dāhānantaraṃ śikhāt sukhamayabhāvanāt | tilakā oṅkāro vasanto hūkāro'dhomukha ekasvabhāvaḥ | na sukhamayacittat | cakradvaye lā hū mā ityādyakṣarāṇi jñānabodhicittadrāvakaṇi | tadanu mu(su)khabhāvanāmātram |
+prajñāśirasi oṅkāramupāyaśirasi hūm̐dvayamadhomukham | antarmadhye ca vajrādimukhe prajñāsthitavāyunā hato bindurupāyaśikhāgraṃ yāti | upāyavāyunā hato binduḥ [prajñā]śikhāgraṃ yāti | jñānabinduḥ sukharūpatvena cintitaḥ san jñānadīpaśikhākāra oṅkāravacoliṅgitaḥ sukhamayatvena vibhāvitaḥ san dāhānantaraṃ śikhāt sukhamayabhāvanāt | tilakā oṅkāro vasanto hūm̐kāro'dhomukha ekasvabhāvaḥ | na sukhamayacittat | cakradvaye lām̐ hūm̐ mā ityādyakṣarāṇi jñānabodhicittadrāvakaṇi | tadanu mu(su)khabhāvanāmātram |
 
 yaccakrādvinivṛtya jñānabinduṃ mukhaṃ parivartya pśyati, dharmacakrasthakāntamaliṅgāti, oṅkāravajramukhena vāyuṃ praveśayet sukhasvabhāvatvena |
 
-a(o)ṅkāraṃ niḥsarantaṃ vāyvākṛṣṭaṃ hukāraṃ praviśdvāyvārūḍhaṃ gholayet | arthayatā niḥsvabhāvatā yāvat | adharadaśane'dhodantapaṅktau jihvāmāroca(pa)yet | advayato niḥsvabhāvatā | kākatuṇḍīmukhena vāyunirgamaḥ | naranāsikāyāṃ nirgaccet | apraviśed(śati) vāyau haṃ nāsāgre prajñapadmanasāgre gholarandhrāgre ca vāsati śabdaṃ karoti sukharūpaṃ bindum |
+a(o)ṅkāraṃ niḥsarantaṃ vāyvākṛṣṭaṃ hum̐kāraṃ praviśdvāyvārūḍhaṃ gholayet | arthayatā niḥsvabhāvatā yāvat | adharadaśane'dhodantapaṅktau jihvāmāroca(pa)yet | advayato niḥsvabhāvatā | kākatuṇḍīmukhena vāyunirgamaḥ | naranāsikāyāṃ nirgaccet | apraviśed(śati) vāyau haṃ nāsāgre prajñapadmanasāgre gholarandhrāgre ca vāsati śabdaṃ karoti sukharūpaṃ bindum |
 
 mukhādikaṃ prathamādeva bhāvanayā hastadvayāṅgulyā pīḍayet, bhāvanā-  
 prakarṣeṇa mantrayet ||

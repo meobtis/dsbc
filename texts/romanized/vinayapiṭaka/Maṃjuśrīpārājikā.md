@@ -936,8 +936,7 @@ evamanye kule jñeyā svakulādanyapātane |
 yāvanna jāyate garbho gurviṇyā pi na jāyate  
 ||5||
 
-tāvacchaucaṃ prakartavyaṃ śuciranyā na labhyate  
-\|  
+tāvacchaucaṃ prakartavyaṃ śuciranyā na labhyate |  
 patitapārājikādhikāraḥ ||6||
 
 akālāśana-bhikṣūṇāṃ saptaghaṭikalaṃghane ||
@@ -949,8 +948,7 @@ vratopavāsamekena dinenaikaṃ śucirbhavet ||7||
 abhakṣyabhakṣaṇe cāpi ṣaḍvarṣeṇa śucirbhavet  
 ||8||
 
-tathaiva brāhmaṇādīnāṃ svavarṇādanyatrabhakṣaṇe  
-\|  
+tathaiva brāhmaṇādīnāṃ svavarṇādanyatrabhakṣaṇe |  
 svavarṇātpatito vāpi varṣamekaṃ śucirbhavet  
 ||9||
 
@@ -1028,8 +1026,7 @@ teṣāṃ nāsti śuci pāpaṃ viśeṣāt jñānināṃ punaḥ
 yatra tatrāgamā-gamye śuciḥsyādvāsareṇa ca  
 ||8||
 
-brahmakṣatriyavaiśyānāṃ śūdrāṇāṃ ca parasparam  
-\|  
+brahmakṣatriyavaiśyānāṃ śūdrāṇāṃ ca parasparam |  
 pramādācca gatāgamye vratopāyena śuddhyati  
 ||9||
 
@@ -1076,8 +1073,7 @@ brāhmaṇakṣatriyavaiśyaśūdrāṇāṃ ca śucirbhavet
 sagotrīpitṛbandhūnāṃ kṣaurakarma vidhīyate |  
 pañcagavya-tīrthesnānena śucirbhavet ||21||
 
-śuciḥ syānmātṛbandhūnāṃ trirātreṇa yathākramam  
-\|  
+śuciḥ syānmātṛbandhūnāṃ trirātreṇa yathākramam |  
 bhāgineyī nanaṃdāśca duhitrī duhitāpatau ||22||
 
 śvaśuraḥ śyālaputraśca mitravidyāsabāndhayāḥ |  
@@ -1128,13 +1124,11 @@ vrataṃ samācaronnityaṃ śuddhātmā vijitendriyaḥ
 
 || iti vratanirdeśaḥ ||
 
-gomūtraṃ gomayaṃ kṣīraṃ dadhisarpiśca saptamam  
-\|  
+gomūtraṃ gomayaṃ kṣīraṃ dadhisarpiśca saptamam |  
 tīrthodakaṃ samāyuktaṃ pañcagavyamiti smṛtam  
 ||1||
 
-triyānikaṃ pibet gavyaṃ brāhmaṇaśca tathaiva hi  
-\|  
+triyānikaṃ pibet gavyaṃ brāhmaṇaśca tathaiva hi |  
 mastake dhārayet kṣatro vaiśyābhyakṣaṇameva ca  
 ||2||
 
@@ -1152,8 +1146,7 @@ gomayavajratejaḥ |
 kṣīre duśāsvatākṣāṃ dadhi punastathā kamarāje  
 savajram ||5||
 
-vāgvajrācāryanāthaṃ sakalasukhaparaṃ rājarājeṣu  
-\|  
+vāgvajrācāryanāthaṃ sakalasukhaparaṃ rājarājeṣu |  
 śuddhaṃ vāruṇāgneyabhūmimarutsuranṛpatau  
 sthāpayecchuddhabhūmau ||5||
 
@@ -1169,8 +1162,7 @@ abhāve sarvavarṇāsu grāhayecca viśeṣataḥ ||7||
 naṃdābhadrājayā saumyā kapilābhyāṃ namo namaḥ |  
 prasīdatu mahālakṣmi āyurārogya saṃpadaḥ ||8||
 
-anayā gāthayā yuktaṃ gobhyonnaṃ prāśayet punaḥ  
-\|  
+anayā gāthayā yuktaṃ gobhyonnaṃ prāśayet punaḥ |  
 palamekaṃ ca gomūtraṃ tadarddhe gomayaṃ tathā  
 ||9||
 
@@ -1193,5 +1185,4 @@ sarvatathāgata-dvādaśasāhasrapārājikāvinayoddhṛt
 śrī-munīndramukhakamalavinirgata-pāpaparimocano  
 nāmanirdeśaḥ samāptaḥ ||
 
-śubhamastusarvadā iti saṃvat sāhaśrāvaṇaśuddhe  
-\||
+śubhamastusarvadā iti saṃvat sāhaśrāvaṇaśuddhe ||

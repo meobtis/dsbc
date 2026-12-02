@@ -334,7 +334,7 @@ tatheyaṃ duḥkhamārgagāminī pratipadityāryasatyamiti pratyekam| iyaṃ du
 
 136\. catvāraḥ samādhayaḥ| tadyathā-śūraṃgamaḥ, gaganagañjaḥ vimalaprabhaḥ, siṃhavikrīḍitaśceti|
 
-137\. caturdaśāvyākṛtavastūni| tadyathā-śāśvato lokaḥ, aśāśvato lokaḥ, śāśvataścāśāśvataśca, naiva śāśvato nāśāśvataśca| antavāllokaḥ, anantavāllokaḥ, antavāṃścānantavāllokaśca, naivāntavānnānantavāṃśca| bhavati tathāgataḥ paraṃ maraṇāt, na bhavati tathāgataḥ paraṃ maraṇāt, bhavati na ca bhavati ca tathāgataḥ paraṃ maraṇāt, naiva bhavati na bhavati tathāgataḥ paraṃ maraṇāt| sa jīvastaccharīram, anyo jīvo'nyaccharīraṃ ceti||
+137\. caturdaśāvyākṛtavastūni| tadyathā-śāśvato lokaḥ, aśāśvato lokaḥ, śāśvataścāśāśvataśca, naiva śāśvato nāśāśvataśca| antavām̐llokaḥ, anantavām̐llokaḥ, antavāṃścānantavām̐llokaśca, naivāntavānnānantavāṃśca| bhavati tathāgataḥ paraṃ maraṇāt, na bhavati tathāgataḥ paraṃ maraṇāt, bhavati na ca bhavati ca tathāgataḥ paraṃ maraṇāt, naiva bhavati na bhavati tathāgataḥ paraṃ maraṇāt| sa jīvastaccharīram, anyo jīvo'nyaccharīraṃ ceti||
 
 138\. trīṇi kuśalamūlāni| tadyathā-adveṣaḥ, alobhaḥ, amohaśceti||
 

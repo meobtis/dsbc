@@ -446,8 +446,9 @@ paramāṇūnāṃ parasparaṃ saṃcayātmakatvāt piṇḍagrāho na yujyate 
 
 tatra avidyeti tu vidyā na bhūtatvād avidyā | na tu vidyābhāvaḥ, abhāvastu na kiñcidapi | avidyā vidyābhinnā vidyāntaramevasti | tasmād abhāvo niṣedho'pi nāsti, paratvamapi nāsti | atha kimiti cet? virodhaḥ | avidyā tu na vidyā'bhāvaḥ vidyādharmato viruddhā avidyeti ucyate | paranirmitavaśavarti taddevo -pariprabhṛti saptadaśāśrayākāravijñaptyavabhāso rūpadhātuḥ | tadudbhavaḥ sattva bhājanaloka -svabhāvaḥ sādhāraṇaḥ, asādhāraṇaśca viśeṣavikalpavaśasambhavaḥ | āśrayāstu caturdhyānānāṃ trividhabhāvanānvitatvād brahmakāyikādayo dvādaśa, caturthadhyānasya miśrabhāvanānvitatvāt pañcāvāsāḥ pañcaśuddhāvāsāḥ | tatra prathame tu brahmakāyika - brahmapurohita-mahābrahmāṇaḥ | dvitīye tu parīttābha-apramāṇābha - ābhāsvarāḥ | tṛtīyestu parīttaśubha - apramāṇaśubha - śubhakṛtsnāḥ | caturthe -anabhraka-puṇyaprasava-bṛhatphalāḥ | śuddhāvāsāstu avṛha-atapa-sudarśana-sudṛga- kaniṣṭhāḥ |
 
-caturdhyānabhūmayaḥ-savitarka-avitarka - sukha- upekṣāsaṃprayuktāḥ-dhyānāntara-anāgamyabhūmaya imā yā ajñānam, adarśanam, anabhisamitā imā apyavidyetyucyante | yāśca nāmamātraṃ saṃjñāvabhāsa-vijñapti-vikalpodbhavāḥ catasra ārūpyasamāpattaya ākāśa - vijñānākiñcana-naivasaṃjñānāsaṃjñāyatanam yaccājñāna - anabhisamiti-adarśana-midamapyavidyetyucyate | tasmādeva bhagavatācaturdhyānānyānāgamyamāntarā bhūmayastathā |
+caturdhyānabhūmayaḥ-savitarka-avitarka - sukha- upekṣāsaṃprayuktāḥ-dhyānāntara-anāgamyabhūmaya imā yā ajñānam, adarśanam, anabhisamitā imā apyavidyetyucyante | yāśca nāmamātraṃ saṃjñāvabhāsa-vijñapti-vikalpodbhavāḥ catasra ārūpyasamāpattaya ākāśa - vijñānākiñcana-naivasaṃjñānāsaṃjñāyatanam yaccājñāna - anabhisamiti-adarśana-midamapyavidyetyucyate | tasmādeva bhagavatā-
 
+caturdhyānānyānāgamyamāntarā bhūmayastathā |  
 ārūpyāyāḥ samāpatteḥ pṛthaksaṃjñācatuṣṭayam |  
 caturbhuvo viśuddhīnāṃ daśabhūdeśanātmikam |  
 maheśaprāptisaṃsthānaṃ tattu nānyattridhātutaḥ |  

@@ -1,5 +1,6 @@
 ---
 title: Prajñāpāramitāhṛdayasūtram [vistaramātṛkā]
+chapter_title: Prajñāpāramitāhṛdayasutram [vistaramātṛkā]
 script: iast
 language: sa
 buddhist: true

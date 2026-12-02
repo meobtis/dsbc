@@ -43,7 +43,7 @@ technical_details:
 
 mahāsannipātaratnaketudhāraṇī sūtraṃ
 
-### prathamaḥ parivartaḥ
+prathamaḥ parivartaḥ
 
 namastathāgatāya gandhaprabhaśriye| namo mahābrahmaghoṣāya|
 
@@ -367,7 +367,7 @@ parivarto nāma prathamaḥ||1||
 
 ## Dvitīyaḥ parivartaḥ
 
-### dvitīyaḥ parivartaḥ
+dvitīyaḥ parivartaḥ
 
 atha tā mārakanyā māraputrāśca saganapāriṣadyā bhagavantaṃ [tatkṣaṇaṃ prārthayāmāsuḥ| a]rthikā vayaṃ bhagavannanenaivaṃrūpeṇa yānena ca jñānena ca ṛddhayā kṛpayopāyena pratibhānena ca| āścaryaṃ bhagavan yāvadupāya[jñāna]samanvāgatastathāgataḥ| [katamairbha]gavan dharmaiḥ samanvāgataḥ puruṣapudgalo na ca pāpamitrahastaṃ gacchati kṣipraṃ cānuttarāṃ samyak saṃbodhimabhisaṃbudhyate| bhagavānāha| caturbhirdharmaiḥ samanvāgataḥ [kulaputra]ihaikatyapuruṣapudgalo na pāpamitrahastaṃ gacchati kṣipraṃ cānuttarāṃ samyak saṃbodhimabhisaṃbudhyate| katamaiścaturbhiḥ| iha bhadramukhāḥ kulaputraḥ sarvadharmānna parāmārṣṭi na ca kvacid dharmamudgṛṇhāti nopaiti nopādatte nādhitiṣṭhati na kalpayati na vikalpayati yaduta dānapāramitāyāṃ caran na dānaphalaṃ paricarati nodgṛṇhāti nopādatte nādhitiṣṭhati na kalpayati na vikalpayati yāvat prajñāpāramitāyāmapi caran yāvanna kalpayati na vikalpayati|
 
@@ -507,7 +507,7 @@ nāma dvitīyaḥ||2||
 
 ## Tṛtīyaḥ parivartaḥ
 
-### tṛtīyaḥ parivartaḥ
+tṛtīyaḥ parivartaḥ
 
 atha khalu asyāṃ ratnaketudhāraṇyāṃ bhāṣyamāṇāyāṃ śākyamuninā tathāgatenārhatā sarvāvatīyaṃ sahālokadhāturudāreṇāvabhāsena sphuṭābhūt| ye ceha buddhakṣetre koṭīśataṃ cāturdvīpikānāṃ teṣu koṭīśataṃ kāmeśvarāṇāṃ māratvaṃ kārayanti te buddhānubhāvena saṃvignā imāṃ cāturdvīpikāṃ vyavalokayanti sma| kuto'yamavabhāsaḥ utpannaḥ| nūnaṃ pāpīmān nāma māro yastatra cāturdvīpikāyāṃ prativasati tasyaiṣa prabhāvaḥ yo'smatto balavantaḥ īśvarataro mahaujaskaśca| atha khalu te mārā vyavalokayanto'drākṣuḥ taṃ māraṃ pāpīmantaṃ koṣāgāre niṣaṇṇaṃ paramadurmanastham| atha tat koṭīśataṃ mārāṇāṃ yeneyaṃ cāturdvīpikā yena mārasya pāpīmato bhavanaṃ tenopajagāma|
 
@@ -1009,7 +1009,7 @@ iti mahāsannipātaratnaketusūtre tṛtīyo māradamana-parivartaḥ samāpta�
 
 ## Caturthaḥ parivartaḥ
 
-### caturthaḥ parivartaḥ
+caturthaḥ parivartaḥ
 
 yāvat pūrvoktam| te catvāro mahāśrāvakastadrājagṛhaṃ mahānagaraṃ piṇḍāya praviśantastairmārakumārakairanācāreṇādhyatiṣṭhan nartasva śramaṇa gāyasva śramaṇeti| taiśca mahāśrāvakairvīthimadhye pradhāvadbhirnirvāṇamārgapadapratisaṃyuktena gītasvareṇa yadā cemā gāthā bhāṣitā tadā mahāpṛthivī pracakampe| tatkṣaṇaṃ bahūni devanāgayakṣagandharvāsuragaruḍakinnaramahoragaśatasahasrāṇi bhagavacchāsanābhiprasannāni sāśrumukhānyevamāhuḥ|
 
@@ -1409,7 +1409,7 @@ strailokyasāro jagataḥ [pradīpaḥ]||
 
 ## Pañcamaḥ parivartaḥ
 
-### pañcamaḥ parivartaḥ
+pañcamaḥ parivartaḥ
 
 [atha tasmin samaye buddh]kṣetre koṭīśatamārāste [sarve] saparivārā yena bhagavān śākyamuni[stathāgatastenopasaṃkramyāgrato nyaṣīdan|]
 
@@ -1506,7 +1506,7 @@ lakṣaṇaparivarto nāma pañcamaḥ||5||
 
 ## Ṣaṣṭhaḥ parivartaḥ
 
-### ṣaṣṭhaḥ parivartaḥ
+ṣaṣṭhaḥ parivartaḥ
 
 teṣāṃśca buddhānāṃ bhagavatāṃ samādarśanenaiva buddhakṣetrāntargatānāṃ [sattvānāṃ rāgadveṣamohādīni]..... sarveṣāṃ cittacaityeṣu praśemuḥ| ekaikaśca sattva evaṃ saṃjānīte.....māmekaikastathāgataḥ sarvacetasā samanvāhṛtya sarvajvarapraśamanadharmaṃ deśaya[ti].....|
 
@@ -1675,7 +1675,7 @@ iti ratnaketusūtre daśamaḥ ārakṣaparivartaḥ samāptaḥ ||
 
 ## Ekādaśaḥ parivartaḥ
 
-### ekādaśaḥ parivartaḥ
+ekādaśaḥ parivartaḥ
 
 atha khalu bhagavān śākyamunistathāgataḥ śakrabrahmavirūḍhaka-virupākṣa-dhṛtarāṣṭra-kuverānāmantrayati sma| ahaṃ bhadramukhāḥ iha kliṣṭe pañcakaṣāye buddhakṣetre sattvānāṃ kāruṇya-praṇidhānena anuttarāṃ samyak saṃbodhimabhisaṃbuddhaḥ [sattvānāma] vidyāndhakāraprakṣiptānāṃ kleśataskaradhūrtopadrutānāṃ [kleśānāṃ praśamanāya] mārapakṣo me parājitaḥ saddharmadhvaja ucchrepito'pramāṇāḥ sattvā [duḥkhāt] parimokṣitāḥ| saddharmavṛṣṭirutsṛṣṭā mārakoṭyo me [parājitāḥ| yadetarhi bhadra]mukhā yuṣmākaṃ haste'nuparindāmi tadebhirapramāṇairgaṇanāsamatikrāntaiḥ buddhairbhagavadbhirbodhisattvairmahāsattvaiśca daśa[diśi lokadhātau sannipatitairadhiṣṭhāya rakṣito]vajradharmasamatā-pratītyadharmahṛdaya-sarvasamucchraya-vidhvaṃsano dhāraṇīmudrāpadaprabhedapraveśavyākaraṇo dharmaparyāyaḥ|
 

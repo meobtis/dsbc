@@ -7,6 +7,7 @@ category: śāstrapiṭaka/cikitsavidyā
 category_path: Romanized»śāstrapiṭaka»cikitsavidyā
 book_id: 770
 source_url: https://www.dsbcproject.org/canon-text/book/770
+content_note: DSBC's text ends in the middle of a verse (sa vyādhimukto nirujo).
 source_edition: 'Sanskrit Manuscripts in China. ed. Ernst Steinkellner. Beijing, China: China Tibetology Publishing House, 2009.'
 chapters_count: 1
 bibliography:

@@ -7724,7 +7724,7 @@ tattvato ye prapaśyanti te janāḥ svargagāminaḥ ||118||
 apriyaṃ vā priyaṃ vāpi ye śrutvā tīvrasambhramāt |  
 akṣubdhamatayo muktāste janāḥ svargagāminaḥ ||119||
 
-ṣaḍindriyāṇi sarvāṇi viṣayāstu tathaiva ca |  
+ṣaḍindriyāṇi sarvāṇi viṣayām̐stu tathaiva ca |  
 saṃkṣipanti na rakṣanti te janāḥ svargagāminaḥ ||120||
 
 yathā karma kṛtaṃ sarvamaviśeṣeṇa tattvataḥ |  

@@ -98,10 +98,9 @@ atra svabhāvato'nātmadharmebhya eva svabhāvato'nātmadharmāḥ prabhavanti i
 
 svādhyāyadīpamudrādarpaṇaghoṣārkakāntabījāmlaiḥ|
 
-ebhyo dṛṣṭāntebhyaḥ kalpitebhyo'pi svabhāvato'nātmanaśca paralokasiddhirveditavyā| tadyathā-gurumukhāduścaritā yadi śiṣyaṃ saṅkrāmanti| guruṇoccaritāstadvirāhatā api syuriti na saṅkrāmanti| śiṣyeṇa proktamapi nānyato'sti| ahetubhūtatvāt| yathā gurumukhāduccaritāḥ tathā maraṇāṃśikacittamapi| śāśvata [ākhya] doṣaḥ syāt paraloke na saṅkramaḥ| paraloko'pi nānyato bhavati| ahetudoṣasattvāt| yathā guruṇoccāritahetoḥ śiṣyeṇo [ccāritaḥ] sa eva anyo vā iti na nirṇetuṃ śakyate| tathā maraṇacittaṃ pratītya aupapattyaṃśikaṃ cittamapi tadeva tāto'nyadvā iti na vaktuṃ śakyate| tathā| yathā pradīpātpradīpaḥ, mukhāt darpaṇe pratibimbamutpadyate| mudrātaḥ pratimudrotpadyate| arkakāntādagniḥ bījādaṅkuraphalāni amlarasāt rasavatpunaḥ, śabdātpratiśrutkaścotpadyate|
+ebhyo dṛṣṭāntebhyaḥ kalpitebhyo'pi svabhāvato'nātmanaśca paralokasiddhirveditavyā| tadyathā-gurumukhāduścaritā yadi śiṣyaṃ saṅkrāmanti| guruṇoccaritāstadvirāhatā api syuriti na saṅkrāmanti| śiṣyeṇa proktamapi nānyato'sti| ahetubhūtatvāt| yathā gurumukhāduccaritāḥ tathā maraṇāṃśikacittamapi| śāśvata [ākhya] doṣaḥ syāt paraloke na saṅkramaḥ| paraloko'pi nānyato bhavati| ahetudoṣasattvāt| yathā guruṇoccāritahetoḥ śiṣyeṇo [ccāritaḥ] sa eva anyo vā iti na nirṇetuṃ śakyate| tathā maraṇacittaṃ pratītya aupapattyaṃśikaṃ cittamapi tadeva tāto'nyadvā iti na vaktuṃ śakyate| tathā| yathā pradīpātpradīpaḥ, mukhāt darpaṇe pratibimbamutpadyate| mudrātaḥ pratimudrotpadyate| arkakāntādagniḥ bījādaṅkuraphalāni amlarasāt rasavatpunaḥ, śabdātpratiśrutkaścotpadyate| te ca ta eva vā tato'nye vā iti na jñātuṃ śakyate| tathā-
 
-te ca ta eva vā tato'nye vā iti na jñātuṃ śakyate|  
-tathāskandhapratisandhirasaṅkramaśca vidvadbhiravadhāryau||5||
+skandhapratisandhirasaṅkramaśca vidvadbhiravadhāryau||5||
 
 tatra pañcaskandhā rūpavedanāsaṃjñāsaṃskāravijñānākhyāḥ skandhāḥ| teṣāṃ pratisandhirniṣiddhaḥ| hetorhi phalamanyadutpadyate|
 

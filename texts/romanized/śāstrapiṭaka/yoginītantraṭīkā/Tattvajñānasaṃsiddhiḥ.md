@@ -7,6 +7,7 @@ category: śāstrapiṭaka/yoginītantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 352
 source_url: https://www.dsbcproject.org/canon-text/book/352
+content_note: The text opens with five introductory verses in which a commentator announces his work; the same verses open the commentaries (books 800 and 834).
 source_edition: 'Tattvajñānasaṃsiddhiḥ. ed. Pandey, Janardan. Sarnath: Central Institute of Higher Tibetan Studies, 2000.'
 chapters_count: 1
 bibliography:
@@ -87,7 +88,7 @@ cakrasya vāhyabhāge pūrvottarapaścimārkidigdeśe|
 satsvastikānabhilikhetkrameṇa vāmahastena||10||
 
 ākṛṣya vajradevīmpraviśya mantrākṣareṣu baddhvā paritoṣayet  
-suvidhānāt jaḥ hu va horiti paṭhitvā||11||
+suvidhānāt jaḥ hum̐ vam̐ horiti paṭhitvā||11||
 
 tadanu saparyā vividhāstasyā vidadhīta maṃtrarūpāyāḥ  
 bhakṣyairbhojyairlehyaiḥ peyaiścoṣyaiḥ sakāmaguṇaiḥ||12||

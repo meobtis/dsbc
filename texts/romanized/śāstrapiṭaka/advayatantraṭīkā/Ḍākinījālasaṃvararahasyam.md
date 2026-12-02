@@ -106,7 +106,7 @@ cittasyaikagratā caitra pañcaite dhyānasaṃgrahāḥ || (gu| sa| 18|143)
 
 tataḥ prāṇāyāmo nāma lalanāvāmadakṣiṇamarganirodhaḥ | ayameva vasanta kālaḥ | avadhūtīmadhyamāṅge prāṇavāyoḥ samapravṛttiriti | tatranilayogenāvadhūtyāṃ saṃcāra iti | tasya omkāreṇa uccā (cchvā) saḥ , āḥkāreṇa niḥśvāsaḥ | om huṃ kāreṇa nirodhaścandraravirāhusvabhāvena kurute yogī | iti prāṇāyāmāṅgamucyate |
 
-tato dhāraṇā nāma prāṇasya māhendravāruṇāgnivāyumaṇḍalā (le) nābhau ktiścaiva (hṛdi kaṇṭhe) lalāṭe praveśaḥ | na bāhyānirgamaḥ | indau prāṇapraveśanamiti dhāraṇāṅgamucyate |
+tato dhāraṇā nāma prāṇasya māhendravāruṇāgnivāyumaṇḍalā (le) nābhau kṛtiścaiva (hṛdi kaṇṭhe) lalāṭe praveśaḥ | na bāhyānirgamaḥ | indau prāṇapraveśanamiti dhāraṇāṅgamucyate |
 
 tato'nusmṛtirnāma sveṣṭadevatādarśanaṃ pratibimbākāraṃ vikalparahitaṃ tasmādane karaśimasphuradūpākāraṃ prabhāmaṇḍalam | tato'nekākārasphuradrapāṃ (paṃ) traidhatukaṃ sma (spha) raṇamiti , anusmṛtyaṅgamucyate |
 

@@ -7,7 +7,7 @@ category: śāstrapiṭaka/darśana
 category_path: Romanized»śāstrapiṭaka»darśana
 book_id: 221
 source_url: https://www.dsbcproject.org/canon-text/book/221
-source_edition: 'Bauddhalaghugrangtha-sangraha. ed. Pandey, Janardan. Sarnath: Central Institute of Higher Tibetan Studies,, 1997.'
+source_edition: 'Bauddhalaghugrangtha-sangraha. ed. Pandey, Janardan. Sarnath: Central Institute of Higher Tibetan Studies, 1997.'
 chapters_count: 1
 bibliography:
   Title: Bauddhalaghugrangtha-sangraha

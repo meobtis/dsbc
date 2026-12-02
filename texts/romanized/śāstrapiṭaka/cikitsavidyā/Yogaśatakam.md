@@ -342,8 +342,7 @@ puṣpodbhūtaṁ yacca bṛhatyā stagaraṁ ca |
 pakvaṁ tailaṁ tat sapayaskaistimiradhnaṁ  
 nasyaṁ śreṣṭhaṁ vyādhiṣu cordhveṣvapareṣu ||61||
 
-[ iti śālākyatantram ]
-
+[ iti śālākyatantram ]  
 kvāthe muṣkakabhasmano 'nalaśikhā dagdhaṁ kṣipecchaṅkhakaṁ  
 tattenaiva punarjalena vipacetkṣāraṁ satailaṁ vidhiḥ |  
 yojyaṁ tadvraṇaduṣṭiṣu vraṇarujāvarśaḥsu nāḍīṣu ca  
@@ -359,8 +358,7 @@ mañjiṣṭhābhaya śikthatuttha madhukairnaktāhvabījaiḥ samaiḥ |
 sarpiḥ siddhamanena sūkṣmavadanā marmāśritāḥ srāviṇo  
 gambhīrāḥ sarujā vraṇāḥ sagatikāḥ śudhyanti rohanti ca ||64||
 
-[ iti śalyatantraṁ samāptam ]
-
+[ iti śalyatantraṁ samāptam ]  
 śirīṣapuṣpasvarasena bhāvitaṁ  
 sahasrakṛtvo maricaṁ sitāhvayam |  
 prayojayedañjanapānanāvanai -  
@@ -401,8 +399,7 @@ skandonmādapiśācarākṣasasurāveśajvaradhnaṁ smṛtam ||71||
 
 trikaṭukadala kuṅkumagranthikakṣāra siṁhīniśākuṣṭha siddhārthayugsamāmbu śakrāhvayaiḥ  
 sitalaśunaphalatrikośīratiktāvacātuttha yaṣṭībalālohitākhyā śilāpadmakaiḥ |  
-dadhitagaramadhūkasārapriyāhvāviṣākhyāviṣā tārkṣyaśailaiḥ sacavyāmaraiḥ kalkitai
-
+dadhitagaramadhūkasārapriyāhvāviṣākhyāviṣā tārkṣyaśailaiḥ sacavyāmaraiḥ kalkitai  
 rghṛtamabhinavaśeṣa mūtrāmbu siddhaṁ smṛtaṁ bhūtarāvaṁ tu pānena nasyād grahadhnaṁ param ||72||
 
 natamadhukakarañjalākṣāpaṭolā samaṅgā vacāpāṭalī  
@@ -417,8 +414,7 @@ grahonmādakuṣṭhajvarāṁsta nmahābhūtarāvaṁ smṛtam ||73||
 [ iti bhūtavidyā samāptā ]  
 dārvī haridrā kuṭajasya bījaṁ  
 siṁhī ca yaṣṭīmadhukā ca tulyam |  
-kvāthaḥ śiśoḥ stanyakṛte ca doṣe
-
+kvāthaḥ śiśoḥ stanyakṛte ca doṣe  
 sarvātisāreṣu ca sarvatheṣṭam ||74||
 
 vilvaṁ ca puṣpāṇi ca dhātakīnāṁ  
@@ -466,8 +462,7 @@ samāśataṁ jīvati kṛṣṇakeśaḥ ||81||
 [ iti rasāyanam ]  
 yaṣṭīkaṣāyaṁ lavaṇāgrayuktaṁ  
 kaliṅga kṛṣṇāphala kalka miśram |  
-sakṣaudrametadvamane prayojyaṁ
-
+sakṣaudrametadvamane prayojyaṁ  
 ghrāṇāsyakaṇṭhaśravaṇāmayeṣu ||82||
 
 harītakībhiḥ kvathitaṁ suvīraṁ  
@@ -491,8 +486,7 @@ ghrāṇāsyamanyāhanubāhupṛṣṭha -
 śirokṣikaṇṭha śravaṇāmayeṣu ||86||
 
 [ iti pañcakarmādhyāyaḥ samāptaḥ ]  
-śreṣthaḥ parpaṭako jvareṣu vihitastṛṣṇāsu pañcāmlako
-
+śreṣthaḥ parpaṭako jvareṣu vihitastṛṣṇāsu pañcāmlako  
 lājāśchardiṣu vastijeṣu girijaṁ meheṣu dhātrīrasaḥ |  
 rāsnā vātagadeṣu mūtramudare plīhāmaye pippalī  
 sandhāne krimihā viṣe śukataruḥ śophe tathā gugguluḥ ||87||
@@ -566,8 +560,7 @@ rāmānvitaṁ tadviduṣā vadanti ||100||
 
 snigdhoṣṇa sthiravṛṣyabalya lavaṇāsvādvamlatailā tapa -  
 snānābhyañjanavastimāṁsamadirāsaṁvāhanonmardanaiḥ |  
-snehasvedanirūhanasyaśamanasnehopanāhādikaṁ
-
+snehasvedanirūhanasyaśamanasnehopanāhādikaṁ  
 pānāhāravihārabheṣajamidaṁ vātapraśāntiṁ nayet ||101||
 
 tiktasvādukaṣāyaśītapavanachāyāniśāvījanaṁ  
@@ -582,8 +575,7 @@ pānāhāravihārabheṣajamidaṁ śleṣmāṇamugraṁ jayet ||103||
 
 āmaṁ jayellaṅghanakolapeyā -  
 ladhvannasūpodaka tiktayūṣaiḥ |  
-virūkṣaṇa svedanapācanaiśca
-
+virūkṣaṇa svedanapācanaiśca  
 saṁśodhanai rūrdhvamadhastathā ca ||104||
 
 hemantavarṣāśiśireṣu vāyoḥ  

@@ -126,7 +126,9 @@ na ca mañjuśrīs tasyā mahādharmadundubheḥ kaścit saṁpādayitā vātmab
 
 atha ca mañjuśrīs trayastriṁśatkāyikānāṁ devaputrāṇāṁ pūrvaparikarmakṛtānāṁ mahādharmadundubheḥ śabdo niścarati| trāyastriṁśānāṁ devaputrāṇāṁ sarvopadravopāyāsopakleśopaśāntaye saṁvartate|
 
-yathā mañjuśrīs tasyā mahādundubher adṛśyo 'nātmabhāvo 'nālokyo 'sann abhūto 'cinto 'cetano 'nimitto 'rūpy aruto 'bhāvo 'dvayaś cakṣuḥpathasamatikrāntaḥ, pūrvakarmavipākena trayastriṁśatkāyikānāṁ devaputrāṇāṁ sarvopadravopāyāsopakleśopaśāntaye śabdo niścarati| pramattāṁś ca dvaputrān dharmaśabdena saṁcodayati| sa ca dharmaśabdas trayastriṁśatkāyikānāṁ devaputrāṇāṁ sarvopadravopāyāsopakleśopaśāntaye saṁvartate|
+yathā mañjuśrīs tasyā mahādundubher adṛśyo 'nātmabhāvo 'nālokyo 'sann abhūto 'cinto 'cetano 'nimitto
+
+'rūpy aruto 'bhāvo 'dvayaś cakṣuḥpathasamatikrāntaḥ, pūrvakarmavipākena trayastriṁśatkāyikānāṁ devaputrāṇāṁ sarvopadravopāyāsopakleśopaśāntaye śabdo niścarati| pramattāṁś ca dvaputrān dharmaśabdena saṁcodayati| sa ca dharmaśabdas trayastriṁśatkāyikānāṁ devaputrāṇāṁ sarvopadravopāyāsopakleśopaśāntaye saṁvartate|
 
 evam eva mañjuśrīs tathāgato 'rhan samyaksaṁbuddho 'dṛśyo 'nālokyo 'nātmabhāvo 'sann abhūto 'citto 'cetano 'nimitto 'rūpy aruto 'dvayo 'bhāvaś cakṣuḥpathasamatikrāntaḥ|
 
@@ -311,7 +313,9 @@ bodhir iti mañjuśrīr yathāvatpadam etat| tatra mañjuśrīḥ katamad yathā
 
 yathā bodhis tathā pdhātus tejodhātus tathatān na vyativartate| yathā bodhis tathā cakṣurdhātū rūpadhātuś cakṣurvijñānadhātus tathatān na vyativartate| yathā hi mañjuśrīr bodhis tathā śrotradhātuḥ śabdadhātuḥ śrotravijñānadhātuḥ, ghrāṇadhātur gandhadātur ghrāṇavijñānadhātuḥ, jihvādhātū rasadhātur jihvāvijñānadhātuḥ, kāyadhātuḥ spraṣṭavyadhātuḥ kāyavijñānadhātuḥ, manodhātur dharmadhātur manovijñānadhātus tathatān na vyativartante| etāvatī ceyaṁ dharmaprajñaptiḥ| yaduta skandhadhātvāyatanaprajñaptiḥ| sā tathāgatena yathāvadabhisaṁbuddhā yathaiva pūrvāt tathā paścāt tathā madhye| pūrvāntato 'jātāparāntato 'saṁkrāntā madhyo viviktā| evam evaiṣāṁ yathāvatpadaṁ bhavati| yathaikas tathā sarve, yathā sarve tathā caikaḥ| na cātra mañjuśrīr ekatvaṁ vā bahutvaṁ copalabhyate||
 
-bodhir mañjuśrīr ākārapraviśenānākāra praviṣṭā| tatra mañjuśrīḥ katama ākāraḥ| katamaś cānākāraḥ| ākāro mañjuśrīr ucyata ārambhaḥ sarveṣāṁ kuśalānāṁ dharmāṇām| anākāra ucyate 'nupalambhaḥ sarveṣāṁ dharmāṇām| ākāra ucyate 'navasthitasya cittasyāvasthānam| anākāra ucyate 'nimittaḥ samādhir vimokṣamukham| ākāra ucyate cittanātulanāgaṇanāpratyavekṣāvimokṣaḥ sarvadharmāṇām| anākāra ucyate tulāsamatikramaḥ| katamaś ca tulāsamatikramaḥ| yatra vijñānakarma nāsti| ākāra ucyate saṁskṛtapratyavekṣā| anākāra ucyate 'saṁskṛtapratyavekṣā||
+bodhir mañjuśrīr ākārapraviśenānākāra praviṣṭā| tatra mañjuśrīḥ katama ākāraḥ| katamaś cānākāraḥ| ākāro mañjuśrīr ucyata ārambhaḥ sarveṣāṁ kuśalānāṁ dharmāṇām| anākāra ucyate 'nupalambhaḥ sarveṣāṁ dharmāṇām| ākāra ucyate 'navasthitasya cittasyāvasthānam| anākāra ucyate
+
+'nimittaḥ samādhir vimokṣamukham| ākāra ucyate cittanātulanāgaṇanāpratyavekṣāvimokṣaḥ sarvadharmāṇām| anākāra ucyate tulāsamatikramaḥ| katamaś ca tulāsamatikramaḥ| yatra vijñānakarma nāsti| ākāra ucyate saṁskṛtapratyavekṣā| anākāra ucyate 'saṁskṛtapratyavekṣā||
 
 bodhir mañjuśrīr anāsravo 'nupādānatā| tatra mañjuśrīḥ katamo 'nāsravaḥ katamānupādānatā| anāsravatā mañjuśrīr ucyate caturṇām āsravānāṁ vigamaḥ| katameṣāṁ catruṇām, yaduta kāmāsravasya, bhavāsravasya, avidyāsravasya, dṛṣṭvāsravasya ca, eṣāṁ caturṇām āsravāṇām| anupādānatocyate caturṇām upādānānāṁ vigamaḥ| katameṣāṁ caturṇām| kāmopādānasya, dṛṣṭyupādānasya, śīlavrataparāmarśopādānasya, ātmavādopādānasya ca, eṣāṁ caturṇām upādānānām| sarvāṇy avidyayā andhīkṛtāni, tṛṣṇayālālapitāni, anyonyābhiniveśyopādīyante| tatra mañjuśrīs tathāgata ātmavādopādānamūlaparijñātāvī| ātmaviśuddhyā sarvasattvaviśuddhim anugataḥ| yā cātmaviśuddhiḥ sā sarvasattvaviśuddhiḥ| yā sarvasattvaviśuddhir advaidhā, advaidhīkārā| yaś cādvayārthaḥ so'nutpādānirodhaḥ|
 

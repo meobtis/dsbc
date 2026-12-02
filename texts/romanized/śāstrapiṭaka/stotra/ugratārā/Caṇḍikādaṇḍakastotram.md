@@ -33,14 +33,14 @@ caṇḍikādaṇḍakastotram
 om namaḥ śrīcaṇḍikāyai
 
 ūṃ ūṃ ūṃ ugracaṇḍaṃ cacakitacakitaṃ caṃcarā(lā) durganetraṃ  
-hū hū hūṃkārarūpaṃ prahasitavadanaṃ khaṅgapāśān dharantam|  
+hūm̐ hūm̐ hūṃkārarūpaṃ prahasitavadanaṃ khaṅgapāśān dharantam|  
 daṃ daṃ daṃ daṇḍapāṇiṃ ḍamaruḍimiḍimāṃ ḍaṇḍamānaṃ bhramantaṃ  
 bhraṃ bhraṃ bhraṃ bhrāntanetraṃ jayatu vijayate siddhicaṇḍī namaste|| 1||
 
 ghraṃ ghraṃ ghraṃ ghorarūpaṃ ghughuritaghuritaṃ ghargharīnādaghoṣaṃ  
 huṃ huṃ huṃ hāsyarūpaṃ tribhuvanadharitaṃ khecaraṃ kṣetrapālam|  
 bhrūṃ bhrūṃ bhrūṃ bhūtanāthaṃ sakalajanahitaṃ tasya dehā (?) piśācaṃ  
-hū hū hūṃkāranādaiḥ sakalabhayaharaṃ siddhicaṇḍī namaste|| 2||
+hūm̐ hūm̐ hūṃkāranādaiḥ sakalabhayaharaṃ siddhicaṇḍī namaste|| 2||
 
 vraṃ vraṃ vraṃ vyomaghoraṃ bhramati bhuvanataḥ saptapātālatālaṃ  
 kraṃ kraṃ kraṃ kāmarūpaṃ dhadhakitadhakitaṃ tasya haste triśūlam|  
@@ -58,7 +58,7 @@ saṃgrāme prītiyāte jayatu vijayate sṛṣṭisaṃhārakārī
 hrīṃ hrīṃ hrīṃkāranāde bhavabhayaharaṇaṃ siddhicaṇḍī namaste|| 5||
 
 hūṃkārī kālarupī narapiśitamukhā sāndraraudrārajihve  
-hūkārī ghoranāde paramaśiraśikhā hāratī piṅgalākṣe|  
+hūm̐kārī ghoranāde paramaśiraśikhā hāratī piṅgalākṣe|  
 paṅke jātābhijāte curu curu curute kāminī kāṇḍakaṇṭhe  
 kaṅkālī kālarātrī bhagavati varade siddhicaṇḍī namaste|| 6||
 

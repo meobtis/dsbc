@@ -42,10 +42,7 @@ ityādi| tatra niruttaradharmaiśvaryasampadā śrāvakapratyekabuddhabodhisattv
 iha yadyapi tattvajño nirvāṇaṁ nādhigacchati|  
 prāpnotyayatnato'vaśyaṁ punarjanmani karmavat||
 
-iti| ata eva madhyamake'pi nirdiṣṭam-
-
-sambuddhānāmanutpāde śrāvakāṇāṁ punaḥ kṣaye|  
-jñānaṁ pratyekabuddhānāmasaṁsargātpravartate||
+iti| ata eva madhyamake'pi nirdiṣṭamsambuddhānāmanutpāde śrāvakāṇāṁ punaḥ kṣaye| jñānaṁ pratyekabuddhānāmasaṁsargātpravartate||
 
 iti| tatra samyagavavādaphalaṁ śrāvayantīti śrāvakāḥ| tathā hi- kṛtaṁ karaṇīyam| nāparamasmādbhavaṁ prajānīma ityādi| atha vā- agraphalamanuttarasamyaksambuddhamārgaṁ vā tathāgatebhyaḥ śrutvā tadarthibhyaḥ śrāvayantīti śrāvakāḥ| yathoktam āryasaddharmapuṇḍarīkasūtre- adyavvayaṁ śrāvakabhūta nātha saṁśrāvayiṣyāmayatha cāgrabodhim| bodhīya śabdaṁ ca prakāśayāmaste-....||
 
@@ -56,8 +53,8 @@ uktā yatra mahāyāne kastannindet sacetanaḥ||
 
 iti| utpāditabodhicitto'pi yadyuttarakālaṁ karuṇāsalilapariṣekaṁ na muhurmuhurāsādayet| niyatamayamanupacitavipulaphalasañcayaḥ śrāvakapratyekabuddhaparinirvāṇena nirvṛtaḥ syāt| samāsāditānantaphalāvastho'pi yadi kāruṇyaparipākarahitaḥ syāt| nāyaṁ cirakālamupabhujyeta| na ca pāramparyāvicchinakramo mahānāryaphalapracayaściramabhivardheta||
 
-idānimālambanaviśeṣapravṛttyāpi karuṇāyāḥ svarūpātiśayamabhidyotya tasyai namaskāramārabdhukāma āha-
-
+idānimālambanaviśeṣapravṛttyāpi karuṇāyāḥ svarūpātiśayamabhidyo-  
+tya tasyai namaskāramārabdhukāma āha-  
 purāhamityātmani sanniviṣṭe mamedamityāhitabhāvasaṅge|  
 bhramaddhaṭīyantra ivāsvatantre jagatyabhūdyā karuṇā name tām||
 
@@ -67,11 +64,7 @@ dharmālambanāmanālambanāṁ ca karuṇāmālambanata eva dyotayannāha- anta
 
 yā karuṇā name tām ityanena sambandhaḥ| tathā hyativiprasanne'mbhasi nātipracaṇḍamārutoddhūyamānāvayavavisarpiṇyantarindoḥ pratibimbake prāgupalabhyamānādhāradeśasahabhaṅgini samakṣamivopalabhyamānātmabhāvodaye svamātmānaṁ prakaṭayadivedaṁ dvayamavasthitaṁ paśyanti santaḥ| yaduta pratikṣaṇānityatāṁ svabhāvaśūnyatāṁ ca| evaṁ bodhisattvā api satkāyadarśanasarasyayoniśovikalpānilapracalāvidyābhinīlavipulajalāntarvartinaḥ svakarmapratibimbakāniva purato nirvartamānānpaśyantaḥ sattvānpratikṣaṇamanityatāvyasanasampātinaḥ svabhāvaśūnyāṁś ca tadanityatāvyasanasya vyasanamiva saddharmāmṛtarasātiśayapānahetuṁ sakalaviparyāsakalpanoparatilakṣaṇaṁ sakalajagadbandhutāsvabhāvaṁ samavāptuṁ buddhatvamabhilaṣante karuṇāparatantrāḥ||
 
-eteṣāṁ yāḥ karuṇāḥ sattvālambanā dharmālambanā anālambanāśca| tāḥ praṇamya bodhisattvānāṁ bodhicittasya daśadhā bhedaṁ vivakṣurādyaṁ tāvadbodhicittamadhikṛtyāha-
-
-kṛpāsvatantraṁ jagatāṁ vimuktaye samantabhadrapraṇidhipraṇāmitam||
-
-yadasya ceto muditāpratiṣṭhitaṁ jinātmajasya prathamaṁ taducyate|
+eteṣāṁ yāḥ karuṇāḥ sattvālambanā dharmālambanā anālambanāśca| tāḥ praṇamya bodhisattvānāṁ bodhicittasya daśadhā bhedaṁ vivakṣurādyaṁ tāvadbodhicittamadhikṛtyāha- kṛpāsvatantraṁ jagatāṁ vimuktaye samantabhadrapraṇidhipraṇāmitam|| yadasya ceto muditāpratiṣṭhitaṁ jinātmajasya prathamaṁ taducyate|
 
 jñānameva hi bodhisattvānāṁ kāruṇyādiparigṛhītamanāsravaṁ bhāgaśo vibhajyamānaṁ bhūmyākhyāṁ pratilabhate guṇapratiṣṭhābhūtatvāt| taccottarottaraguṇasaṅkhyāprabhāvātiśayāvāptidānādipāramitādhikyavipākotkarṣabhedato daśadhā vyavasthāpitaṁ pramuditādibhūmibhāgena| na tvasya svarūpātiśayakṛto bhedo'sti| yathoktam-
 
@@ -114,7 +107,10 @@ dūraṅgamāyāṁ tu dhiyāpi so'dhikaḥ||
 
 yathoktam āryadaśabhūmake- tadyathāpi nāma bho jinaputrā rājakulaprasūto rājaputro rājalakṣaṇasamanvāgataḥ sa jātamātra eva sarvāmātyagaṇamabhibhavati rājādhipatyena| na punaḥ svabuddhibalavicāreṇa| yadā punaḥ sa saṁvṛddho bhavati| tadā svabuddhibalādhānataḥ sarvāmātyakriyāmatikrānto bhavati| evameva bho jinaputrā bodhisattvaḥ saha cittotpādamātreṇa sarvaśrāvakapratyekabuddhānabhibhavatyadhyāśayamāhātmyena| na punaḥ svabuddhibalavicāreṇa| asyāṁ tu saptamyāṁ bodhisattvabhūmau sthito bodhisattvaḥ svaviṣayajñānamāhātmyāvasthitatvātsarvaśrāvakapratyekabuddhakriyāmatikrānto bhavatīti| tadevaṁ dūraṅgamāyā eva prabhṛti svabuddhibalādhānenāpi bodhisattvaḥ śrāvakapratyekabuddhānabhibhavati|
 
-nārvāgbhūmiṣvati jñeyam| ata evāgamācchrāvakapratyekabuddhānāmapi sarvadharmanaiḥsvābhāvyajñānamapyastīti sphuṭamavasīyate| anyathā hi bhāvanaiḥsvābhāvyaparijñānarahitatvāllaukikavītarāgā iva te'pi prathamacittotpādikenāpi bodhisattvena svabuddhivicāreṇāpyabhibhūyeran| bāhyavadeva caiṣāṁ traidhātukāvacarasarvānuśayaprahāṇaṁ na syāt| rūpādisvarūpopalambhena viparyastatvāt| ātmanairātmyabodho'pi na syāt| ātmaprajñaptyupādānaskandhopalambhāt| yathoktaṁ ratnāvalyāmskandhagrāho yāvad asmāt tāvadevāhamityapi| ahaṅkāre sati punaḥ karma janma tataḥ punaḥ||
+nārvāgbhūmiṣvati jñeyam| ata evāgamācchrāvakapratyekabuddhānāmapi sarvadharmanaiḥsvābhāvyajñānamapyastīti sphuṭamavasīyate| anyathā hi bhāvanaiḥsvābhāvyaparijñānarahitatvāllaukikavītarāgā iva te'pi prathamacittotpādikenāpi bodhisattvena svabuddhivicāreṇāpyabhibhūyeran| bāhyavadeva caiṣāṁ traidhātukāvacarasarvānuśayaprahāṇaṁ na syāt| rūpādisvarūpopalambhena viparyastatvāt| ātmanairātmyabodho'pi na syāt| ātmaprajñaptyupādānaskandhopalambhāt| yathoktaṁ ratnāvalyām-
+
+skandhagrāho yāvad asmāt tāvadevāhamityapi|  
+ahaṅkāre sati punaḥ karma janma tataḥ punaḥ||
 
 trivartmaitad anādyantamadhyaṁ saṁsāramaṇḍalam|  
 alātamaṇḍalaprakhyaṁ bhramatyanyonyahetukam||
@@ -156,9 +152,8 @@ atha syāt - bodhisattvā eva naiḥsvābhāvyamevaṁ paśyantīti| etacca nās
 bodhisattvo'pi dṛṣṭvaivaṁ sambodhau niyato mataḥ|  
 kevalaṁ tasya kāruṇyādā bodher bhavasantatiḥ||
 
-ityādyabhidhānāt| śrāvakopadeśasūtreṣu ca śrāvakāṇāṁ kleśāvaraṇaprahāṇārthaṁ phenapiṇḍodakabudbudamarīcikājalakadalīskandhamāyādyupamānairnirūpitāḥ saṁskārāḥ-
+ityādyabhidhānāt| śrāvakopadeśasūtreṣu ca śrāvakāṇāṁ kleśāvaraṇaprahāṇārthaṁ phenapiṇḍodakabudbudamarīcikājalakadalīskandhamāyādyupamānairnirūpitāḥ saṁskārāḥphenapiṇḍopamaṁ rūpaṁ vedanā budbudopamā|
 
-phenapiṇḍopamaṁ rūpaṁ vedanā budbudopamā|  
 marīcisadṛśī sañjñā saṁskārāḥ kadalīnibhāḥ|  
 māyopamaṁ ca vijñānamuktamādityabandhunā||
 
@@ -499,9 +494,7 @@ kuśale karmaṇyanutsāhavataḥ sarvathā dānādiṣu pravṛttyabhāve sarva
 
 kasmātpunareṣārciṣmatītyākhyāyata iti sañjñāpravṛttinimittam udbhāvayannāha-
 
-tāmrāvabhāsādadhiko'vabhāsaḥ sambodhipakṣyādhikabhāvanājaḥ| ājāyate'syāṁ sugatātmajasya
-
-yasmād asyāṁ bhūmau bodhisattvasya saptatriṁśato bodhipakṣāṇāṁ bhāvanāyāḥ prāguktatāmrāvabhāsādadhiko'vabhāsa utpadyate| ataḥ samyagjñānāgnyarciṣa udayādarciṣmatīti nāmāsyā bodhisattvabhūmeḥ||
+tāmrāvabhāsādadhiko'vabhāsaḥ sambodhipakṣyādhikabhāvanājaḥ| ājāyate'syāṁ sugatātmajasya yasmād asyāṁ bhūmau bodhisattvasya saptatriṁśato bodhipakṣāṇāṁ bhāvanāyāḥ prāguktatāmrāvabhāsādadhiko'vabhāsa utpadyate| ataḥ samyagjñānāgnyarciṣa udayādarciṣmatīti nāmāsyā bodhisattvabhūmeḥ||
 
 tatra saptatriṁśadbodhipakṣyāḥ, yaduta catvāri smṛtyupasthānāni, catvāri  
 samyakprahāṇāni, catvāra ṛddhipādāḥ, pañcendriyāṇi, pañca balāni,  

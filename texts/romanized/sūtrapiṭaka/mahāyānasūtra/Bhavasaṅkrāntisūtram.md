@@ -1,5 +1,6 @@
 ---
 title: Bhavasaṅkrāntisūtram
+chapter_title: Bhavasaṅakrāntisūtram
 script: iast
 language: sa
 buddhist: true

@@ -62,8 +62,6 @@ jvālā iva pāvakasya māṁ vipadaḥ|
 tribhuvanagṛhītabhārā  
 karuṇādhenuḥ kuto yātā||6||
 
-(1)
-
 bhadraghaṭakalpapādapa-  
 cintāmaṇayo 'py acetanāvantaḥ|  
 te 'pi sukhayanti sattvān  
@@ -80,5 +78,3 @@ tena samīhitaphaladas
 tvam iva jano jāyatāṁ bhagavan||9||
 
 iti candragomiviracitaṁ jambhalastotraṁ samāptam||
-
-(2)

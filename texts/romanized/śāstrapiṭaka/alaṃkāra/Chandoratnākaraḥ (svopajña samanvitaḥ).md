@@ -7,7 +7,8 @@ category: śāstrapiṭaka/alaṃkāra
 category_path: Romanized»śāstrapiṭaka»alaṃkāra
 book_id: 108
 source_url: https://www.dsbcproject.org/canon-text/book/108
-source_edition: 'Chandoratnākaraḥ (svopajña samanvitaḥ). ed. Losang Norbu Shastri,. Sarnath: Central Institute of Higher Tibetan Studies, 1990.'
+content_note: After the closing colophons DSBC's page prints chapters 3 to 6 a second time.
+source_edition: 'Chandoratnākaraḥ (svopajña samanvitaḥ). ed. Losang Norbu Shastri. Sarnath: Central Institute of Higher Tibetan Studies, 1990.'
 chapters_count: 1
 bibliography:
   Title: Chandoratnākaraḥ (svopajña samanvitaḥ)
@@ -32,7 +33,7 @@ Ratnākaraśāntikṛtaḥ chandoratnakaraḥ
 
 prathamo'dhyāyaḥ
 
-ū namo vāgīśvarāya|  
+ūm̐ namo vāgīśvarāya|  
 jināya munisūryāya pāaramajyotirātmane|  
 antārniśi vimitrāṇāmantardinakṛte namaḥ||1||
 
@@ -41,8 +42,9 @@ namo vāgīśvarāya mañjuśrīkumārabhūtāya|
 antarniśivimitrāṇāmantardinakṛtaṃ munim|  
 paramajyotirātmanaṃ jinasūryaṃ manāmi ca||1||
 
-svakāvyaṃ parakāvyaṃ ca yathākṛtam ( iti ) viśeṣeṇa avabodhayituṃ śāstraṃ praṇīyate| tatra piṅgalaḥ chandomūlasūtraṃ, tadudāharaṇaṃ ca jayadevaścākāra| taiḥ kṛtamapi tadaṣṭaguṇaviviktam| tadyathā- tatra prastārādiṣua na saṃkṣepaḥ, laghu-guru-saṃjñādiṣu na padyabandhaḥ, prāyaśacāspaṣṭātā eva, na cādbhutaprayoganirdeśaracanā, yati-śarīra-saṃjñāa-saṃjñimiśraṇam, na cāpi sāralyam| yathā- ' rjau mayūrasāriṇī tato rgau| ( ' | ' | ' | ' | '') 'vasujaladhivirāmau nau puṭā myau ( | | | | | | ' ' ' | ' ') " jātiścādidvāreṇa vibhaktā prācāṃ matā" iti prayogakramo nāsti| ' vaitāliyaṃ rlganaidhanāḥ' ityādi paṭhane na saralam| yati-gaṇa-vibhāgo'pi viṣamaḥ, tato gaṇānte na yatiḥ| atra ime aṣṭaguṇā api santi, punaḥ udāharaṇānyapi sūtreṣu| ato'yaṃ tebhyo'pi uttamottamaḥ| punaśca, atra padyespaṣṭaṃ padyaṃ ca saṃkṣiptaṃ sūtreṇa samudāhṛtam|
+svakāvyaṃ parakāvyaṃ ca yathākṛtam ( iti ) viśeṣeṇa avabodhayituṃ śāstraṃ praṇīyate| tatra piṅgalaḥ chandomūlasūtraṃ, tadudāharaṇaṃ ca jayadevaścākāra| taiḥ kṛtamapi tadaṣṭaguṇaviviktam| tadyathā- tatra prastārādiṣua na saṃkṣepaḥ, laghu-guru-saṃjñādiṣu na padyabandhaḥ, prāyaśacāspaṣṭātā eva, na cādbhutaprayoganirdeśaracanā, yati-śarīra-saṃjñāa-saṃjñimiśraṇam, na cāpi sāralyam| yathā- ' rjau mayūrasāriṇī tato rgau| ( ' | ' | ' | ' | '') 'vasujaladhivirāmau nau puṭā myau ( | | | | | | ' ' ' | ' ') " jātiścādidvāreṇa vibhaktā prācāṃ matā" iti prayogakramo nāsti| ' vaitāliyaṃ rlganaidhanāḥ' ityādi paṭhane na saralam| yati-gaṇa-vibhāgo'pi viṣamaḥ, tato gaṇānte na yatiḥ| atra ime aṣṭaguṇā api santi, punaḥ udāharaṇānyapi sūtreṣu| ato'yaṃ tebhyo'pi uttamottamaḥ| punaśca, atra padye-
 
+spaṣṭaṃ padyaṃ ca saṃkṣiptaṃ sūtreṇa samudāhṛtam|  
 asaṃsṛṣṭaṃ kramaḥ pāṭhyaṃ gaṇa eva yatirguṇāḥ||2||
 
 padyaṃ catuṣpadī tacca vṛttajātiprabhedato dvividham|  
@@ -449,8 +451,9 @@ samavṛtteṣu catuṣpādānām ekaṃ lakṣaṇam| arddhasameṣu yugmapāda
 upacitrakamāhurayugmayuk  
 sau salagā yadi bhatritayād gau||1||
 
-yadi ayugmapādayoḥ sau ca saḥ, laghuḥ, guruśca syu, yugmapādayośca bhatrayaṃ, tatparaṃ gau ca syuḥ, tadā upacitrakamiti vṛttamāhuḥ|( yathā-) arddhasameṣu arddhasūtratvāt dvivāraṃ anuvartya padyaṃ karaṇīyam|
+yadi ayugmapādayoḥ sau ca saḥ, laghuḥ, guruśca syu, yugmapādayośca bhatrayaṃ, tatparaṃ gau ca syuḥ, tadā upacitrakamiti vṛttamāhuḥ|( yathā-)
 
+arddhasameṣu arddhasūtratvāt dvivāraṃ anuvartya padyaṃ karaṇīyam|  
 bhatritayād yadi gau drutamadhyā  
 yadi punareva bhavanti najau jyau||2||
 
@@ -521,7 +524,9 @@ pathyā sā viparītādirbhaved viparītapathyā ityarthaḥ| iha vaktraṃ vipa
 
 vaktraṃ tadeva capalā nakāreṇāyujorjñeyā||4||
 
-vaktraṃ tadeva capalā jñeyā| ko viśeṣa iti cet? viṣamapādayoḥ ambudheḥ paraṃ nakāreṇa laghusaptamayugmā yā vipulāsau matā muneḥ||5||
+vaktraṃ tadeva capalā jñeyā| ko viśeṣa iti cet? viṣamapādayoḥ ambudheḥ paraṃ nakāreṇa
+
+laghusaptamayugmā yā vipulāsau matā muneḥ||5||
 
 idameva vaktraṃ yasya yugmapādayoḥ saptaṃ laghu bhavettad muninā piṅgalena vipulā matā|  
 saiva tasya sā sarvataḥ||6||
@@ -875,8 +880,9 @@ samavṛtteṣu catuṣpādānām ekaṃ lakṣaṇam| arddhasameṣu yugmapāda
 upacitrakamāhurayugmayuk  
 sau salagā yadi bhatritayād gau||1||
 
-yadi ayugmapādayoḥ sau ca saḥ, laghuḥ, guruśca syu, yugmapādayośca bhatrayaṃ, tatparaṃ gau ca syuḥ, tadā upacitrakamiti vṛttamāhuḥ|( yathā-) arddhasameṣu arddhasūtratvāt dvivāraṃ anuvartya padyaṃ karaṇīyam|
+yadi ayugmapādayoḥ sau ca saḥ, laghuḥ, guruśca syu, yugmapādayośca bhatrayaṃ, tatparaṃ gau ca syuḥ, tadā upacitrakamiti vṛttamāhuḥ|( yathā-)
 
+arddhasameṣu arddhasūtratvāt dvivāraṃ anuvartya padyaṃ karaṇīyam|  
 bhatritayād yadi gau drutamadhyā  
 yadi punareva bhavanti najau jyau||2||
 
@@ -947,7 +953,9 @@ pathyā sā viparītādirbhaved viparītapathyā ityarthaḥ| iha vaktraṃ vipa
 
 vaktraṃ tadeva capalā nakāreṇāyujorjñeyā||4||
 
-vaktraṃ tadeva capalā jñeyā| ko viśeṣa iti cet? viṣamapādayoḥ ambudheḥ paraṃ nakāreṇa laghusaptamayugmā yā vipulāsau matā muneḥ||5||
+vaktraṃ tadeva capalā jñeyā| ko viśeṣa iti cet? viṣamapādayoḥ ambudheḥ paraṃ nakāreṇa
+
+laghusaptamayugmā yā vipulāsau matā muneḥ||5||
 
 idameva vaktraṃ yasya yugmapādayoḥ saptaṃ laghu bhavettad muninā piṅgalena vipulā matā|  
 saiva tasya sā sarvataḥ||6||

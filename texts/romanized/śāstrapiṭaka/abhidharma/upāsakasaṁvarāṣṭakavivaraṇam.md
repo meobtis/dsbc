@@ -1,5 +1,5 @@
 ---
-title: upāsakasaṁvarāṣṭakavivaraṇam
+title: Upāsakasaṁvarāṣṭakavivaraṇam
 script: iast
 language: sa
 buddhist: true
@@ -7,6 +7,7 @@ category: śāstrapiṭaka/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 902
 source_url: https://www.dsbcproject.org/canon-text/book/902
+author: Sunayaśrī
 chapters_count: 1
 bibliography:
   Title: '-'
@@ -25,7 +26,7 @@ technical_details:
   Other Version: N/A
 ---
 
-# upāsakasaṁvarāṣṭakavivaraṇam
+# Upāsakasaṁvarāṣṭakavivaraṇam
 
 upāsakasaṁvarāṣṭakavivaraṇam sarvabuddhabodhisattvebhyo namaḥ|
 

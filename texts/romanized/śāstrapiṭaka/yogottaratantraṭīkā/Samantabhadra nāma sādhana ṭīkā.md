@@ -137,9 +137,7 @@ khalu cittavajrādiniṣpādanavelāyām eva cittavāgvajrayor antarāle jñāna
 
 bhagavān samayasattvarūpī candrasthakhaḍga muṣṭimadhyasthacandre niṣaṇṇo
 
-draṣṭavyas tasya hṛtprabhābhiḥ sakalākāśa valayavarttimunivṛndam iti sarvadiksamūhasthitaṃ| sugatanivahaṃ saṃcodya
-
-teṣām saṃcoditānāṃ munivarāṇāṃ marīcibhyo nirgatā ye vidyāgaṇā rūpavajrādayas teṣāṃ karaiḥ samuddhṛtā ye jñānāpūrṇṇāḥ kalaśās taiḥ kalaśair jñānāmbv abhiṣiktaḥ san| mañjuvajrātmayogī svakulodbhāsimauliḥ syāt| asya svakuleśo 'kṣobhyas tenoddīpitamaulir bhavet| abhiṣekānantaraṃ
+draṣṭavyas tasya hṛtprabhābhiḥ sakalākāśa valayavarttimunivṛndam iti sarvadiksamūhasthitaṃ| sugatanivahaṃ saṃcodya teṣām saṃcoditānāṃ munivarāṇāṃ marīcibhyo nirgatā ye vidyāgaṇā rūpavajrādayas teṣāṃ karaiḥ samuddhṛtā ye jñānāpūrṇṇāḥ kalaśās taiḥ kalaśair jñānāmbv abhiṣiktaḥ san| mañjuvajrātmayogī svakulodbhāsimauliḥ syāt| asya svakuleśo 'kṣobhyas tenoddīpitamaulir bhavet| abhiṣekānantaraṃ
 
 mañjuśrī makuṭe akṣobhyo draṣṭavya ity arthaḥ| anena
 
@@ -204,9 +202,7 @@ jñānasatvahṛccandrasthamuṣṭisthitacandrastho
 
 mantro hṛccandramantraḥ tasya bhābhir nniḥśeṣa buddha sandohaṃ| svaśarīre mukhena praveśya samastanijamāṇḍaleya rūpeṇa svahṛtaprasūtaṃ dhyātvā lokahitahetuḥ sthiracittaḥ samutsṛjed iti sambandhaḥ (|) hūṃkāreṇa vajraṃ hūṃvajraṃ tanmārgeṇa nirgatañ ca tad amalañ ca sanmanorūpam iti praveśita buddhasamūhapariṇāmajaṃ
 
-bodhicittaṃ| aṃbhoruhavattī ti devīkamalodaravarttidhyātvā
-
-svahṛtprasūtam iti| svahṛd yathokto maṃkāro| tatpariṇatakrameṇa samastanija māṇḍaleyadevatārūpeṇ otpannaṃ tad eva bodhicittam īdṛśaṃ dhyātvā iti vakṣyamāṇena vidhinā samutsṛjet kūṭāgāra[ṃ] maṇḍale sthāpayituṃ yogī devīkamalodarān niścārayed ity arthaḥ| yad uktaṃ| prathamaṃ
+bodhicittaṃ| aṃbhoruhavattī ti devīkamalodaravarttidhyātvā svahṛtprasūtam iti| svahṛd yathokto maṃkāro| tatpariṇatakrameṇa samastanija māṇḍaleyadevatārūpeṇ otpannaṃ tad eva bodhicittam īdṛśaṃ dhyātvā iti vakṣyamāṇena vidhinā samutsṛjet kūṭāgāra[ṃ] maṇḍale sthāpayituṃ yogī devīkamalodarān niścārayed ity arthaḥ| yad uktaṃ| prathamaṃ
 
 śūnyatā bodhi[ṃ] dvitīyaṃ bījasaṃgrahaṃ| tṛtīyaṃ bimbaniṣpatti[ś] caturthaṃ nyāsam akṣaram iti| tam eva
 
@@ -370,13 +366,9 @@ pūjāparyantenāha| jñānasatvahṛdbījabhābhiḥ| sarvarūpādyām ākṛ�
 
 ata iti tad evaṃ dhyātvā prajñāprati(rūpā) romodbhavaṃ nanāvidharaśmi vistaravyūhaṃ vyāptasarvākāśatalaṃ matimān ity utsargādi bhedabuddhirahitaḥ sann abhitah sarvato bhāvena protsṛjet|
 
-tato raśmi mukhanirgatābhir amalasarvābharaṇasvalaṅkṛtā(bhi)ṅgī ti rūpādidevatābhiḥ
+tato raśmi mukhanirgatābhir amalasarvābharaṇasvalaṅkṛtā(bhi)ṅgī ti rūpādidevatābhiḥ krameṇa ti yathākramaṃ ṣaḍbhir darppaṇādicihnais tadāyaiś ca yathāyoga[ṃ] khaḍgapadmādibhir vilasantī śobhamānā salīlakara pallavānām ābhāvabhāsā| yāsāñ ca bhāsvaṅgahastibhir
 
-krameṇa ti yathākramaṃ ṣaḍbhir darppaṇādicihnais tadāyaiś ca yathāyoga[ṃ] khaḍgapadmādibhir vilasantī śobhamānā salīlakara pallavānām ābhāvabhāsā| yāsāñ ca bhāsvaṅgahastibhir
-
-nirmitā nānāpūjāṃbhujālavisarā rūpādipūjāmeghasamūhaprasārāḥ
-
-tābhir māyopamādi rūpeṇa vastūnāṃ yā
+nirmitā nānāpūjāṃbhujālavisarā rūpādipūjāmeghasamūhaprasārāḥ tābhir māyopamādi rūpeṇa vastūnāṃ yā
 
 pratisamvit | yā ca lokadṛṣṭis tadviṣayānuraktāl lokānurūpanṛtagītādiparicayarūpāt tayoḥ|
 
@@ -390,9 +382,7 @@ tad evaṃbhūtārūpavajrādidevībhis tadvad bāhyaiś ca sa[r]vagandhādyai[r
 
 tadanv iti pūjāvidher anantaraṃ pratiśabdavat
 
-samastastutirūpaśabdagrāman nirūpayan| svamanasy evādhidevatāṃ pradhānadevatā[ṃ]| tasya stutyā sukha san dharmān pratibhāsārū[pa]
-
-akṣobhyavajra mahājñāna vajradhātu mahābudha| trimaṇḍala trivajrāgra ghoṣa vajra namo'stu
+samastastutirūpaśabdagrāman nirūpayan| svamanasy evādhidevatāṃ pradhānadevatā[ṃ]| tasya stutyā sukha san dharmān pratibhāsārū[pa] akṣobhyavajra mahājñāna vajradhātu mahābudha| trimaṇḍala trivajrāgra ghoṣa vajra namo'stu
 
 te||102||
 

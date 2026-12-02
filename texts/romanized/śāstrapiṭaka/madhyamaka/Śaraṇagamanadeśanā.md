@@ -45,7 +45,7 @@ taccaivam- jñeyāviparyastajñānam, nirvikalpādvayajñānam, dharmadhātvavas
 
 atha caivaṃ- dvividho rupakāyaḥ , santānāvasthitāścatuḥsatya-saptatriṃśadbodhipākṣikadharma-bhūmi-pāramitādayo dharmāḥ, prayogamārgīyāśca bodhisattvāḥ|
 
-punaścaivam- citrāṅkitatotkīrṇaniṣiktamṛṇmayādi (buddhapratimādi) - navāṅgapravacanamayapothīpustakādi, saṃbhāramārgīyāśca bodhisatvāḥ| hīnayānaśāstraṃ tāvatbuddhasaṃghakarāndharmān aśaikṣānubhayāṃśca saḥ|
+punaścaivam- citrāṅkitatotkīrṇaniṣiktamṛṇmayādi (buddhapratimādi) - navāṅgapravacanamayapothīpustakādi, saṃbhāramārgīyāśca bodhisatvāḥ| hīnayānaśāstraṃ tāvat- buddhasaṃghakarāndharmān aśaikṣānubhayāṃśca saḥ|
 
 nirvāṇaṃ ceti śaraṇaṃ yo yāti śaraṇatrayam||3|| iti|
 
@@ -65,9 +65,12 @@ tatraupamyaṃ tāvad rājñaḥ mantriṇo vā prajāgaṇasya tadvacanānatikr
 
 tatra bhedastu sādhāraṇāsādhāraṇatvena viśiṣṭaḥ|
 
-tatra ādīnavau dvau| śaraṇacyutirajñānaṃ vā| cyavanaṃ cyutirvā yathā candrakīrtipādānāmgṛhītvā sadadhiṣṭhānaṃ punarhīnasamāśraye|
+tatra ādīnavau dvau| śaraṇacyutirajñānaṃ vā| cyavanaṃ cyutirvā yathā candrakīrtipādānām-
 
-cyutipakṣāśrayatvāt so yāti sajjanahāsyatām||4|| ityuktirnidarśanamātram|
+gṛhītvā sadadhiṣṭhānaṃ punarhīnasamāśraye|  
+cyutipakṣāśrayatvāt so yāti sajjanahāsyatām||4||
+
+ityuktirnidarśanamātram|
 
 tatrārthastu yathoktaṃ bhagavatā-
 

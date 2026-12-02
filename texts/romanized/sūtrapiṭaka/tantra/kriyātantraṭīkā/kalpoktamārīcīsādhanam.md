@@ -7,6 +7,7 @@ category: sūtrapiṭaka/tantra/kriyātantraṭīkā
 category_path: Romanized»sūtrapiṭaka»tantra»kriyātantraṭīkā
 book_id: 728
 source_url: https://www.dsbcproject.org/canon-text/book/728
+author: Garbhapāda
 source_edition: 'Essays on the History of Buddhism. Kyoto: Kyoto University, 1961.'
 chapters_count: 1
 bibliography:
@@ -64,17 +65,15 @@ na copalabhyate caiva sarvvasya jagataḥ sthitiḥ|
 
 iti praṭhitvā pratibhāsa-mātram avagamya tato anādikāraṇāsatkalpanā-bījam apanīya sva-bhava-śuddho'ham ity abhimuñcet| sva-bhāva-śuddhāḥ sarvva-dharmmāḥ sva-bhāva-śudho'ham iti vāra-trayam uccāryya tataḥ pūrvvokta-bīja-niṣpannaṃ candraṃ tasyopari oṃ-kāraṃ tat sarvvaṃ pariṇamya śrīmad-vairocana-nāthaṃ padma-garbha-siṃhāsana-sthaṃ vajra-paryyaṇka-niṣaṇṇaṃ suvarṇa-candre bodhyaṅgī-samādhi-samāpannaṃ jaṭā-mukuṭa-dharaṃ śāntaṃ sarvvālaṅkāra-bhūṣitam dhyāyāt|
 
-tataḥ sva-hṛdi candra-maṇḍalaṃ tasyopari pañca-viṃśatikam akṣaraṃ paramahṛdayaṃ prathamasya dvitīyena samā-yuktaṃ arddhendu-bindu-bhūṣitaṃ vibhāvya niṣpannam aśoka-stavakaṃ tasyopari candra-stha-mā-kāraṃ dhyātvā tat sarvvapariṇatam ātmānaṃ mārīcī-rūpeṇa bhāvayet aham eva mārīcī bhagavatī iti su-pītāṃ jāmbhū-nada-prabhākārāṃ dīpta-dehāṃ caitya-garbha-sthāṃ raktāmbara-dharāṃ rakta-kañcukottarīyāṃ nānā-valaya-sarvvālaṅkāra-bhūṣitāṃ kaṭa-kuṇḍala-kaṭisūtrakiṅkiṇī-nūpura-ravāṃ aṣṭa-bhujāṃ tri-mukhāṃ trinetrāṃ jvalat-sphurad-raśmi-mālinīṃ bandhūka-javā-kusuma-sadṛśādharāṃ vairocana-kṛta-mūrddha-jāṃ aśoka-mālā śirasi bhuṣitāṃ vāma-karair akṣasūtrāśoka-cāpa-dharāṃ dakṣiṇe sphurad-vajra-sūcikāṅkuśa-carollalana-priyāṃ prathamaṃ mukhaṃ saumyaṃ vikasitānanaṃ su-pītakanakāvadātaṃ utphulla-locanaṃ sindūra-reṇu-ranjitā-dharaṃ śṛṅgāra-rasa-vibhramaṃ vāma-mukhaṃ vārāhaṃ sa-roṣa-vikṛtaṃ vikaṭotkaṭa-bhīṣaṇaṃ indranīla-prabhākāraṃ dvādaśarka-sama-prabham urubhṛkuṭi-karālaṃ lalaj-jihvaṃ bhayasyāpi bhayaṅkaraṃ dakṣiṇa-mukhaṃ su-raktaṃ divya-jvalad-bhāsuram iva, harmyotthitaśoka-taru-kusuma-mālāvakīrṇaṃ tasyāḥ śirasi vairocanaṃ nāthaṃ pūrvvokta-varṇa-mudropetam adhaḥstāt sapta-śukara-ratha-gatāṃ pratyālīḍha-sthitāṃ kumārīṃ
+tataḥ sva-hṛdi candra-maṇḍalaṃ tasyopari pañca-viṃśatikam akṣaraṃ paramahṛdayaṃ prathamasya dvitīyena samā-yuktaṃ arddhendu-bindu-bhūṣitaṃ vibhāvya niṣpannam aśoka-stavakaṃ tasyopari candra-stha-mām̐-kāraṃ dhyātvā tat sarvvapariṇatam ātmānaṃ mārīcī-rūpeṇa bhāvayet aham eva mārīcī bhagavatī iti su-pītāṃ jāmbhū-nada-prabhākārāṃ dīpta-dehāṃ caitya-garbha-sthāṃ raktāmbara-dharāṃ rakta-kañcukottarīyāṃ nānā-valaya-sarvvālaṅkāra-bhūṣitāṃ kaṭa-kuṇḍala-kaṭisūtrakiṅkiṇī-nūpura-ravāṃ aṣṭa-bhujāṃ tri-mukhāṃ trinetrāṃ jvalat-sphurad-raśmi-mālinīṃ bandhūka-javā-kusuma-sadṛśādharāṃ vairocana-kṛta-mūrddha-jāṃ aśoka-mālā śirasi bhuṣitāṃ vāma-karair akṣasūtrāśoka-cāpa-dharāṃ dakṣiṇe sphurad-vajra-sūcikāṅkuśa-carollalana-priyāṃ prathamaṃ mukhaṃ saumyaṃ vikasitānanaṃ su-pītakanakāvadātaṃ utphulla-locanaṃ sindūra-reṇu-ranjitā-dharaṃ śṛṅgāra-rasa-vibhramaṃ vāma-mukhaṃ vārāhaṃ sa-roṣa-vikṛtaṃ vikaṭotkaṭa-bhīṣaṇaṃ indranīla-prabhākāraṃ dvādaśarka-sama-prabham urubhṛkuṭi-karālaṃ lalaj-jihvaṃ bhayasyāpi bhayaṅkaraṃ dakṣiṇa-mukhaṃ su-raktaṃ divya-jvalad-bhāsuram iva, harmyotthitaśoka-taru-kusuma-mālāvakīrṇaṃ tasyāḥ śirasi vairocanaṃ nāthaṃ pūrvvokta-varṇa-mudropetam adhaḥstāt sapta-śukara-ratha-gatāṃ pratyālīḍha-sthitāṃ kumārīṃ
 
-nava-yauvana-sthām, ratha-vāhaka-śūkarāṇām adhastāt ya-bhavaṃ vāyavya-maṇḍale ha-kara-pariṇataṃ rāhu-grahaṃ hastābhyāṃ grastaṃ candra-sūryyau divā dinakaraṃ niśi-gataṃ candramasaṃ devī-catuṣṭaya-parivṛtāṃ dhyāyāt|
+nava-yauvana-sthām, ratha-vāhaka-śūkarāṇām adhastāt yam̐-bhavaṃ vāyavya-maṇḍale ham̐-kara-pariṇataṃ rāhu-grahaṃ hastābhyāṃ grastaṃ candra-sūryyau divā dinakaraṃ niśi-gataṃ candramasaṃ devī-catuṣṭaya-parivṛtāṃ dhyāyāt|
 
 tatra pūrvvena oṃ mārīcyai varttāli vadāli varāli varāhamukhi siddhim ākarṣaya jaḥ svāheti evaṃ devīṃ rakta-varṇāṃ varāhaikamukhīṃ catur-bhujāṃ rakta-kañcukottarīyāṃ vāme pāśāśoka-hastāṃ dakṣiṇe vajrāṅkuśa-sūci-dharāṃ sarvvābharaṇa-bhūṣitāṃ kalpokta-vidhinā abhipreta-siddhim ākarṣayantīm dhyāyāt|
 
 oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-duṣṭa-praduṣṭānāṃ mukhaṃ bandha bandha huṃ svāhā| vadālīṃ devīṃ pūrvvokta-vastrābharaṇa-tad-rūpāṃ pīta-varṇāṃ vāme paśa-vajra-dharāṃ dakṣiṇe pallava-sūcī-dharāṃ duṣṭānāṃ mukha-cakṣuṣī sīvantīṃ dakṣiṇa-to bhāvayet|
 
-oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-duṣṭān stambhaya va svāheti varālīṃ devīṃ tadvat vastrābharaṇa-varṇaṃ tu dakṣiṇe vajra-sūci-hastāṃ
-
-vāme pācāśoka-dharāṃ sarvva-duṣṭān stambhayantīṃ paścime nyaset|
+oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-duṣṭān stambhaya vam̐ svāheti varālīṃ devīṃ tadvat vastrābharaṇa-varṇaṃ tu dakṣiṇe vajra-sūci-hastāṃ vāme pācāśoka-dharāṃ sarvva-duṣṭān stambhayantīṃ paścime nyaset|
 
 oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-satvtān me vaśam ānaya hoḥ svāheti varāha-mukhīṃ devīṃ rakta-varṇāṃ tathā-vastrābharaṇaṃ ca savyena vajra-śara-dhāriṇīṃ vāme aśoka-cāpa-dharāṃ sarvva-sattvān upasarpayantīṃ uttarasyāṃ diśi nyaset|
 
@@ -100,13 +99,11 @@ aṅguṣṭha-sattva-paryyaṅkā kuṅcitāgrāgra-vigrahā,
 
 sama-madhyarnottarnāṅgā śeṣā vajrāṅjali-prabhā|
 
-iti mūrddhni sthāpya oṃ bhūḥ kha mā abhiṣiṅceti mantreṇa vairocanaḥ kanakābho bodhyaṅgy-avasthitaḥ śirasi dhyeyah| bhāvanā-khinno japen mantram| sva-hṛdi candra-sthaṃ mantraṃ dedīpyamānam oṃ mārīcyai svāheti dṛṣṭvā japet|
+iti mūrddhni sthāpya oṃ bhūḥ kham̐ mām̐ abhiṣiṅceti mantreṇa vairocanaḥ kanakābho bodhyaṅgy-avasthitaḥ śirasi dhyeyah| bhāvanā-khinno japen mantram| sva-hṛdi candra-sthaṃ mantraṃ dedīpyamānam oṃ mārīcyai svāheti dṛṣṭvā japet|
 
-yathāśaktyā bhāvanā-pūrvvaṅgamaṃ sarvvāṃ devatīṃ samuttejayantiṃ paśyan mantraṃ japet| paścān nyūnādhika-vidkiḥ śatākṣareṇa pūrayet| tatrāyaṃ mantraṃ: oṃ vajra-sattva samayam anupālaya vajra-sattvatvenopatiṣṭha, dṛḍho me
+yathāśaktyā bhāvanā-pūrvvaṅgamaṃ sarvvāṃ devatīṃ samuttejayantiṃ paśyan mantraṃ japet| paścān nyūnādhika-vidkiḥ śatākṣareṇa pūrayet| tatrāyaṃ mantraṃ: oṃ vajra-sattva samayam anupālaya vajra-sattvatvenopatiṣṭha, dṛḍho me bhava, su-toṣyo me bhava, anurakto me bhava, su-poṣyo me bhava, sarvva-siddhiṃ
 
-bhava, su-toṣyo me bhava, anurakto me bhava, su-poṣyo me bhava, sarvva-siddhiṃ
-
-me prayaccha, sarvva-karmmasu ca me cittam śreyaḥ kuru, hu hahahahahoḥ
+me prayaccha, sarvva-karmmasu ca me cittam śreyaḥ kuru, hum̐ hahahahahoḥ
 
 bhagavan sarvva-tathāgata-vajra mā me muṅca, vajrībhava mahā-samaya-sattva āḥ|
 

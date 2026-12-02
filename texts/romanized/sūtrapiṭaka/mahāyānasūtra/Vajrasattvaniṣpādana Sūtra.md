@@ -7,14 +7,15 @@ category: sūtrapiṭaka/mahāyānasūtra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 818
 source_url: https://www.dsbcproject.org/canon-text/book/818
-source_edition: 'Vajrasattvaniṣpādana Sūtra. ed. Luo Hong & Toru Tomabechi. Beijing: China Tibetology Publishing House.'
+author: Candrakīrti
+source_edition: 'Vajrasattvaniṣpādana Sūtra. ed. Luo Hong & Toru Tomabechi. Beijing: China Tibetology Publishing House, 2010.'
 chapters_count: 1
 bibliography:
   Title: Vajrasattvaniṣpādana Sūtra
   Editor: Luo Hong & Toru Tomabechi
   Publisher: China Tibetology Publishing House
   Place of Publication: Beijing
-  Year: '-'
+  Year: '2010'
   Book in Other version: N/A
 technical_details:
   Text Version: Romanized
@@ -99,18 +100,14 @@ khacitaṁ vajraratnaistu dvāraniryūhasandhiṣu||
 kumbhastambhamahāvajraṁ kramaśīrṣastu pakṣiṇī|  
 ghaṇṭāpatākasaṁśobhaṁ cāmarādivibhūṣitam||
 
-iti| asya sūtramaṣṭamapaṭale-
-
-yojanaśatavistāraṁ caturasraṁ suśobhanam|  
-catūratnamayaṁ caityaṁ svacchaṁ prakṛtinirmalam||
+iti| asya sūtramaṣṭamapaṭaleyojanaśatavistāraṁ caturasraṁ suśobhanam| catūratnamayaṁ caityaṁ svacchaṁ prakṛtinirmalam||
 
 iti||
 
 evaṅguṇaviśiṣṭaṁ devamanuṣyātikrāntaṁ prāsādavaraṁ pṛthivīmaṇḍalopari vicintya candrasūryādyāsanaṁ saṁsthāpya svayaṁ prākṛtāhaṅkāramapanīya jhaṭiti mahāvajradhararūpamātmānamindranīlavarṇaṁ trimukhaṁ ṣaḍbhujaṁ dakṣiṇe vajraṁ cakraṁ padmaṁ vāme ghaṇṭāṁ cintāmaṇiṁ khadgaṁ sampuṭayogena madhyamaṇḍale padmacandrāsane sattvaparyaṅkeṇopaviṣṭaṁ vicintayet||
 
-tataḥ pūrve vairocanam dakṣiṇe ratnasambhavam paścime'mitābham uttare'moghasiddhim agnikoṇe locanām nairṛtyāṁ māmakīm vāyavyāṁ pāṇḍaravāsinīm aiśānyāṁ tārāṁ garbhamaṇḍale pravicintya dvitīyapuṭe'gnikoṇe rūpavajrām nairṛtyāṁ śabdavajrām vāyavyāṁ gandhavajrām aiśānyāṁ rasavajrām madhye sparśavajrāṁ vajrasattvaṁ samāliṅgya sthitāṁ cintayet| tathā tṛtīye puṭe pūrvapaṭṭikāyāṁ maitreyaṁ kṣitigarbham dakṣiṇapaṭṭikāyāṁ vajrapāṇiṁ khagarbham paścimapaṭṭikāyāṁ lokeśvaraṁ mañjughoṣam uttarapaṭṭikāyāṁ sarvanivaraṇaviṣkambhiṇaṁ samantabhadram pūrvadvāre yamāntakam dakṣiṇadvāre'parājitam paścimadvāre hayagrīvam uttaradvāre'mṛtakuṇḍalim agnikoṇe'calam nairṛtyāṁ ṭakkirājam vāyavyāṁ nīladaṇḍam aiśānyāṁ mahābalam ūrdhvamuṣṇīṣacakravartinam adho nisumbharājaṁ dhyāyāt| asya sūtram prathamapaṭale-
+tataḥ pūrve vairocanam dakṣiṇe ratnasambhavam paścime'mitābham uttare'moghasiddhim agnikoṇe locanām nairṛtyāṁ māmakīm vāyavyāṁ pāṇḍaravāsinīm aiśānyāṁ tārāṁ garbhamaṇḍale pravicintya dvitīyapuṭe'gnikoṇe rūpavajrām nairṛtyāṁ śabdavajrām vāyavyāṁ gandhavajrām aiśānyāṁ rasavajrām madhye sparśavajrāṁ vajrasattvaṁ samāliṅgya sthitāṁ cintayet| tathā tṛtīye puṭe pūrvapaṭṭikāyāṁ maitreyaṁ kṣitigarbham dakṣiṇapaṭṭikāyāṁ vajrapāṇiṁ khagarbham paścimapaṭṭikāyāṁ lokeśvaraṁ mañjughoṣam uttarapaṭṭikāyāṁ sarvanivaraṇaviṣkambhiṇaṁ samantabhadram pūrvadvāre yamāntakam dakṣiṇadvāre'parājitam paścimadvāre hayagrīvam uttaradvāre'mṛtakuṇḍalim agnikoṇe'calam nairṛtyāṁ ṭakkirājam vāyavyāṁ nīladaṇḍam aiśānyāṁ mahābalam ūrdhvamuṣṇīṣacakravartinam adho nisumbharājaṁ dhyāyāt| asya sūtram prathamapaṭalesvacchaṁ ca tatsvabhāvaṁ ca nānārūpaṁ samantataḥ|
 
-svacchaṁ ca tatsvabhāvaṁ ca nānārūpaṁ samantataḥ|  
 buddhameghasamākīrṇaṁ sphuliṅgagahanākulam|  
 svacchādimaṇḍalairyuktaṁ sarvatāthāgataṁ puram||
 
@@ -165,18 +162,12 @@ thlīṁ kṣitigarbhaṁ cakṣurāyatanasvabhāvena oṁ vajrapāṇiṁ śrot
 
 evaṁ mantrādhiṣṭhāne skandhadhātvāyatanamāpūrya dīrghahūṁkārāndaśakrodhānbhujādyavayave vinyasedanena krameṇa- tatra dakṣiṇabhuje yamāntakam vāmabhuje'parājitam mukhe hayagrīvam guhye'mṛtakuṇḍalim dakṣiṇabāhāvacalam vāmabāhau ṭakkirājam dakṣiṇajānau nīladaṇḍam vāmajānau mahābalam mūrdhnyuṣṇīṣacakravartinam pādayorni sumbharājaṁ vinyasya daśadiśo'nupraveśayediti| asya sūtraṁ prathamapaṭale - mahāvidyāpuruṣamūrtiṁ sarvatathāgatamantrādhiṣṭhānamadhiṣṭhāpayāmāsa| samanantarādhiṣṭhitamātre sa eva bhagavānbodhicittavajrastathāgatastrimukhākāreṇa sarvatathāgataiḥ sandṛśyate smeti| tṛtīyo'tiyogaḥ||
 
-evaṁ sādhako yogatrayeṇātmanaḥ prākṛtāhaṅkāramapanīya śrīvajrasattvarūpaṁ niṣpādya punarghaṭamānaniṣpannadevatāvikalpāpanayanārthaṁ caturthaṁ mahāyogaṁ kuryāt| tatra oṁkāraṁ śuklavarṇaṁ mastake dhyātvā tajjanitalocanāvyūhamādhipatyaprayogeṇa gaganakuhare vicintayet| tato jhaṭiti vairocanavyūhamādhipatyaprayogeṇāntarīkṣe dṛṣṭvā dvādaśapaṭaloktagāthādvayenādhyeṣayet| tatreyaṁ gāthā-
-
-buddhakāyadharaḥ śrīmāṁstrivajrābhedyabhāvitaḥ|  
-adhiṣṭhānapadaṁ me'dya karotu kāyavajriṇaḥ||
+evaṁ sādhako yogatrayeṇātmanaḥ prākṛtāhaṅkāramapanīya śrīvajrasattvarūpaṁ niṣpādya punarghaṭamānaniṣpannadevatāvikalpāpanayanārthaṁ caturthaṁ mahāyogaṁ kuryāt| tatra oṁkāraṁ śuklavarṇaṁ mastake dhyātvā tajjanitalocanāvyūhamādhipatyaprayogeṇa gaganakuhare vicintayet| tato jhaṭiti vairocanavyūhamādhipatyaprayogeṇāntarīkṣe dṛṣṭvā dvādaśapaṭaloktagāthādvayenādhyeṣayet| tatreyaṁ gāthābuddhakāyadharaḥ śrīmāṁstrivajrābhedyabhāvitaḥ| adhiṣṭhānapadaṁ me'dya karotu kāyavajriṇaḥ||
 
 daśadiksaṁsthitā buddhāstrivajrābhedyabhāvitāḥ|  
 adhiṣṭhānapadaṁ me'dya kurvantu kāyavajriṇaḥ||
 
-adhyeṣaṇānantaraṁ devatāvyūhamanyonyānurāgaṇapūrvakaṁ paramānandasukhamanubhūya śvetaśmisvabhāvena jñānasattvavadvairocanadvāreṇa praviśya jñānabhūmiṁ prāpya samastakāyamāpūrya prīṇayantaṁ vicintya saptamapaṭaloktagāthayā dṛḍhīkuryāt| tatreyaṁ gāthā-
-
-yatkāyaṁ sarvabuddhānāṁ pañcaskandhaprapūrītam|  
-buddhakāyasvabhāvena mamāpi tādṛśaṁ bhavet||
+adhyeṣaṇānantaraṁ devatāvyūhamanyonyānurāgaṇapūrvakaṁ paramānandasukhamanubhūya śvetaśmisvabhāvena jñānasattvavadvairocanadvāreṇa praviśya jñānabhūmiṁ prāpya samastakāyamāpūrya prīṇayantaṁ vicintya saptamapaṭaloktagāthayā dṛḍhīkuryāt| tatreyaṁ gāthāyatkāyaṁ sarvabuddhānāṁ pañcaskandhaprapūrītam| buddhakāyasvabhāvena mamāpi tādṛśaṁ bhavet||
 
 iti| tataḥ ṣaṣṭhapaṭaloktamantreṇādvayāhaṅkāraṁ kuryāt- oṁ sarvatathāgatakāyavajrasvabhāvātmako'hamiti||
 

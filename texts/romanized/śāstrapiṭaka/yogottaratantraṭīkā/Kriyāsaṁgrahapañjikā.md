@@ -7,13 +7,13 @@ category: śāstrapiṭaka/yogottaratantraṭīkā
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 828
 source_url: https://www.dsbcproject.org/canon-text/book/828
-source_edition: 'Kriyāsaṁgrahapañjikā. ed. H. T. Bakker, Groningen. Ryugen Taemura: Egbert Forsten, 2004.'
+source_edition: 'Kriyāsaṁgrahapañjikā. ed. Ryugen Tanemura. Groningen: Egbert Forsten, 2004.'
 chapters_count: 1
 bibliography:
   Title: Kriyāsaṁgrahapañjikā
-  Editor: H. T. Bakker, Groningen
+  Editor: Ryugen Tanemura
   Publisher: Egbert Forsten
-  Place of Publication: Ryugen Taemura
+  Place of Publication: Groningen
   Year: '2004'
   Book in Other version: N/A
 technical_details:
@@ -245,7 +245,7 @@ liṅgāni sūtracchedanarodanasūtrasamullaṅghanagātrasparśananāmasaṁkī
 
 [3] mārjāreṇa sūtralaṅghane tadasthi rāsabhasya vā | gardabhena laṅghane tadasthi | kukkureṇa laṅghane tadasthi | ajāvibhyāṁ laṅghane tayor asthi gor asthi vā | aśvenāśvāsthi | hastinā hastyasthy uṣṭrāsthi vā | aśvatareṇa tadasthi | mahiṣeṇa śṛgālāsthi | mṛgeṇa mṛgāsthi | ṛkṣeṇa ṛkṣāsthi | varāheṇa vyāghrāsthi | vyāghreṇa gajāsthi | mūṣakeṇa mūṣakāsthi | sarpeṇa sarpāsthi | kacchapena kacchapāsthi |
 
-[4] śiraḥkaṇḍūyanaṁ yady ācāryaśilpiyajamānatanniyogijanānāṁ madhye kaścit karoti tadaikapauruṣād adhaḥ śalyam asti | bhrūsparśe suvarṇaṁ hastatrayāt kācaṁ vā | netrasparśe netraparyantādhastān muktā | mukhasparśe keśaṁ kāṣṭhaṁ vā trikarādhare | dantasparśāt tribhir hastair dantam anumīyate | karṇakaṇḍūyane karṇāntādhastād rūpyaṁ suvarṇaṁ vidrumaṁ vā bhavet | galasparśena tatpramāṇādhaḥ kaṇṭhikā lohāśṛṅkhalā vā, mārjārakaṅkālaṁ vā trikarādhare | aṁsasparśe tatpramāṇādhare tadābharaṇam | kakṣasparśe kakṣāntādho loham | bāhupīḍane kaṇṭhapramāṇādhare tadābharaṇam | dakṣiṇakarasparśe kaṭimātrādhaḥ pṛṣṭha kapālaṁ mnmayakapālaṁ vā |
+[4] śiraḥkaṇḍūyanaṁ yady ācāryaśilpiyajamānatanniyogijanānāṁ madhye kaścit karoti tadaikapauruṣād adhaḥ śalyam asti | bhrūsparśe suvarṇaṁ hastatrayāt kācaṁ vā | netrasparśe netraparyantādhastān muktā | mukhasparśe keśaṁ kāṣṭhaṁ vā trikarādhare | dantasparśāt tribhir hastair dantam anumīyate | karṇakaṇḍūyane karṇāntādhastād rūpyaṁ suvarṇaṁ vidrumaṁ vā bhavet | galasparśena tatpramāṇādhaḥ kaṇṭhikā lohāśṛṅkhalā vā, mārjārakaṅkālaṁ vā trikarādhare | aṁsasparśe tatpramāṇādhare tadābharaṇam | kakṣasparśe kakṣāntādho loham | bāhupīḍane kaṇṭhapramāṇādhare tadābharaṇam | dakṣiṇakarasparśe kaṭimātrādhaḥ pṛṣṭha kapālaṁ mṛnmayakapālaṁ vā |
 
 vāmahastasparśe jānumātrādhaḥ khaṭvāpādaḥ | pārśvakaṇḍūyane narārdhamātrādho dhūlī | uraḥsparśe kaṭimātrādhaḥ paśukīkasam | pṛṣṭhasparśe pṛṣṭhāsthi tatpramāṇādhaḥ | kaṭisparśe dvikarādhaḥ pradeśe lohakaṇṭakam | liṅgasparśena hastapramāṇādhare trilohaśalyam | jaṅghāsparśe tadasthy ekādaśāṅgulādhare | gulphasparśe'ṣṭādaśāṅgulādhare'śvakhuraḥ | pādasparśād dvādaśāṅgulādhare śālmalī kaṇṭako vā | pādakaniṣṭhāṅgulīsparśe'ṣṭāṅgulādhare kāṁsyam | pārṣṇisparśe dvādaśāṅgulādhare'bhrakam |
 

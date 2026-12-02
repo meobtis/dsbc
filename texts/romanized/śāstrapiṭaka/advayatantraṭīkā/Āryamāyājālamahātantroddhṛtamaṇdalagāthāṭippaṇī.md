@@ -1,5 +1,5 @@
 ---
-title: Āryamāyājālamahātantroddhṛtamaṇdalagāthāṭippaṇī
+title: Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī
 script: iast
 language: sa
 buddhist: true
@@ -9,7 +9,7 @@ book_id: 836
 source_url: https://www.dsbcproject.org/canon-text/book/836
 chapters_count: 1
 bibliography:
-  Title: Āryamāyājālamahātantroddhṛtamaṇdalagāthāṭippaṇī
+  Title: Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī
   Editor: '-'
   Publisher: '-'
   Place of Publication: '-'
@@ -25,7 +25,7 @@ technical_details:
   Other Version: N/A
 ---
 
-# Āryamāyājālamahātantroddhṛtamaṇdalagāthāṭippaṇī
+# Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī
 
 Āryamāyājālamahātantroddhṛtamaṇdalagāthāṭippaṇī  
 -sampā-ṭhākurasena negī-
@@ -60,16 +60,18 @@ cittādeva bhavantīti kalpaṁ bhāvahetunā | |
 
 etatpratipāditaṁ bhavati |
 
-adhimātrottarasattvasya kiṁ dānam, [ athavā ] kiṁ gomayam, kenāmbunā, kena sahitam, kiṁ śīlam, kiṁ saṁmārjanam, kā kṣāntiḥ, kiṁ kṣudram, kā pipīlikā, kasmād apanayanam, kiṁ vīryam, kā kriyā, kiṁ upasthānam, kiṁ dhyānam, kasya tatkṣaṇam, kasyaikacittakaraṇā, kā prajñā, kasyāḥ surekhojjvalāḥ, etāḥ pāramitādayaḥ kiṁ iti | kiṁ falaṁ atha cet tatrāpi pāramitā trividhā smṛtā | sattvāvalaṁbinī | dharmāvalaṁbinī, śūnyatā ca | sattvāvalaṁbinī śrāvakāṇām | dharmāvalaṁbinī śrāvakapratyekayoḥ | nirālaṁbinī adhimātrāṇāṁ pāramitā trividhā smṛtā | tatrādhimātrasya kiṁ dānaṁ iti | uktaṁ ca hevajreśarīraṁ dānaṁ datvā tu paścāccaryāṁ samārabhet |
+adhimātrottarasattvasya kiṁ dānam, [ athavā ] kiṁ gomayam, kenāmbunā, kena sahitam, kiṁ śīlam, kiṁ saṁmārjanam, kā kṣāntiḥ, kiṁ kṣudram, kā pipīlikā, kasmād apanayanam, kiṁ vīryam, kā kriyā, kiṁ upasthānam, kiṁ dhyānam, kasya tatkṣaṇam, kasyaikacittakaraṇā, kā prajñā, kasyāḥ surekhojjvalāḥ, etāḥ pāramitādayaḥ kiṁ iti | kiṁ falaṁ atha cet tatrāpi pāramitā trividhā smṛtā | sattvāvalaṁbinī | dharmāvalaṁbinī, śūnyatā ca | sattvāvalaṁbinī śrāvakāṇām | dharmāvalaṁbinī śrāvakapratyekayoḥ | nirālaṁbinī adhimātrāṇāṁ pāramitā trividhā smṛtā | tatrādhimātrasya kiṁ dānaṁ iti | uktaṁ ca hevajre-
 
+śarīraṁ dānaṁ datvā tu paścāccaryāṁ samārabhet |  
 bhāgābhāgavicāreṇa tasmāddānaṁ na dīyate |
 
 iti nyāyāt |
 
 mahāmudrāyā eko bhāgaḥ | sattvārthasya dvitīyo bhāgaḥ | ata eva śarīradānena mudrāsiddhirna labhyate | iti bhagavatoktaviśeṣāt | nirālaṁbinyāḥ pāramitāpakṣaiḥ ṣaṇṇāṁ dānaṁ saṁjñādīnāṁ kiṁ dānaṁ iti | 'do avakhaṇḍane' ityetasya dānam | avakhaṇḍanaṁ rāgādīnāmiti dānam | atha mantrāntaram | atha dīyate vā cāṇḍālikāṁ pañcagatikāṁ poṣaṇaṁ bodhicittadānaṁ etaddānaṁ iti | gomayeti | pañcenriyādayaḥ | gomayetītimiti hṛtaṁ hiṁsāyāṁ indriyāṇāṁ dūṣaṇamityarthaḥ | hiṁsanaṁ parasparasamatājñānam |
 
-atha go avadhūtī nāḍīgāminīti tena dvāreṇa pariṇāmayatītyarthaḥ | ambunā ca śītāṁśudhāradravaṁ mahāsukhacakrasthaṁ tenāmbunā sahitaṁ yugmam | sahamarṣaṇe ekīkṛtaṁ cāṇḍālyā saha śaśirūpatvena saṁmiśrī bhūtam | uktaṁ ca śrīhevajrenābhau dahati caṇḍālī dahati pañcatathāgatān |
+atha go avadhūtī nāḍīgāminīti tena dvāreṇa pariṇāmayatītyarthaḥ | ambunā ca śītāṁśudhāradravaṁ mahāsukhacakrasthaṁ tenāmbunā sahitaṁ yugmam | sahamarṣaṇe ekīkṛtaṁ cāṇḍālyā saha śaśirūpatvena saṁmiśrī bhūtam | uktaṁ ca śrīhevajre-
 
+nābhau dahati caṇḍālī dahati pañcatathāgatān |  
 dahati ca locanādīḥ dagdhehaṁ sravate śaśī |
 
 ityambunā ca sahitam | karmabodhakam | kiṁ tat śīlaṁ śīlasamādhau samādhi samidhi ekacittakaraṇamityarthaḥ |

@@ -30,15 +30,9 @@ technical_details:
 
 Lokeśvara-pārājikā
 
-| | oṃ namaḥ siddhisādhanāya | | vihara tārake ramye tārādevīsamāyutam | devībhiḥ paṣaḍaṅtvā narāṇāṃ hitakāmyayā | | athainaṃ ca samālokya tato dṛṣṭa pāpānāmucyate kṣayo | tad dṛṣṭvā duḥkhasaṃkaṣṭakārūṇena vimismitaḥ |
+| | oṃ namaḥ siddhisādhanāya | | vihara tārake ramye tārādevīsamāyutam | devībhiḥ paṣaḍaṅtvā narāṇāṃ hitakāmyayā | | athainaṃ ca samālokya tato dṛṣṭa pāpānāmucyate kṣayo | tad dṛṣṭvā duḥkhasaṃkaṣṭakārūṇena vimismitaḥ | | citte'tidigdhasaṃjāte tārādevī tadā'pṛcchat | utpātalakṣaṇasyāpi śubhaśubhaparīkṣaṇam deśayasva kṛpāsindho vidhinā saha tāṃ prabho | | lokeśvara uvācahna śṛṇu tāre pravakṣyāmi utpātaśāntikaṃ kramam | prathamaṃ kārayellokān pāpācāramapakriyān | utpātaṃ jāyate tena tasya śāntividhiḥ priye | |
 
-| citte'tidigdhasaṃjāte tārādevī tadā'pṛcchat | utpātalakṣaṇasyāpi śubhaśubhaparīkṣaṇam deśayasva kṛpāsindho vidhinā saha tāṃ prabho |
-
-| lokeśvara uvācahna śṛṇu tāre pravakṣyāmi utpātaśāntikaṃ kramam | prathamaṃ kārayellokān pāpācāramapakriyān | utpātaṃ jāyate tena tasya śāntividhiḥ priye | |
-
-tasmāllokahitārthāya na mithyā bhāṣye me priye
-
-| tadyathāhna kṛṣṇabimba-dhvajādīnāṃ vyāghrapraveśena ye praveśena ca
+tasmāllokahitārthāya na mithyā bhāṣye me priye | tadyathāhna kṛṣṇabimba-dhvajādīnāṃ vyāghrapraveśena ye praveśena ca
 
 svāmimṛtyurtrayavarṣaḥ māsatrayeṇa vā yadi śāntiṃ kārayet homakriyā-mahābali-paṃcarakṣāpāṭhaṃ kṛtvā kalaśapūjanaṃ
 
@@ -148,9 +142,7 @@ ca dadyāt saṃghabhojyaṃ ca | | 15 | | akasmāt pralāpapatanena svāmimṛt
 
 athavā parvatabhaṃgena bhūmikrandanena vā śāntiyujñaṃ juhuyāt pañcarakṣāpāṭhanaṃ
 
-ca dānagavābhūmihiraṇyāni pañca dadyāt parvate bhavati parvateṣu śāntiḥ | | 16
-
-| | svaśirasacchāyāṃ na dṛṣṭena vṛkṣagṛhadevālayādīnāṃ
+ca dānagavābhūmihiraṇyāni pañca dadyāt parvate bhavati parvateṣu śāntiḥ | | 16 | | svaśirasacchāyāṃ na dṛṣṭena vṛkṣagṛhadevālayādīnāṃ
 
 vā tatkṣaṇāt mṛtyurathavā ṣaṇmāsābhyantareṇa śāntiḥ tāmrapātre trayodaśapalāni
 
@@ -186,9 +178,7 @@ dānaṃ tāmrapātre ṣoḍaśapalaṃ kṛṣṇatilacūrṇaghṛtaṃ vā p
 
 pratiṣṭhādānaṃ mahābaliṃ pracārya saṃghabhojyaṃ ca śāntiḥ | | 21 | | gṛhe mukṣi sarva praveśena
 
-mahārogabhayamakasmāt svaśarīre patane vā varṣekena mṛtyuśāntiḥ pūrvavat | | 22
-
-| | akasmāt devādhiṣṭhāne kalaśapatanena ghṛṣṭena
+mahārogabhayamakasmāt svaśarīre patane vā varṣekena mṛtyuśāntiḥ pūrvavat | | 22 | | akasmāt devādhiṣṭhāne kalaśapatanena ghṛṣṭena
 
 bhagnena yajamānamaraṇaṃ varṣamekaṃ māsaṃ vā agnibhaya-nānā-upadrava-dīrgha-pīḍā kāryanāśanaṃ ca śāntiyajñaṃ juhuyāt
 
@@ -224,7 +214,7 @@ balikṣatrapālanaivedyaṃ pañcaviṃśati 25 ravāla 1 śrīkhaṇḍa śrī
 
 samidh-apāmārga-trifalā-sarpapraveśamṛttikāmādāya baliṃ dadet mṛttikaṃ
 
-kiñcijjuhuyedananena mantreṇa mantraḥ om sarvavighnadahanāya hṛ svāheti dāna
+kiñcijjuhuyedananena mantreṇa mantraḥ om sarvavighnadahanāya hṛm̐ svāheti dāna
 
 tāmrapātra catuṣfala 4 tilapūrṇa hiraṇyagarbha pratiṣṭhā kāryā tena veṣṭayet
 

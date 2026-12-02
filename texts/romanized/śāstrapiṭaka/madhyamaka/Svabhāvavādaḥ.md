@@ -29,9 +29,9 @@ technical_details:
 
 Svabhāvavādaḥ
 
-anekaduḥkhamayaḥ saṃsāraḥ sarvathā hetunirapekṣa  
-eva | vastuto'yaṃ saṃsāraḥ svabhāvādeva bhavati | svabhāvo hi hetunirapekṣataiva  
-\|
+anekaduḥkhamayaḥ saṃsāraḥ sarvathā hetunirapekṣa
+
+eva | vastuto'yaṃ saṃsāraḥ svabhāvādeva bhavati | svabhāvo hi hetunirapekṣataiva |
 
 nityasattvā bhavantyeke nityasattvāśca kecana |
 
@@ -108,11 +108,9 @@ yat kādācitkaṃ tad ahetukam, yathā kaṇṭakataikṣṇyādi, kādācitkā
 
 ata evoktaṃ śāntarakṣitena -
 
-janmanyapekṣā bhāvānāṃ na ca svasya parasya vā  
-\|
+janmanyapekṣā bhāvānāṃ na ca svasya parasya vā |
 
-sarvahetunirāśaṃsaṃ bhāvāḥ sarve bhavanti hi |  
-\|
+sarvahetunirāśaṃsaṃ bhāvāḥ sarve bhavanti hi | |
 
 rājīvakesarādīnāṃ vaicitryaṃ kaḥ karoti hi |
 

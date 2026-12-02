@@ -1302,8 +1302,9 @@ vijñānamanvayavimarśamupādadhāti |
 evaṃ tadekavirahānubhavodbhavānya-  
 vyāvṛttidhīḥ prathayati vyatirekabuddhim ||
 
-evaṃ sati gṛhītānusandhāyaka evāyaṃ vikalpaḥ, upādānopādeyabhūtakramipratyakṣadvayagṛhītānusandhānāt | yadāhālaṅkāraḥyadi nāmaikamadhyakṣaṃ na pūrvāparavittimat |
+evaṃ sati gṛhītānusandhāyaka evāyaṃ vikalpaḥ, upādānopādeyabhūtakramipratyakṣadvayagṛhītānusandhānāt | yadāhālaṅkāraḥ-
 
+yadi nāmaikamadhyakṣaṃ na pūrvāparavittimat |  
 adhyakṣadvayasadbhāve prākparāvedanaṃ katham || iti ||
 
 nāpi dvitīyo'siddhaprabhedaḥ | sāmarthyaṃ hi sattvamiti saugatānāṃ sthitireṣā | na caitatprasādhanārthamasmākamidānīmeva prārambhaḥ | kiṃ tu yatra pramāṇapratītebījādau vastubhūte dharmiṇi pramāṇapratītaṃ sāmarthyaṃ tatra kṣaṇabhaṅgaprasādhanāya | tataścāṅkurādīnāṃ kāryādarśanādāhatya sāmarthyasandehe'pi paṭupratyakṣaprasiddhamasatparāvṛttaṃ sanmātratvamavāryameva | anyathāṅkurādau sattāmātrānabhyupagame pratidarśanaṃ lakṣaṇabhedapraṇayanāyogāt | sarvatra sadvyavahārābhāvaprasaṅgācca | tasmācchāstrīyasattvalakṣaṇasandehe'pi paṭupratyakṣabalāvalambitavastubhāve'ṅkurādau kāryatvamupalabhyamānaṃ bījādeḥ sāmarthyamupasthāpayatīti nāsiddhidoṣāvakāśaḥ ||

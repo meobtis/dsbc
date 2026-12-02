@@ -252,7 +252,7 @@ hāhākāro mahāghoro hīhīkāro bhayānakaḥ|
 aṭṭahāso mahāhāso vajrahāso mahāravaḥ||70||
 
 vajrasattvo mahāsattvo vajrarājo mahāsukhaḥ|  
-vajracaṇḍo mahāmodo vajrahūkārahūkṛtiḥ||71||
+vajracaṇḍo mahāmodo vajrahūm̐kārahūm̐kṛtiḥ||71||
 
 vajrabāṇāyudhadharo vajrakhaḍgo nikṛntanaḥ|  
 viśvavajradharo bajrī ekavajrī raṇañjahaḥ||72||

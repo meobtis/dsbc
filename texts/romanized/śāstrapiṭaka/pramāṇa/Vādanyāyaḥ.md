@@ -551,7 +551,7 @@ prapañcakathāyāṃ tu na kaścidoṣaḥ, niyamābhāvāditi |
 
 71\. [13.] "śabdārthayoḥ punarvacanaṃ punaruktamanyatrānuvādāt |" [nyā.sū. 5.2.14] śabdapunaruktam - anityaḥ śabdo'nityaḥ śabda iti | arthapunaruktam anityaḥ śabdo nirodhadharmako dhvāna iti |
 
-atra na śabdapunaruktaṃ pṛthagvācyam: arthapunaruktavacanenaiva gatatvāt | na hyarthabhede śabdasāmye'pi kaścid doṣaḥ | yathāhasati hasati svāminyuccai rudatyabhiroditi |
+atra na śabdapunaruktaṃ pṛthagvācyam: arthapunaruktavacanenaiva gatatvāt | na hyarthabhede śabdasāmye'pi kaścid doṣaḥ | yathā- hasati hasati svāminyuccai rudatyabhiroditi |
 
 kṛtiparikaraṃ svedo'ṅgāraṃ [svedodgāraṃ ?] pūrdhāvati [pradhāvati ?] dhāvati ||
 

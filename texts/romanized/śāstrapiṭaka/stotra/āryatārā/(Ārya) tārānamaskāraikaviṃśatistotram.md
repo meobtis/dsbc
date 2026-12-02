@@ -70,7 +70,7 @@ namaḥ kalpāntahutabhugajvālāmālāntare(ra)sthite|
 ālīḍhamudi(dri)tābaddharipucakravināśinī(ni)|| 13||
 
 namaḥ karatarā(lā)ghāṭa(ta)caraṇāhatabhūtale|  
-bhṛkuṭīkṛtahukārasaptapātālabhedinī(ni)|| 14||
+bhṛkuṭīkṛtahum̐kārasaptapātālabhedinī(ni)|| 14||
 
 namaḥ śive śubhe śānte śāntanirvāṇagocare|  
 svāhāpraṇavasaṃyukte mahāpātakanāśanī(śini)|| 15||

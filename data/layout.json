@@ -1,0 +1,72 @@
+{
+  "comment": "Layout that cannot be told from a page itself, by DSBC book id (repeated_pages: by content id).",
+  "wrapped_books": [753, 881, 882],
+  "wrapped_by_part": [883, 884],
+  "commentaries": [80, 81, 247, 259, 281, 282, 302, 303, 304, 347, 348, 371, 372, 498, 518, 520, 521, 522, 533, 553, 585, 586, 799, 800, 817, 819, 949, 950, 957, 958, 973, 974],
+  "marker_headings": [232, 481],
+  "headings": {
+    "1136": ["nāṭyam", "buddhamatam", "buddhamuniḥ"],
+    "3023": ["chatracaryā", "ālavakasūttam", "sāharāmarubhūḥ"],
+    "3024": ["छत्रचर्या", "आलवकसूत्तम्", "साहरामरुभूः"],
+    "2998": ["Chapter XIX The keeping of Pledges"],
+    "2999": ["Chapter XIX The keeping of Pledges"]
+  },
+  "separate_works": {
+    "973": {
+      "book_id": "973-2",
+      "content_ids": [3095]
+    },
+    "974": {
+      "book_id": "974-2",
+      "content_ids": [3094]
+    }
+  },
+  "content_notes": {
+    "97": "DSBC's text has no eleventh bindu (the tenth is followed by the twelfth), and the seventh ends without a colophon.",
+    "102": "DSBC's pages for this book (both chapters) hold no text.",
+    "108": "After the closing colophons DSBC's page prints chapters 3 to 6 a second time.",
+    "111": "No verse is numbered 50 in DSBC's text: 49 is followed by 51.",
+    "240": "On DSBC's page the chapter colophons run into repeated fragments of verses, and the closing verses stand twice.",
+    "241": "The Sanskrit is a restoration from the Tibetan translation, as the closing colophon shows.",
+    "270": "DSBC's page opens with a paragraph on dramatic art ('nāṭyam') from another essay; the essay Buddhamatam follows under its own heading.",
+    "273": "In DSBC's text śra often stands where an initial vowel is expected (śrāyāti, śrabhūta), apparently a fault of font conversion; it is left as it is.",
+    "279": "The Sanskrit is a restoration from the Tibetan translation, as the closing colophon shows.",
+    "345": "The same text stands as an appendix at the end of the Mahāmāyātantra with Ratnākaraśānti's Guṇavatī (book 347).",
+    "346": "This text, too, is printed with the Mahāmāyātantra with the Guṇavatī (book 347, Sarnath 1992).",
+    "352": "The text opens with five introductory verses in which a commentator announces his work; the same verses open the commentaries (books 800 and 834).",
+    "359": "After the closing colophon stand stray repeated fragments of the text.",
+    "374": "DSBC's Devanāgarī text lacks section 11 (Tattvaprakāśa), which its romanised book 82 has.",
+    "380": "Many anusvāras are missing in DSBC's Devanāgarī text (भिक्षुसघेन for भिक्षुसंघेन).",
+    "465": "DSBC's text has no eleventh bindu (the tenth is followed by the twelfth), and the seventh ends without a colophon.",
+    "467": "DSBC's pages for this book (both chapters) hold no text.",
+    "489": "In DSBC's text śra often stands where an initial vowel is expected (śrāyāti, śrabhūta), apparently a fault of font conversion; it is left as it is.",
+    "496": "The Sanskrit is a restoration from the Tibetan translation, as the closing colophon shows.",
+    "536": "DSBC's Devanāgarī page holds only the opening of the work, about an eighth of the text of the romanised book 241.",
+    "587": "The same text stands as an appendix at the end of the Mahāmāyātantra with the Guṇavatī (book 586).",
+    "625": "No verse is numbered 50 in DSBC's text: 49 is followed by 51.",
+    "770": "DSBC's text ends in the middle of a verse (sa vyādhimukto nirujo).",
+    "796": "The text breaks off after verse 85, in the following verse, where DSBC's page ends in dots.",
+    "798": "The text breaks off after verse 85, in the following verse, where DSBC's page ends in dots.",
+    "809": "DSBC's text has no section marker VII: section VI is followed by VIII.",
+    "810": "DSBC's text has no section marker VII: section VI is followed by VIII.",
+    "829": "DSBC's page is partly in IAST and partly in Devanāgarī, and holds passages of the text of the romanised book 828 (about two thirds of its length).",
+    "834": "The line 'sampā-banārasī lāla' near the head is an editor's credit (edited by Banārasī Lāla), not part of the work.",
+    "846": "A short passage on the two truths, not the whole work.",
+    "854": "DSBC's page breaks off in the middle of a word.",
+    "855": "DSBC's page breaks off in the middle of a word.",
+    "867": "Partial: the text ends in chapter II, at section 34.",
+    "868": "Partial: the text ends in chapter II, at section 34.",
+    "893": "DSBC's page also holds the end of an essay on student conduct ('chatracaryā') before the sūtra and an essay on the Sahara ('sāharāmarubhūḥ') after it. Each has its own heading; the sūtra is under 'ālavakasūttam'.",
+    "895": "DSBC's page also holds the end of an essay on student conduct ('छत्रचर्या') before the sūtra and an essay on the Sahara ('साहरामरुभूः') after it. Each has its own heading; the sūtra is under 'आलवकसूत्तम्'.",
+    "896": "A Sanskrit version of Tsongkhapa's Tibetan hymn on dependent arising (rten 'brel bstod pa).",
+    "897": "A Sanskrit version of Tsongkhapa's Tibetan hymn on dependent arising (rten 'brel bstod pa).",
+    "973": "DSBC's book 973 holds two works. This file has the Ḍākinīvajrapañjaraṭippaṇī; the other, Vasantatilakā with its commentary, is written separately as book 973-2.",
+    "973-2": "The second of the two works in DSBC's book 973.",
+    "974": "DSBC's book 974 holds two works. This file has the Ḍākinīvajrapañjaraṭippaṇī; the other, Vasantatilakā with its commentary, is written separately as book 974-2.",
+    "974-2": "The second of the two works in DSBC's book 974."
+  },
+  "repeated_pages": {
+    "1843": "book 402: chapter 13 a second time (the same as 1842)",
+    "2816": "book 691: the whole text a second time (as 2815, with the title line doubled)"
+  }
+}

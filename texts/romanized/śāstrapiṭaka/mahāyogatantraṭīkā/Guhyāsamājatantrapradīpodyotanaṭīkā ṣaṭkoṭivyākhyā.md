@@ -1,5 +1,5 @@
 ---
-title: Guhyāsamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā
+title: Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā
 script: iast
 language: sa
 buddhist: true
@@ -7,10 +7,10 @@ category: śāstrapiṭaka/mahāyogatantraṭīkā
 category_path: Romanized»śāstrapiṭaka»mahāyogatantraṭīkā
 book_id: 737
 source_url: https://www.dsbcproject.org/canon-text/book/737
-source_edition: 'DhīhJournal. ed. Prof. Geshe Ngawang Samten. Sarnath, Varanasi: Central University of Tibetan Studies, 2013.'
+source_edition: 'Dhīḥ. ed. Prof. Geshe Ngawang Samten. Sarnath, Varanasi: Central University of Tibetan Studies, 2013.'
 chapters_count: 1
 bibliography:
-  Title: DhīhJournal
+  Title: Dhīḥ
   Editor: Prof. Geshe Ngawang Samten
   Publisher: Central University of Tibetan Studies
   Place of Publication: Sarnath, Varanasi
@@ -26,7 +26,7 @@ technical_details:
   Other Version: N/A
 ---
 
-# Guhyāsamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā
+# Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā
 
 ācāryacandrakīrtikṛtā Guhyāsamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā ekādaśaḥ paṭalaḥ evamubhayayogināṃ dviprakāreṇa hṛdayasaṃcodanamabhidhāyedanīṃ
 

@@ -28,8 +28,7 @@ technical_details:
 
 # Avikalpapraveśadhāraṇī
 
-avikalpapraveśadhāraṇī
-
+avikalpapraveśadhāraṇī  
 evaṃ mayā śrutam ekasmin samaye bhagavān rājagṛhe virahati sma |  
 sarvatraidhātukaprativiśiṣṭa nirvikalpadharmadhātugarbhe prāsāde mahatā bhikṣusaṃghena sārdhaṃ mahatā ca bodhisatvasaṃghena |  
 tad yathā avikalpena ca bodhisattvena mahāsattvena |  

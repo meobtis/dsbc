@@ -269,12 +269,22 @@ def _safe_name(name: str) -> str:
     return re.sub(r"\s+", " ", name).strip(". ")[:120] or "untitled"
 
 
+def _transliterations():
+    """(book id, title, path under texts/) of every transliteration there is, in the order of the book ids."""
+    rows = []
+    for path in (TEXTS_DIR / "romanized").rglob("*.md"):
+        if "\ntransliterated_from: " in path.read_text(encoding="utf-8")[:4000]:
+            fm = _read_md(path)[0]
+            rows.append((fm["transliterated_from_book_id"], fm["title"], path.relative_to(TEXTS_DIR)))
+    return sorted(rows)
+
+
 @main.command()
 @click.option("--book-id", "book_ids", type=int, multiple=True, help="Transliterate only this book (repeatable).")
 def transliterate(book_ids):
     """Write IAST versions of the Devanāgarī books listed in data/transliterate.json (Aksharamukha).
 
-    These are Devanāgarī books for which DSBC has no romanised version. The file goes to
+    These are Devanāgarī books with no converted romanised version. The file goes to
     texts/romanized/<category>/ and says in its front matter that it is a transliteration.
     """
     wanted = set(book_ids) or set(json.loads(TRANSLITERATE_PATH.read_text(encoding="utf-8"))["book_ids"])
@@ -292,7 +302,6 @@ def transliterate(book_ids):
         raise click.ClickException(f"No converted Devanāgarī book for id(s) {sorted(missing)}; run 'dsbc convert' first.")
 
     version = tool_version()
-    rows = []
     for book_id in sorted(files):
         path = files[book_id]
         fm, body = _read_md(path)
@@ -306,6 +315,8 @@ def transliterate(book_ids):
         for key, value in fm.items():
             if key == "title":
                 new[key] = title
+            elif key == "chapter_title":
+                new[key] = devanagari_to_iast(value)
             elif key == "script":
                 new[key] = "iast"
             elif key == "category":
@@ -335,21 +346,22 @@ def transliterate(book_ids):
         new_body = re.sub(r"^\n# .*\n", lambda _m: heading, new_body, count=1)
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(front_matter(new) + new_body, encoding="utf-8")
-        rows.append((book_id, title, target.relative_to(TEXTS_DIR)))
         console.print(f"  IAST   {book_id:>4}  {title[:44]:44} {target.stat().st_size // 1024:5} KB")
 
     lines = [
         "# Transliterated editions\n",
-        f"IAST versions of Devanāgarī books that DSBC has no romanised version of, made with {version}. "
+        f"IAST versions of Devanāgarī books with no converted romanised version, made with {version}. "
         "The Devanāgarī text is the authoritative edition.\n",
         "| Book | Title | IAST version | Devanāgarī book |",
         "|---|---|---|---|",
     ]
-    for book_id, title, rel in rows:
+    for book_id, title, rel in _transliterations():
         lines.append(f"| {book_id} | {title} | [{rel.stem}]({rel.as_posix().replace(' ', '%20')}) | "
                      f"[dsbcproject.org](https://www.dsbcproject.org/canon-text/book/{book_id}) |")
     (TEXTS_DIR / "TRANSLITERATED.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    console.print(f"[bold green]✓[/bold green] Transliterated {len(rows)} books; see {TEXTS_DIR / 'TRANSLITERATED.md'}")
+    console.print(
+        f"[bold green]✓[/bold green] Transliterated {len(files)} books; see {TEXTS_DIR / 'TRANSLITERATED.md'}"
+    )
 
 
 @main.command()

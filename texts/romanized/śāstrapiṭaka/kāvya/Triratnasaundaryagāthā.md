@@ -144,7 +144,7 @@ jālmena kenacidiva kṣitijākucāgra-
 syābādhakasya raghujena sakṛtprajasya||26||
 
 jyeṣṭhaśukladaśamyāṁ śrīpṛthvīnārāyaṇa..... yaḥ|  
-senānīḥ kīrtipurajaiḥ kālopāḍeḥ nipātitaḥ||27||
+senānīḥ kīrtipurajaiḥ kālopām̐ḍeḥ nipātitaḥ||27||
 
 tatsāhasena nṛpapṛthvinarāyaṇosā-  
 vāpañcamābdikanaraṁ sahasā vabādhe|  
@@ -429,7 +429,7 @@ svārāṭtuṣṭyai sma mīmāṁsati kanakabharaṁ sīdhumāṁsādigṛdhnu
 mālyābājyābhidhānān vṛṣabhaparivṛḍhān pālayan śrīmahīśo  
 naṁdīsaṁjñān yathaiva pramathaparivṛḍhān śrīmaheśo vireje|
 
-vaidyaiḥ sāḍhyopanāmairupakalitacikitsāvivekaḥ paśūnāṁ  
+vaidyaiḥ sām̐ḍhyopanāmairupakalitacikitsāvivekaḥ paśūnāṁ  
 karpūrailālavaṅgatvagagurusaguḍatryūṣaṇājyānnapiṇḍaiḥ||87||
 
 vyāghrānṛkṣāṁśca kīśān gajaturagamṛgānnyaṅku gokarṇakhaḍgān  
@@ -447,8 +447,8 @@ pṛthvīnārāyaṇānāmiva sakalajagadvyāptakīrgyugraśīlaḥ|
 yādoratnairivāmbho nidhirabhavadadhṛṣyastathā cādhigamyo-  
 'tyugraiḥ kāntairdharitrīpatiguṇanikareḥ sevakānāṁ sa rājā||90||
 
-ardalīkṛtapado haripāḍeḥ kīśavatkharaṇaso vikalāsyaḥ|  
-svāmimānasavanāntaracārī sāḍhyavaidya iti goṣvadhipo'bhūt||91||
+ardalīkṛtapado haripām̐ḍeḥ kīśavatkharaṇaso vikalāsyaḥ|  
+svāmimānasavanāntaracārī sām̐ḍhyavaidya iti goṣvadhipo'bhūt||91||
 
 hayagrīvākāro nṛpagururabhūcchrīraṇabahā-  
 duro nirvāṇāṁśaḥ kvathitaviṣatailaḥ khalajane|  
@@ -597,13 +597,13 @@ ceṭīprāyaṁ ca rāṣṭraṁ janakaraṇabahādūrasāhaṁ vineti
 smāranasmāran sma vismāpayatica sabalaṁ rājabhāraṁ babhāra||123||
 
 uktaṁ ca bhāṣayā-  
-bhārādārle ta bhardā sahi pharadamahā dūniyā sab bhayāmā  
+bhārādārle ta bhardā sahi pharadamahām̐ dūniyām̐ sab bhayāmā  
 paścāttāple sabaile aghi garanu pachī eka gol bol bhayāmā|  
 kāśīvāsī ta svāmī phiraṅisaṁga milī kyāpa garchan ghaḍarmā  
 bhārāle dāra rāṣī yaka mata nabhayā kyā gatī holi deś-mā||124||
 
 khelchan rāt dīna jūvā kati kati vijayā phuktachan kohi runchan  
-niḥśaṁkai bāta hākchan kati ati khuśi chan kohi rāt din dhvariṁchan|  
+niḥśaṁkai bāta hām̐kchan kati ati khuśi chan kohi rāt din dhvariṁchan|  
 kāmkā parphāka parchana di-i pani namilī kohi sandūka bharchan  
 ek-le ekai thiyā sab yakabinu duniyā ḍher-prakārakā rahechan||125||
 

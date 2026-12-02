@@ -155,7 +155,7 @@ bhaveyaṁ sādhusaṁsargī dhīmān lokahite rataḥ ||27||
 
 buddhamaṇḍalasya madhye'kṣobhyaḥ | pūrvādidikṣu yathākrameṇa vairocanādayaḥ | dharmamaṇḍalasya madhye prajñāpāramitā | yathākrameṇa daśabhūmaka-candrapradīpa-laṅkāvatāra-gaṇḍavyūhāḥ | saṁghamaṇḍalakasya madhye lokeśvaraḥ | yathākrameṇa maitreya-gaganagañja-samantabhadra-vajrapāṇi-mañjughoṣa-sarvanivaraṇaviṣkambhi-kṣitigarbha-jñānottarāḥ |
 
-eṣāṁ mantrāḥ - oṁ hrīḥ lokeśvarāya svāhā | oṁ ma(mai) maitreyāya svāhā | oṁ ga gaganagañjāya svāhā | oṁ samantabhadāya svāhā | oṁ ya yakṣādhipataye svāhā | oṁ ma mañjughoṣāya svāhā | oṁ ska viskambhiṇe svāhā | oṁ kṣi kṣitigarbhāya svāhā | oṁ jña jñānottarāya svāhā |
+eṣāṁ mantrāḥ - oṁ hrīḥ lokeśvarāya svāhā | oṁ mam̐(maim̐) maitreyāya svāhā | oṁ gam̐ gaganagañjāya svāhā | oṁ samantabhadāya svāhā | oṁ yam̐ yakṣādhipataye svāhā | oṁ mam̐ mañjughoṣāya svāhā | oṁ skam̐ viskambhiṇe svāhā | oṁ kṣim̐ kṣitigarbhāya svāhā | oṁ jñam̐ jñānottarāya svāhā |
 
 adyāgreṇa yāvadābodhimaṇḍaparyantamahamamukanāmā imāṁ velāmupādāya buddhaṁ bhagavantaṁ śaraṇaṁ gacchāmi śāstāraṁ daiśikaṁ dvipadānāmagryam | evaṁ dvirapi trirapi | pūrvavad dharmaṁ śaraṇaṁ gacchāmi | virāgāṇāṁ pravaram | evaṁ dvirapi trirapi || tathā'vaivartikabodhisattvasaṁghaṁ śaraṇaṁ gacchāmi gaṇānāṁ śreṣṭham | evaṁ dvārapi trirapi || tatra samyakprayuktasyānanyaśāskṛkatvam | adyaprabhṛti buddho me śāstā nānye śāstrāraḥ | trirapyevam ||
 
@@ -186,19 +186,19 @@ gacchanti naiva paryantaṁ kṣatapotā yathodadheḥ ||31||
 gurvādyupāsane prāgvad bhūmyādigrahaṇakramaḥ |  
 viśeṣastu tadevātra maṇḍalaṁ parimaṇḍalam ||32||
 
-tanmadhye bhāvayenmeruṁ h-ja-śṛṅgāṣṭaśobhitam |  
+tanmadhye bhāvayenmeruṁ hm̐-jam̐-śṛṅgāṣṭaśobhitam |  
 catūratnamayaṁ divyaṁ caturasraṁ suśobhanam ||33||
 
 pūrvādirūpyavaidūryasphaṭikasvarṇabhūṣitam |  
 svarṇadaṇḍamadho hā-jaṁ dvīpopadvīpamaṇḍitam ||34||
 
-arddhacandrasitaṁ ya-jaṁ pūrvavidehakam |  
+arddhacandrasitaṁ yam̐-jaṁ pūrvavidehakam |  
 dehottaravidehābhyāṁ yā-jābhyāṁ pārśvato vṛtam ||35||
 
 jaṁbūdvīpaṁ trikoṇañca dakṣiṇe raṁ-bhavaṁ nyaset |  
 rā-jābhyāṁ śāṭhamantribhyāṁ dvīpābhyāṁ pārśvato vṛtam ||36||
 
-godānīyāparaṁ va-jaṁ vṛttaṁ paścimato nyaset |  
+godānīyāparaṁ vam̐-jaṁ vṛttaṁ paścimato nyaset |  
 amaravara-vā-ja(jā)bhyāṁ dvīpābhyāṁ parivāritam ||37||
 
 uttarakurukaṁ dvīpaṁ caturasraṁ calaṁ bhavam |  
@@ -208,7 +208,7 @@ vajrendranīlavaidūryamarakatābjamagakaiḥ |
 svarṇamuktāpravālādyairdhyātvā sthānāni pūrayet ||39||
 
 paryante ca ra-lā-rājairdikṣu strīnaracakrakaiḥ |  
-maṇinā koṇabhāgeṣu yā-ya-la-vā-bhavairapi ||40||
+maṇinā koṇabhāgeṣu yā-yam̐-lam̐-vā-bhavairapi ||40||
 
 khaḍgadvipārśvaratnaiśca nidhibhiśca tathāṣṭabhiḥ |  
 saṁpūrṇamaṇḍalaṁ kṛtvā tadbījaiḥ kāyasaṁyutaiḥ ||41||

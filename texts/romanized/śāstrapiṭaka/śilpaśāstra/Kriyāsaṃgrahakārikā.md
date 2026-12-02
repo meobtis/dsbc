@@ -7,10 +7,10 @@ category: śāstrapiṭaka/śilpaśāstra
 category_path: Romanized»śāstrapiṭaka»śilpaśāstra
 book_id: 315
 source_url: https://www.dsbcproject.org/canon-text/book/315
-source_edition: 'Bauddhalaghugrangtha-sangraha. ed. Pandey, Janardan. Sarnath: Central Institute of Higher Tibetan Studies,, 1997.'
+source_edition: 'Bauddhalaghugrantha-sangraha. ed. Pandey, Janardan. Sarnath: Central Institute of Higher Tibetan Studies, 1997.'
 chapters_count: 1
 bibliography:
-  Title: Bauddhalaghugrangtha-sangraha
+  Title: Bauddhalaghugrantha-sangraha
   Editor: Pandey, Janardan
   Publisher: Central Institute of Higher Tibetan Studies,
   Place of Publication: Sarnath

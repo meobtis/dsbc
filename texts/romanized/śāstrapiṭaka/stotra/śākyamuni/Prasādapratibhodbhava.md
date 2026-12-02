@@ -58,5 +58,3 @@ vadatīvāśritān gunān|
 sunikṣiptā vayam iti
 
 ...... ||57||
-
-(1)

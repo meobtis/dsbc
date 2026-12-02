@@ -1407,7 +1407,7 @@ nāsti cecchāśvataḥ kaścit ko bhaviṣyatyaśāśvataḥ|
 śāśvato'śāśvataścāpi dvābhyāmābhyāṁ tiraskṛtaḥ||20||
 
 antavān yadi lokaḥ syāt paralokaḥ kathaṁ bhavet|  
-athāpyanantavāllokaḥ paralokaḥ kathaṁ bhavet||21||
+athāpyanantavām̐llokaḥ paralokaḥ kathaṁ bhavet||21||
 
 skandhānāmeṣa saṁtāano yasmād dīpārciṣāmiva|  
 tasmānnānantavattvaṁ ca nāntavattvaṁ ca yujyate||22||
@@ -1416,7 +1416,7 @@ pūrve yadi ca bhajyerannutpadyeranna cāpyamī|
 skandhāḥ skandhān pratītyemānatha loko'ntavān bhavet||23||
 
 pūrve yadi na bhajyerannutpadyeran na cāpyamī|  
-skandhāḥ skandhān pratītyemālloko'nanto bhavedatha||24||
+skandhāḥ skandhān pratītyemām̐lloko'nanto bhavedatha||24||
 
 antavānekadeśaścedekadeśastvanantavān|  
 syādantavānanantaśca lokastacca na yujyate||25||

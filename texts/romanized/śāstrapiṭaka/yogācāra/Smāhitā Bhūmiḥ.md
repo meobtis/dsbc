@@ -1,5 +1,5 @@
 ---
-title: Smāhitā Bhūmiḥ
+title: Samāhitā Bhūmiḥ
 script: iast
 language: sa
 buddhist: true
@@ -7,10 +7,10 @@ category: śāstrapiṭaka/yogācāra
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 751
 source_url: https://www.dsbcproject.org/canon-text/book/751
-source_edition: 'Smāhitā Bhūmiḥ. Wien: Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien, 2009.'
+source_edition: 'Samāhitā Bhūmiḥ. Wien: Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien, 2009.'
 chapters_count: 1
 bibliography:
-  Title: Smāhitā Bhūmiḥ
+  Title: Samāhitā Bhūmiḥ
   Editor: '-'
   Publisher: Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien
   Place of Publication: Wien
@@ -26,7 +26,7 @@ technical_details:
   Other Version: N/A
 ---
 
-# Smāhitā Bhūmiḥ
+# Samāhitā Bhūmiḥ
 
 samāhitā bhūmiḥ
 
@@ -120,9 +120,7 @@ yaś cetasa āghātaḥ(??).
 
 (2.2.1.4.2) kaukṛtyaṃ katamat? tān eva jñātyādivitarkān vitarkayataḥ: kasmād ahaṃ tebhyo jñātibhyo(?) viyuktaḥ, taṃ vā janapadaṃ na gataḥ, taṃ vā janapadaṃ
 
-tyaktvehāgataḥ(?), yatraivaṃrūpaṃ khādyakaṃ khādyate, pānakaṃ pīyate, evaṃrūpāś cīvarapiṇḍapātaśayanāsanaglānapratyayabhaiṣajyapariṣkārā labhyante? kasmād aham evaṃ dahraḥ pravrajitaḥ? tāvad āsito bhaviṣyaṃ yāvadvṛddhāvasthāt(?)!", paurānaṃ vā hasitakrīḍitādi samanusmarataḥ:" kasmād ahaṃ yasmin samaye kṛḍāratimaṇḍanasthānayogam anuyuktena vihartavyam, tasmin
-
-samaye'kāmakānāṃ jñātīnāṃ sāśrukaṇṭhānāṃ rudanmukhānāṃ pravrajitaḥ?" ity evaṃrūpeṇa pratyayena ya utpadyate cetasa ālekho vilekhaḥ kaukṛtyaṃ vipratisāraḥ|
+tyaktvehāgataḥ(?), yatraivaṃrūpaṃ khādyakaṃ khādyate, pānakaṃ pīyate, evaṃrūpāś cīvarapiṇḍapātaśayanāsanaglānapratyayabhaiṣajyapariṣkārā labhyante? kasmād aham evaṃ dahraḥ pravrajitaḥ? tāvad āsito bhaviṣyaṃ yāvadvṛddhāvasthāt(?)!", paurānaṃ vā hasitakrīḍitādi samanusmarataḥ:" kasmād ahaṃ yasmin samaye kṛḍāratimaṇḍanasthānayogam anuyuktena vihartavyam, tasmin samaye'kāmakānāṃ jñātīnāṃ sāśrukaṇṭhānāṃ rudanmukhānāṃ pravrajitaḥ?" ity evaṃrūpeṇa pratyayena ya utpadyate cetasa ālekho vilekhaḥ kaukṛtyaṃ vipratisāraḥ|
 
 (2.2.1.4.3) ata eva ca tulyādhiṣṭhānatvād auddhatyakaukṛtyayor ekam auddhatyakaukṛtyamvaraṇaṃ
 
@@ -210,9 +208,7 @@ cāśāśvataś ca, naiva śāśvato nāśāśvata ity evamādi|
 
 (2.2.2.5.2) anāhāraḥ katamaḥ? astīdaṃpratyayatāpratītyasamutpādaḥ; tatra
 
-yoniśomanasikāro bahulīkāraḥ| tasya dharmamātraṃ dharmahetumātraṃ ca
-
-duḥkhamātraṃ duḥkhahetumātraṃ ca paśyato yāyoniśomanasikāranidānāvidyā,
+yoniśomanasikāro bahulīkāraḥ| tasya dharmamātraṃ dharmahetumātraṃ ca duḥkhamātraṃ duḥkhahetumātraṃ ca paśyato yāyoniśomanasikāranidānāvidyā,
 
 sā notpadyate triṣv adhvasu, utpannā ca prahīyate|
 
@@ -294,9 +290,7 @@ na cāsya vitarkavicāravyupaśamena kaścid dauṣṭhulyaprahāṇaviśeṣa�
 
 (2.4.4.2.1.3) yadā kamavyāpādavihiṃsānāṃ samānakālam eva prahāṇaṃ bhavati tat kena kāraṇena pṛthaṅ niḥsaraṇam esāṃ vyavasthāpitam? tulyakāle eṣāṃ niḥsaraṇe pratipakṣabhāvanāviśeṣāt trividho niḥsaraṇavyapadeśḥ tatrāyaṃ pratipakṣaviśeṣaḥ:yathākramam aśubhā maitrī karuṇā ca| tatra kaścid aśubhāṃ bhāvayan sarvebhyo niḥsarati, kaścin maitrīm, kaścit karuṇām iti| ata eva ca pṛthaṅ niḥsaraṇopadeśaḥ kṛtaḥ| tadūrdhvaṃ punar ekajātīya eva pratipakṣa iti nāsty ūrdhvaṃ bhedaḥ|
 
-(2.4.4.2.1.4.1) kathaṃ tīvradṛṣṭiḥ kāmān samausmarati? āha: pratyavekṣaṇāmanaskāreṇa pradhānavastumanasikārataś ca tīvrābhoga(?) manasikārataś ca| kathaṃ kāmeṣu cittaṃ na praskandati? tatrānuśaṃsāsaṃdarśanataḥ| kathaṃ na prasīdati? tatra nandīsaumanasyajātātabhāvataḥ(?)| kathaṃ na saṃtiṣṭhate? tatropabhogaratyāramaṇataḥ| kathaṃ nādhimucyate? tatrāyoniśonimittagrāahān-
-
-adhimokṣataḥ| kathaṃ pratilīyate? prasāryamāṇaṃ na prasarati| kathaṃ pratipuṭati? gṛhītam ālambanaṃ chorayati| kathaṃ na prasāryate? pratisaṃkhyāya tatrālambane dhāryamāṇaṃ nābhiramate|
+(2.4.4.2.1.4.1) kathaṃ tīvradṛṣṭiḥ kāmān samausmarati? āha: pratyavekṣaṇāmanaskāreṇa pradhānavastumanasikārataś ca tīvrābhoga(?) manasikārataś ca| kathaṃ kāmeṣu cittaṃ na praskandati? tatrānuśaṃsāsaṃdarśanataḥ| kathaṃ na prasīdati? tatra nandīsaumanasyajātātabhāvataḥ(?)| kathaṃ na saṃtiṣṭhate? tatropabhogaratyāramaṇataḥ| kathaṃ nādhimucyate? tatrāyoniśonimittagrāahān- adhimokṣataḥ| kathaṃ pratilīyate? prasāryamāṇaṃ na prasarati| kathaṃ pratipuṭati? gṛhītam ālambanaṃ chorayati| kathaṃ na prasāryate? pratisaṃkhyāya tatrālambane dhāryamāṇaṃ nābhiramate|
 
 katham upekṣā saṃtiṣṭhate? samāvasthāvacārako bhavati| samāyām avasthāyāṃ cittam avacārayati| nirvit katamā? yat tatrādīnavadarśanāt pratikūlatā|
 
@@ -618,9 +612,7 @@ samādhisaṃniśrayeṇa vaiśeṣikaṃ guṇaṃ balavaiśāradyādīni vā, 
 
 dvitīyaḥ kṛṣṇapakṣasya| tatra kliṣṭaṃ nimittaṃ sarvam eva parivarjanīyam| tadanyat pratiniṣevaṇīyaṃ tatra tatra kāle veditavyam|
 
-(3.2.4) tatra katham ālambananimitte manasikāraṃ bhāvayati? yad yad eva nimittaṃ manasikaroti, tan manasikurvaṃś catvāri kāryāṇi karoti: tam eva manasikāraṃ
-
-pratiniṣevate, tadvipakṣaṃ kleśaṃ dūrīkaroti,(?) tam eva manasikāraṃ tadanyaṃ vottāpayati yadutāyatyām uttaptatarotpattaye, pratiniṣevamāṇaś ca taṃ manasikāram ālambanaṃ vidūṣayati, kleśaṃ prajahāti, prahāṇam ādhārayati,
+(3.2.4) tatra katham ālambananimitte manasikāraṃ bhāvayati? yad yad eva nimittaṃ manasikaroti, tan manasikurvaṃś catvāri kāryāṇi karoti: tam eva manasikāraṃ pratiniṣevate, tadvipakṣaṃ kleśaṃ dūrīkaroti,(?) tam eva manasikāraṃ tadanyaṃ vottāpayati yadutāyatyām uttaptatarotpattaye, pratiniṣevamāṇaś ca taṃ manasikāram ālambanaṃ vidūṣayati, kleśaṃ prajahāti, prahāṇam ādhārayati,
 
 dūrīkaroti saṃtatiṃ kleśebhyaḥ| evaṃ nimittālambanaṃ manaskāraṃ bhāvayati|
 
@@ -640,9 +632,7 @@ dūrīkaroti saṃtatiṃ kleśebhyaḥ| evaṃ nimittālambanaṃ manaskāraṃ
 
 (3.4.0) catvāra ime dhyāyinaḥ: tṛṣṇ [ottara]dhyāyī dṛṣṭyuttaradhyāyī mānottaradhyāyī vicikitsottaradhyāyī ca|
 
-(3.4.1) tṛṣṇottaradhyāyī katamaḥ? pūrvam evānena dhyānasamāpatter anuśaṃsaḥ śruto bhavati, niḥsaraṇaṃ na śrutaṃ bhavati| tatraikāṃśenānuśaṃsasaṃdarśy
-
-ātaptānvayāt prathamaṃ dhyānaṃ samāpadyate; tathā samāpannaś cottary āsvādayati|
+(3.4.1) tṛṣṇottaradhyāyī katamaḥ? pūrvam evānena dhyānasamāpatter anuśaṃsaḥ śruto bhavati, niḥsaraṇaṃ na śrutaṃ bhavati| tatraikāṃśenānuśaṃsasaṃdarśy ātaptānvayāt prathamaṃ dhyānaṃ samāpadyate; tathā samāpannaś cottary āsvādayati|
 
 (3.4.2) dṛṣṭyuttaradhyāyī katamaḥ? ihaikatyena svasya śāstur antikāc chrutaṃ bhavaty anyato vā: "śāśvato lokaḥ" ity evamādi, "evaṃ śudhyati mucyate; evaṃ prathamaṃ dhyānaṃ samāpadyate yāvad bhavāgram" iti| sa tām eva dṛṣṭiṃ niśrityātaptānvayāt prathamaṃ dhyānaṃ samāpadyate; tathā samāpannaś ca pūrvakam
 
@@ -668,9 +658,7 @@ dhyānaṃ samāpadyate| samāpadya tam evādīnavaṃ manasikurvann uttari ca n
 
 (3.5.1.3) katham anāsravaṃ dhyāna[ṃ sama] padyate? yathāpīhaikatyaḥ śraddhānusārī vā bhavati dharmānusārī vā mandarajaskajātīyaḥ| tena pūrvam eva catvāry
 
-āryasatyāny abhisamitāni bhavanti, abhisamayāya vā prayuktaḥ| sa yair ākārair liṅgair nimittaiḥ prathamaṃ dhyānaṃ samāpadyate, sa naiva tān ākārāṃl
-
-liṅgāni nimittāni manasikaroti, api tu yat tatra bhavati rūpagataṃ vā yāvad vijñānagataṃ vā, tān dharmān rogādibhir ākārair manasikurvaṃs tebhyaḥ saṃskārebhyaś cittam udvejayaty uttrāsayati prativārayaty amṛte ca dhātāv upasaṃharati| evam anāsravaṃ samāpadyate|
+āryasatyāny abhisamitāni bhavanti, abhisamayāya vā prayuktaḥ| sa yair ākārair liṅgair nimittaiḥ prathamaṃ dhyānaṃ samāpadyate, sa naiva tān ākārāṃl liṅgāni nimittāni manasikaroti, api tu yat tatra bhavati rūpagataṃ vā yāvad vijñānagataṃ vā, tān dharmān rogādibhir ākārair manasikurvaṃs tebhyaḥ saṃskārebhyaś cittam udvejayaty uttrāsayati prativārayaty amṛte ca dhātāv upasaṃharati| evam anāsravaṃ samāpadyate|
 
 (3.5.2.1) kathaṃ hānabhāgīyaṃ samāpadyate? mṛdvindriyo bhavati hīnādhimuktikaḥ| sa ātaptānvayāt prathamaṃ dhyānaṃ samāpadyamāna eva tatra prītiṃ ca sukhaṃ cānuśaṃsaṃ cāsahamānas tasmād dhyānāt parihīyate| yathā yathā
 
@@ -946,9 +934,7 @@ nirāmiṣa iti kuśalāryatāṃ jñāpayati, niraupadhika ity anāsravāryatā
 
 nāsya kiṃcid aparisphuṭaṃ bhavati spharaṇīyam iti prayoganiṣṭhāphale manaskāre|
 
-tatra yathā dakṣaḥ snapako'ntevāsī vā, evaṃ yogācāro draṣṭavyaḥ| kāṃsyāṃ vā sthāle vā śuktyāṃ veti kāmavivekajaṃ prītisukham ārabhyāvavādānuśāsanī
-
-draṣṭavyā| sū[kṣm]āṇi snātracūrṇānīti naiṣkramyādivitarkās tadanukūlā draṣṭavyāḥ| pariprokṣya syandanaṃ vitarkapariśuddhimārgo draṣṭavyaḥ| snātrapiṇḍīti kāyo draṣṭavyaḥ| sā snigdhā prītiyogāt, snehānugatā sukhayogāt; sphutāsāntarbahir iti nirantaraprītisukhayogaṃ darśayati; apravisāriṇīty(?) avikṣepāt; no ca praghāriṇīty asaṃkleśād anāsvādanāt|
+tatra yathā dakṣaḥ snapako'ntevāsī vā, evaṃ yogācāro draṣṭavyaḥ| kāṃsyāṃ vā sthāle vā śuktyāṃ veti kāmavivekajaṃ prītisukham ārabhyāvavādānuśāsanī draṣṭavyā| sū[kṣm]āṇi snātracūrṇānīti naiṣkramyādivitarkās tadanukūlā draṣṭavyāḥ| pariprokṣya syandanaṃ vitarkapariśuddhimārgo draṣṭavyaḥ| snātrapiṇḍīti kāyo draṣṭavyaḥ| sā snigdhā prītiyogāt, snehānugatā sukhayogāt; sphutāsāntarbahir iti nirantaraprītisukhayogaṃ darśayati; apravisāriṇīty(?) avikṣepāt; no ca praghāriṇīty asaṃkleśād anāsvādanāt|
 
 (4.1.2.8.1.2) dvitīye dṛṣṭāntaviśeṣaṇaṃ draṣṭavyam| tatra parvatasthānīyaḥ savitarkaḥ samādhiḥ; tasyopari saṃkṣepo dvitīyaṃ dhyānam avitarkam ālambanaikarasādhimokṣāt|
 
@@ -1170,9 +1156,7 @@ tatra dvayoḥ kālayor viparyāsaḥ parijñeyaḥ: hīyamāne ca samādhau vi�
 
 (4.2.4.1.1) katham asya bhavati: "hīyate me vivekajaṃ prītisukham, parihīyate me samādhiḥ " iti? iha dhyāyino bhāvanānvayāt tac cittaṃ śāntapravaṇam| ity
 
-upekṣānugatatvāt prathamadhyānād dvitīyadhyānasāmantakaṃ praviśati| sa ca
-
-tasyākuśalo bhavati| sa tasyām avasthāyāṃ prathamadhyānabhūmikaṃ ca
+upekṣānugatatvāt prathamadhyānād dvitīyadhyānasāmantakaṃ praviśati| sa ca tasyākuśalo bhavati| sa tasyām avasthāyāṃ prathamadhyānabhūmikaṃ ca
 
 prītisukhaṃ samatikrānto bhavati dvitīyadhyānabhūmikaṃ cāsaṃprāptaḥ| tasyaivaṃ bhavati: "hīyate me vivekajaṃ prītisukham"| tac cittaṃ tasmāt pratisaṃharati|
 
@@ -1223,9 +1207,7 @@ samaye veditavyam: "ayaṃ me samādhiḥ śreyān, tiṣṭhati me samādhiḥ,
 
 samādhiḥ śreyastaraḥ, na hānāya, na sthitaye, api tu viśeṣāya, na nirvedhāya paraiti" iti|
 
-(4.2.5.4) punar ayaṃ vyutthito duḥkhādisatyapratisaṃyuktāṃ dharmadeśanāṃ śṛṇoti| tasya tāṃ śrutvā duḥkhādisatyasahagatāḥ saṃjñāmanasikārāḥ samudācaranti
-
-nirvedhabhāgīyāḥ| sa tasmin samaye vyavacārayati: "ayaṃ me samādhiḥ śreyastamaḥ, na hānāya, na sthitaye, na viśeṣāya, api tu nirvedhāya paraiti"|
+(4.2.5.4) punar ayaṃ vyutthito duḥkhādisatyapratisaṃyuktāṃ dharmadeśanāṃ śṛṇoti| tasya tāṃ śrutvā duḥkhādisatyasahagatāḥ saṃjñāmanasikārāḥ samudācaranti nirvedhabhāgīyāḥ| sa tasmin samaye vyavacārayati: "ayaṃ me samādhiḥ śreyastamaḥ, na hānāya, na sthitaye, na viśeṣāya, api tu nirvedhāya paraiti"|
 
 (4.2.6) yad uktam: cakṣuś ca bhavati rūpāṇi ca yāvan manaś ca dharmāś ca, atha ca punar bhikṣur imān dharmān sataḥ saṃvidyamānān na pratisaṃvedayati| saṃjñi tāvan na pratisaṃvedayate, prāg evāsaṃjñīti|
 
@@ -1266,9 +1248,7 @@ bhayadarśī| tasya tac chīlam aparipūrṇaṃ bhavati| yadā punaḥ sarvam e
 
 (4.2.8.2) samādheḥ paripūriḥ: prayoganiṣṭhāphalaṃ yadi prāpnoti caturthe vā dhyāne, paripūriḥ| arvāg aparipūrṇo bhavati| anugrahaḥ katamaḥ? labdhasya samādher yottaratra pariśuddhiḥ: na cāsya samādhiḥ saṃskārābhinigṛhīto(?) bhavatīti vistaraḥ|
 
-(4.2.8.3) katamā dṛṣṭiparipūriḥ? katamo'nugrahaḥ? parato ghoṣānvayād yoniśomanasikārāc cotpadyate samyagdṛṣṭiḥ| tayā duḥkhaṃ prajānāti yāvan mārgam, no tu yathābhūtam; na tāvat paripūrṇā bhavati samyagdṛṣṭiḥ| yadā tu yathābhūtaṃ
-
-prajānāti, tadā paripūrṇā bhavati| anugrahaḥ punaḥ: so'pareṇa samayenāsravāṇāṃ kṣayād iti vistaraḥ|
+(4.2.8.3) katamā dṛṣṭiparipūriḥ? katamo'nugrahaḥ? parato ghoṣānvayād yoniśomanasikārāc cotpadyate samyagdṛṣṭiḥ| tayā duḥkhaṃ prajānāti yāvan mārgam, no tu yathābhūtam; na tāvat paripūrṇā bhavati samyagdṛṣṭiḥ| yadā tu yathābhūtaṃ prajānāti, tadā paripūrṇā bhavati| anugrahaḥ punaḥ: so'pareṇa samayenāsravāṇāṃ kṣayād iti vistaraḥ|
 
 (4.2.8.4) kā vimukteḥ paripūriḥ? ko'nugrahaḥ? ya [śai]kṣeṇa jñānadarśanena rāgādibhyo vimuktiḥ, sāparipūrṇā| yāśaikṣeṇa, sā paripūrṇā| anugrahaḥ| punaḥ: yathāsya carato yathā viharatas tasmād dṛṣṭadharmasukhavihārān na parihāṇir bhavati|
 

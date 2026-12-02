@@ -36,7 +36,7 @@ technical_details:
 
 pramāṇavārtikam
 
-### prathamaḥ paricchedaḥ
+prathamaḥ paricchedaḥ
 
 pramāṇasiddhiḥ
 
@@ -907,7 +907,7 @@ vyāptipradarśanāddhetoḥ sādhyenoktañca tat sphuṭam ||287||
 
 ## Dvitīyaḥ paricchedaḥ
 
-### dvitīyaḥ paricchedaḥ
+dvitīyaḥ paricchedaḥ
 
 pratyakṣam
 

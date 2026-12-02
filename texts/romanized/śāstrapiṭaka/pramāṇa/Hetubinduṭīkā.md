@@ -1873,7 +1873,10 @@ na jñānasya liṅgadharmmatā| etadeva sādhayannāha- “kiṃrūpād” ity�
 
 syādetat-jñātasya liṅgasya sādhakatvād yuktaiva sādhyasiddhyupayogino jñānasya liṅgalakṣaṇatetyata āha- “pratipattijanmani” ityādi| yadyanumeyapratītijanmanyupayujyate jñānamiti tanmātreṇa liṅgasya lakṣaṇamiṣyate tadā'tiprasaṅgaḥ prāpnoti| tamevāha- “evaṃ pratipattijanmanyupayogamātrālliṅgalakṣaṇatve prameyasya” arthasya “puruṣasya” pramātuḥ “ādi” śabdāt saṃyogasamavāyādīnāmālokamanaskārādīnāṃ liṅgalakṣaṇatvaṃ bhavet| atra kāraṇamāha- “nahi teṣvapi” prameyādiṣu asatsu liṅgini jñānaṃ bhavatīti kṛtvā| atra paro'niṣṭamāpādayannāha- “niścitagrahaṇaṃ tarhi” ityādi| yadi pararūpatvājjñānaṃ liṅgalakṣaṇaṃ na bhavati tadā ca yadetadācāryeṇa-
 
-“anumeye'tha tattulye sabhdāvo nāstitā'sati| niścite” tiniścitagrahaṇaṃ kṛtaṃ bhavataścābhimataṃ tanna karttavyayam| tathā hi-niścayo hi liṅgasya pararūpameva| sa cet tallakṣaṇam, jñānaṃ kimiti neṣyate yato niścayo vijñānameva tadviśeṣatvādasyeti|
+“anumeye'tha tattulye sabhdāvo nāstitā'sati|  
+niścite” ti-
+
+niścitagrahaṇaṃ kṛtaṃ bhavataścābhimataṃ tanna karttavyayam| tathā hi-niścayo hi liṅgasya pararūpameva| sa cet tallakṣaṇam, jñānaṃ kimiti neṣyate yato niścayo vijñānameva tadviśeṣatvādasyeti|
 
 siddhāntavādyāha- “na na karttavyaṃ” kintu kartavyameva tasya niścitagrahaṇasya liṅgarūpapratipādanyārthatvāt| tāmevānyārthatāṃ darśayannāha- “sapakṣavipakṣayoḥ” ityādi| pare hi sapakṣe darśanamātreṇāsapakṣe cādarśanamātrato gamakaṃ hetumicchanti| teṣāṃ naiva darśanamātreṇa sādhyasiddhau samartho heturbhavatīti jñāpanārthaṃ niścitagrahaṇaṃ kṛtam| yataḥ satorvidyamānayorapi darśanādarśanayoragamakatvaṃ hetordṛśyate ‘sa śyāmaḥ, tatputratvāt’ ityādau| yata evaṃ tena kāraṇena sapakṣe bhāvena vipakṣe sarvvatrābhāvaviśiṣṭenā'sapakṣe ca sarvvatrābhāvena sapakṣe tādātmyatadutpattilakṣaṇabhāvaviśiṣṭena gamako heturityasyārthasya jñāpanārthaṃ lakṣaṇavākye niścitagrahaṇaṃ kṛtaṃ boddhavyam| etaduktaṃ bhavati- yāveva sapakṣavipakṣayoḥ bhāvābhāvau pratibandhasādhakapramāṇavṛttyā niścitau tābhyāmeva heturgamako bhavati, na tu yathākathañciddarśanamātreṇetyasyārthasya jñāpanāya niścitagrahaṇaṃ kṛtamiti|
 

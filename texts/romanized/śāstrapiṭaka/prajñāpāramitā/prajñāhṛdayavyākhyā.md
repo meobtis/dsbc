@@ -7,6 +7,7 @@ category: śāstrapiṭaka/prajñāpāramitā
 category_path: Romanized»śāstrapiṭaka»prajñāpāramitā
 book_id: 904
 source_url: https://www.dsbcproject.org/canon-text/book/904
+author: Dīpaṃkaraśrījñāna (Atiśa)
 chapters_count: 1
 bibliography:
   Title: '-'
