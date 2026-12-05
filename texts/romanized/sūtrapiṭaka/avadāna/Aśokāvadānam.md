@@ -5,42 +5,37 @@ language: sa
 buddhist: true
 category: sūtrapiṭaka/avadāna
 category_path: Romanized»sūtrapiṭaka»avadāna
-book_id: 362-iast
-transliterated_from: texts/devanagari/सूत्रपिटक/अवदान/अशोकावदानम्.md
-transliterated_from_book_id: 362
-transliteration:
-  tool: Aksharamukha 2.3
-  from: Devanagari
-  to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
-source_url: https://www.dsbcproject.org/canon-text/book/362
+book_id: 1
+source_url: https://www.dsbcproject.org/canon-text/book/1
+source_edition: 'The Asokavadana. ed. Mukhopadhyaya, Sujitkumar. New Delhi: Sahitya Academy, 1963.'
 chapters_count: 4
 bibliography:
-  Title: ''
-  Editor: ''
-  Publisher: ''
-  Place of Publication: ''
-  Year: ''
+  Title: The Asokavadana
+  Editor: Mukhopadhyaya, Sujitkumar
+  Publisher: Sahitya Academy
+  Place of Publication: New Delhi
+  Year: '1963'
   Book in Other version: N/A
 technical_details:
-  Text Version: Romanized (IAST), transliterated from the Devanāgarī text
+  Text Version: Romanized
   Input Personnel: DSBC Staff
   Input Date: '2006'
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Exact Methods
   Sponsor: University of the West
-  Parallel Romanized version:
-  - Pāṁśupradānāvadānaṁ
-  - Vītaśokāvadānaṁ
-  - Kunālāvadānaṁ
-  - Aśokāvadānaṁ
+  Parallel Devanāgarī version:
+  - पांशुप्रदानावदानं
+  - वीतशोकावदानं
+  - कुनालावदानं
+  - अशोकावदानं
 ---
 
 # Aśokāvadānam
 
-## pāṃśupradānāvadānaṃ
+## Pāṃśupradānāvadānaṃ
 
-aśokāvadānaṃ  
+aśokāvadānaṃ
+
 pāṃśupradānāvadānaṃ
 
 yo'sau svamāṃsatanubhiryajanāni kṛtvā-  
@@ -48,7 +43,7 @@ tapyac ciraṃ karuṇayā jagato hitāya|
 tasya śramasya saphalīkaraṇāya santaḥ  
 sāvarjitaṃ śṛṇuta sāṃpratabhāṣyamāṇaṃ||
 
-evaṃ mayā śrutamekasmin samaye bhagavān śrāvastyāṃ viharati| iti sūtraṃ vaktavyaṃ| atra tāvad bhagavattathāgatavadanāmbhodharavivarapratyudgatavacanasaratsaliladhārāsampātā'panītarāgadveṣamohamadamānamāyāśāṭhyapaṅkapaṭalānāṃ śabdanyāyāditarkaśāstrārthāvalokanotpannaprajñāpradīpaprotsāritakuśāstradarśanāndhakārāṇāṃ saṃsāratṛṣṇāchedipravarasaddharmapayaḥpānaśauṇḍānāṃ gurūṇāṃ saṃnighau sarvāvavādakaśreṣṭhaṃ śakrabrahmeśānayamavarūṇakuveravā[va]savasomādityādibhirapyapratihataśāsanaṃ kandarpadarpāpamardanaśūraṃ mahātmānam atimaharddhikaṃ sthaviropaguptamārabhya kāñcideva vibudhajanamanaḥ prasādakārīṃ dharmyāṃ kathāṃ samanusmariṣyāmaḥ| tatra tāvad gurubhiravahitaśrotrairbhavitavyaṃ|
+evaṃ mayā śrutamekasmin samaye bhagavān śrāvastyāṃ viharati| iti sūtraṃ vaktavyaṃ| atra tāvad bhagavattathāgatavadanāmbhodharavivarapratyudgatavacanasaratsaliladhārāsampātā'panītarāgadveṣamoha-madamānamāyāśāṭhyapaṅkapaṭalānāṃ śabdanyāyāditarkaśāstrārthāvalokanotpannaprajñāpradīpaprotsāritakuśāstradarśanāndhakārāṇāṃ saṃsāratṛṣṇāchedipravarasaddharmapayaḥpānaśauṇḍānāṃ gurūṇāṃ saṃnighau sarvāvavādakaśreṣṭhaṃ śakrabrahmeśānayamavarūṇakuveravā[va]savasomādityādibhirapyapratihataśāsanaṃ kandarpadarpāpamardanaśūraṃ mahātmānam atimaharddhikaṃ sthaviropaguptamārabhya kāñcideva vibudhajanamanaḥ prasādakārīṃ dharmyāṃ kathāṃ samanusmariṣyāmaḥ| tatra tāvad gurubhiravahitaśrotrairbhavitavyaṃ|
 
 evamanuśrūyate| yadā bhagavān parinirvāṇakālasamaye'palālanāgaṃ vinīya kumbhakārīṃ caṇḍālīṃ gopālīṃ ca teṣāṃ mathurāmanuprāptaḥ| tatra bhagavān āyuṣmantamānandamāmantrayate sma| asyāmānanda mathurāyāṃ mama varṣaśataparinirvṛtasya gupto nāma gāndhiko bhaviṣyati| tasya putro bhaviṣyati upaguptanāmā'lakṣaṇako buddho yo mama varṣaśataparinirvṛtasya buddhakārya kariṣyati| tasyāvavādena bahavo bhikṣavaḥ sarvakleśaprahāṇād arhattvaṃ sākṣātkariṣyanti| te'ṣṭādaśahastāmāyāmenaṃ dvādaśahastāṃ vistāreṇa caturaṅgulamātrābhiḥ śalākābhir guhāṃ pūrayiṣyanti| eṣo'gro me ānanda śrāvakāṇāṃ bhaviṣyati avavādakānāṃ yaduta upagupto bhikṣuḥ|
 
@@ -522,7 +517,7 @@ yāvadrājñā susīmaḥ kumārastakṣaśilāmanupreṣitaḥ| na ca śakyate 
 
 yāvadamātyairaśokaḥ kumāro haridrayā praliptaḥ| lākṣāṃ ca lohapātre kvāthayitvā kvathitena rasena lohapātrāṇi mrakṣayitvā chorayanti| aśokaḥ kumāro glānībhūta iti| yadā bindusāraḥ svalpāvaśeṣaprāṇaḥ saṃvṛttastadā'mātyairaśokaḥ kumāraḥ sarvālaṅkārairbhūṣayitvā rājño bindusārasyopanītaḥ| imaṃ tāvad rājye pratiṣṭhāpaya| yadā susīma āgato bhaviṣyati tadā taṃ rājye pratiṣṭhāpayiṣyāmaḥ|
 
-tato rājā ruṣitaḥ| aśokena cābhihitaṃ| yadi mama dharmeṇa rājyaṃ bhavati devatā mama paṭṭaṃ badhnantu| yāvad devatābhiḥ paṭṭo baddhaḥ| taṃ dṛṣṭvā bindusārasya rājña uṣṇaṃ śoṇitiṃ mukhādāgataṃ| yāvat kālagataḥ|
+tato rājā ruṣitaḥ| aśokena cābhihitaṃ| yadi mama dharmeṇa rājyaṃ bhavati devatā mama paṭṭaṃ badhnantu| yāvad devatābhiḥ paṭṭo baddhaḥ| taṃ dṛṣṭvā bindusārasya rājña uṣṇaṃ śoṇitiaṃ mukhādāgataṃ| yāvat kālagataḥ|
 
 yadā'śoko rājye pratiṣṭhitas tasyordhva yojanaṃ yakṣāḥ [ādeśaṃ] śrṛṇvanti| adho yojanaṃ nāgāḥ| tena rādhagupto'grāmātyaḥ sthāpitaḥ|
 
@@ -692,7 +687,7 @@ dharmāśokatvaṃ karmaṇā tena lebhe||
 
 pāṃśupradānāvadānaṃ ṣaḍviṃśatimaṃ|
 
-## vītaśokāvadānaṃ
+## Vītaśokāvadānaṃ
 
 vītaśokāvadānaṃ
 
@@ -880,7 +875,7 @@ sa cāyuṣmān vītaśoka ābhīrasya gṛhe rātrivāsamupagataḥ| tasya ca v
 
 tataḥ sa ābhīro'siṃ niṣkoṣaṃ kṛtvā āyuṣmantaṃ vītaśokamabhigataḥ| āyuṣmatā ca vītaśokena pūrvāntaṃ jñānaṃ kṣiptaṃ| paśyati svayaṃkṛtānāṃ karmaṇāṃ phalamidamupasthitaṃ| tataḥ karmapratiśaraṇo bhūtvā'vasthitaḥ| tena tathā'syābhīreṇa śiraśchinnaṃ| rājño'śokasyopanītaṃ| dīnāraṃ prayaccheti|
 
-dṛṣṭvā ca rājñā'śokena na parijñātaṃ| viralāni cāsya śirasi romāṇi na vyaktimupagacchanti| tato vaidyā upasthāyakā ānītāḥ| tairdṛṣṭvābhihitaṃ| deva vītaśokasyait śiraḥ| śrutvā rājā murcchito bhūmau patitaḥ| yāvaj jalasekaṃ dattvā sthāpitaḥ| amātyaiścābhihitaṃ| deva vītarāgāṇāmapi atra pīḍā jātā| dīyatāṃ sarvasattveṣvabhayapradānaṃ|
+dṛṣṭvā ca rājñā'śokena na parijñātaṃ| viralāni cāsya śirasi romāṇi na vyaktimupagacchanti| tato vaidyā upasthāyakā ānītāḥ| tairdṛṣṭvābhihitaṃ| deva vītaśokasyait śiraḥ| śrutvā rājā murcchito bhūmau patitaḥ| yāvaj jalasekaṃ dattvā sthāpitaḥ| amātyaiścābhihitaṃ| deva vītarāgāṇāmapi atra pīḍā jātā | dīyatāṃ sarvasattveṣvabhayapradānaṃ|
 
 yāvadrājñā'bhayapradānaṃ dattaṃ, na bhūyaḥ kaścit praghātayitavyaḥ|
 
@@ -900,7 +895,7 @@ sthavira uvāca| kāśyape samyaksambuddhe pravrajitaḥ| abhūt pradānaruciḥ
 
 iti śrīdivyāvadāne vītaśokāvadānamaṣṭāviṃśatitamaṃ|
 
-## kunālāvadānaṃ
+## Kunālāvadānaṃ
 
 kunālāvadānaṃ  
 yaśo'mātyopākhyānaṃ
@@ -1011,7 +1006,7 @@ tena khalu samayenāyuṣmānupagupto'ṣṭādaśabhirarhatsahasraiḥ parivṛ
 saṃnāhyatāṃ hastirathāśvakāyaḥ śīghraṃ prayāsyāmyurumuṇḍaśailaṃ|  
 drakṣyāmi sarvāsrava vipramuktaṃ sākṣadarhantaḥ hyupaguptamāryaṃ||
 
-tato'mātyairabhihitaḥ| ...............nivāsī sa devasya svayamevāgamiṣyati| ................tyabhigantuṃ| kintu vayamevārhāmastasyābhigantu| api ...................|
+tato'mātyairabhihitaḥ | ...............nivāsī sa devasya svayamevāgamiṣyati| ................tyabhigantuṃ| kintu vayamevārhāmastasyābhigantu| api ...................|
 
 manye vajramayaṃ tasya dehaṃ śailopamādhikaṃ|  
 śāstṛtulyopaguptasya yo hyājñāmākṣipen naraḥ||
@@ -1322,7 +1317,7 @@ mahāvane revatake ya āryā anugrahārthaṃ mama te'bhyupeyuḥ||
 anavataptahrade nivasanti ye girinadīṣu ca parvatakandareḥ|  
 jinasutāḥ khalu dhyānaratāḥ sadā samudayantviha te'dya kṛpābalāḥ||
 
-śarīṣake ye pravare vimāne vasanti putrā vadatāṃ varasya|  
+śaīrīṣake ye pravare vimāne vasanti putrā vadatāṃ varasya|  
 anugrahārthaṃ mama te viśokā hyāyāntu kāruṇyaniviṣṭabhāvāḥ||
 
 gandhamādanaśaile ca ye vasanti mahaujasaḥ|  
@@ -1780,7 +1775,7 @@ kiṃ manyadhvamāyuṣmantaḥ| yo'sau śreṣṭhiputraḥ sa eṣa kunālaḥ
 
 iti śrīdivyāvadāne kunālāvadanaṃ saptaviṃśatimaṃ samāptaṃ||
 
-## aśokāvadānaṃ
+## Aśokāvadānaṃ
 
 aśokāvadānaṃ
 

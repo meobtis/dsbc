@@ -3670,8 +3670,9 @@ upāyāḥ katividhāstatra upeyaḥ kīdṛśastathā||20||
 kathamājñāṁ prayacchanti yoginaḥ sarvavajriṇām|  
 kathaṁ kurvanti nānātvaṁ tatsarvaṁ kathāyāśu ca||21||
 
-atha te sarvatathāgatāsteṣāṁ bodhisattvānāṁ mahāsattvānāṁ praśnavākyamupaśrutya muhūrtaṁ mahābodhisattvaṁ mahāvajradharamālambya tūṣṇīmabhūvan|| atha tesarve mahābodhisattvāḥ prahṛṣṭāḥ karuṇātmanaḥ|
+atha te sarvatathāgatāsteṣāṁ bodhisattvānāṁ mahāsattvānāṁ praśnavākyamupaśrutya muhūrtaṁ mahābodhisattvaṁ mahāvajradharamālambya tūṣṇīmabhūvan|| atha te-
 
+sarve mahābodhisattvāḥ prahṛṣṭāḥ karuṇātmanaḥ|  
 sambuddhān sugatān nāthān pracodanti punaḥ punaḥ||22||
 
 atha te sarvatathāgatāstān bodhisattvānevamāhuḥ|  

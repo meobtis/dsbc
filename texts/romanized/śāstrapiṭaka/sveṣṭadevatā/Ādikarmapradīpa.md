@@ -316,7 +316,9 @@ anayā gāthāyā pratiṣṭhāya| oṃ namo bhagavate puṣpaketurājāya
 
 tathāgatāyārhate samyaksaṃbuddhāya|| tadyathā| oṃ puṣpa
 
-2 mahāpuṣpasupuṣpa- puṣpodbhava- puṣpasaṃbhava- puṣpavikrāntapuṣpa-vikīrṇa svāhā|| anayā dhāraṇyā'bhimantritapuṣpaṃ dadyāt| yāvanti puṣpāṇi
+2 mahāpuṣpasupuṣpa- puṣpodbhava- puṣpasaṃbhava- puṣpavikrānta-
+
+puṣpa-vikīrṇa svāhā|| anayā dhāraṇyā'bhimantritapuṣpaṃ dadyāt| yāvanti puṣpāṇi
 
 tāvatyaḥ koṭyaḥ puṣpāṇi dattāni bhavantiti|
 
@@ -354,7 +356,9 @@ caityādikam anupahatapradeśe niveśayet| iti sarvakatāḍanavidhiḥ|
 
 buddhādīnāṃ ca pūjanam iti| ādiśabdād
 
-āryamaitreya- mañjuśrī- avalokiteśvara- prajñāpāramitā- tārāmārīcīprabhṛtīnāṃ grahaṇam| tatrāyaṃ kramaḥ| vicitrapratimādikaṃ
+āryamaitreya- mañjuśrī- avalokiteśvara- prajñāpāramitā- tārā-
+
+mārīcīprabhṛtīnāṃ grahaṇam| tatrāyaṃ kramaḥ| vicitrapratimādikaṃ
 
 mayūrapicchakādinā'vamārjayet snānāriham| vakṣ[y]amāṇamantreṇa snānaṃ kuryāt| tatra oṃ āḥ sarvatathāgatābhiṣekasamya[k]śriye (?) hūm̐ 2| snānamantraḥ| oṃ āḥ vajrasaṃva[ra] hūm̐ svāhā| oṃ āḥ vajrasamālambana hūm̐ svāhā| oṃ āḥ vajravastra hūm̐ svāhā| oṃ āḥ vajrapuṣpa hūm̐
 

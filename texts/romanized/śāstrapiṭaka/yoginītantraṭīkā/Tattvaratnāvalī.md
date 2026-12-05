@@ -91,7 +91,12 @@ bhāvayed gṛhibhūte'pi ........ ṣilabdhākṣaṇam (?) vajraparyaṅkam ā
 
 malam asya samādheḥ pūrvavat| tritayānupalabdhyā prajñāpāramitāsvabhāvena pañcapāramitācaraṇaṃ phalavaimukhyena sattvārthapariṇāmanā tad dṛṣṭir iti|
 
-II. madhyo yogācāraḥ| tatra sākārāravijñānavādī "ṣaṭkena yugapad yogāt paramāṇoḥ ṣaḍaṅgate" ty ādinā nyāyena paramāṇūnām apy anupapatteḥ| cittamātram evedaṃ cittākāradhāri grāhyagrāhakabhāvavinirmuktaṃ prakāśaṃ prakāśata iti pratipannavān| tad uktaṃ cittamātraṃ bho jinaputrā ! yad uta traidhātukam iti| tathā cāhuḥ kīrtipādāḥdhiyo nīlādirūpatve bāhyo'rthaḥ kiṃnibandhanaḥ| dhiyo'nīlādirūpatve bāhyo'rthaṃ kiṃnibandhanaḥ|| (14) iti| anyatrāpy uktam- na citteṣu bharibhūtā indriyārthāḥ svabhāvataḥ| rūpādipratibhāsena cittam eva hi bhāsate|| (15)
+II. madhyo yogācāraḥ| tatra sākārāravijñānavādī "ṣaṭkena yugapad yogāt paramāṇoḥ ṣaḍaṅgate" ty ādinā nyāyena paramāṇūnām apy anupapatteḥ| cittamātram evedaṃ cittākāradhāri grāhyagrāhakabhāvavinirmuktaṃ prakāśaṃ prakāśata iti pratipannavān| tad uktaṃ cittamātraṃ bho jinaputrā ! yad uta traidhātukam iti| tathā cāhuḥ kīrtipādāḥ-
+
+dhiyo nīlādirūpatve bāhyo'rthaḥ kiṃnibandhanaḥ|  
+dhiyo'nīlādirūpatve bāhyo'rthaṃ kiṃnibandhanaḥ|| (14)
+
+iti| anyatrāpy uktam- na citteṣu bharibhūtā indriyārthāḥ svabhāvataḥ| rūpādipratibhāsena cittam eva hi bhāsate|| (15)
 
 tasmāt cittam eva citrākāraṃ paraṃ nirapekṣaprakāśyaṃ prakāśata iti sākāravijñānavādiyogācārasya vivṛtiḥ|
 
@@ -138,7 +143,10 @@ III. adhimātro mādhyamikaḥ| tatra māyopamādvayavādinaḥ vivṛtiḥna sa
 
 asya cāyam arthaḥ| na sad bādhāyogāt, asad api na cābhāsanavaśāt, tathā doṣād dvandvāt ubhayam api na, nāpy anubhayaṃ tathā bodhābhāvād iti| api ca pūrvetaraparāmarśātmūrtiś citre yathāvastuśakti- - skavāsaṅgaḥ (?)! (26)
 
-sa hi māyopamādevayeti vivṛtiḥ| asyaiva ca māyopamādvayasya bhāvanā dhyānam| yas tatrocchedābhiniveśas tad dhyānamalam| māyopamādvayādhimokṣataḥ ṣaṭpāramitāparipūriṇī dṛṣṭiḥ| sarvadharmāpratiṣṭhānavādināṃ tv ayaṃ vicāraḥna matam śāśvataṃ viśvaṃ na cocchedisamīhitam| śāśvatocchedino yugmāṃ nānubhayaṃ vinobhayam|| (27)
+sa hi māyopamādevayeti vivṛtiḥ| asyaiva ca māyopamādvayasya bhāvanā dhyānam| yas tatrocchedābhiniveśas tad dhyānamalam| māyopamādvayādhimokṣataḥ ṣaṭpāramitāparipūriṇī dṛṣṭiḥ| sarvadharmāpratiṣṭhānavādināṃ tv ayaṃ vicāraḥ-
+
+na matam śāśvataṃ viśvaṃ na cocchedisamīhitam|  
+śāśvatocchedino yugmāṃ nānubhayaṃ vinobhayam|| (27)
 
 savasminn apraṭiṣṭhāne vastutattvaṃ vidur buddhāḥ|  
 athaiṣā kalpanā naiva yac cid vetti na cittatām|| (28)

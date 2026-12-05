@@ -2534,8 +2534,9 @@ atha khalu punastena samayena daṇḍapāṇiḥ śākyaḥ svāṃ duhitaraṃ
 
 tatra khalvapi bodhisattvaścaturaśītistrīsahasrāṇāṃ madhye prāpto lokānubhavanatayā ramamāṇaṃ krīḍayantaṃ paricārayantamātmānamupadarśayati sma| tāsāṃ caturaśīte strīsahasrāṇāṃ gopā śākyakanyā sarvāsāmagramahiṣyabhiṣiktābhūt||
 
-tatra khalvapi gopā śākyakanyā na kaṃcid dṛṣṭvā vadanaṃ chādayati sma śvaśrūṃ vā śvaśuraṃ vāntarjanaṃ vā| te tāmupadhyāyanti sma, vicārayanti sma-navavadhūkā hi nāma pratilīnā tiṣṭhati, iyaṃ punarvivṛtaiva sarvadā iti| tato gopā śākyakanyā etāṃ prakṛtiṃ śrutvā sarvasyāntarjanasya purataḥ sthitvā imā gāthā abhāṣatavivṛtaḥ śobhate ārya āsanasthānacaṃkrame|
+tatra khalvapi gopā śākyakanyā na kaṃcid dṛṣṭvā vadanaṃ chādayati sma śvaśrūṃ vā śvaśuraṃ vāntarjanaṃ vā| te tāmupadhyāyanti sma, vicārayanti sma-navavadhūkā hi nāma pratilīnā tiṣṭhati, iyaṃ punarvivṛtaiva sarvadā iti| tato gopā śākyakanyā etāṃ prakṛtiṃ śrutvā sarvasyāntarjanasya purataḥ sthitvā imā gāthā abhāṣata-
 
+vivṛtaḥ śobhate ārya āsanasthānacaṃkrame|  
 maṇiratnaṃ dhvajāgre vā bhāsamānaṃ prabhāsvaram||34||
 
 gacchan vai śobhate ārya āgacchannapi śobhate|  

@@ -178,7 +178,9 @@ oṃ sarvatathāgatapūjāvajrasvabhāvātmako'ham|
 
 amoghasiddhyadhiṣṭhānam||
 
-utsargamaṇḍalasya mantrapadāni bhavantivajradhṛk jinajik ratnadhṛk ārolik prajñādhṛk moharati dveṣarati rāgarati vajrarati rūpavajrā śabdavajrā gandhavajrā
+utsargamaṇḍalasya mantrapadāni bhavanti-
+
+vajradhṛk jinajik ratnadhṛk ārolik prajñādhṛk moharati dveṣarati rāgarati vajrarati rūpavajrā śabdavajrā gandhavajrā
 
 rasavajrā sparśavajrā maitreyaḥ kṣitigarbhaḥ vajrapāṇiḥ khagarbhaḥ lokeśvaraḥ
 

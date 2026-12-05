@@ -1,6 +1,16 @@
 {
  "comment": "Corrections to DSBC's metadata, by DSBC book id: 'title' and 'author' for the front matter, 'bibliography' fields that replace DSBC's, and the 'evidence' for them. The text and the file names are not affected.",
  "books": {
+  "2": {
+   "author": "Kṣemendra",
+   "evidence": "Named in the text ('kṣemendraviracitā') and in the colophons."
+  },
+  "3": {
+   "bibliography": {
+    "Title": "Avadānaśataka"
+   },
+   "evidence": "DSBC repeats book 2's title here; the text opens 'avadānaśatakam' and the editor named, J. S. Speyer, edited the Avadānaśataka."
+  },
   "43": {
    "bibliography": {
     "Title": "Karuṇāpuṇḍarīka"
@@ -56,6 +66,10 @@
     "Year": "1938"
    },
    "evidence": "P. C. Bagchi's edition of the Dohākoṣa (Calcutta Sanskrit Series) appeared in 1938."
+  },
+  "360": {
+   "author": "Kṣemendra",
+   "evidence": "Named in the text ('kṣemendraviracitā') and in the colophons."
   },
   "470": {
    "bibliography": {

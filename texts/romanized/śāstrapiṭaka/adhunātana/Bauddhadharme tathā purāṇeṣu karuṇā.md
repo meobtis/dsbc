@@ -783,7 +783,9 @@ tadvat, gotamaḥ bhikṣūnapadiśati yat te karuṇāṁ pālayiṣyanti | tat
 
 sagotrīyavacaneṣu gotama upadiśati yat yasmin gṛhe bahavaḥ strīlokāḥ kintu atyalpāḥ puruṣāstiṣṭhanti, tat gṛhamanāyāsena ākrāntaṁ bhavati | tadvat, yo bhikṣuḥ karuṇārūpamanomuktiṁ na sādhayati sa niścitamamānuṣībhiḥ śaktibhiḥ upadrutaḥ bhavati | (saṁyuttanikāya, 2.254) anyataśca, yasmin gṛhe bahavo narāḥ kintu atyalpā nāryyaḥ tiṣṭhanti, tadgṛhaṁ sahasā dasyubhiḥ ākrāntaṁ na bhavati, tathā yo bhikṣuḥ karuṇārupamanomuktiṁ sādhayati saḥ amānuṣībhiḥ śaktibhiḥ abhibhūtaḥ na bhavati | tataḥ sa bhikṣūn karuṇānuśīlanāya upadiśati |
 
-saṁvādānāṁ pañcamasaṁgrahe 'karuṇāsaṁvāde' gotamaḥ bhikṣūnupadiśati kathaṁ dhyātavyamiti, yena dhyānena duṣṭagrahabhayaṁ na tiṣṭhati, bhikṣavaḥ taiśca upadrutāḥ na bhavanti (khuddakapāṭha 232-35)lābhajanakeṣu abhyāseṣu dakṣaḥ janaḥ kiṁ kuryāt
+saṁvādānāṁ pañcamasaṁgrahe 'karuṇāsaṁvāde' gotamaḥ bhikṣūnupadiśati kathaṁ dhyātavyamiti, yena dhyānena duṣṭagrahabhayaṁ na tiṣṭhati, bhikṣavaḥ taiśca upadrutāḥ na bhavanti (khuddakapāṭha 232-35)-
+
+lābhajanakeṣu abhyāseṣu dakṣaḥ janaḥ kiṁ kuryāt
 
 yadā sa śāntipūrṇāṁ daśāṁ jānāti ?
 

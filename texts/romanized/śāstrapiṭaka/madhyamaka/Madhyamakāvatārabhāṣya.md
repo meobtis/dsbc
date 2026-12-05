@@ -42,7 +42,10 @@ ityādi| tatra niruttaradharmaiśvaryasampadā śrāvakapratyekabuddhabodhisattv
 iha yadyapi tattvajño nirvāṇaṁ nādhigacchati|  
 prāpnotyayatnato'vaśyaṁ punarjanmani karmavat||
 
-iti| ata eva madhyamake'pi nirdiṣṭamsambuddhānāmanutpāde śrāvakāṇāṁ punaḥ kṣaye| jñānaṁ pratyekabuddhānāmasaṁsargātpravartate||
+iti| ata eva madhyamake'pi nirdiṣṭam-
+
+sambuddhānāmanutpāde śrāvakāṇāṁ punaḥ kṣaye|  
+jñānaṁ pratyekabuddhānāmasaṁsargātpravartate||
 
 iti| tatra samyagavavādaphalaṁ śrāvayantīti śrāvakāḥ| tathā hi- kṛtaṁ karaṇīyam| nāparamasmādbhavaṁ prajānīma ityādi| atha vā- agraphalamanuttarasamyaksambuddhamārgaṁ vā tathāgatebhyaḥ śrutvā tadarthibhyaḥ śrāvayantīti śrāvakāḥ| yathoktam āryasaddharmapuṇḍarīkasūtre- adyavvayaṁ śrāvakabhūta nātha saṁśrāvayiṣyāmayatha cāgrabodhim| bodhīya śabdaṁ ca prakāśayāmaste-....||
 
@@ -152,8 +155,9 @@ atha syāt - bodhisattvā eva naiḥsvābhāvyamevaṁ paśyantīti| etacca nās
 bodhisattvo'pi dṛṣṭvaivaṁ sambodhau niyato mataḥ|  
 kevalaṁ tasya kāruṇyādā bodher bhavasantatiḥ||
 
-ityādyabhidhānāt| śrāvakopadeśasūtreṣu ca śrāvakāṇāṁ kleśāvaraṇaprahāṇārthaṁ phenapiṇḍodakabudbudamarīcikājalakadalīskandhamāyādyupamānairnirūpitāḥ saṁskārāḥphenapiṇḍopamaṁ rūpaṁ vedanā budbudopamā|
+ityādyabhidhānāt| śrāvakopadeśasūtreṣu ca śrāvakāṇāṁ kleśāvaraṇaprahāṇārthaṁ phenapiṇḍodakabudbudamarīcikājalakadalīskandhamāyādyupamānairnirūpitāḥ saṁskārāḥ-
 
+phenapiṇḍopamaṁ rūpaṁ vedanā budbudopamā|  
 marīcisadṛśī sañjñā saṁskārāḥ kadalīnibhāḥ|  
 māyopamaṁ ca vijñānamuktamādityabandhunā||
 
@@ -230,7 +234,8 @@ dehīti śabdaśrutibhāvanāyāḥ sukhaṁ yathodeti jinātmajānām||
 
 arthināṁ dehīti śabdaśrutimeva tāvadbhāvayatāmamī māṁ yācanta ityavetya muhurmuhurbodhisattvānāṁ yat sukhamutpadyate| tadeva tāvannirvāṇasukhādapi sātiśayam| kimuta bāhyādhyātmikavastutyāgādarthijanaṁ toṣayatāmiti| kiṁ punarādhyātmikamapi vastu tyajatāṁ bodhisattvānāṁ śārīramapi duḥkhaṁ notpadyate| yata evamabhidhīyata ityāha- naiva hi mahātmanāmacetanānāmiva cchidyamānānāṁ śarīraduḥkhodayasambhavaḥ| yathoktam āryagaganagañjasamādhau- tadyathāpi nāma - syānmahāśālavanam| tasmin kaścidāgatya śālaṁ chindyāt| tatra teṣām avaśiṣṭānāṁ śālānāṁ naivaṁ bhavati- eṣa cchinnaḥ| vayamacchinnā iti| na teṣāmanunayaḥ| na pratighaḥ| na kalpaḥ| na vikalpaḥ| yaivaṁ kṣāntiḥ| iyaṁ bodhisattvasya paramā gaganasamā kṣāntipariśuddhiriti|
 
-uktaṁ ca ratnāvalyām-  
+uktaṁ ca ratnāvalyām-
+
 śarīraduḥkhaṁ naivāsya duḥkhaṁ syātkena mānasam|  
 lokaduḥkhaṁ karuṇayā tenaivāsya sthitiściram||
 

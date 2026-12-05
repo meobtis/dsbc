@@ -122,7 +122,10 @@ kroḍe sthito rasamukhaścaraṇaṃ hi tasyāḥ ||13||
 
 padmeśā tāranetrā vimalaśaśadharā īśapadme sacihnā |
 
-tābhyo lakṣmīnibhābhyo nama iha satataṃ yoginībhyaṃ kṣu-rā-rīrṝ-kṣṝ-rū-rḻīī-raḥ-ebhīḥ kramaparivihitairjātapadmodbhavābhyaḥ ||14||
+tābhyo lakṣmīnibhābhyo nama iha satataṃ yoginībhyaṃ kṣu-rā-rī-
+
+rṝ-kṣṝ-rū-rḻīī-raḥ-ebhīḥ  
+kramaparivihitairjātapadmodbhavābhyaḥ ||14||
 
 kṣaṃ-śakticihnajanitāṃ ravisannibhāṃ tāṃ
 
@@ -136,7 +139,9 @@ padmānaṅgā kumārī mṛgapatinayanā ratnamālā sunetrā
 
 klīnā bhadrā payoje varaśikhigamanā nāyikā yatra rājan |
 
-tābhyo devīsamābhyo nama iha satataṃ yoginībhyaḥ kṣu-rā-rīrṝ-kṣṝ-rū-rḹ-raḥ-ebhiḥ kramaparinihitairjāta[ratnod?]bhavābhyaḥ ||16||
+tābhyo devīsamābhyo nama iha satataṃ yoginībhyaḥ kṣu-rā-rī-
+
+rṝ-kṣṝ-rū-rḹ-raḥ-ebhiḥ kramaparinihitairjāta[ratnod?]bhavābhyaḥ ||16||
 
 vahnau kṣacakrajanitāsitapadmasaṃsthā
 
@@ -149,7 +154,10 @@ atyantakṛṣṇatanucakragadāpayoja-
 
 śrīcakrī cāṣṭamī vai kamalasudale vaiṣṇavī dikṣu deśe |
 
-tābhyo devīnibhābhyo nama iha satataṃ yoginībhyaḥ kṣi-yā-yīyṛ-kṣī-yḷ-yaḥ-ebhiḥ kramavidhinihitairjātacakrodbhavābhyaḥ ||18||
+tābhyo devīnibhābhyo nama iha satataṃ yoginībhyaḥ kṣi-yā-yī-
+
+yṛ-kṣī-yḷ-yaḥ-ebhiḥ  
+kramavidhinihitairjātacakrodbhavābhyaḥ ||18||
 
 savyadvārvāmavedyāṃ khalu ka-kha-ga-gha-ṅa-vyañjairbinduyugmayuktairbījaiḥ prajātairdvibhujaśaśimukhecchādikāḥ pañca jātāḥ |
 

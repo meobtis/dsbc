@@ -1,10 +1,6 @@
 {
-  "comment": "Devanāgarī books that have no converted romanised version (DSBC has one for 360, 361, 362 and 364, books 1 to 4, which are not yet scraped: see extra_books.json). 'dsbc transliterate' writes an IAST version of each (Aksharamukha). Add a book id here when a Devanāgarī book has no romanised counterpart; remove it when DSBC adds one.",
+  "comment": "Devanāgarī books that have no converted romanised version. 'dsbc transliterate' writes an IAST version of each (Aksharamukha). Add a book id here when a Devanāgarī book has no romanised counterpart; remove it when DSBC adds one.",
   "book_ids": [
-    360,
-    361,
-    362,
-    364,
     486,
     845,
     870,

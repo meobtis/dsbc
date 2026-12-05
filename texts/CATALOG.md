@@ -2,7 +2,7 @@
 
 This catalog lists all texts digitized by the Digital Sanskrit Buddhist Canon (DSBC) project.
 
-**Total Books in Canon:** 961
+**Total Books in Canon:** 965
 
 ## Table of Contents
 
@@ -13,10 +13,14 @@ This catalog lists all texts digitized by the Digital Sanskrit Buddhist Canon (D
 
 ## Romanized Texts
 
-Total: 486 texts
+Total: 490 texts
 
 | ID | Title | Category | Chapters | Link |
 |---|---|---|---|---|
+| 1 | Aśokāvadānam | sūtrapiṭaka/avadāna | 4 | [Aśokāvadānam](romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/A%C5%9Bok%C4%81vad%C4%81nam.md) |
+| 2 | Avadānakalpalatā | sūtrapiṭaka/avadāna | 48 | [Avadānakalpalatā](romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Avad%C4%81nakalpalat%C4%81.md) |
+| 3 | Avadānaśatakam | sūtrapiṭaka/avadāna | 100 | [Avadānaśatakam](romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Avad%C4%81na%C5%9Batakam.md) |
+| 4 | Divyāvadānam | sūtrapiṭaka/avadāna | 38 | [Divyāvadānam](romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Divy%C4%81vad%C4%81nam.md) |
 | 5 | Kaṭhināvadāna | sūtrapiṭaka/avadāna | 1 | [Kaṭhināvadāna](romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Ka%E1%B9%ADhin%C4%81vad%C4%81na.md) |
 | 6 | Mahāsattvamaṇicūḍamahārājabodhisattvāvadānam | sūtrapiṭaka/avadāna | 1 | [Mahāsattvamaṇicūḍamahārājabodhisattvāvadānam](romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Mah%C4%81sattvama%E1%B9%87ic%C5%AB%E1%B8%8Damah%C4%81r%C4%81jabodhisattv%C4%81vad%C4%81nam.md) |
 | 7 | Svayambhū purāṇa | sūtrapiṭaka/avadāna | 10 | [Svayambhū purāṇa](romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Svayambh%C5%AB%20pur%C4%81%E1%B9%87a.md) |

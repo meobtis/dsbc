@@ -15,7 +15,7 @@ The **Digital Sanskrit Buddhist Canon (DSBC)** is an ambitious project initiated
 - **Dual-Script Master Corpus:**
   - **Romanized (IAST):** 486 digitized texts available via `/canon-text/browse-by-list/1`.
   - **Devanāgarī:** 475 digitized texts available via `/canon-text/browse-by-list/77`.
-  - **Total corpus:** 961 indexed books containing **2,893 distinct chapters/sections**. (60 books have no text: 58 entries without any chapter, and books 102 and 467, whose pages are empty). DSBC also serves books 1 to 4 (the romanised Aśokāvadāna, Avadānakalpalatā, Avadānaśataka and Divyāvadāna), which are not in its lists and not yet in the manifest; see [`data/extra_books.json`](data/extra_books.json).
+  - **Total corpus:** 965 indexed books containing **3,083 distinct chapters/sections**: the 961 of the two lists, and books 1 to 4 (the romanised Aśokāvadāna, Avadānakalpalatā, Avadānaśataka and Divyāvadāna), which DSBC serves but leaves out of its lists; see [`data/extra_books.json`](data/extra_books.json). 60 books have no text: 58 entries without any chapter, and books 102 and 467, whose pages are empty.
 - **Piṭaka Hierarchy:**
   - *Sūtrapiṭaka / सूत्रपिटक* (Avadāna, Dhāraṇī, Jātaka, Mahāyānasūtra, Prajñāpāramitā, etc.)
   - *Śāstrapiṭaka / शास्त्रपिटक* (Abhidharma, Madhyamaka, Yogācāra, Pramāṇa, Tantra commentaries, Stotras, etc.)
@@ -41,7 +41,7 @@ flowchart LR
 
 1. **Indexer (`dsbc index`):**
    - Fetches the master indices for Romanized and Devanagari texts.
-   - Visits all 961 book pages to extract chapter links (`/canon-text/content/<book_id>/<content_id>`) and bibliographic metadata (Editor, Publisher, Year, etc.).
+   - Visits all 965 book pages to extract chapter links (`/canon-text/content/<book_id>/<content_id>`) and bibliographic metadata (Editor, Publisher, Year, etc.).
    - Outputs a deterministic manifest to `data/manifest.json`.
    - Caches book pages locally so indexing is 100% resumable and repeatable.
 
@@ -76,7 +76,7 @@ uv run dsbc info
 ```
 
 ### Run the full pipeline (Index -> Scrape -> Convert)
-To index, download, and convert all 961 texts:
+To index, download, and convert all 965 books:
 ```bash
 uv run dsbc all
 ```
@@ -88,7 +88,7 @@ uv run dsbc all
 ### 1. Index the Canon Catalog
 Builds or updates `data/manifest.json`:
 ```bash
-# Index all 961 books across Romanized and Devanagari (concurrency 10 takes ~30 seconds)
+# Index all 965 books across Romanized and Devanagari (concurrency 10 takes ~30 seconds)
 uv run dsbc index --concurrency 10
 
 # Index only Romanized books
@@ -152,11 +152,6 @@ in [`data/transliterate.json`](data/transliterate.json), which have no converted
 uv run dsbc transliterate              # the books listed in data/transliterate.json
 uv run dsbc transliterate --book-id 364
 ```
-
-Books 360, 361, 362 and 364 are listed only because DSBC's romanised editions of them (books 1 to 4) have not been
-scraped. To replace the transliterations with DSBC's own text: run `dsbc index` and `dsbc scrape`; remove the four ids
-from `data/transliterate.json` and delete their four transliterated files (the converted books may take the same
-names); then run `dsbc convert` and `dsbc transliterate`.
 
 The files go to `texts/romanized/<category>/`, listed in [`texts/TRANSLITERATED.md`](texts/TRANSLITERATED.md). They are
 **machine transliterations**, and the Devanāgarī book remains the authoritative text. The front matter says so

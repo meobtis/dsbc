@@ -50,8 +50,10 @@ abhayapaddhati
 
 9 tantre dvādaśasāhasrike buddhakapālatantre|
 
-10 sahāveṃ śuddheti| yadi svarūpeṇa śuddhaṃ jagat tadā sarva evāyatnato mahāmudrāṃ prāpnuyuḥ kiṃ yogābhyāsena| nanūktaṃ viyappeṃ ṇāsiā iti| ata evoktaṃ jñānapādaiḥprākṛtavikalpavṛtter aparaṃ na hi kiṃcid asti bhavaduḥkham|
+10 sahāveṃ śuddheti| yadi svarūpeṇa śuddhaṃ jagat tadā sarva evāyatnato mahāmudrāṃ prāpnuyuḥ kiṃ yogābhyāsena| nanūktaṃ viyappeṃ ṇāsiā iti| ata evoktaṃ jñānapādaiḥ-
 
+prākṛtavikalpavṛtter aparaṃ na hi kiṃcid asti  
+bhavaduḥkham|  
 tasya viruddhaṃ caitat sākṣād avagamyate  
 cetaḥ||
 
@@ -252,7 +254,9 @@ satyadvayādvaidhīkāradarśanamātreṇa mokṣād bhāvyaṃ bhāvako bhāvan
 abhāve bhāvanābhāvo bhāvanā naiva bhāvanā|  
 iti bhāvo na bhāvaḥ syād bhāvanā nopalabhyate||
 
-iti| 30 ata evopasaṃharatikathaṃ bhaved iti bhāvanā, ato nopalabhyata iti bhāvaḥ|
+iti| 30 ata evopasaṃharati-
+
+kathaṃ bhaved iti bhāvanā, ato nopalabhyata iti bhāvaḥ|
 
 31 tat kim utpannakrame bhāvanāyā uccheda eva? nocchedhaḥ|
 
@@ -299,7 +303,10 @@ iti|
 
 49 katham atāttvikaṃ cittam ity āha- ubhayavicāraṇād iti bhāvābhāvasvarūpanirūpaṇāt|
 
-50 tarhi vicārakaṃ cittaṃ pāramārthikam astīty āha- vicāram iti vicārayatīty acā vicāraṃ vicārakaṃ vijñānaṃ tatrobhayavicāraṇe sati na vidyate, tad uktam ācāryaśāntidevapādaiḥvicārite vicārye tu vicārasyāsti nāśrayaḥ| nirāśrayatvān nodeti tac ca nirvāṇam ucyate||
+50 tarhi vicārakaṃ cittaṃ pāramārthikam astīty āha- vicāram iti vicārayatīty acā vicāraṃ vicārakaṃ vijñānaṃ tatrobhayavicāraṇe sati na vidyate, tad uktam ācāryaśāntidevapādaiḥ-
+
+vicārite vicārye tu vicārasyāsti nāśrayaḥ|  
+nirāśrayatvān nodeti tac ca nirvāṇam ucyate||
 
 51 tathā- yadā na bhāvo nābhāvo mateḥ saṃtiṣṭhate puraḥ| tadānyagatyabhāvena nirālambā praśāmyati|| iti|
 
@@ -357,7 +364,8 @@ yenaite sattvā nirvāṇasvabhāvam apy ātmānaṃ nāvabudhyante, kathaṃ n�
 
 68 tadātmakam evotpannamaṇḍalarūpam ātmānaṃ sarvabhāvasvabhāvaṃ mahākaruṇātmakaṃ bhagavatyā prajñayā mahāmudrāparanāmikayā tadātmakatvād abhinnasvabhāvaṃ paśyet| tadā śūnyatākaruṇayos tādātmyam| sa ca nirvikalpo yogaḥ|
 
-69 sa eva-  
+69 sa eva-
+
 pratyāhāras tathā dhyānaṃ prāṇāyāmaś ca  
 dhāraṇā|  
 anusmṛtiḥ samādhiś ca ṣaḍaṅgo yoga iṣyate||
@@ -465,7 +473,10 @@ dvividho hi samāropas tattvarūpo'tattvarūpaś ca| tatra tattvarūpātmasamār
 
 104 tattvaṃ mahāmudrāsvabhāvaḥ| ataḥ saṃsāradoṣair na cchupyate| tasmāt prajñopāyasvabhāvādvayabodhicittabhāvanaiva sarvapāpaviśodhanī sarvaśreyaskarī ca|
 
-105 tad uktam āryanāgārjunapādaiḥmahāyānam idaṃ śreṣṭhaṃ bodhicittam idaṃ param| utpādayantu yatnena bodhicittaṃ samāhitāḥ||
+105 tad uktam āryanāgārjunapādaiḥ-
+
+mahāyānam idaṃ śreṣṭhaṃ bodhicittam idaṃ param|  
+utpādayantu yatnena bodhicittaṃ samāhitāḥ||
 
 nānyopāyo'sti saṃsāre sva-  
 parārthaprasiddhaye|  
