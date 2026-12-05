@@ -1,0 +1,175 @@
+{
+ "comment": "Readings repaired in single books, by DSBC book id, where DSBC's page is garbled and another e-text of the same printed edition shows the reading. 'replace' lists [old, new] pairs applied to the lines of the book's pages after the characters of the legacy font are replaced (parser.py). Every pair must match; a conjecture does not belong here. 'itrans' lists passages that DSBC's page holds in ASCII (ITRANS) romanisation, each as [a string of its first line, a string of its last line]; they are written in the script of the book (itrans.py), before the pairs are applied.",
+ "books": {
+  "2": {
+   "evidence": "GRETIL's e-text of the same edition (P. L. Vaidya, Avadāna-kalpalatā, Darbhanga 1959; gretil id sa_kSemendra-avadAnakalpalatA), compared word by word: DSBC's ġy answers to jñ and ġ elsewhere to g, and each of the other words reads there as given.",
+   "replace": [
+    [
+     "ġy",
+     "jñ"
+    ],
+    [
+     "ġ",
+     "g"
+    ],
+    [
+     "tkrthyābhidhānām",
+     "tīrthyābhidhānām"
+    ],
+    [
+     "kṣāntivādk",
+     "kṣāntivādī"
+    ],
+    [
+     "kkāmāndhah",
+     "kāmāndhah"
+    ],
+    [
+     "kirṇāśrubindu",
+     "kīrṇāśrubindu"
+    ],
+    [
+     "guñjadbhruṅga",
+     "guñjadbhṛṅga"
+    ],
+    [
+     "hṛdidaye",
+     "hṛdaye"
+    ],
+    [
+     "pratinivritte",
+     "pratinivṛtte"
+    ],
+    [
+     "nipātamatimridgati",
+     "nipātamatimṛdgati"
+    ],
+    [
+     "kṛpākripāṇī",
+     "kṛpākṛpāṇī"
+    ],
+    [
+     "pṛhithu",
+     "pṛthu"
+    ],
+    [
+     "pṛhithivī",
+     "pṛthivī"
+    ],
+    [
+     "mrigekṣaṇā",
+     "mṛgekṣaṇā"
+    ],
+    [
+     "bhūpatermrigaḥ",
+     "bhūpatermṛgaḥ"
+    ],
+    [
+     "cakṛhurunmīlanā",
+     "cakṣurunmīlanā"
+    ],
+    [
+     "māndhātrujanmani",
+     "māndhātṛjanmani"
+    ],
+    [
+     "sukritasaṃpat",
+     "sukṛtasaṃpat"
+    ],
+    [
+     "dhritirvaneṣu",
+     "dhṛtirvaneṣu"
+    ],
+    [
+     "dhritvā",
+     "dhṛtvā"
+    ],
+    [
+     "nripaḥ",
+     "nṛpaḥ"
+    ]
+   ]
+  },
+  "4": {
+   "evidence": "GRETIL's e-text of the same edition (P. L. Vaidya, Divyāvadāna, Darbhanga 1959; gretil id sa_divyAvadAna) reads saṃgraha, saṃghe, saṃgrāmaṃ, rājño and rājñe where DSBC has ġ.",
+   "replace": [
+    [
+     "ġy",
+     "jñ"
+    ],
+    [
+     "ġ",
+     "g"
+    ]
+   ]
+  },
+  "229": {
+   "evidence": "DSBC's page holds this passage in ITRANS romanisation; the rest of the book is in IAST.",
+   "itrans": [
+    [
+     "maNDaH sAraH",
+     "sahajarUpametattu"
+    ]
+   ]
+  },
+  "480": {
+   "evidence": "DSBC's page holds this passage in ITRANS romanisation; the rest of the book is in Devanāgarī.",
+   "itrans": [
+    [
+     "maNDaH sAraH",
+     "sahajarUpametattu"
+    ]
+   ]
+  },
+  "751": {
+   "evidence": "DSBC's page holds this passage in ITRANS romanisation; the rest of the book is in IAST. The labels of its sections are written as in the sections around them.",
+   "itrans": [
+    [
+     "ādhimokSikaH",
+     "phalenaiva saMgRRihiitaH"
+    ]
+   ],
+   "replace": [
+    [
+     "(3|1|3'd",
+     "(3.1.3.ad"
+    ]
+   ]
+  },
+  "752": {
+   "evidence": "DSBC's page holds this passage in ITRANS romanisation; the rest of the book is in Devanāgarī. The labels of its sections are written as in the sections around them.",
+   "itrans": [
+    [
+     "आdhimokSikaH",
+     "phalenaiva saMgRRihiitaH"
+    ]
+   ],
+   "replace": [
+    [
+     "३।१।३ऽद्१५-१८",
+     "(3.1.3.ad15-18)"
+    ],
+    [
+     "३।१।३ऽद्१९-२४",
+     "(3.1.3.ad19-24)"
+    ],
+    [
+     "३।१।३ऽद्२५-२८",
+     "(3.1.3.ad25-28)"
+    ],
+    [
+     "३।१।३ऽद्२९-३२",
+     "(3.1.3.ad29-32)"
+    ],
+    [
+     "३।१।३ऽद्३३-३६",
+     "(3.1.3.ad33-36)"
+    ],
+    [
+     "३।१।३ऽद्३७-४०",
+     "(3.1.3.ad37-40)"
+    ]
+   ]
+  }
+ }
+}

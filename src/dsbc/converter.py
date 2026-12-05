@@ -10,13 +10,14 @@ from urllib.parse import quote
 
 from rich.progress import Progress
 
-from . import layout, readable
+from . import itrans, layout, readable
 from .config import (
     CORRECTIONS_PATH,
     HYPHENS_PATH,
     LAYOUT_PATH,
     MANIFEST_PATH,
     RAW_CONTENT_DIR,
+    REPAIRS_PATH,
     SPLIT_CHAPTERS_PATH,
     TEXTS_DIR,
     TEXT_FACTS_PATH,
@@ -77,6 +78,36 @@ def book_rules(book_id: int, hyphens: Dict[str, Any], settings: Dict[str, Any]) 
     )
 
 
+def repair_lines(lines: List[tuple], pairs: List[List[str]], unused: set) -> List[tuple]:
+    """The lines of a page with the readings of data/repairs.json put right; ``unused`` loses each pair that matches."""
+    result = []
+    for gap, text in lines:
+        for old, new in pairs:
+            if old in text:
+                text = text.replace(old, new)
+                unused.discard(old)
+        result.append((gap, text))
+    return result
+
+
+def convert_itrans(pages: List[List[tuple]], passages: List[List[str]], script: str, unused: set) -> List[List[tuple]]:
+    """The pages with the passages that data/repairs.json lists as ITRANS written in the book's script."""
+    convert = itrans.to_devanagari if script == "devanagari" else itrans.to_iast
+    for first, last in passages:
+        inside = False
+        for page in pages:
+            for i, (gap, text) in enumerate(page):
+                inside = inside or first in text
+                if inside:
+                    page[i] = (gap, convert(text))
+                    if last in text:
+                        inside = False
+                        unused.discard(first)
+        if inside:
+            raise ValueError(f"data/repairs.json: no line holds the end of the ITRANS passage {last!r}")
+    return pages
+
+
 def separate_work(book_id: int, settings: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     """The second work that data/layout.json says a book holds, to be written as a file of its own."""
     return settings.get("separate_works", {}).get(str(book_id))
@@ -128,6 +159,7 @@ class DSBCConverter:
         self.split_books = set(load_json(SPLIT_CHAPTERS_PATH).get("book_ids", []))
         self.hyphens = load_json(HYPHENS_PATH)
         self.settings = load_json(LAYOUT_PATH)
+        self.repairs = load_json(REPAIRS_PATH).get("books", {})
         self.skipped_pages = {int(k) for k in self.settings.get("repeated_pages", {})}
         self._paths: Optional[Dict[int, Path]] = None
 
@@ -234,6 +266,9 @@ class DSBCConverter:
             book_file_path = self.output_dir / self.paths[book_id]
         parsed_chapters = []
         incomplete = []
+        repairs = self.repairs.get(str(book_id), {}).get("replace", [])
+        passages = self.repairs.get(str(book_id), {}).get("itrans", [])
+        unused = {old for old, _ in repairs} | {first for first, _ in passages}
 
         for ch in chapters_meta:
             c_id = ch.get("content_id")
@@ -254,7 +289,7 @@ class DSBCConverter:
                 "content_id": c_id,
                 "url": ch.get("url", ""),
                 "technical_details": parsed.get("technical_details", {}),
-                "lines": parsed.get("lines", []),
+                "lines": list(parsed.get("lines", [])),
             })
 
         if incomplete:
@@ -266,6 +301,11 @@ class DSBCConverter:
             return None
         if not parsed_chapters:
             return None
+        convert_itrans([c["lines"] for c in parsed_chapters], passages, script, unused)
+        for chapter in parsed_chapters:
+            chapter["lines"] = repair_lines(chapter["lines"], repairs, unused)
+        if unused:
+            logger.warning(f"Book {book_id}: pairs of data/repairs.json that match nothing: {sorted(unused)}")
 
         # What data/corrections.json puts right in DSBC's metadata
         correction = self.corrections.get(str(book_id), {})

@@ -32,15 +32,23 @@ class DSBCIndexer:
         if script_filter in {"all", "romanized"}:
             cache_path = RAW_DIR / "browse_by_list_romanized.html"
             html = await self.client.fetch(ROMANIZED_LIST_URL, cache_path=cache_path, force=force)
-            rom_books = parse_master_list(html, script_name="romanized")
-            books.extend(rom_books)
+            books.extend(self.listed_books(html, "romanized"))
 
         if script_filter in {"all", "devanagari"}:
             cache_path = RAW_DIR / "browse_by_list_devanagari.html"
             html = await self.client.fetch(DEVANAGARI_LIST_URL, cache_path=cache_path, force=force)
-            dev_books = parse_master_list(html, script_name="devanagari")
-            books.extend(dev_books)
+            books.extend(self.listed_books(html, "devanagari"))
 
+        return books
+
+    @staticmethod
+    def listed_books(html: str, script_name: str) -> List[Dict[str, Any]]:
+        """The books of one of DSBC's two lists. A page without any (an error page) stops the run."""
+        books = parse_master_list(html, script_name=script_name)
+        if not books:
+            raise RuntimeError(
+                f"DSBC's {script_name} book list is empty or unreadable; data/manifest.json is left as it is."
+            )
         return books
 
     async def index_book(self, book_info: Dict[str, Any], force: bool = False) -> Dict[str, Any]:
@@ -55,6 +63,8 @@ class DSBCIndexer:
         try:
             html = await self.client.fetch(book_url, cache_path=cache_path, force=force)
             details = parse_book_page(html)
+            if not (details.get("title") or details.get("bibliography") or details.get("chapters")):
+                raise ValueError("the page is not a book page (empty or an error page)")
             return {
                 **book_info,
                 "title": details.get("title") or book_info.get("title", ""),
@@ -85,8 +95,6 @@ class DSBCIndexer:
         if MANIFEST_PATH.exists():
             existing = {b["book_id"]: b for b in json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))}
         books = await self.fetch_master_lists(script_filter=script_filter, force=force)
-        if not books:
-            raise RuntimeError("DSBC's book list is empty or unreadable; data/manifest.json is left as it is.")
         if limit:
             books = books[:limit]
         elif EXTRA_BOOKS_PATH.exists():

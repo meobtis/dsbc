@@ -3014,23 +3014,23 @@ maṇḍalaṃ sāramityuktam | mahāsukhaṃ jñānaṃ lāti gṛhṇātīti m
 
 maṇḍalaśabdaḥ sāraparyāyaḥ | ...tataḥ pāramārthikamaṇḍalam | (he. ta. ṭī., pa. 52
 
-maNDaH sAraH taM lAti gRRihNAtIti maNDalam . cittamaNDalam . (gu| sa| pra| pRRi| 41)
+maṇḍaḥ sāraḥ taṃ lāti gṛhṇātīti maṇḍalam | cittamaṇḍalam | (gu| sa| pra| pṛ| 41)
 
-maNDaM sAraM saMvRRitisatyam taM lAti gRRhNAtIti maNDalam neyArthaH . maNDaM sAraM paramArthasatyam taM lAti gRRhNAtIti maNDalam . yathokaM bhagavatA vyAkhyAtantre --
+maṇḍaṃ sāraṃ saṃvṛtisatyam taṃ lāti gṛhṇātīti maṇḍalam neyārthaḥ | maṇḍaṃ sāraṃ paramārthasatyam taṃ lāti gṛhṇātīti maṇḍalam | yathokaṃ bhagavatā vyākhyātantre --
 
-sarvA\~NgabhAvanAtItaM kalpanAkalpavarjitam .  
-mAtrAbindusamAtItametanmaNDalamuttmam .. neyArthaH . (gu| sa| pra| pRRi| 45)
+sarvāṅgabhāvanātītaṃ kalpanākalpavarjitam |  
+mātrābindusamātītametanmaṇḍalamuttmam || neyārthaḥ | (gu| sa| pra| pṛ| 45)
 
-maNDaM sAraM lAti gRRihNAti svIkarotIti maNDalam . (gu| sa| pra| pRRi| 132)
+maṇḍaṃ sāraṃ lāti gṛhṇāti svīkarotīti maṇḍalam | (gu| sa| pra| pṛ| 132)
 
-tadeva maNDamityuktaM vastUnAM sAramuttamam .  
-tad gRRhNAti lAtIti sharIraM maNDalaM matam ..
+tadeva maṇḍamityuktaṃ vastūnāṃ sāramuttamam |  
+tad gṛhṇāti lātīti śarīraṃ maṇḍalaṃ matam ||
 
-saptatriMshanmahAnADIcakraM hi maNDalaM matam .  
-bodhicittaM mahAratnaM maNDalaM tattvamaNDAlam ..
+saptatriṃśanmahānāḍīcakraṃ hi maṇḍalaṃ matam |  
+bodhicittaṃ mahāratnaṃ maṇḍalaṃ tattvamaṇḍālam ||
 
-brahmAdInAM ca devAnAM niSpattirmaNDalAdataH . (va| ti| pRRi| 64-66)  
-sahajarUpametattu jinAnAM maNDalAdikam .. (. ti., pṛ. 68)
+brahmādīnāṃ ca devānāṃ niṣpattirmaṇḍalādataḥ | (va| ti| pṛ| 64-66)  
+sahajarūpametattu jinānāṃ maṇḍalādikam || (. ti., pṛ. 68)
 
 maṇḍalacakram
 

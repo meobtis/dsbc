@@ -462,27 +462,27 @@ mīmāṃsāmanaskāra adhimuktimanaskāreṇaiva; śeṣās trayas tattvamanask
 
 yaḥ śuddhabhūmikaḥ, prayoganiṣṭhāphalaś ca|
 
-(3.1.3.ad12-14) lakṣaṇapratisaṃvedī, ādhimokSikaH miimaaMsaamanaskaarash ca parij\~naamanaskaaraaH sheSaas trayaH prahaaNamanaskaaraaH prayoganiSThaaphalaH prahiiNe.
+(3.1.3.ad12-14) lakṣaṇapratisaṃvedī, ādhimokṣikaḥ mīmāṃsāmanaskāraś ca parijñāmanaskārāḥ śeṣās trayaḥ prahāṇamanaskārāḥ prayoganiṣṭhāphalaḥ prahīṇe.
 
-(3|1|3'd15-18) savikalpapratibimbaalambana eva miimaaMsaamanaskaaraH sheSaa ubhayathaa.
+(3.1.3.ad15-18) savikalpapratibimbālambana eva mīmāṃsāmanaskāraḥ śeṣā ubhayathā.
 
-vastuparyantaalambanaaH sarva eva. kaaryapariniSpattyaalambanaaH prathamena paryaayeNa sarve dvitiiyena prayoganiSThaaphala eva.
+vastuparyantālambanāḥ sarva eva. kāryapariniṣpattyālambanāḥ prathamena paryāyeṇa sarve dvitīyena prayoganiṣṭhāphala eva.
 
-(3|1|3'd19-24) adhimuktivicayamanaskaaro yas tatprathamaH so.a saMgRRihiitaH yaH
+(3.1.3.ad19-24) adhimuktivicayamanaskāro yas tatprathamaḥ so' saṃgṛhītaḥ yaḥ
 
-shamathapuurvakaH sa sarveSu. evaM prathamaupashamiko vipashyanaapuurvash ca veditavyaH. ekaaMshobhayaaMshabhaavitaaH SaT ubhayaaMshabhaavita eva prayoganiSThaaphalaH. saatatyamanaskaaraH satkRRityamanaskaarash ca sarveSu.
+śamathapūrvakaḥ sa sarveṣu. evaṃ prathamaupaśamiko vipaśyanāpūrvaś ca veditavyaḥ. ekāṃśobhayāṃśabhāvitāḥ ṣaṭ ubhayāṃśabhāvita eva prayoganiṣṭhāphalaḥ. sātatyamanaskāraḥ satkṛtyamanaskāraś ca sarveṣu.
 
-(3|1|3'd25-28) aanulomiko dvaabhyaaM prathamaabhyaam praatipakSikaH praavivekyaprayoganiSThaabhyaaM saMgRRihiito ratisaMgraahakaikadeshena ca. prasadaniiyo ratisaMgraahakasyaivaikadeshaH. prahaaNaaprahaaNapratyavekSaNaamanaskaareNa miimaaMsaamanaskaara eva saMgRRihitaH. prahaaNapratipakSaM nigamayyaitad() uktam anyais tu yathaayogaM veditavyam.
+(3.1.3.ad25-28) ānulomiko dvābhyāṃ prathamābhyām prātipakṣikaḥ prāvivekyaprayoganiṣṭhābhyāṃ saṃgṛhīto ratisaṃgrāhakaikadeśena ca. prasadanīyo ratisaṃgrāhakasyaivaikadeśaḥ. prahāṇāprahāṇapratyavekṣaṇāmanaskāreṇa mīmāṃsāmanaskāra eva saṃgṛhitaḥ. prahāṇapratipakṣaṃ nigamayyaitad() uktam anyais tu yathāyogaṃ veditavyam.
 
-(3|1|3'd29-32) balavaahano na kenacit. sacchhidrasaabhogavaahanau yaavad ratisaMgraahakeNa.
+(3.1.3.ad29-32) balavāhano na kenacit. sacchidrasābhogavāhanau yāvad ratisaṃgrāhakeṇa.
 
-svarasavaahanaH prayoganiSThaatatphalaabhyaam.
+svarasavāhanaḥ prayoganiṣṭhātatphalābhyām.
 
-(3|1|3'd33-36) vicayamanaskaaro lakSaNapratisaMvedinaa. adhyaatmasaMpiNDita aadhimokSikeNa. aavaraNavishodhanaH praavivekyaratisaMgraahakamiimaamsaaprayoganiSThaiH.
+(3.1.3.ad33-36) vicayamanaskāro lakṣaṇapratisaṃvedinā. adhyātmasaṃpiṇḍita ādhimokṣikeṇa. āvaraṇaviśodhanaḥ prāvivekyaratisaṃgrāhakamīmāmsāprayoganiṣṭhaiḥ.
 
-aashrayaniSpattigocaravishuddhaH prayoganiSThaaphalenaiva saMgRRihiitaH.
+āśrayaniṣpattigocaraviśuddhaḥ prayoganiṣṭhāphalenaiva saṃgṛhītaḥ.
 
-(3|1|3'd37-40)parapraṇītaḥ pratyātmādhigrahaś ca sarvaiḥ| udāro na kenacit| sarvatragaḥ prayoganiṣṭhāphalena yaḥ prathamaḥ; dvitīyas tu sarvaiḥ| lakṣaṇapratisaṃvedino
+(3.1.3.ad37-40)parapraṇītaḥ pratyātmādhigrahaś ca sarvaiḥ| udāro na kenacit| sarvatragaḥ prayoganiṣṭhāphalena yaḥ prathamaḥ; dvitīyas tu sarvaiḥ| lakṣaṇapratisaṃvedino
 
 yadi parapraṇītaḥ, tena parato ghoṣo'dhyātmaṃ ca yoniśomanaskāraḥ samāhitasya nidānam; atha pratyātmādhigrahaḥ, tena pūrvasaṃbhāra
 

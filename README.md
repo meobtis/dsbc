@@ -158,9 +158,10 @@ The files go to `texts/romanized/<category>/`, listed in [`texts/TRANSLITERATED.
 (`transliterated_from`, `transliteration`), and gives the book id as `<id>-iast`. Only Devanāgarī characters are
 transliterated (and each line is escaped again for Markdown), so the structure of the file is unchanged. Conventions: dandas `।` `॥` are written `|` `||` (not
 Aksharamukha's `.` `..`), and a nukta is dropped, because in Sanskrit texts it is a typing artefact (`स्फ़ुट` is
-*sphuṭa*, not "sfuṭa"; `ऱ` is *r*). `ळ` is written *ḻ*, as in DSBC's romanised books. To check that Aksharamukha follows the IAST of DSBC's own romanised editions, I compared it
-with the 338 books that exist in both scripts: the median agreement is 0.999 word for word, ignoring spelling of
-nasals and punctuation.
+*sphuṭa*, not "sfuṭa"; `ऱ` is *r*). `ळ` is written *ḻ*, as in DSBC's romanised books. To check that Aksharamukha follows the IAST of DSBC's own romanised editions, run
+`uv run python scripts/compare_translit.py`: over the 393 pairs of books with the same title in both scripts (books 1 to
+4 among them), the median agreement is 0.9996 word for word, ignoring spelling of nasals and punctuation; 360 pairs
+agree in 99% of words or more, and 13 in less than 95%.
 
 The project pins Python 3.12, because Aksharamukha 2.3 does not run on Python 3.14 or later.
 
@@ -270,6 +271,10 @@ Both commands work offline from `data/raw`, and running them again changes nothi
 - **Characters** ([`parser.py`](src/dsbc/parser.py)): three private-use characters of a legacy font are replaced
   (U+F141 by *m̐*, U+F157 by *r*, or *ṛ* between consonants, U+F148 by *k*), a double-encoded ellipsis is repaired and
   soft hyphens are resolved.
+- **Garbled readings** ([`data/repairs.json`](data/repairs.json)): in books 2 and 4 (Vaidya's editions of the
+  Avadānakalpalatā and the Divyāvadāna) *ġ* and a few garbled words are put right from GRETIL's e-text of the same
+  edition, each pair listed there with its evidence. Passages that DSBC's pages hold in ASCII (ITRANS) romanisation
+  (books 229, 480, 751, 752) are written in the script of the book ([`itrans.py`](src/dsbc/itrans.py)).
 - **Editorial angle brackets** such as `<na>` or `<adhivāsayet>` are text, not HTML, and are kept.
 - **Front matter**: `language: sa` and `buddhist: true` unless [`data/text_facts.json`](data/text_facts.json) says
   otherwise (`language: mixed` with `language_note`, `buddhist: false` with `buddhist_note`). Further keys where they
