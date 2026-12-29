@@ -43,7 +43,7 @@ Within the living Sanskrit Buddhist tradition of Nepal's Kathmandu Valley, short
 
 The *Dharmadhātunāmastavaḥ* opens with its title and consists of seven *anuṣṭubh* verses, each concluding with the refrain *namo 'stu te* ("homage to you"), with no narrative setting or named speaker.
 
-Across the seven verses, the speaker offers homage in sequence to the five Tathāgatas, the *dharmadhātu*, and Siddhivajra, pairing each with a seed syllable, a component or sphere, and iconographic or meditative qualities:
+Across the seven verses, the speaker offers homage in sequence to the five Tathāgatas, the *dharmadhātu*, and Siddhivajra, pairing each with a seed syllable, a component or sphere, and iconographic or contemplative qualities:
 
 - **Vairocana (verse 1):** Paired with the syllable *vaṃ*, Vairocana is addressed as Vajrasattva, seated steadily on the *vajra* seat (*vajrāsana*) and pervading the circle of water (*vāruṇamaṇḍala*).
 - **Akṣobhya (verse 2):** Paired with the syllable *a*, Akṣobhya has the primordial nature, pervades space, and shines with the brilliance of the sun and sapphire.

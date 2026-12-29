@@ -24,7 +24,7 @@ technical_details:
   Sponsor: University of the West
   Other Version: N/A
 english_title: Means of Accomplishing Hevajra
-summary: A Sanskrit tantric manual attributed to Saroruhavajra setting out the meditative visualisation of Hevajra in union with Nairātmyā amid an eight-goddess maṇḍala, together with preliminaries, empowerment, subtle-centre placement, mantra recitation, and bali offerings.
+summary: A Sanskrit tantric manual attributed to Saroruhavajra setting out the visualisation of Hevajra in union with Nairātmyā amid an eight-goddess maṇḍala, together with preliminaries, empowerment, subtle-centre placement, mantra recitation, and bali offerings.
 intro_updated: 2026-12-30
 ---
 
@@ -34,7 +34,7 @@ intro_updated: 2026-12-30
 
 ### Background
 
-The *Hevajrasādhanopāyikā* ("Means of Accomplishing Hevajra") is a Sanskrit ritual and meditation manual (*sādhana*) belonging to the *Hevajra Tantra* cycle and attributed to the Indian adept (*mahāsiddha*) Saroruhavajra, also known as Saroruha or Padmavajra.[^gerloff2017] Within Tibetan *Lamdré* ("Path and Result") histories—such as the classifications of Ngorchen Kunga Zangpo—Saroruhavajra's transmission is counted among the "six great chariot systems" (*shing rta'i srol chen po drug*) of *Hevajra* practice.[^gerloff2020] Ronald Davidson situates the emergence of the *Hevajra* cycle and these *siddha* traditions in north-eastern India around the late ninth and tenth centuries CE, showing how their manuals carried esoteric deity yoga from adept circles into broader Buddhist practice.[^davidson2002]
+The *Hevajrasādhanopāyikā* ("Means of Accomplishing Hevajra") is a Sanskrit ritual and visualisation manual (*sādhana*) belonging to the *Hevajra Tantra* cycle and attributed to the Indian adept (*mahāsiddha*) Saroruhavajra, also known as Saroruha or Padmavajra.[^gerloff2017] Within Tibetan *Lamdré* ("Path and Result") histories—such as the classifications of Ngorchen Kunga Zangpo—Saroruhavajra's transmission is counted among the "six great chariot systems" (*shing rta'i srol chen po drug*) of *Hevajra* practice.[^gerloff2020] Ronald Davidson situates the emergence of the *Hevajra* cycle and these *siddha* traditions in north-eastern India around the late ninth and tenth centuries CE, showing how their manuals carried esoteric deity yoga from adept circles into broader Buddhist practice.[^davidson2002]
 
 The text was translated into Tibetan and preserved in the Tanjur under the title *dPal dgyes pa rdo rje'i sgrub thabs* (Toh 1218), a translation associated with the early Tibetan transmitter Drogmi Śākya Yeshe ('Brog mi Lo tsā ba Śākya ye shes, 993–1050 CE), who brought the *Hevajra* teachings from India to Tibet.[^gerloff2020] In his text-critical study of the surviving Sanskrit and Tibetan works of this school, Torsten Gerloff places the lifetimes of Saroruhavajra and his Indian successors between the middle or late ninth century and the eleventh century CE.[^gerloff2017][^gerloff2020] Gerloff traces how Saroruhavajra's *sādhana* became the starting point for an extended commentarial literature, including Jālandharipāda's gloss *Vajrapradīpā* (Toh 1237), Bhadrapāda's *Dveṣavajrasādhana*, and Rāhulagupta's *Hevajraprakāśa* (Toh 1238), as well as Tibetan commentaries and outlines by early Sakya masters such as Sachen Kunga Nyingpo and Sönam Tsemo.[^gerloff2020]
 

@@ -35,9 +35,9 @@ intro_updated: 2026-12-30
 
 ### Background
 
-*Cakrasaṃvarastutiḥ* ("Praise of Cakrasaṃvara") is a short Sanskrit devotional hymn (*stuti*) belonging to the *Cakrasaṃvara* cycle of Yoginī Tantras. In his study of the root *Cakrasaṃvara Tantra* (*Śrīherukābhidhāna*), David B. Gray dates that tantra to roughly the late eighth or early ninth century CE and explains that its characteristic meditation technique is the body maṇḍala (*kāyamaṇḍala*), in which the practitioner maps a sacred geography of twenty-four pilgrimage sites (*pīṭha*) across India onto specific locations within the subtle body.[^gray2007]
+*Cakrasaṃvarastutiḥ* ("Praise of Cakrasaṃvara") is a short Sanskrit devotional hymn (*stuti*) belonging to the *Cakrasaṃvara* cycle of Yoginī Tantras. In his study of the root *Cakrasaṃvara Tantra* (*Śrīherukābhidhāna*), David B. Gray dates that tantra to roughly the late eighth or early ninth century CE and explains that its characteristic visualisation technique is the body maṇḍala (*kāyamaṇḍala*), in which the practitioner maps a sacred geography of twenty-four pilgrimage sites (*pīṭha*) across India onto specific locations within the subtle body.[^gray2007]
 
-Alexis Sanderson has shown that this twenty-four-site geography—together with much of the *Saṃvara* deity retinue and ritual framework—was adapted and redacted directly from earlier non-Buddhist Śaiva tantric scriptures such as the *Siddhayogeśvarīmata* and *Picumata*.[^sanderson1994] Short hymns like *Cakrasaṃvarastutiḥ* distil that deity array and somatic geography into liturgical verse for recitation in worship and meditation.
+Alexis Sanderson has shown that this twenty-four-site geography—together with much of the *Saṃvara* deity retinue and ritual framework—was adapted and redacted directly from earlier non-Buddhist Śaiva tantric scriptures such as the *Siddhayogeśvarīmata* and *Picumata*.[^sanderson1994] Short hymns like *Cakrasaṃvarastutiḥ* distil that deity array and somatic geography into liturgical verse for recitation in worship and contemplation.
 
 ### Summary
 

@@ -25,7 +25,7 @@ technical_details:
   Sponsor: University of the West
   Parallel Devanagari version: महामायासाधनम्
 english_title: The Sādhana of Mahāmāyā
-summary: A Sanskrit meditation manual for the Mahāmāyā maṇḍala, outlining preliminaries, three stages of focus (anādiyoga, maṇḍalarājāgrī, karmarājāgrī) in which the four directional ḍākinīs sing in Apabhraṃśa to arouse Heruka and Buddhaḍākinī, subtle bindu yoga, and mantra recitation.
+summary: A Sanskrit visualisation manual for the Mahāmāyā maṇḍala, outlining preliminaries, three stages of focus (anādiyoga, maṇḍalarājāgrī, karmarājāgrī) in which the four directional ḍākinīs sing in Apabhraṃśa to arouse Heruka and Buddhaḍākinī, subtle bindu yoga, and mantra recitation.
 intro_updated: 2026-12-30
 ---
 
@@ -35,9 +35,9 @@ intro_updated: 2026-12-30
 
 ### Background
 
-The *Mahāmāyāsādhanam* ("The Sādhana of Mahāmāyā") is a short meditation and ritual manual (*sādhana*) belonging to the cycle of the *Mahāmāyātantra* (Toh 425), a concise three-chapter *yoginītantra*—classified in Tibet as an Unexcelled Yoga Mother Tantra—centred on the four-faced, four-armed deity Mahāmāyā (a form of Heruka) embracing Buddhaḍākinī.
+The *Mahāmāyāsādhanam* ("The Sādhana of Mahāmāyā") is a short visualisation and ritual manual (*sādhana*) belonging to the cycle of the *Mahāmāyātantra* (Toh 425), a concise three-chapter *yoginītantra*—classified in Tibet as an Unexcelled Yoga Mother Tantra—centred on the four-faced, four-armed deity Mahāmāyā (a form of Heruka) embracing Buddhaḍākinī.
 
-Although the Sanskrit text circulated anonymously in the twelfth-century *Sādhanamālā* compendium and often accompanies Ratnākaraśānti's *Guṇavatī* commentary on the *Mahāmāyātantra*, its authorship was established through its Tibetan translation in the Tengyur (Toh 1643), where it is attributed to Ratnākaraśānti, the late tenth- to early eleventh-century scholar-master of Vikramaśīla.[^mori1993] Comparing the Sanskrit text with the Tibetan Tengyur version, Masahide Mori confirmed Ratnākaraśānti's authorship and showed how the manual distils the ritual and meditative framework of the *Mahāmāyātantra*.[^mori1993]
+Although the Sanskrit text circulated anonymously in the twelfth-century *Sādhanamālā* compendium and often accompanies Ratnākaraśānti's *Guṇavatī* commentary on the *Mahāmāyātantra*, its authorship was established through its Tibetan translation in the Tengyur (Toh 1643), where it is attributed to Ratnākaraśānti, the late tenth- to early eleventh-century scholar-master of Vikramaśīla.[^mori1993] Comparing the Sanskrit text with the Tibetan Tengyur version, Masahide Mori confirmed Ratnākaraśānti's authorship and showed how the manual distils the ritual and contemplative framework of the *Mahāmāyātantra*.[^mori1993]
 
 In a series of studies on late Indian esoteric Buddhism, Jishō Ōmi examined how Ratnākaraśānti interpreted the *Mahāmāyātantra* through his *Nirākāravāda* Yogācāra ("mind-only") philosophy.[^omi2009][^omi2022] Analysing the subtle "drop" (*bindu*) yoga and the contemplation of the garland of syllables (*akṣarapaṅkti*) that also structure this *sādhana*, Ōmi showed that Ratnākaraśānti understood the *bindu* not merely in physiological terms, but as mind itself—a subtle knowledge-sign of Vajradhara.[^omi2022][^omi2024] In Tibetan transmission histories, particularly within the Kagyu lineages, the broader *Mahāmāyā* cycle also became closely associated with the *mahāsiddha* Kukkuripa and dream-yoga practice.
 

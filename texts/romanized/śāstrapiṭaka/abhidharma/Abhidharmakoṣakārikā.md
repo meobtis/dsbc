@@ -33,7 +33,7 @@ technical_details:
     - सप्तमं कोशस्थानम्
     - अष्टमं कोशस्थानम्
 english_title: Treasury of the Abhidharma
-summary: Vasubandhu's verse treatise in eight chapters and 598 verses presenting the Kashmiri Vaibhāṣika system of Sarvāstivāda Abhidharma across components, faculties, worlds, action, latent tendencies, the path and persons, knowledge, and meditative attainments.
+summary: Vasubandhu's verse treatise in eight chapters and 598 verses presenting the Kashmiri Vaibhāṣika system of Sarvāstivāda Abhidharma across components, faculties, worlds, action, latent tendencies, the path and persons, knowledge, and mental attainments.
 parallels:
   - tradition: chinese
     ref: T 1560
@@ -65,7 +65,7 @@ The *Abhidharmakośa* contains 598 verses arranged across eight chapters (*kośa
 - **Latent tendencies (chapter 5, 70 verses):** Enumerates ninety-eight latent tendencies (*anuśaya*) across the three realms, analyses the five views (*dṛṣṭi*), notes the Vaibhāṣika position on the existence of past and future *dharmas*, describes secondary defilements, and traces how defilements are given up through seeing and cultivation.
 - **The path and persons (chapter 6, 79 verses):** Presents the four realisations (*āryasatya*), distinguishes conventional from ultimate truth, outlines the preliminary practices and four aids to penetration, traces the sixteen moments of the path of seeing and the subsequent path of cultivation, classifies trainees (*śaikṣa*) and *arhats*, and sets out the thirty-seven principles conducive to awakening.
 - **Knowledge (chapter 7, 56 verses):** Classifies the ten knowledges (*jñāna*), explains how they relate to the four realisations and the stages of the path, and describes the distinct qualities of a Buddha—such as the ten powers, four fearlessnesses, and three bases of awareness—together with the six experiential understandings (*abhijñā*).
-- **Meditative attainments (chapter 8, 43 verses):** Analyses the four form-realm mental dispositions (*dhyāna*), four formless attainments, cessation attainment, the four immeasurables (*apramāṇa*), eight liberations, and ten totalities. Vasubandhu closes (8.40–43) by stating that he has generally expounded the Abhidharma according to Kashmiri Vaibhāṣika reasoning—taking any mistake as his own fault—and urging seekers not to be heedless now that the Buddha and the elder witnesses have passed away.
+- **Mental attainments (chapter 8, 43 verses):** Analyses the four form-realm mental dispositions (*dhyāna*), four formless attainments, cessation attainment, the four immeasurables (*apramāṇa*), eight liberations, and ten totalities. Vasubandhu closes (8.40–43) by stating that he has generally expounded the Abhidharma according to Kashmiri Vaibhāṣika reasoning—taking any mistake as his own fault—and urging seekers not to be heedless now that the Buddha and the elder witnesses have passed away.
 
 ### About this edition
 

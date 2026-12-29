@@ -38,7 +38,7 @@ intro_updated: 2026-12-30
 
 *Bauddhadharme tathā purāṇeṣu karuṇā* is a modern comparative treatise in Sanskrit prose attributed to the Thai monastic scholar Phra Suntharnadhammathada. It brings together early Theravāda textual sources and the Purāṇic narrative tradition to examine how compassion (*karuṇā*) operates as a moral and contemplative ideal across both bodies of literature.
 
-On the Buddhist side, the treatise belongs to a stream of twentieth-century scholarship that pushed back against older Western portraits of early Buddhism as coldly individualistic. Harvey B. Aronson examined the early Pāli discourses and their commentaries to demonstrate that goodwill (*maitrī*), compassion (*karuṇā*), sympathetic joy, and equanimity are woven directly into both meditative progress and active concern for others.[^aronson1980]
+On the Buddhist side, the treatise belongs to a stream of twentieth-century scholarship that pushed back against older Western portraits of early Buddhism as coldly individualistic. Harvey B. Aronson examined the early Pāli discourses and their commentaries to demonstrate that goodwill (*maitrī*), compassion (*karuṇā*), sympathetic joy, and equanimity are woven directly into both mental progress and active concern for others.[^aronson1980]
 
 On the Purāṇic side, comparative ethical studies draw on a vast corpus of Sanskrit narrative literature. Ludo Rocher has traced how the eighteen Mahāpurāṇas grew out of earlier *itihāsa-purāṇa* traditions into encyclopaedic compendia that present cosmology, divine lineages, pilgrimage, devotion, and household duties in accessible verse for a wide audience.[^rocher1986]
 
