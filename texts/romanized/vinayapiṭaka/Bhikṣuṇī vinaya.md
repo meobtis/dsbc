@@ -642,7 +642,7 @@ yā puna bhikṣuṇīti| peyālaṃ| yāvad eṣā bhikṣuṇī avaśrutā ti 
 
 pārājiketi pāraṃ nāmocyate dharma-jñānaṃ| tato jīnā ojīnā saṃjīnā parihīṇā| tenāha pārājiketi|
 
-124\. evaṃ vistareṇa| sā eṣā bhikṣuṇī avaśrutā avaśrutasya puruṣasya upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇaparāmoṣaṇaṃ sādayati pārājikā bhavati| sā eṣā bhikṣuṇī avaśrutasya paṇḍakasya upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇaparāmoṣaṇaṃ sādayati pārājikā bhavati| sā eṣā bhikṣuṇī \<aśruśrutā> avaśrutā anavaśrutena paṇḍakena upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇa-parāmoṣaṇaṃ sādiyati thūl-accayam āsādyati| sā pi eṣā bhikṣuṇī avaśrutā anavaśrutena puruṣena upari jānumaṇḍalābhyām adho kakṣābhyām āmoṣaṇa-parāmoṣaṇaṃ sādiyati thūl-accayam āsādayati| sā eṣā bhikṣuṇī avaśrutā anavaśrutena paṇḍakena upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇaṃ parāmoṣaṇaṃ sādiyeya thūl-accayam āsādayati|
+124\. evaṃ vistareṇa| sā eṣā bhikṣuṇī avaśrutā avaśrutasya puruṣasya upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇaparāmoṣaṇaṃ sādayati pārājikā bhavati| sā eṣā bhikṣuṇī avaśrutasya paṇḍakasya upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇaparāmoṣaṇaṃ sādayati pārājikā bhavati| sā eṣā bhikṣuṇī ⟨aśruśrutā⟩ avaśrutā anavaśrutena paṇḍakena upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇa-parāmoṣaṇaṃ sādiyati thūl-accayam āsādyati| sā pi eṣā bhikṣuṇī avaśrutā anavaśrutena puruṣena upari jānumaṇḍalābhyām adho kakṣābhyām āmoṣaṇa-parāmoṣaṇaṃ sādiyati thūl-accayam āsādayati| sā eṣā bhikṣuṇī avaśrutā anavaśrutena paṇḍakena upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇaṃ parāmoṣaṇaṃ sādiyeya thūl-accayam āsādayati|
 
 sā eṣā bhikṣuṇī avaśrutā anavaśrutāya striyāya upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇa-parāmoṣaṇaṃ sādiya deśanā-gāmi-vinayā-tikramam āsādayati| sā eṣā bhikṣuṇī anavaśrutā avaśrutena puruṣeṇa upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇa-parāmoṣaṇaṃ sādiyati thūl' -accayam āsādayati| sā eṣā bhikṣuṇī anavaśrutā avaśrutena[paṇḍakena] upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇa-parāmoṣaṇaṃ sādiyati thūl' -accayaṃ āsādayati| sā eṣā bhikṣuṇī anavaśrutā avaśrutāya striyāya upari jānu-maṇḍalābhyām adho kakṣābhyām āmoṣaṇa-parāmoṣaṇaṃ sādayati deśanā-gāmi-vinayātikramam āsādayati| sā eṣā bhikṣuṇī anavaśrutā avaśrutena puruṣeṇa upari jānumaṇḍalābhyām adho kakṣābhyām āmoṣaṇa-parāmoṣaṇaṃ sādayati deśanā-gāmi vinayātikramam āsādayati|
 
@@ -684,15 +684,15 @@ unneti vardheti| tato devasikaṃ pakva-praheṇakam ānīyati| anuśamaṃ anu�
 
 tāya kukṣiḥ pratiladbhodaraṃ mahantī-bhūtaṃ| sā bhikṣuṇīhi niṣkāśīyati| tāyo dāni bhikṣuṇīyo āhaṃsuḥ| ārye kāli jānāsi tvam etāṃ āgārakehi parivrājakehi saha miśrībhūtāṃ| āha| jānāmi| evaṃ viropādāya āhaṃsuḥ| kim arthaṃ tvaṃ nārocesi| nā(na) jalpasi| paśyāmi yady aham ārocayiṣyaṃ| eṣā gṛhaṃ gamiṣyati| mama eṣa lābha-satkāro antarāhāyiṣyatīti|
 
-132\. etaṃ prakaraṇaṃ tāyo bhikṣuṇīyo \<bhikṣuṇīyo> mā (mahā) prajāpatīye gautamīye ārocayeṃsuḥ| mahāprajāpatī gautamī bhagavato ārocayati| bhagavān āha| śabdāpayatha kāliṃ| sā śabdāpitā| tad eva sarvaṃ bhagavān vistareṇa pṛcchati| āha| āma bhagavan| bhagavān āha| duṣkṛtaṃ te kāli| asti nāma tvaṃ kāli jānantī bhikṣuṇīṃ duṣṭhullāpattim āpanāṃ praticchādesi| yāvan naiṣa kāli dharmo naiṣa vinayo| yāvad bhagavān mahāprajāpatīṃ gautamīm āmantrayati| sannipātaya gautami bhikṣuṇīyo yāvatikā bhikṣuṇīyo vaiśālīn nagarīm upaniśritya viharanti| yāvac chikṣāpadaṃ prajñaptaṃ|
+132\. etaṃ prakaraṇaṃ tāyo bhikṣuṇīyo ⟨bhikṣuṇīyo⟩ mā (mahā) prajāpatīye gautamīye ārocayeṃsuḥ| mahāprajāpatī gautamī bhagavato ārocayati| bhagavān āha| śabdāpayatha kāliṃ| sā śabdāpitā| tad eva sarvaṃ bhagavān vistareṇa pṛcchati| āha| āma bhagavan| bhagavān āha| duṣkṛtaṃ te kāli| asti nāma tvaṃ kāli jānantī bhikṣuṇīṃ duṣṭhullāpattim āpanāṃ praticchādesi| yāvan naiṣa kāli dharmo naiṣa vinayo| yāvad bhagavān mahāprajāpatīṃ gautamīm āmantrayati| sannipātaya gautami bhikṣuṇīyo yāvatikā bhikṣuṇīyo vaiśālīn nagarīm upaniśritya viharanti| yāvac chikṣāpadaṃ prajñaptaṃ|
 
 yā puna bhikṣuṇī jānanti (ntī) bhikṣuṇīṃ duṣṭhullām āpattiṃ kṛtām adhyācīrṇāṃ chādeya| sā na pareṣām ārocayati kuv-ege mahā-jane saṃgha-madhye| yadā sā bhikṣuṇī bhikṣuṇīhi cyutā bhavati mṛtā niṣaṇṇā avasaṇṇā avakrāntā imasmād dharma-vinayād| atha sā bhikṣuṇīnām evam vadeya| ājñāpani (ājñāsi) vatāham ārye itthan-nāmāye bhikṣuṇīye duṣṭhullā-m-āpatti kṛtā-m-adhyācīrṇā| sāhaṃ na pareṣām ārocayeyaṃ| kin ti imāye vā(mā)pare jānantū ti| iyaṃ bhikṣuṇī pārājikā bhavati||
 
-yā puna bhikṣuṇīti upasampannā| peyālaṃ| jānantīti svayam vā jāneya parato vā śruṇeya ākāravantena darśanena śravaṇena| duṣṭhullām āpattiṃ ti duṣṭhullā-nāma aṣṭānām anyatarānyatarā kṛtā\<ni> adhyācīrṇā| sā na pareṣām āroceya iti na kathayet| kuve ege ti ekāye| mahā-jane ti dvinnām trayāṇāṃ| saṃgha-madhyti paripūrṇa-saṃghasya|
+yā puna bhikṣuṇīti upasampannā| peyālaṃ| jānantīti svayam vā jāneya parato vā śruṇeya ākāravantena darśanena śravaṇena| duṣṭhullām āpattiṃ ti duṣṭhullā-nāma aṣṭānām anyatarānyatarā kṛtā⟨ni⟩ adhyācīrṇā| sā na pareṣām āroceya iti na kathayet| kuve ege ti ekāye| mahā-jane ti dvinnām trayāṇāṃ| saṃgha-madhyti paripūrṇa-saṃghasya|
 
 cyutā ti cyutā bhoti brahmacaryāto| mṛtā ti kāla-gatā| niṣaṇṇā avasaṇṇā ti gṛhiṇī-bhāvaṅ gatā| avakrāntā imasmād dharma-vinayād iti anyatīrthikāyatanaṃ saṃkrāntā| atha sā bhikṣuṇī bhikṣuṇīnāṃ evaṃ vadeyā| ājñāsi vatāhaṃ ārye itthan-nāmāye bhikṣuṇīye duṣṭhulā (llā)-m-āpattiḥ kṛtā-m-adhyācīrṇāṃ(rṇā)| chāye| sāhaṃ na pareṣām ārocaye| kin ti imāye māpare a(jā)nantū ti| iyam pi bhikṣuṇī pārājikā bhavati| pāran nāma vuccati dharma-jñānaṃ| peyālaṃ| yāvat prajñaptiḥ|
 
-133\. sā eṣā bhikṣuṇī paśyati bhikṣuṇīṃ aruṇodgate duṣṭhullām āpattim āpadyantīṃ| no tu cchādanā-cittaṃ pratilabhate| sūryasyodgamana-kāla-samaye chādanācittaṃ pratilabhitvā aruṇa-m-udghāte ti iyaṃ bhikṣuṇī pārājikā bhavati| evaṃ do kālikā aṣṭa parivartā kartavyāḥ| yathā bhikṣu-vinaye chādanāyāṃ| sā eṣā bhikṣuṇī bhikṣuṇīṃ paśyati duṣṭhullām āpattim adhyācarantīṃ| tāya dāni aparāya ārocayitavyaṃ| atha sā bhoti antevāsiṇī vā sārdha-vihāriṇī vā paśyati| yadi ārocayiṣyāmi idānīṃ bhikṣuṇīhi niskāsiṣyatīti anunaya-sambandhena\<cha> chādeti pārājikā bhoti| sā eṣā bhikṣuṇī paśyati aparāṃ bhikṣuṇīṃ āpattim āpadyantīṃ|
+133\. sā eṣā bhikṣuṇī paśyati bhikṣuṇīṃ aruṇodgate duṣṭhullām āpattim āpadyantīṃ| no tu cchādanā-cittaṃ pratilabhate| sūryasyodgamana-kāla-samaye chādanācittaṃ pratilabhitvā aruṇa-m-udghāte ti iyaṃ bhikṣuṇī pārājikā bhavati| evaṃ do kālikā aṣṭa parivartā kartavyāḥ| yathā bhikṣu-vinaye chādanāyāṃ| sā eṣā bhikṣuṇī bhikṣuṇīṃ paśyati duṣṭhullām āpattim adhyācarantīṃ| tāya dāni aparāya ārocayitavyaṃ| atha sā bhoti antevāsiṇī vā sārdha-vihāriṇī vā paśyati| yadi ārocayiṣyāmi idānīṃ bhikṣuṇīhi niskāsiṣyatīti anunaya-sambandhena⟨cha⟩ chādeti pārājikā bhoti| sā eṣā bhikṣuṇī paśyati aparāṃ bhikṣuṇīṃ āpattim āpadyantīṃ|
 
 sā dāni aparāya āroceti dṛṣṭā mayā itthan-nāmā bhikṣuṇī duṣṭhulā(llā)m āpattim adhyācarantī| ahaṃ paśyāmi yadi ārocayiṣyatīti dānī bhikṣuṇīhi nirdhāvayiṣyatīti mayā pi cchāditaṃ| sā pi paśyati yadi aham ārocayiṣyaṃ ubhaye nirdhāra(va)yiṣyantīti cchādeti| sā pi pārajikā bhavati| i(e)vaṃ yattikāyo cchādenti sarvāyo pārājikā bhonti| eṣā bhikṣuṇī bhikṣuṇīṃ paśyati duṣṭhullām āpattim āpadyantīṃ| sā aparān āroceti| itthan-nāmā bhikṣuṇī duṣṭhullām āpattim āpannā| sā dān āha| pāpaṃ kṛtan tvayā mama ārocayantīya| mā aparāye pi ārocayiṣyasīti thūl'-accyam āsādayati| sā eṣā bhikṣuṇī paśyati bhikṣuṇīṃ duṣthullām āpattim adhyācarantīṃ| tāya aparāye ārocayitavyaṃ| atha dāni sā bhoti raudrā vā sāhasa-kārā paśyati| mā se jīvitāntarāyaṃ vā brahmacaryāntarāyam vā kariṣyatīti upekṣā partilabhati an-āpattiḥ| tena bhagavān āha|
 
@@ -753,7 +753,7 @@ saṃghātiśeṣa-dharma 2
 amulakaḥ  
 dve abhūte tathaiva kartavyā yathā bhikṣūṇāṃ| yāvat tena bhagavān āha|
 
-yā puna bhikṣuṇī\<ye> duṣṭād doṣāt kupitā anātta-manā śuddhāṃ bhikṣuṇīm an-āpattikāṃ amūlakena pārājikena dharmeṇānudhvaṃsayo(ye) apy eva nām' enā(āṃ) brahmacaryāto cyāveyan ti sā tad apareṇa samayena samanugrāhiyamāṇe(ṇā) vā asamanubhāṣiyamānā vā amūlakam etam adhikaraṇam bhavati bhikṣuṇī ca doṣe pratiṣṭhihati doṣā avacāmīti ayam pi varge prathamāpattiko saṃghātiśeṣo yāvat|
+yā puna bhikṣuṇī⟨ye⟩ duṣṭād doṣāt kupitā anātta-manā śuddhāṃ bhikṣuṇīm an-āpattikāṃ amūlakena pārājikena dharmeṇānudhvaṃsayo(ye) apy eva nām' enā(āṃ) brahmacaryāto cyāveyan ti sā tad apareṇa samayena samanugrāhiyamāṇe(ṇā) vā asamanubhāṣiyamānā vā amūlakam etam adhikaraṇam bhavati bhikṣuṇī ca doṣe pratiṣṭhihati doṣā avacāmīti ayam pi varge prathamāpattiko saṃghātiśeṣo yāvat|
 
 leśa-mātrakaṃ
 
@@ -765,7 +765,7 @@ saṃghātiśeṣa-dharma 4
 
 ussaya-vādā
 
-139.bhagavāñ chrāvastīyaṃ viharati| taṃ[hi] dāni bhikṣuṇīvihāro ca tīrthika-śayyā ca| ka(kan)thāntarikā| \<sā> sā kanthā patitā| taṃhi dāni bhikṣuṇī-vihāre| sthūla-nandā nāma bhikṣuṇī āvāsikinī| sā dān āha| tīrthikāḥ (kā) karothaitāṃ kanthāṃ| yūyaṃ āhrīka-anapatrā-piṇo hrī-r-apatrāpya nipannāḥ| āryamiśrikāḥ hrī-r-apatrāpya sampannāḥ kāle ca vikāle ca marmāṃ praviśantāṃ niṣkrāmantāṃ dṛṣṭvā bhaviṣyati cittasyopakleśo| te dān āhaṃsuḥ| ayaṃ varṣā-rātro yadā varṣā nirgatā bhaviṣyanti tadā kariṣyāmaḥ| sā dān āha| idānīm eva karotha| te na kurvanti| sā dāni ākrośati bhraṣṭāyuḥ(yūḥ) naṣṭāyuḥ(yuḥ) bhagnāśā surā-bhraṣṭā [(yāna)]-gardabhāḥ(bhā) na kariṣyatha| katham nagnāḥ| āhrīka-anopatrāpiṇo hrī-r-apatrāpya vipannā mithyā-dṛṣṭikā vinipātitāḥ| karothaitāṃ kanthāṃ| te dān āhaṃsuḥ iti-kitikāya dhīte va[ḍa]-ḍiṅgara-puṣṭe śramaṇiko(ke) yadi marasi na karoma etāṃ kanthāṃ|
+139.bhagavāñ chrāvastīyaṃ viharati| taṃ[hi] dāni bhikṣuṇīvihāro ca tīrthika-śayyā ca| ka(kan)thāntarikā| ⟨sā⟩ sā kanthā patitā| taṃhi dāni bhikṣuṇī-vihāre| sthūla-nandā nāma bhikṣuṇī āvāsikinī| sā dān āha| tīrthikāḥ (kā) karothaitāṃ kanthāṃ| yūyaṃ āhrīka-anapatrā-piṇo hrī-r-apatrāpya nipannāḥ| āryamiśrikāḥ hrī-r-apatrāpya sampannāḥ kāle ca vikāle ca marmāṃ praviśantāṃ niṣkrāmantāṃ dṛṣṭvā bhaviṣyati cittasyopakleśo| te dān āhaṃsuḥ| ayaṃ varṣā-rātro yadā varṣā nirgatā bhaviṣyanti tadā kariṣyāmaḥ| sā dān āha| idānīm eva karotha| te na kurvanti| sā dāni ākrośati bhraṣṭāyuḥ(yūḥ) naṣṭāyuḥ(yuḥ) bhagnāśā surā-bhraṣṭā [(yāna)]-gardabhāḥ(bhā) na kariṣyatha| katham nagnāḥ| āhrīka-anopatrāpiṇo hrī-r-apatrāpya vipannā mithyā-dṛṣṭikā vinipātitāḥ| karothaitāṃ kanthāṃ| te dān āhaṃsuḥ iti-kitikāya dhīte va[ḍa]-ḍiṅgara-puṣṭe śramaṇiko(ke) yadi marasi na karoma etāṃ kanthāṃ|
 
 140\. tāya dāni gatvā āsane niveditaṃ| etad eva sarvam ārocayitvāha dīrghāyu yathā sā kanthā kriyate tathā karotha| āsanikā śrāddhā prasannā| te dān āhaṃsuḥ śabdāpayatha miśra-sthān| te dāni śabdāpitāḥ| te āsanikā āhaṃsuḥ| he iti-kitikāya putrāḥ tīrthinagnāḥ surā-bhrastāḥ(ṣṭā) yāna-gardabhāḥ mithyādṛṣṭīka vinipātitāḥ| gacchatha tāṃ kanthāṃ karotha| yūyam ahrīkā anotrāpiṇo āryamiśrikā hrī-r-apatrāpya sampannāḥ| teṣāṃ yuṣmākaṃ kāle ca vikāle ca niṣkrā[ma] ntāṃ [(praviśantāṃ)] dṛṣṭvā āryamiśrikāṇāṃ brahmacāriṇīnāṃ bhaviṣyati cittasyānyathātvaṃ tehi dāni āsanikehi niyuktāḥ akāmakā kāryante| te divasato kanthām utthāpayanti|
 
@@ -902,8 +902,8 @@ kākolūkās tathā vṛkāḥ|
 aṅga-m-aṅgāni khādanti  
 śmaśāne bahu-bhīṣaṇe|| [11]||
 
-< yatra gṛdhrā śṛgālāś ca  
-kākolūkās tathā vṛkāḥ>|  
+⟨ yatra gṛdhrā śṛgālāś ca  
+kākolūkās tathā vṛkāḥ⟩|  
 astrān ādāya gacchanti  
 śmaśāne kiṃ kariṣyatha|| [12]||
 
@@ -1352,7 +1352,7 @@ duṣkṛtaṃ te kāli| evan nāma tvaṃ jānantī vadhyāṃ viditāṃ jñā
 
 te dāni tīrthikā durākhyātā adharmāṇāḥ| taṇḍulodakañ ca pibanti| sthālī-dhovanañ ca pibanti| nagnā a-hrīkā an-otrāpiṇo istri-kāmā pi dūṣenti| sā strī bhikṣuṇīnām āha| moha bhāginī asmākaṃ pravrajyā gartasmi patitā| nirayasmi patitā| prapātasmi patitā| uttarayātha māṃ| anukampayatha māṃ| uddharatha māṃ| anukampayatha māṃ| pravrājetha māṃ| tā dāni necchanti| sā dāni mahāprajāpatīye gautamīye allīnā| mahāprajāpatī gautamī ca bhagavato āroceti| bhagavān āha| labhyā| yas tatrāvarṇaḥ sa tīrthikeṣu gataḥ| atha khalu bhagavān mahāprajāpatīṃ gautamīm āmantrayati| sannipātaya gautami tāvat paryavadātāni bhaviṣyanti|
 
-yā puna bhikṣuṇī jānantī vadhyāṃ viditāṃ jñāti-daṇḍa-prāptām upasthāpayed anyatra samaye| \<tatrāyaṃ samaye> tatrāyaṃ samayaḥ anya-tīrthika-pūrvā bhavati| ayam pi dharmo prathamāpattiko saṃghātiśeṣo|
+yā puna bhikṣuṇī jānantī vadhyāṃ viditāṃ jñāti-daṇḍa-prāptām upasthāpayed anyatra samaye| ⟨tatrāyaṃ samaye⟩ tatrāyaṃ samayaḥ anya-tīrthika-pūrvā bhavati| ayam pi dharmo prathamāpattiko saṃghātiśeṣo|
 
 162\. yā puna bhikṣuṇīti upasampannā| jānantīti svayam vā jāneya parato vā śruṇeya| vadhyām iti ghātyāṃ| viditān ti ubhayato jñāti-saṃghasya mātṛ-pakṣasya pitṛ-pakṣasya ca|
 
@@ -1928,7 +1928,7 @@ pāratrikaṃ sunihitaṃ avaikalyatā hṛṣṭā|
 bhavāmi muditā [---] dattvā ṛṣisya āhāraṃ| [11]||
 
 ito cyavitvā upapadyiṣyāmi (ṣyaṃ ) nandane ramye  
-tatra pravicāriṣyaṃ deva-gaṇa-samākule| \<ramye>||
+tatra pravicāriṣyaṃ deva-gaṇa-samākule| ⟨ramye⟩||
 
 bhaktaṃ samaye dānaṃ dattaṃ mayā  
 suvihitasya duḥkha-prahāṇāya|| [12]||

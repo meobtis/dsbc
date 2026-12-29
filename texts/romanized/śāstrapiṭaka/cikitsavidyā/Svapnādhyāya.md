@@ -69,7 +69,7 @@ svapnādhyāyaṃ pravakṣyāmi bṛhaspativinirmitaṃ|
 
 yena vijñāyate puṃsāṃ svapneṣu ca śubhāśubhaṃ||1||
 
-svapnas tu prathame \<yāme> samvatsaraphalapradaḥ|
+svapnas tu prathame ⟨yāme⟩ samvatsaraphalapradaḥ|
 
 dvitīye tv aṣṭabhir māsai(r māsais tri)bhis tṛtīyake ||2||
 
@@ -77,7 +77,7 @@ caturbhis tu caturthe syāt phalaṃ suniyataṃ nṛṇāṃ|
 
 aruṇodayavelāyāṃ daśāhena phalaṃ bhavet||3||
 
-śastraprahāra<ḥ> kṛmipūrṇadeho raṇacyuto gātraviśo(dhanaṃ) ca|
+śastraprahāra⟨ḥ⟩ kṛmipūrṇadeho raṇacyuto gātraviśo(dhanaṃ) ca|
 
 viṣṭhānulepo rudhirasrutiṣ ca svapneṣv  
 agamyāgamanaṃ ca dhānyaṃ||4||
@@ -101,12 +101,12 @@ jalaṃ|
 
 api dāsakule jātaḥ so'pi rājā bhavi(ṣyati) ||8||
 
-dīpam anna<ṃ> phala<ṃ> kanyā<ṃ> chattraṃ rathaṃ dhvajaṃ|
+dīpam anna⟨ṃ⟩ phala⟨ṃ⟩ kanyā⟨ṃ⟩ chattraṃ rathaṃ dhvajaṃ|
 
 yas tu paśyati svapnānte tāny eva labhate  
 dhruvaṃ||9||
 
-mānuṣāṇi \<ca> māṃsāni svapnānte yas tu bhakṣayet|
+mānuṣāṇi ⟨ca⟩ māṃsāni svapnānte yas tu bhakṣayet|
 
 pāde pañcaśataṃ (lābhaḥ) sahasraṃ bāhubhakṣaṇe||10||
 
@@ -140,21 +140,21 @@ dantā yasya viśīryante uttiṣṭhanti patanti ca|
 bandhunāśo bhavet tasya apatyaṃ ca  
 vinaśyati||16||
 
-abhyaṅgatas tu tailena medasā\<ca> ghṛtena ca|
+abhyaṅgatas tu tailena medasā⟨ca⟩ ghṛtena ca|
 
 vyādhiṃ tasya vinirdiśet||17||
 
 raktāmbaradharo bhūto nīyate dhakṣināṃ diśaṃ|
 
-kṛṣṇanāryā kare gṛhya mṛtyu<ṃ> tasya vinirdiśet||18||
+kṛṣṇanāryā kare gṛhya mṛtyu⟨ṃ⟩ tasya vinirdiśet||18||
 
 raktāmbaradharāṃ nārīṃ raktagandhānulepitāṃ|
 
-avagūhati yaḥ svapne tasya rātrir a\<pa>ścimā||19||
+avagūhati yaḥ svapne tasya rātrir a⟨pa⟩ścimā||19||
 
 śuklāmbaradharāṃ nārīṃ śuklagandhānulepitāṃ|
 
-avagūhati yaḥ svapne tasya śrī<ḥ> sarvatomukhī||20||
+avagūhati yaḥ svapne tasya śrī⟨ḥ⟩ sarvatomukhī||20||
 
 rātrau suptas tu yaḥ kaś cij jalokābhis tu  
 daśyate|
@@ -163,7 +163,7 @@ kanyā tu jāyate tasya nātra kāryavicāraṇā||21||
 
 abhidravanti yaṃ svapne śṛṅgiṇo daṃṣṭriṇo'pi vā
 
-vānaro vā\<va>rāho \<vā> bhaved rājakulād bhayaṃ||22||
+vānaro vā⟨va⟩rāho ⟨vā⟩ bhaved rājakulād bhayaṃ||22||
 
 ādityamaṇḍalaṃ svapne candraṃ vā yadi paśyati|
 
@@ -184,7 +184,7 @@ raktaṃ pibati yaḥ svapne surām vāpi kathañcana|
 
 brāḥmaṇo labhate vidhyām itaro labhate dhanaṃ||26||
 
-kṣīraṃ pi\<bati> yaḥ svapne saphenaṃ dohinīgataṃ|
+kṣīraṃ pi⟨bati⟩ yaḥ svapne saphenaṃ dohinīgataṃ|
 
 somapānaṃ bhavet tasya anyāṃ vā bhūtim  
 ādiśet||27||

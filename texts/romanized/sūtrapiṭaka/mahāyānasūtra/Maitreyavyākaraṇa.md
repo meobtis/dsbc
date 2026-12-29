@@ -211,10 +211,10 @@ cintayiṣyati dharmmātmā duḥkhitā khalv iyaṁ prajā|| (47)
 brahmasvaro mahāghoṣo hemavarṇṇo mahādyutiḥ|  
 viśālacakṣuḥ pīnāṁsaḥ padmapatranibhekṣaṇaḥ|| (48)
 
-aśī<\<ta>>hastam ucchrayas tasya kāyo bhaviṣyati|  
+aśī⟨⟨ta⟩⟩hastam ucchrayas tasya kāyo bhaviṣyati|  
 vistaraṁ viṅśahastāni tato (')rddham mukhaṁ maṇḍalaṁ|| (49)
 
-aśītibhiś catu\<r>bhiś ca sahasraiḥ saṁpuraskṛtaḥ|  
+aśītibhiś catu⟨r⟩bhiś ca sahasraiḥ saṁpuraskṛtaḥ|  
 māṇavānāṁ sa maitreyo mantrān adhyāpayiṣyati|| (50)
 
 tataḥ saṁkho mahārājā yūpam ucchrāpayiṣyati|  
@@ -234,8 +234,8 @@ vimocayeyaṁ janatāṁ vyādhi mṛtyujarābhyāt|| aśītibhiś caturbhiś ca
 niḥkramiṣyati maitreyaḥ pravrajyām agrapudgalaḥ|  
 nāgavṛkṣas tadā tasya bodhivṛkṣo bhaviṣyati|| (56)
 
-pañcāśadyojanās tasya ūrddhva[ṁ] śākhāḥ samudgatāḥ <|  
-\> ṣaṭkrośaviṭapānyāni vivṛtāni samantataḥ|| (57)
+pañcāśadyojanās tasya ūrddhva[ṁ] śākhāḥ samudgatāḥ ⟨|  
+⟩ ṣaṭkrośaviṭapānyāni vivṛtāni samantataḥ|| (57)
 
 tasya mūle niṣaṇṇo (')sau maitreyo dvipadottamaḥ|  
 anuttarāṁ śivāṁ bodhiṁ jitvā mārān avāpsyati|| (58)
@@ -267,14 +267,14 @@ pravrajiṣyati dharmmātmā sahasraiḥ parivāritaḥ|| (66)
 strīratnam atha saṁkhasya viśākhā nāma viśrutā|  
 aśītyā ca caturbhiś ca sahasraiḥ saṁpuraskṛtā|| (67)
 
-nārī ma bhi<<ḥ saha>> niṣkramya pravrajyām upayāsyati|  
+nārī ma bhi⟨⟨ḥ saha⟩⟩ niṣkramya pravrajyām upayāsyati|  
 prāṇināṁ tatra samaye sahasrāṇi śatāni ca|| (68)
 
 pravrajyām upayāsyanti maitreyasyānuśāsane|  
 tataḥ kāruṇikaḥ śāstā maitreyo dvipadottamaḥ|| (69)
 
 samitiṁ vyavalokyātha idam arthaṁ pravakṣyati|  
-sarvve te śākyasiṁhena muniśreṣṭhe\<na> tāyinā|| (70)
+sarvve te śākyasiṁhena muniśreṣṭhe⟨na⟩ tāyinā|| (70)
 
 arthato lokanāthena spṛṣṭāḥ saddharmmadhātunā|  
 ropitā mokṣamārggeva nikṣiptā mama śāsane|| (71)
@@ -285,12 +285,12 @@ kṛtvā śākyamuneḥ pūjām āgatā mama śāsane|| (72)
 kuṁkumodakasekena candanena vilepanam|  
 kṛtvā śākyamuneḥ stūpe āgatā mama śāsane|| (73)
 
-datvā saṁghāya dānāni cīvaraṁ pānabhojanaṁ <|  
-\> vicitraṁ glānabhaiṣajyam āgatā mama śāsane|| (74)
+datvā saṁghāya dānāni cīvaraṁ pānabhojanaṁ ⟨|  
+⟩ vicitraṁ glānabhaiṣajyam āgatā mama śāsane|| (74)
 
-buddhaṁ dharmmañ ca saṁghañ ca gatvā tu śaraṇatrayaṁ sadā| kṛtvā kuśalaṁ karmma āgatā mama śāsane|| (75) śikṣāpadāṁ samādāya śākyasiṁha<\<sya>> śāsane|| pratipālya yathābhūtam āgatā mama śāsane <|| > (76) caturddaśīṁ pañcadaśīṁ pakṣasyehāṣṭamīn tathā|
+buddhaṁ dharmmañ ca saṁghañ ca gatvā tu śaraṇatrayaṁ sadā| kṛtvā kuśalaṁ karmma āgatā mama śāsane|| (75) śikṣāpadāṁ samādāya śākyasiṁha⟨⟨sya⟩⟩ śāsane|| pratipālya yathābhūtam āgatā mama śāsane ⟨|| ⟩ (76) caturddaśīṁ pañcadaśīṁ pakṣasyehāṣṭamīn tathā|
 
-prātihārakapa<\<kṣa>>ñ ca aṣṭāṅgaṁ susamāhitāḥ|  
+prātihārakapa⟨⟨kṣa⟩⟩ñ ca aṣṭāṅgaṁ susamāhitāḥ|  
 upavāsam upoṣitvā āgatā mama śāsane|| (77)
 
 tenaiva preritāḥ sarvve mamāpy ete pratīcchitāḥ|  
@@ -341,7 +341,7 @@ namas te puruṣājanya namas te puruṣottama || (92)
 anukampasva janatāṁ bhagavān agrapudgala|  
 śuddhāvāsasahasraiś ca bahubhiḥ parivāritaḥ|| (93)
 
-pravekṣate ketumatī<ṁ> maitreyo lokanandanaḥ|  
+pravekṣate ketumatī⟨ṁ⟩ maitreyo lokanandanaḥ|  
 brāhme ṇe naparivāreṇa brahmāś caiva puraskṛtaḥ|| (94)
 
 kathayiṣyati saddharmmaṁ brahmaghoṣam udīrayan|  

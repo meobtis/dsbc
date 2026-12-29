@@ -139,7 +139,7 @@ tatra sārvakarmikakalaśasya lakṣaṇam | garbho vṛttenonapañcāśanmātri
 
 3-3-4 (Meditation)
 
-tad anu tīrthāmbupañcaratnauṣadhīvrīhigandhagarbhān vilasatpallavānanān samālyavastrāmbarakandharān dhvajātapatrasuvarṇatilakadvinetrālaktakayajñopavītair upaśobhitān lājākṣata kusumbhaphalinīpūgaparipūritodarān navīnadarbhakṛtakuṇḍalāsanasthān sārvakarmikamantrādhiṣṭhitadūrvākundāpatitagomayasitasarṣapaiḥ kṛtarakṣān <\<adhivāsayet>>|
+tad anu tīrthāmbupañcaratnauṣadhīvrīhigandhagarbhān vilasatpallavānanān samālyavastrāmbarakandharān dhvajātapatrasuvarṇatilakadvinetrālaktakayajñopavītair upaśobhitān lājākṣata kusumbhaphalinīpūgaparipūritodarān navīnadarbhakṛtakuṇḍalāsanasthān sārvakarmikamantrādhiṣṭhitadūrvākundāpatitagomayasitasarṣapaiḥ kṛtarakṣān ⟨⟨adhivāsayet⟩⟩|
 
 tatra samāhitaḥ sann ācāryo jhaṭiti vaṁkārapariṇatanānāratnamayaṁ kalaśam ākārajaśukladharmodayāntarasthaṁ vibhāvya, tad anu svasvabījacihnapariṇāmena svasvadevatāṁ vicintya svahṛdbījamayūkhāṅkuśair jñānasattvam ānīya purato dṛṣṭvā pādyācamanādikaṁ ca dadyāt | tac ca samayasattve praveśya mahārāgeṇa dravībhūya bodhicittarūpāmṛtībhūtaṁ cintayet | cihne ca samayadevatāṁ jñānadevatayaikībhūtāṁ cintayet | tato vajrāsaktapuṣpamālāntaṁ pañcasūtraṁ vajraghaṇṭāsahitavāmamuṣṭyā gṛhītvā
 
@@ -193,25 +193,25 @@ tato maṇḍaleśayogavān ācārya ākāśe sarvatathāgatān avalambya saṁp
 
 tad anu ākāśasthapañcatathāgatahṛdayeṣu vuṁkārādibījaniṣpannāni jñānasūtrāṇi raśmimayāni dṛṣṭvā,
 
-oṁ āḥ śāśvata vajrasūtraṁ me prayaccha hūṁ <1>
+oṁ āḥ śāśvata vajrasūtraṁ me prayaccha hūṁ ⟨1⟩
 
 ity anena mahāvairocanaṁ prārthayet | evam,
 
-oṁ āḥ ratneśa vajrasūtraṁ me prayaccha hūṁ <2>
+oṁ āḥ ratneśa vajrasūtraṁ me prayaccha hūṁ ⟨2⟩
 
-oṁ āḥ amiteśa vajrasūtraṁ me prayaccha hūṁ <3>
+oṁ āḥ amiteśa vajrasūtraṁ me prayaccha hūṁ ⟨3⟩
 
-oṁ āḥ amogheśa vajrasūtraṁ me prayaccha hūṁ <4>
+oṁ āḥ amogheśa vajrasūtraṁ me prayaccha hūṁ ⟨4⟩
 
-oṁ āḥ citteśa vajrasūtraṁ me prayaccha hūṁ <5>
+oṁ āḥ citteśa vajrasūtraṁ me prayaccha hūṁ ⟨5⟩
 
-ity anena <\<ratnaśādīn>> prārthayet |
+ity anena ⟨⟨ratnaśādīn⟩⟩ prārthayet |
 
 3-5-3 sūtrāṇi pañcaviṁśatyā bheditāni
 
 jato jaḥkārapītacandrasūryasvarūpacakṣurdvayaḥ
 
-oṁ dīptadṛṣṭyaṅkuśi jaḥ <6>
+oṁ dīptadṛṣṭyaṅkuśi jaḥ ⟨6⟩
 
 ity uccārya pradrutapracalaccakṣuḥpakṣmākarṣaṇalocanayā dīptadṛṣṭyāṅkuśeneva tāni vairocanādibhiḥ preṣitāny ākṛṣya tatraiva svasvavarṇasūtreṣv antar niveśayet | ata eva tāny ādarśādipañcajñānamayāny ādarśajñānādīnāṁ ca pratyekaṁ caturjñānānugamāt pañcaviṁśatyā bheditāni bhavati |
 
@@ -221,7 +221,7 @@ tad anu sārvakarmikarūpeṇa karmācāryeṇa sūtradhāriṇā saha prathama�
 
 tad anu tathāvalitaiḥ pañcabhir ekasūtram
 
-oṁ anyonyānugatāḥ sarvadharmāḥ parasparānupraviṣṭāḥ sarvadharmā atyantānupraviṣṭāḥ sarvadharmāḥ, oṁ āḥ hūṁ <7>
+oṁ anyonyānugatāḥ sarvadharmāḥ parasparānupraviṣṭāḥ sarvadharmā atyantānupraviṣṭāḥ sarvadharmāḥ, oṁ āḥ hūṁ ⟨7⟩
 
 ity uccārayan valayet |
 
@@ -229,15 +229,15 @@ ity uccārayan valayet |
 
 valanānantaram upaviśya suvarṇādibhājane nidhāya gandhapuṣpadhūpaiś cābhyarcya sārvakarmikamantreṇārakṣya,
 
-oṁ vajrasamayasūtraṁ mātikrama hūṁ <8>
+oṁ vajrasamayasūtraṁ mātikrama hūṁ ⟨8⟩
 
 ity anenāṣṭottaraśatavāram adhivāsayet | punaḥ,
 
-oṁ sarvaśodhani hūṁ phaṭ <9>
+oṁ sarvaśodhani hūṁ phaṭ ⟨9⟩
 
 iti mantreṇa sarvakumbhodakeṇa saṁprokṣya puṣpair avakīrya gaganatalagateṣṭadevatāmaṇḍalam avalambyārghadānapuraḥsaraṁ saṁpūjya natvā svayaṁ tadyogavān uttarasādhakaṁ sārvakarmikarūpaṁ vicintya svasya tasya ca vāmetaracakṣuṣor jjaḥkārajau pītāvabhāsau candrasūryau dhyātvā sūtraṁ vāmavajramuṣṭinā gṛhītaṁ nābhau dhārayan taṁ cottarasādhakaṁ tathaiva gṛhītasūtraṁ "jjaḥ-jjaḥ-jjaḥ" iti jjaḥkārais tribhiḥ saṁpreṣyottarasādhake "jjaḥ-jjaḥ-jjaḥ" iti trijjaḥkāraiś cākṛṣya tathaivābhimukhaṁ sthite paścimadiksthaḥ pūrvadiṅmukho dakṣiṇadikṣtha uttaradiṅmukho brahmasūtradvayaṁ nābhisame'ntarīkṣe pātayan savajradakṣiṇakarāṅgulībhyāṁ sūtram ādāyācchaṭādhvaniṁ kuryāt | sarvasūtrapāteṣu ca,
 
-oṁ vajrasamayasūtraṁ mātikrama hūṁ | hūṁ oṁ āḥ <10>
+oṁ vajrasamayasūtraṁ mātikrama hūṁ | hūṁ oṁ āḥ ⟨10⟩
 
 ity uccārayet | tena ca sūtradhvaninā sarvākāśavyāpinas tathāgatān saṁcodayet | te cāgatyā sūtreṣv antar bhavanti | asya hi dhvaneḥ sattvārthe bhavatāṁ kālas tad ihāgamyatām iti sāṁketiko'rthaḥ |
 
@@ -259,7 +259,7 @@ sarvasūtrapātane pratyekaṁ pradakṣiṇato gatvā pātayet |
 
 tataḥ sūtrapātanāvasāne nairṛtyakoṇagata iśānābhimukho balipūjāpuraḥsaram,
 
-oṁ āḥ hūṁ vajra muḥ <11>
+oṁ āḥ hūṁ vajra muḥ ⟨11⟩
 
 iti jñānasūtraṁ visarjya nabhaḥsthatathāgatahṛtsu niveśya pañcaraṅgikasūtraṁ yathāsthāne sthāpayet |
 

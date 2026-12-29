@@ -75,7 +75,7 @@ uv sync
 uv run dsbc info
 ```
 
-### Run the full pipeline (Index -> Scrape -> Convert)
+### Run the full pipeline (Index → Scrape → Convert)
 To index, download, and convert all 965 books:
 ```bash
 uv run dsbc all
@@ -275,7 +275,7 @@ Both commands work offline from `data/raw`, and running them again changes nothi
   Avadānakalpalatā and the Divyāvadāna) *ġ* and a few garbled words are put right from GRETIL's e-text of the same
   edition, each pair listed there with its evidence. Passages that DSBC's pages hold in ASCII (ITRANS) romanisation
   (books 229, 480, 751, 752) are written in the script of the book ([`itrans.py`](src/dsbc/itrans.py)).
-- **Editorial angle brackets** such as `<na>` or `<adhivāsayet>` are text, not HTML, and are kept.
+- **Editorial angle brackets** such as `<na>` or `<adhivāsayet>` are normalised to Unicode `⟨...⟩` so Markdown never mistakes them for HTML.
 - **Front matter**: `language: sa` and `buddhist: true` unless [`data/text_facts.json`](data/text_facts.json) says
   otherwise (`language: mixed` with `language_note`, `buddhist: false` with `buddhist_note`). Further keys where they
   apply: `chapter_title` (a one-chapter book whose page has another title), `script_note` (a book listed under
