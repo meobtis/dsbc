@@ -7,26 +7,94 @@ category: sūtrapiṭaka/mahāyānasūtra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 48
 source_url: https://www.dsbcproject.org/canon-text/book/48
-source_edition: 'Mahāparinirvāṇa Sūtra. ed. Ernst Waldschmidt. Berlin: Academie Verlag, 1950.'
+source_edition: "Mahāparinirvāṇa Sūtra. ed. Ernst Waldschmidt. Berlin: Academie Verlag, 1950."
 chapters_count: 1
 bibliography:
   Title: Mahāparinirvāṇa Sūtra
   Editor: Ernst Waldschmidt
   Publisher: Academie Verlag
   Place of Publication: Berlin
-  Year: '1950'
+  Year: "1950"
   Book in Other version: N/A
 technical_details:
   Text Version: Romanized
   Input Personnel: DSBC Staff
-  Input Date: '2008'
+  Input Date: "2008"
   Proof Reader: Milan Shakya
   Supplier: Nagarjuna Institute of Exact Methods
   Sponsor: University of the West
   Parallel Devanāgarī version: महापरिनिर्वाण सूत्रम्
+english_title: The Great Final Extinguishment Sūtra
+summary: A long sūtra recounting the Buddha's final journey from Rājagṛha to Kuśinagarī, his closing instructions to the community, his final extinguishment, cremation, and the division of his relics.
+parallels:
+  - tradition: pali
+    ref: DN 16
+    title: Mahāparinibbānasutta
+    url: https://tipitaka2500.github.io/tipitaka/7D/3.html
+  - tradition: chinese
+    ref: DA 2 (T 1)
+    title: 遊行經
+    url: https://cbetaonline.dila.edu.tw/en/T0001_002
+  - tradition: chinese
+    ref: T 5
+    title: 佛般泥洹經
+    url: https://cbetaonline.dila.edu.tw/en/T0005_001
+  - tradition: chinese
+    ref: T 6
+    title: 般泥洹經
+    url: https://cbetaonline.dila.edu.tw/en/T0006_001
+  - tradition: chinese
+    ref: T 7
+    title: 大般涅槃經
+    url: https://cbetaonline.dila.edu.tw/en/T0007_001
+  - tradition: chinese
+    ref: T 1451
+    title: 根本說一切有部毘奈耶雜事
+    url: https://cbetaonline.dila.edu.tw/en/T1451_035
+intro_updated: 2026-12-30
 ---
 
 # Mahāparinirvāṇa sūtram
+
+## Introduction
+
+### Background
+
+This *Mahāparinirvāṇasūtra* is the early canonical sūtra on the Buddha's last journey, passing, and relics. It should not be confused with the later Mahāyāna *Mahāparinirvāṇa-mahāsūtra*, which borrows the Kuśinagarī setting for a very different doctrinal treatise on buddha-nature and the permanence of the Buddha.
+
+In the *Dīrgha-āgama* (Long Discourses) transmitted by communities following the Sarvāstivāda or Mūlasarvāstivāda Vinaya, the *Mahāparinirvāṇasūtra* is the sixth discourse, closing the opening six-text section known as the *Ṣaṭsūtrakanipāta* right after the *Catuṣpariṣatsūtra* and the *Mahāvadānasūtra*.[^hartmann2004] Jens-Uwe Hartmann shows that this three-section Sanskrit collection flips the ordering familiar from the Pāli *Dīgha-nikāya*: whereas the Pāli collection begins with its section on virtue and places its parallel, the *Mahāparinibbānasutta* (DN 16), in the middle section, the Sanskrit *Dīrgha-āgama* puts the *Ṣaṭsūtrakanipāta* at the very front, and in Central Asia this six-sūtra group became popular enough to circulate on its own.[^hartmann2004] Hartmann also points out a structural difference inside the text itself: the story of King Mahāsudarśana stands as a separate discourse in the Pāli canon (DN 17), but in the Sanskrit *Dīrgha-āgama* it is built directly into the *Mahāparinirvāṇasūtra*.[^hartmann2004]
+
+Comparing the Theravāda, Dharmaguptaka, and (Mūla-)Sarvāstivāda long-discourse collections, Anālayo suggests a historical reason for the prominence of these biographical narratives.[^analayo2017] As later generations grew further removed from anyone who had seen the living Buddha, accounts of his life and final passing grew more valued for inspiring confidence. That shift helps explain why both the Sanskrit and the Chinese Dharmaguptaka *Dīrgha-āgama* (where the counterpart is DĀ 2 in T 1) open with the *Mahāvadāna* and *Mahāparinirvāṇa* discourses, and why the Pāli Vinaya commentary *Samantapāsādikā* advises new reciters of the *Dīgha-nikāya* to memorise the *Mahāvagga* first even though it sits second in the collection.[^analayo2017]
+
+The text also sits across the boundary between discourse and disciplinary literature. Anālayo notes that its neighbour in the *Ṣaṭsūtrakanipāta*, the *Catuṣpariṣatsūtra*, appears in the Vinaya of other schools, pointing to movement of narrative material between Vinaya and sūtra collections; he observes that the *Mahāparinirvāṇasūtra* itself may originally have been a Vinaya narrative later shifted into the long discourses.[^analayo2017] Indeed, the Mūlasarvāstivāda Vinaya preserves a full version of the narrative inside its *Kṣudrakavastu*, extant in Tibetan and in Chinese translation (T 1451).[^analayo2017] Alongside the Dharmaguptaka *Dīrgha-āgama* parallel (DĀ 2) and the Vinaya account (T 1451), three standalone early Chinese translations also survive in the Taishō canon (T 5, T 6, and T 7).[^analayo2017] Comparing these versions with shorter accounts in the *Saṃyukta-āgama* and *Avadānaśataka*, Anālayo argues against André Bareau's view that the meditative sequence at the Buddha's death was a late invention: rather than representing an older tradition that rejected the full account, those brief texts are selective extracts compiled to focus on specific episodes or to introduce records of the first communal recitation, whereas the full Mūlasarvāstivāda Vinaya agrees with the Pāli and *Dīrgha-āgama* versions in preserving that meditative progression.[^analayo2017]
+
+A parallel version also circulated in ancient Gandhāra around the second or third century CE in a partially Sanskritised Gāndhārī dialect.[^allonsalomon2000] Comparing it with the Sanskrit, Pāli, and Chinese parallels, Mark Allon and Richard Salomon show that it belongs to a distinct recension that does not match any single known version throughout—for instance, it applies the funeral rites of a universal monarch directly to King Mahāsudarśana and includes a passage on four kinds of accomplished disciples not found in other versions.[^allonsalomon2000] At the same time, they highlight shared narrative details—such as the disappearance of Mahāsudarśana's possessions after his death and the washing and wrapping of the body—that link the Gāndhārī version more closely to the Chinese Dharmaguptaka *Dīrgha-āgama* than to either the Sanskrit or the Pāli text. On that basis, they tentatively suggest that the Gāndhārī and Chinese *Dīrgha-āgama* versions may form a subgroup alongside the (Mūla-)Sarvāstivāda branch (Sanskrit, Tibetan, and Chinese Vinaya) and the Pāli branch, noting too that the Gāndhārī text likewise embeds the Mahāsudarśana episode inside the sūtra rather than separating it as the Pāli canon does.[^allonsalomon2000]
+
+### Summary
+
+The sūtra is a long prose narrative interspersed with verses following the Buddha's final journey from Mount Gṛdhrakūṭa at Rājagṛha through Magadha and the Vṛji and Malla territories—by way of Pāṭaligrāmaka, Kuṭigrāmaka, Nādikā, Vaiśālī, Veṇugrāmaka, Bhoganagaraka, and Pāpā—to the grove of twin śāla trees outside Kuśinagarī. Alongside the Buddha (Bhagavān), the principal participants are his attendant Ānanda, the senior bhikṣus Aniruddha and Mahākāśyapa, the assembled bhikṣus, King Ajātaśatru of Magadha and his brāhmaṇa chief minister Varṣākāra, the courtesan Āmrapālī, the Licchavis of Vaiśālī, the smith's son Cunda, the Malla chief minister Putkasa, the Mallas of Pāpā and Kuśinagarī, the renunciant Subhadra, the brāhmaṇa of the Dhūmra clan, and deities including Māra, Śakra, and Brahmā Sahāṃpati.
+
+The main teachings and instructions given across the discourse are:
+
+- **Principles of non-decline and cordiality:** Addressing Varṣākāra, the Buddha states seven principles under which the Vṛjis will prosper rather than decline—meeting frequently in harmony, keeping established laws, protecting women, respecting elders, maintaining customary offerings at shrines, and supporting arhats. He then teaches the bhikṣus parallel sets of seven principles of non-decline—including harmonious assembly, upholding the training, avoiding craving, respecting senior bhikṣus, dwelling in secluded forest lodgings, supporting fellow practitioners, revering the teacher, Dharma, and focus, cultivating the seven factors of awakening, and knowing the Dharma and moderation—followed by six principles of cordiality rooted in friendly bodily, verbal, and mental action, sharing alms-food in common, and dwelling in shared virtue and liberated view.
+- **Core teachings on the path and practice:** Along the route, the Buddha teaches the four realisations (dissatisfaction, its origin, its cessation, and the path to its cessation) as the end of birth and appearing again; five dangers of negligence and five benefits of diligence for householders; the mutual support of virtue, focus, and wisdom leading to release from passion, hatred, and delusion; contingent coarising and the Mirror of the Dharma—verified confidence in the Buddha, Dharma, and Saṃgha together with virtue dear to the liberated—by which disciples may recognise their own attainment; being ardent, clearly comprehending, and aware across body, feelings, mind, and phenomena; and the thirty-seven qualities conducing to awakening (the four establishments of awareness, four right endeavours, four bases of psychic power, five faculties, five powers, seven factors of awakening, and the liberated eightfold path) to be mastered, retained, and recited so that the optimal life endures.
+- **Self-reliance and the Dharma as refuge:** After recovering from a severe illness at Veṇugrāmaka through energy and signless focus of mind, the Buddha tells Ānanda that he holds no "closed fist of a teacher" and does not regard the community as his to lead. Because everything constructed and contingently coarisen must break up, he instructs bhikṣus—both now and after his passing—to dwell with themselves and the Dharma as their island and refuge, practised through the four establishments of awareness.
+- **Checking claimed teachings:** The Buddha instructs bhikṣus to rely on the discourses rather than on a person. Whether a claimed teaching is said to have been heard directly from the Buddha, from a large community with elders, from learned upholders of the discourses, discipline, and summaries (*mātṛkā*), or from a single elder, its words should neither be praised nor dismissed out of hand, but checked against the discourses, the discipline, and the nature of Dharma—retaining what agrees and discarding what conflicts.
+- **Relinquishing lifespan, impermanence, and King Mahāsudarśana:** Explaining that one who has developed the four bases of psychic power can extend lifespan, the Buddha accepts Māra's reminder that the fourfold community (bhikṣus, bhikṣuṇīs, upāsakas, and upāsikās) is now well established, relinquishes his lifespan three months before his passing, and enumerates eight causes of great earthquakes. At Kuśinagarī he recounts the former splendour of Kuśāvatī under the universal monarch Mahāsudarśana—identifying himself as that former king—who relinquished royal attachments, practised the four divine abidings (goodwill, compassion, happiness for others, and equanimity), and laid down his body there before, declaring this seventh laying down of the body to be his last.
+- **The liberated eightfold path and ordination of outsiders:** Replying to the renunciant Subhadra's question about six rival teachers, the Buddha declares that only where the liberated eightfold path is found are the four grades of true wanderers found, and ordains Subhadra as his final direct disciple. He then lays down a four-month probation for outsiders seeking ordination, making exceptions for Śākya kinsmen and for fire-worshipping *jaṭilas*, whom he commends as proponents of action, deeds, primary cause, and energy.
+- **Instructions for the community after his passing:** The Buddha directs Ānanda to dispel any regret in Cunda by declaring the final alms-food equal in fruit to the meal eaten before his perfect awakening, and instructs that the unruly bhikṣu Chanda be given the highest penalty and, if remorseful, taught the instruction to Kātyāyana. He tells the bhikṣus that the half-monthly code of release will serve as their teacher and refuge, allows the united community to abolish minor rules of training, sets out respectful address and mutual care between junior and senior bhikṣus, and names four sites to be remembered and visited by followers with confidence—the places of his birth, perfect awakening, first turning of the wheel of Dharma, and final extinguishment. He also prescribes funeral honours like those of a universal monarch and the building of relic stūpas at crossroads.
+- **Final extinguishment and division of the relics:** After confirming that no bhikṣu present holds any doubt regarding the Buddha, Dharma, Saṃgha, or the four realisations, the Buddha gives his final admonition—that all mental constructions are subject to decay—and passes up and down through the four mental dispositions, the four formless sense bases, and the cessation of apperception and feeling, attaining final extinguishment from the fourth mental disposition. Śakra, Brahmā Sahāṃpati, and Aniruddha speak verses on impermanence and the release of his mind. Following Mahākāśyapa's arrival and the cremation at the Makuṭabandhana shrine, the brāhmaṇa of the Dhūmra clan prevents armed conflict among eight claimants by dividing the relics into eight shares, resulting in eight relic stūpas, an urn stūpa at Droṇagrāmaka, and an ember stūpa built by Pippalāyana at Pippalavatī.
+
+### About this edition
+
+Listed in the Digital Sanskrit Buddhist Canon as Ernst Waldschmidt's edition (Berlin: Akademie-Verlag, 1950); it was keyed by DSBC staff in 2008 and proofread by Milan Shakya.[^dsbc48]
+
+[^hartmann2004]: Hartmann, J.-U. (2004). Contents and structure of the *Dīrghāgama* of the (Mūla-)Sarvāstivādins. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University*, *7*, 119–137. https://iriab.soka.ac.jp/content/pdf/aririab/Vol.%20VII%20%282004%29%20%5Brev.4Aug2010%5D.pdf
+[^analayo2017]: Anālayo. (2017). *Dīrgha-āgama studies*. Dharma Drum Publishing Corporation. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/dastudies.pdf
+[^allonsalomon2000]: Allon, M., & Salomon, R. (2000). Kharoṣṭhī fragments of a Gāndhārī version of the Mahāparinirvāṇasūtra. In J. Braarvig (Ed.), *Buddhist manuscripts* (Vol. 1, pp. 243–273). Hermes Publishing. https://hermesorder.no/docs/bmsc1.pdf
+[^dsbc48]: University of the West. (n.d.). *Mahāparinirvāṇa sūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/48
+
+## Text
 
 mahāparinirvāṇa sūtram
 

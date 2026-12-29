@@ -7,14 +7,14 @@ category: vinayapiṭaka
 category_path: Romanized»vinayapiṭaka
 book_id: 726
 source_url: https://www.dsbcproject.org/canon-text/book/726
-source_edition: 'The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu. ed. Raniero Gnoli. Roma: Istituto Italiano Per Il Medio Ed Estremo Oriente, 1978.'
+source_edition: "The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu. ed. Raniero Gnoli. Roma: Istituto Italiano Per Il Medio Ed Estremo Oriente, 1978."
 chapters_count: 1
 bibliography:
   Title: The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu
   Editor: Raniero Gnoli
   Publisher: Istituto Italiano Per Il Medio Ed Estremo Oriente
   Place of Publication: Roma
-  Year: '1978'
+  Year: "1978"
   Book in Other version: N/A
 technical_details:
   Text Version: Romanized
@@ -24,9 +24,49 @@ technical_details:
   Supplier: Nagarjuna Institute of Buddhist Studies
   Sponsor: University of the West
   Other Version: N/A
+english_title: The Chapter on Disputes
+summary: The sixteenth section of the Mūlasarvāstivāda Vinayavastu, opening with the narratives of Rohikā and Muktikā before classifying four kinds of monastic disputes and detailing the procedures for settling them.
+parallels:
+  - tradition: pali
+    ref: Vin Cv 4
+    title: Samathakkhandhaka
+    url: https://tipitaka2500.github.io/tipitaka/4V/4.html
+intro_updated: 2026-12-30
 ---
 
 # Adhikaraṇavastu
+
+## Introduction
+
+### Background
+
+The *Adhikaraṇavastu* ("The Chapter on Disputes") is the sixteenth of the seventeen chapters of the *Vinayavastu*, the first of the four main divisions of the Mūlasarvāstivāda Vinaya alongside the *Vinayavibhaṅga*, *Vinayakṣudraka*, and *Uttaragrantha*.[^clarke2015] As Shayne Clarke notes in his survey of Buddhist legal literature, the Mūlasarvāstivāda Vinaya is far larger than the other surviving Vinayas and characteristically embeds long narrative stories inside its procedural regulations.[^clarke2015] Drawing on epigraphic and institutional evidence from northwest India, Gregory Schopen places the compilation of this corpus across the Kuṣāṇa and early Gupta periods—roughly the early centuries of the Common Era through the fifth or sixth century—arguing that its rules reflect the practical legal and administrative realities of settled Indian monasteries rather than simple memories of the Buddha's lifetime.[^schopen2004]
+
+Like several other Vinaya chapters, the *Adhikaraṇavastu* shares narrative material with Sanskrit *avadāna* collections, and Satoshi Hiraoka has shown from embedded technical phrasing and structural transitions that compilers of works such as the *Divyāvadāna* drew those stories out of the Mūlasarvāstivāda Vinaya rather than the other way round.[^hiraoka1998] In the Tibetan Kangyur, the complete chapter survives in the Discipline section as *Rtsod pa'i gzhi* (Toh 1-16), translated during the late eighth and early ninth centuries by Sarvajñādeva, Vidyākaraprabha, Dharmākara, and dPal gyi lhun po and later revised by Vidyākaraprabha and sKa ba dPal brtsegs.[^clarke2015][^eimer1983] Unlike other chapters of the *Vinayavastu*, the *Adhikaraṇavastu* has no standalone Chinese translation by Yijing, though related disciplinary material appears within his translation of the *Kṣudrakavastu* (T 1451).[^clarke2015]
+
+Its counterpart in the Pāli Vinaya is the *Samathakkhandhaka* (*Cullavagga* 4), which likewise sets out the seven methods for settling legal issues (*adhikaraṇasamatha*).[^borgland2014] Examining the Mūlasarvāstivāda procedures in detail, Jens Wilhelm Borgland shows how the *Adhikaraṇavastu* expands that shared sevenfold framework into a layered judicial system with distinct regional roles—in particular analysing the *sthalastha* ("standing on dry ground") bhikṣus, specialised local arbiters who are empowered to mediate conflicts locally before cases are escalated to the wider assembly or decided by voting-sticks.[^borgland2014]
+
+### Summary
+
+The *Adhikaraṇavastu* opens with topical summary verses (*uddāna*) listing the four classes of disputes and their methods of settlement, moves through a linked frame narrative set in Kapilavastu, Śrāvastī, Siṃhaladvīpa, and Vārāṇasī, and then sets out a systematic legal manual on how disputes arise and are settled in the saṅgha. Principal figures in the narrative sections are the Buddha, King Śuddhodana, Mahāprajāvatī Gautamī, Mahānāman the Śākya and his wife, the maidservant Rohikā, Princess Muktikā of Siṃhaladvīpa, the merchants of Śrāvastī, āyuṣmān Ānanda, Śāriputra and Maudgalyāyana, and āyuṣmān Kālo Mṛgāraputra at Vaiśālī.
+
+- **Women's access to teaching, Rohikā, and Muktikā:** At Kapilavastu, Mahāprajāvatī Gautamī arranges with King Śuddhodana for the Śākya women to hear the Dharma in the afternoons. When Mahānāman's maidservant Rohikā is sent back for a pearl necklace and misses the teaching, the Buddha gives her a verse on impermanence; struck by a cow with a young calf on the road, she dies with confidence in the Buddha and is reborn as Princess Muktikā in Siṃhaladvīpa. Hearing Śrāvastī merchants recite Buddhist verses, Muktikā sends a letter to the Buddha, who has artists fill in a portrait radiated from his light, inscribed underneath with the three refuges, five training rules, twelvefold contingent coarising in forward and reverse order, and the liberated eightfold path, and above with two stanzas urging effort. Contemplating contingent coarising upon viewing the portrait, Muktikā breaks the view of a real self and attains stream-entry. Explaining her past lives—how she offered a pearl necklace at the stūpa of Buddha Kāśyapa to win high birth, yet mocked people as slaves out of pride—the Buddha states that actions do not ripen in external earth, water, fire, or wind, but in one's own appropriated collections, components, and sense bases, yielding wholly dark, wholly bright, or mixed results.
+- **Four classes of disputes and their roots:** When Sūtrāntikas, Vinayadharas, and Mātṛkādharas quarrel over shares of donated offerings, the Buddha classifies four kinds of dispute (*adhikaraṇa*): disputes over doctrine or discipline (*vivādādhikaraṇa*), disputes from accusations of misconduct (*anavavādādhikaraṇa*), disputes over the five categories of offences (*āpattyadhikaraṇa*, further analysed by combinations of body, speech, and mind), and disputes over formal communal acts (*kṛtyādhikaraṇa*). He traces doctrinal disputes to six roots—anger, malice, concealment, envy, fraud, and holding fast to one's own views—and fourteen divisive topics (such as Dharma versus non-Dharma, Vinaya versus non-Vinaya, and grave versus light offences), classifying each dispute as wholesome, unwholesome, or indeterminate depending on the intent of the saṅgha, and distinguishing when an issue is and is not an *adhikaraṇa*.
+- **Arbiters (*sthalastha*), settlement in presence (*saṃmukhavinaya*), and voting (*śalākāgrahaṇa*):** Following Śāriputra and Maudgalyāyana's settlement of a dispute during the rains, the Buddha defines three types of *sthalastha* arbiters, permitting only those restrained in both body and speech—who do not visit or send messengers to coach rival factions—to mediate. He details the two-fold and three-fold "presences" (of the saṅgha, persons, and Dharma) and an ascending escalation ladder when a dispute proves intractable: from *sthalastha* arbiters to the local saṅgha, appointed external committees (*vyūḍhaka* and *vyūḍhakavyūḍhaka*), a formally appointed case-conveyor (*adhikaraṇasaṃcāraka*), a joint assembly with elders and Prātimokṣa specialists, masters of Sūtra, Vinaya, and Mātṛkā, and finally a senior elder. If even that fails, the saṅgha settles the issue by majority vote using straight and crooked wooden voting-sticks (*śalākā*) under four modes of distribution (secret, open, whispered, or full-assembly) and ten lawful versus ten unlawful conditions.
+- **Memory, past insanity, confession, Kālo Mṛgāraputra, and covering with grass:** Disputes arising from accusations are settled by settlement in presence, a verdict of innocence based on memory (*smṛtivinaya*, illustrated by Dravya Mallaputra's false accusation by the bhikṣuṇī Mitrā, with three lawful and three unlawful cases), or a verdict of past insanity (*amūḍhavinaya*, illustrated by Sekata). Offence disputes are settled by four means: formal acknowledgement (*pratijñākāraka*, with ten lawful and ten unlawful cases), settlement in presence (illustrated by the Vaiśālī bhikṣus' unlawful suspension of Kālo Mṛgāraputra over swapped robes, overturned by the Buddha, with sixteen lawful and sixteen unlawful combinations), the procedure for an offender who alternates between denying and admitting an offence (*tatsvabhāvaiṣīya*, illustrated by Hastaka, along with the restrictions placed on him), and reconciliation by "covering with grass" (*tṛṇaprastāraka*), where elders of opposing sides confess mutual minor faults without naming past offences. Disputes over communal acts are settled by a united saṅgha, and the chapter closes with a verse noting that four or more bhikṣus bring turmoil, and a ruling permitting anyone who retains even a single four-line stanza to receive Dharma shares.
+
+### About this edition
+
+Romanised text based on Gnoli's 1978 edition (Istituto Italiano per il Medio ed Estremo Oriente, Rome). It was input and proofread by Milan Shakya in July 2017, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc726]
+
+[^clarke2015]: Clarke, S. (2015). Vinayas. In J. A. Silk, O. von Hinüber, & V. Eltschinger (Eds.), *Brill’s encyclopedia of Buddhism: Vol. 1. Literature and languages* (pp. 60–87). Brill.
+[^schopen2004]: Schopen, G. (2004). *Buddhist monks and business matters: Still more papers on monastic Buddhism in India*. University of Hawai‘i Press.
+[^hiraoka1998]: Hiraoka, S. (1998). The relation between the *Divyāvadāna* and the *Mūlasarvāstivāda Vinaya*. *Journal of Indian Philosophy*, *26*(5), 419–434.
+[^eimer1983]: Eimer, H. (1983). *Rab tu ’byuṅ ba’i gźi: Die tibetische Übersetzung des Pravrajyāvastu im Vinaya der Mūlasarvāstivādins* (Asiatische Forschungen, Vol. 82). Otto Harrassowitz.
+[^borgland2014]: Borgland, J. W. (2014). *A study of the Adhikaraṇavastu: Legal settlement procedures of the Mūlasarvāstivāda Vinaya* [Doctoral dissertation, University of Oslo].
+[^dsbc726]: University of the West. (n.d.). *Adhikaraṇavastu*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/726
+
+## Text
 
 The adhikaraṇavastu
 

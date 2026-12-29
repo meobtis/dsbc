@@ -7,57 +7,91 @@ category: śāstrapiṭaka/prajñāpāramitā
 category_path: Romanized»śāstrapiṭaka»prajñāpāramitā
 book_id: 276
 source_url: https://www.dsbcproject.org/canon-text/book/276
-source_edition: 'Abhisamayālaṃkārāloka. ed. Giuseppe Tucci. Baroda: Oriental Institute, 1932.'
+source_edition: "Abhisamayālaṃkārāloka. ed. Giuseppe Tucci. Baroda: Oriental Institute, 1932."
 chapters_count: 32
 bibliography:
   Title: Abhisamayālaṃkārāloka
   Editor: Giuseppe Tucci
   Publisher: Oriental Institute
   Place of Publication: Baroda
-  Year: '1932'
+  Year: "1932"
   Book in Other version: N/A
 technical_details:
-  Text Version: ''
-  Input Personnel: ''
-  Input Date: ''
-  Proof Reader: ''
-  Supplier: ''
-  Sponsor: ''
+  Text Version: ""
+  Input Personnel: ""
+  Input Date: ""
+  Proof Reader: ""
+  Supplier: ""
+  Sponsor: ""
   Parallel version:
-  - प्रथमपरिवर्तः
-  - द्वितीयपरिवर्तः
-  - तृतीयपरिवर्तः
-  - चतुर्थपरिवर्तः
-  - पञ्चमपरिवर्तः
-  - षष्ठपरिवर्तः
-  - सप्तमपरिवर्तः
-  - अष्टमपरिवर्तः
-  - नवमपरिवर्तः
-  - दशमपरिवर्तः
-  - एकादशपरिवर्त्तः
-  - द्वादशपरिवर्तः
-  - त्रयोदशपरिवर्तः
-  - चतुर्दशपरिवर्तः
-  - पञ्चदशपरिवर्तः
-  - षोडशपरिवर्तः
-  - सप्तदशपरिवर्तः
-  - अष्टादशपरिवर्तः
-  - ऊनविंशपरिवर्तः
-  - विंशतितमपरिवर्तः
-  - एकविंशतितमपरिवर्तः
-  - त्रयोविंशतितमपरिवर्तः
-  - पञ्चविंशतितमपरिवर्तः
-  - षड्विंशतितमपरिवर्तः
-  - सप्तविंशतितमपरिवर्तः
-  - अष्टाविंशतितमपरिवर्तः
-  - ऊनत्रिंशत्तमपरिवर्तः
-  - त्रिंशत्तमपरिवर्तः
-  - एकत्रिंशत्तमपरिवर्तः
-  - द्वात्रिंशत्तमपरिवर्तः
+    - प्रथमपरिवर्तः
+    - द्वितीयपरिवर्तः
+    - तृतीयपरिवर्तः
+    - चतुर्थपरिवर्तः
+    - पञ्चमपरिवर्तः
+    - षष्ठपरिवर्तः
+    - सप्तमपरिवर्तः
+    - अष्टमपरिवर्तः
+    - नवमपरिवर्तः
+    - दशमपरिवर्तः
+    - एकादशपरिवर्त्तः
+    - द्वादशपरिवर्तः
+    - त्रयोदशपरिवर्तः
+    - चतुर्दशपरिवर्तः
+    - पञ्चदशपरिवर्तः
+    - षोडशपरिवर्तः
+    - सप्तदशपरिवर्तः
+    - अष्टादशपरिवर्तः
+    - ऊनविंशपरिवर्तः
+    - विंशतितमपरिवर्तः
+    - एकविंशतितमपरिवर्तः
+    - त्रयोविंशतितमपरिवर्तः
+    - पञ्चविंशतितमपरिवर्तः
+    - षड्विंशतितमपरिवर्तः
+    - सप्तविंशतितमपरिवर्तः
+    - अष्टाविंशतितमपरिवर्तः
+    - ऊनत्रिंशत्तमपरिवर्तः
+    - त्रिंशत्तमपरिवर्तः
+    - एकत्रिंशत्तमपरिवर्तः
+    - द्वात्रिंशत्तमपरिवर्तः
   Other Version: N/A
+english_title: Illumination of the Ornament of Clear Realisation
+summary: Haribhadra's thirty-two-chapter Sanskrit commentary on the Aṣṭasāhasrikā Prajñāpāramitā, reading the sūtra word by word through the eight subjects and seventy topics of Maitreya's Abhisamayālaṃkāra and closing with a colophon from Dharmapāla's reign.
+intro_updated: 2026-12-30
 ---
 
 # Abhisamayālaṃkārāloka
+
+## Introduction
+
+### Background
+
+The *Abhisamayālaṅkārāloka*—literally the "Illumination of the Ornament of Clear Realisation", and more fully titled *Abhisamayālaṃkārāloka Prajñāpāramitāvyākhyā*—is Haribhadra's extensive late eighth-century commentary on the *Aṣṭasāhasrikā Prajñāpāramitā* ("Perfection of Wisdom in Eight Thousand Lines").[^ruegg1981][^sparham2006] Its closing colophon gives an unusually specific historical setting: Haribhadra states that he composed the commentary at the Trikuṭuka (or Trikaṭuka) monastery in eastern India, with the support of Karuṇādeva, during the reign of the Pāla king Dharmapāla, whom historians place roughly around 770–810 CE.[^ruegg1981][^makransky1997] In his closing verses he also honours his teacher Vairocanajñānin (Vairocanabhadra).[^ruegg1981]
+
+Whereas Haribhadra's shorter *Sphuṭārthā* comments directly on the stanzas of Maitreya's *Abhisamayālaṃkāra* on its own, the *Āloka* pairs Maitreya's entire path-map with the prose of the *Aṣṭasāhasrikā* chapter by chapter.[^sparham2006] In a comparative study of the two surviving Sanskrit commentaries on the *Aṣṭasāhasrikā*, Padmanabh S. Jaini showed how Haribhadra systematically mapped the sūtra onto the *Abhisamayālaṃkāra*'s structured stages of realisation, while his later Pāla-era successor Ratnākaraśānti (in the *Sāratamā*) drew closely on the *Āloka* yet departed from Haribhadra on key Yogācāra-Madhyamaka questions.[^jaini1972]
+
+John Makransky examined Haribhadra's treatment of Buddhahood in the *Āloka* alongside the earlier *Abhisamayālaṃkāra* commentaries of Ārya Vimuktisena and Bhadanta Vimuktisena, arguing that Haribhadra reworked their three-body (*trikāya*) framework into an explicit four-body (*kāya*) model separating the *svābhāvikakāya* from the *jñānadharmakāya*—a distinction that sparked sustained Indian and Tibetan debate.[^makransky1997] Translated into the Tibetan Tengyur (*Toh 3791*, *rgyan snang*) through an earlier rendering by Rinchen Zangpo (*Rin chen bzang po*, 958–1055) later revised by the Indian paṇḍita Dhīrapāla and Ngok Loden Sherab (*rNgog Blo ldan shes rab*, 1059–1109), the *Āloka* became one of the primary works of Tibetan *Prajñāpāramitā* study, as Gareth Sparham and Karl Brunnhölzl document.[^sparham2006][^brunnholzl2010]
+
+### Summary
+
+The *Abhisamayālaṅkārāloka* is divided into thirty-two chapters (*parivarta*) following the thirty-two chapters of the *Aṣṭasāhasrikā Prajñāpāramitā*. It opens with homage to the Omniscient One and five stanzas saluting the perfection of wisdom, Maitreya (as author of the *Abhisamayālaṃkāra* stanzas), Asaṅga, Vasubandhu, and Ārya Vimuktisena, followed by an introductory discussion of the treatise's subject matter (*abhidheya*), purpose (*prayojana*), and internal connection (*sambandha*).
+
+- **Method of exegesis:** Throughout all thirty-two chapters, Haribhadra quotes opening words and phrases (*pratīka*) from the *Aṣṭasāhasrikā*—beginning with *evam* ("Thus")—and pairs them with stanzas from the *Abhisamayālaṃkāra* as well as passages from other *Prajñāpāramitā* sūtras, the *Daśabhūmika*, the *Saddharmapuṇḍarīka*, and earlier commentators such as Ārya Vimuktisena and Vasubandhu. By this method, the sūtra's dialogues involving the Bhagavān, Subhūti, Śāriputra, Śakra, Ānanda, Sadāprarudita, and Dharmodgata are correlated step by step with the eight subjects and seventy topics of the path.
+- **The three kinds of knowledge (opening and middle chapters):** Haribhadra rejects treating the *Prajñāpāramitā* sūtras as merely a catalogue of phenomena, antidotes, or mental aspects in isolation, presenting instead the unified path of the three knowledges (*sarvajñatā*, *mārgajñatā*, and *sarvākārajñatā*). He aligns Subhūti's teaching on no-mind (*acittatā*) and non-apprehension with the four limbs of penetration (*nirvedhāṅga*)—warmth, peak, patience, and highest worldly dharma—explains the wanderer Śreṇika's confidence and the qualities of the Tathāgata through the sixteen moments of the path of seeing (*darśanamārga*), and maps the sūtra's teachings on emptiness, rejoicing, dedication, and avoiding signs onto the path of cultivation (*bhāvanāmārga*).
+- **Aspects, signs, and applications (middle chapters):** Proceeding through the middle chapters of the sūtra, Haribhadra enumerates the twenty-seven, thirty-six, and one-hundred-and-ten aspects under complete application (*sarvākārābhisambodha*) and aligns chapters such as *Mārakarmaparivarta* (Chapter 21) and *Kalyāṇamitraparivarta* (Chapter 22) with the twelve signs and sixteen growths of culminating application (*mūrdhābhisamaya*), explaining how conventional practice and ultimate emptiness operate without contradiction.
+- **Closing chapters, condensed summaries, and colophon (Chapters 30–32):** In the closing chapters on Sadāprarudita, Dharmodgata, and the entrustment to Ānanda, Haribhadra interprets Dharmodgata's exposition of sameness and non-arising—while citing Vasubandhu on the three incalculable aeons—as revealing the serial and single-instant applications together with the *dharmakāya*, *sambhogakāya*, and *nirmāṇakāya*. Chapter 32 ends by quoting the sixfold and threefold summaries of the *Abhisamayālaṃkāra*, followed by Haribhadra's dedication verses to his teacher Vairocanajñānin, his colophon naming the Trikuṭuka monastery, Karuṇādeva, and King Dharmapāla, and the verse on contingent coarising.
+
+### About this edition
+
+The Digital Sanskrit Buddhist Canon record gives Giuseppe Tucci as editor and the Oriental Institute, Baroda, 1932 as the printed edition.[^dsbc276] This matches the first volume of Tucci's *The Commentaries on the Prajñāpāramitās* (Gaekwad's Oriental Series, no. 62).[^nii-tucci1932]
+
+[^ruegg1981]: Ruegg, D. S. (1981). *The literature of the Madhyamaka school of philosophy in India* (A History of Indian Literature, Vol. 7, Fasc. 1). Otto Harrassowitz.
+[^sparham2006]: Sparham, G. (Trans.). (2006). *Abhisamayālaṃkāra with Vṛtti and Ālokā: Vol. 1. First Abhisamaya*. Jain Publishing.
+[^makransky1997]: Makransky, J. J. (1997). *Buddhahood embodied: Sources of controversy in India and Tibet*. State University of New York Press.
+[^jaini1972]: Jaini, P. S. (1972). The *Ālokā* of Haribhadra and the *Sāratamā* of Ratnākaraśānti: A comparative study of the two commentaries of the *Aṣṭasāhasrikā*. *Bulletin of the School of Oriental and African Studies, 35*(2), 271–284. https://doi.org/10.1017/s0041977x0010936x
+[^brunnholzl2010]: Brunnhölzl, K. (2010). *Gone beyond: The Prajñāpāramitā sūtras, the Ornament of Clear Realization, and its commentaries in the Tibetan Kagyü tradition* (Vol. 1). Snow Lion Publications.
+[^dsbc276]: University of the West. (n.d.). *Abhisamayālaṇkāraloka*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/276
+[^nii-tucci1932]: National Institute of Informatics. (n.d.). *The commentaries on the Prajñāpāramitās* (Tucci, G., Ed.; Gaekwad's Oriental Series, no. 62). CiNii Books. Retrieved November 13, 2026, from https://ci.nii.ac.jp/ncid/BA16019770
 
 ## Prathamaparivartaḥ
 

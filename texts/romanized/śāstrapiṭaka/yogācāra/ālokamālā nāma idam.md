@@ -9,23 +9,58 @@ book_id: 910
 source_url: https://www.dsbcproject.org/canon-text/book/910
 chapters_count: 1
 bibliography:
-  Title: '-'
-  Editor: '-'
-  Publisher: '-'
-  Place of Publication: '-'
-  Year: '-'
+  Title: "-"
+  Editor: "-"
+  Publisher: "-"
+  Place of Publication: "-"
+  Year: "-"
   Book in Other version: N/A
 technical_details:
   Text Version: Roman
   Input Personnel: Miroj Shakya
-  Input Date: '2023'
+  Input Date: "2023"
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Buddhist Studies
   Sponsor: University of the West
   Other Version: N/A
+english_title: Garland of Light
+summary: Kambala's verse treatise (281 numbered stanzas, with four omitted in the witness) expounding mind-only (cittamātra), store-consciousness, the three intrinsic natures, emptiness, meditative cultivation, and the conduct of a bodhisattva.
+intro_updated: 2026-12-30
 ---
 
 # ālokamālā nāma idam
+
+## Introduction
+
+### Background
+
+The *Ālokamālā* ("Garland of Light") is a verse treatise attributed to Kambala (also called Kambalapāda) that places Yogācāra teaching on mind-only (*cittamātra*) and the three intrinsic natures alongside Madhyamaka accounts of emptiness and the two truths.[^scherer2006][^cheung2025] Besides its Sanskrit transmission, the work was translated into Tibetan in the Tengyur (*Snang ba'i phreng ba zhes bya ba'i rab tu byed pa*, *Toh 3895*), where it is accompanied by a classical commentary, the *Ālokamālāpañjikā* (*Toh 3896*), traditionally attributed to Asvabhāva.[^tola1987][^scherer2006]
+
+Scholars disagree on when Kambala lived and which works belong to the same author. Christian Lindtner, who made the treatise accessible through his 1985 study and translation (reprinted in 2003), dated Kambala to roughly 450–525 CE.[^tola1987][^scherer2006] Reviewing Lindtner's work, Fernando Tola and Carmen Dragonetti noted his chronological proposal as a tentative hypothesis, while Burkhard Scherer later welcomed the wider availability of the text yet cautioned against Lindtner's occasionally rigid textual emendations and philological choices when reading the Sanskrit alongside the Tibetan version and commentary.[^tola1987][^scherer2006]
+
+More recent work by Daisy Sze Yui Cheung reassesses both Kambala's date and the authorship of the texts bearing his name. Studying Kambala's *Navaślokī* and its Chinese transmission alongside Sanskrit and Tibetan sources for the *Ālokamālā* and the *Ālokamālāpañjikā*, Cheung argues that the Kambala who composed the *Ālokamālā* and the *Navaślokī* was active much later—in the late eighth to ninth century CE—and should be distinguished from the tantric figure credited with the *Sādhananidhi*, whose opening chapter Tsunehiko Sugiki critically edited and translated.[^cheung2020][^cheung2025][^sugiki2025]
+
+### Summary
+
+The *Ālokamālā nāma idam* is a didactic verse treatise in 281 numbered stanzas (with stanzas 232, 234, 262, and a final entry 283 noted as omitted in the text, and no colophon), with no narrative setting or named interlocutors. It opens with a prose homage to the Buddha and a first stanza bowing to the lord of sages who taught mind-only (*cittamātratā*), setting out the cultivation of the three intrinsic natures to destroy the three kinds of ignorance.
+
+- **Mind-only, defilements, and release (verses 1–44):** Proliferation (*prapañca*) is mere conceptualisation of mind (*cittavikalpa*). The cycle of rebirth (*saṃsāra*) is mind stained by passion, hatred, and delusion, while release (*mokṣa*) is mind free from those stains. Because conceptualisation is always error, even conceptualisation of the ultimate must be given up; seeing the non-duality of mind and error is the middle way, emptiness (*śūnyatā*), suchness (*tathatā*), and representation-only (*vijñaptimātratā*). Although undivided, mind appears variously in external-seeming object-forms (*grāhyākāra*) and internal-seeming subject-forms (*grāhakākāra*), like a dream or magical display; neither exists externally or internally, and true and false are distinguished by what serves the welfare of others, while reality (*tattva*) lies beyond conceptualisation.
+- **Store-consciousness and the critique of external objects (verses 45–128):** Examining how the universe arises and dissolves, the treatise traces all appearances to latent impression-seeds (*vāsanābīja*) resting in the store-consciousness (*ālayajñāna*), from which active consciousnesses (*pravṛttijñāna*) rise like waves on water and settle back again. Drawing on examples from habit and perception—such as a tanner growing accustomed to foul odour, poison becoming an elixir through practice, differing animal habitats, hungry ghosts seeing a river of pus where humans see clear water, and dream experiences producing bodily effects—it argues that appearances stem from karma and habituation in consciousness rather than external things, and that seeing the world as a painted fabrication removes fear of harm or death.
+- **Emptiness, the three intrinsic natures, and language (verses 129–202):** Everything is empty of intrinsic nature (*niḥsvabhāva*), and one enters emptiness by seeing the three intrinsic natures: as the imagined (*kalpita*) object fades, the dependent (*paratantra*) appears, and through emptiness the perfected (*pariniṣpanna*) shines until conceptual duality ceases. Emptiness does not mean nihilistic non-existence, since existence and non-existence, ease and dissatisfaction, arise only in mutual dependence (*apekṣā*). Words work by exclusion (*anyāpoha*) and convention without touching real things; conventional teachings on action, realms, collections, and components act as a ladder for beginners, whereas for one who sees emptiness, both world and liberation are consumed like fuel in fire, leaving neither attachment nor fear.
+- **Bodhisattva cultivation and signs of realisation (verses 203–281):** A bodhisattva—whether living at home or in a forest—practises the three intrinsic natures for the welfare of the world, sitting still and treating sensual enjoyments as unreal, confronting the objects of passion, hatred, and delusion, and meditating according to *prajñāpāramitā*. As the imagined fades, the world looks faded and ruined; seeing the dependent, it appears as an illusion spun from latent impressions; knowing the perfected, all phenomena are experienced as one taste, even and unshakeable. Cautioning practitioners not to stop upon seeing early signs of progress, the closing verses describe how one established in this middle way works tirelessly for beings, unmoved by adversity or prosperity and displaying powers such as blazing and raining at once or moving through the sky, while warning against pride in meditative powers, disrespect toward a spiritual friend (*kalyāṇamitra*), and empty verbal disputes.
+
+### About this edition
+
+The Roman-script text was input and proofread by Miroj Shakya in 2023, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West; the record names no printed edition.[^dsbc910]
+
+[^scherer2006]: Scherer, B. (2006). Kambala's *Ālokamāla* and the perils of philology. *Buddhist Studies Review, 23*(2), 259–264. https://doi.org/10.1558/bsrv.2006.23.2.259
+[^cheung2025]: Cheung, D. S. Y. (2025). Preliminary observations on newly available Sanskrit manuscripts of Kambala's *Ālokamālā* and *Ālokamālāpañjikā* with a new critical edition and English translation of verses 269–274 of the *Ālokamālā*. In H. Lasic, X. Li, & F. Sferra (Eds.), *Sanskrit manuscripts in China IV: Proceedings of a panel at the 2023 Beijing International Seminar on Tibetan Studies, August 14 to 16*. China Tibetology Publishing House.
+[^tola1987]: Tola, F., & Dragonetti, C. (1987). [Review of *Nagarjunas filosofiske vaerker* and *Miscellanea Buddhica*, by C. Lindtner]. *Journal of the International Association of Buddhist Studies, 10*(1), 161–163. https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/download/8714/2621
+[^cheung2020]: Cheung, D. S. Y. (2020). On Kambala's *Navaślokī* and its Chinese translation. In R. Zhan, J. Chen, & Y. Ji (Eds.), *Production and preservation of Buddhist manuscripts in Central and East Asia* (pp. 158–198). World Scholastic Publishers.
+[^sugiki2025]: Sugiki, T. (2025). Siddha Kambala's *Sādhananidhi*, chapter 1: A critical edition and translation with annotation. *Journal of Indian Philosophy, 53*(5), 633–700. https://doi.org/10.1007/s10781-025-09612-z
+[^dsbc910]: University of the West. (n.d.). *ālokamālā nāma idam*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/910
+
+## Text
 
 ālokamālā nāma idam
 

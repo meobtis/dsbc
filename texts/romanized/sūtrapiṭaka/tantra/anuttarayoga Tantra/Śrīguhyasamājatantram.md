@@ -7,26 +7,62 @@ category: sūtrapiṭaka/tantra/anuttarayoga Tantra
 category_path: Romanized»sūtrapiṭaka»tantra»anuttarayoga Tantra
 book_id: 723
 source_url: https://www.dsbcproject.org/canon-text/book/723
-source_edition: 'Śrīguhyasamājatantram. ed. Benoytosh Bhattacharyya. Baroda, India: Oriental Institute, 1967.'
+source_edition: "Śrīguhyasamājatantram. ed. Benoytosh Bhattacharyya. Baroda, India: Oriental Institute, 1967."
 chapters_count: 1
 bibliography:
   Title: Śrīguhyasamājatantram
   Editor: Benoytosh Bhattacharyya
   Publisher: Oriental Institute
   Place of Publication: Baroda, India
-  Year: '1967'
+  Year: "1967"
   Book in Other version: N/A
 technical_details:
   Text Version: Romanized
   Input Personnel: Miroj Shakya
-  Input Date: '2017'
+  Input Date: "2017"
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Buddhist Studies
   Sponsor: University of the West
   Other Version: N/A
+english_title: The Guhyasamāja Tantra
+summary: A tantra in eighteen chapters (paṭala), also styled the Guhyasamāja Mahāguhyatantrarāja, expounding the five buddha families, maṇḍala construction, deity yoga, secret pledges, mantra recitation, and the non-duality of body, speech, and mind.
+intro_updated: 2026-12-30
 ---
 
 # Śrīguhyasamājatantram
+
+## Introduction
+
+### Background
+
+The *Śrīguhyasamājatantram* ("Tantra of the Secret Assembly") is one of the principal Unexcelled Yoga tantras (*anuttarayogatantra*) of Indian Buddhism, styled in its chapter colophons as a great king of secret tantras (*mahāguhyatantrarāja*).[^wedemeyer2007] Because early tantric treatises such as Indrabhūti's *Jñānasiddhi*—dated by Torsten Gerloff and Julian Schott to the late eighth or early ninth century CE—already quote the *Guhyasamāja* alongside the *Tattvasaṃgraha*, the scripture was clearly circulating in Indian tantric circles by that period.[^gerloff2021]
+
+Two major Indian commentarial traditions grew around the *Guhyasamāja Tantra*.[^dalton2019][^wedemeyer2007] As Catherine Dalton explains in her study of the Jñānapāda school, Buddhajñānapāda (active around the late eighth and early ninth centuries CE under the Pāla ruler Dharmapāla) drew on visionary teachings of Mañjuśrī to build a four-limbed ritual and contemplative system centred on a nineteen-deity *maṇḍala* of yellow Mañjuvajra, systematised in manuals such as Dīpaṃkarabhadra's *Guhyasamājamaṇḍalavidhi*.[^dalton2019] Alongside it stood the Ārya ("Noble") tradition attributed to tantric masters named Nāgārjuna, Āryadeva, Nāgabuddhi, and Candrakīrti—whom Christian K. Wedemeyer places no earlier than the mid-ninth century rather than with the earlier Madhyamaka philosophers of the same names—which centred on a thirty-two-deity *maṇḍala* and organised a gradual path of generation-stage (*utpattikrama*) and completion-stage (*niṣpannakrama*) yoga in works such as the *Piṇḍīkrama*, *Pañcakrama*, and *Caryāmelāpakapradīpa*.[^wedemeyer2007]
+
+Within the Ārya lineage, the *Pradīpoddyotana* commentary ascribed to Candrakīrti became a standard Indian and Tibetan guide to the tantra's cryptic "vajra expressions".[^broido1983][^thurman2021] As Michael M. Broido explains, the *Pradīpoddyotana* codified a sixfold interpretive framework (*ṣaṭkoṭi*)—pairing intentional and non-intentional speech, interpretable and definitive meaning, and literal and non-literal phrasing—through which commentators read the tantra alongside Mahāyāna philosophical analysis.[^broido1983][^thurman2021] Addressing the tantra's deliberately shocking antinomian passages (such as injunctions to kill, steal, desire, or consume bodily impurities), Wedemeyer argues that these tropes operate within a Buddhist semiotic and meditative system as skilful means to dismantle ordinary conceptual distinctions rather than straightforward calls to social transgression.[^wedemeyer2013] Translated into Tibetan for the Tengyur by Śraddhākaravarman and Rin chen bzang po (958–1055), the *Pradīpoddyotana* and related treatises made the *Guhyasamāja* cycle central to Tibetan tantric synthesis, particularly in the work of Tsongkhapa.[^broido1983][^wedemeyer2007]
+
+### Summary
+
+The *Śrīguhyasamājatantram* is arranged in eighteen chapters (*paṭala*) of mixed Sanskrit prose and verse, opening with homage to Śrī Vajrasattva and closing with a colophon calling the work the first half (*pūrvārdhakāya*) of the *Śrīguhyasamāja* tantra-king. Opening in sūtra fashion with *"Thus heard by me"*, the text places the Bhagavān dwelling in the *bhaga*s of the vajra maidens who are the heart of the body, speech, and mind of all Tathāgatas, amid a vast assembly of bodhisattvas (led by Samayavajra, Kāyavajra, Vāgvajra, and Cittavajra) and the five Tathāgatas (Akṣobhyavajra, Vairocana, Ratnaketu, Amitavajra, and Amoghavajra).
+
+- **The assembly, *maṇḍala*, and awakening mind (chapters 1–4):** At the entreaty of the assembled Tathāgatas, the Bhagavān enters a sequence of focuses (*samādhi*), emanates the five buddha families (associated with hatred, delusion, wish-fulfilling jewel, passion, and pledge-summoning), their consorts (Dveṣaratī, Moharatī, Īrṣyāratī, Rāgaratī, and Vajraratī), and four wrathful gatekeepers (Yamāntakṛt, Prajñāntakṛt, Padmāntakṛt, and Vighnāntakṛt) into the *maṇḍala*, defines the awakening mind (*bodhicitta*) as empty and unarisen beyond subject and object, outlines the fivefold *maṇḍala* visualisations, and gives the measurements and layout of the twelve-cubit square mind *maṇḍala* together with secret offerings.
+- **Universal conduct, transgressive pledges, and sense-enjoyment yoga (chapters 5–10):** Declares that even practitioners guilty of grave misdeeds—except those who disparage their teacher—attain awakening through this vehicle, causing the assembled bodhisattvas to faint until revived by Vajradhara's light, who reassures them that this belongs to pure *dharmatā* like space. Chapters 6 to 10 detail consecrating body, speech, and mind with `oṃ`, `āḥ`, and `hūṃ`, subtle meditation on the tip of the nose, worshipping through the five sense-pleasures rather than harsh austerities, secret pledges of the five families (reframing killing, taking, desire, false speech, and harsh speech through emptiness and non-duality), and the heart-arousing mantra (*oṃ āḥ hūṃ* / *um̐ oṃ āḥ svāhā*) that summons all buddhas' body, speech, and mind.
+- **Three-syllable yoga, mantra recitation, and expanded *maṇḍala*s (chapters 11–17):** Sets out the *vajrapuruṣa* yoga of the three syllables (`oṃ`, `āḥ`, `hūṃ`) and `bhrūṃ` across the three *maṇḍala*s (chapter 11), secluded mountain practices for invisibility and *siddhi*s (chapter 12), and *vajrajāpa* recitation coordinated with breath and the families (chapter 13). Chapters 14 to 17 supply wrathful mantras and consorts for ritual actions (pacifying, enriching, subjugating, and destroying), secret partner practices with *cāṇḍāla*, washerwoman, and dancer consorts alongside *homa* rites, sixteen- and twenty-cubit body and speech *maṇḍala*s, and an explanation that this secret was withheld earlier because beings were unready—before the four consorts (Māmakī, Buddhalocanā, Lokeśvara's consort, and Samayavajra's consort) entreat Vajrapāṇi, who affirms that all phenomena are equal to space and entrusts the teaching to Vajradharma.
+- **Explanatory questions and answers (chapter 18):** Presented as a response to forty-odd questions posed by Maitreya and the bodhisattvas, this concluding chapter defines key terms and mechanics across the preceding chapters—explaining *guhya* (body, speech, mind), *samāja* (their union), *yoga* (the union of wisdom and means), *tantra* (continuity in three aspects), the five families, the four wrathful gatekeepers, generation and completion stages (*autpattika* and *autpannaka*), *maṇḍala* and *mudrā* placements, initiation, and how compassionate action neither stains nor binds a practitioner—before closing with verses of praise from the bodhisattvas and the colophon marking the end of the *pūrvārdhakāya*.
+
+### About this edition
+
+The romanised text follows Benoytosh Bhattacharyya's edition (Baroda: Oriental Institute), which the record dates to 1967, and contains eighteen chapters. It was input and proof-read by Miroj Shakya in 2017, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc723]
+
+[^wedemeyer2007]: Wedemeyer, C. K. (2007). *Āryadeva’s Lamp that Integrates the Practices (Caryāmelāpakapradīpa): The gradual path of Vajrayāna Buddhism according to the Esoteric Community Noble Tradition*. American Institute of Buddhist Studies.
+[^gerloff2021]: Gerloff, T., & Schott, J. (2021). Towards a reassessment of Indrabhūti's *Jñānasiddhi*. *Buddhist Studies Review*, *37*(2), 241–260.
+[^dalton2019]: Dalton, C. (2019). *Enacting perfection: Buddhajñānapāda's vision of a tantric Buddhist world* [Doctoral dissertation, University of California, Berkeley]. eScholarship. https://escholarship.org/uc/item/6xn0g9bp
+[^broido1983]: Broido, M. M. (1983). *Bshad thabs*: Some Tibetan methods of explaining the tantras. In E. Steinkellner & H. Tauscher (Eds.), *Contributions on Tibetan and Buddhist religion and philosophy* (pp. 15–45). Arbeitskreis für Tibetische und Buddhistische Studien, Universität Wien.
+[^thurman2021]: Thurman, R. A. F., & Campbell, J. R. B. (Trans.). (2021). *The Esoteric Community Tantra with The Illuminating Lamp: Volume I: Chapters 1–12*. American Institute of Buddhist Studies; Wisdom Publications.
+[^wedemeyer2013]: Wedemeyer, C. K. (2013). *Making sense of tantric Buddhism: History, semiology, and transgression in the Indian traditions*. Columbia University Press.
+[^dsbc723]: University of the West. (n.d.). *Śrīguhyasamājatantram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/723
+
+## Text
 
 śrīguhyasamājatantram
 

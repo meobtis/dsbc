@@ -7,26 +7,60 @@ category: śāstrapiṭaka/sveṣṭadevatā
 category_path: Romanized»śāstrapiṭaka»sveṣṭadevatā
 book_id: 782
 source_url: https://www.dsbcproject.org/canon-text/book/782
-source_edition: 'Ādikarmapradīpa Bodhicaryāvatāraṭīkā. ed. Louis De La Vallee Poussin. London: Luzac & Co, 1898.'
+source_edition: "Ādikarmapradīpa Bodhicaryāvatāraṭīkā. ed. Louis De La Vallee Poussin. London: Luzac & Co, 1898."
 chapters_count: 1
 bibliography:
   Title: Ādikarmapradīpa Bodhicaryāvatāraṭīkā
   Editor: Louis De La Vallee Poussin
   Publisher: Luzac & Co
   Place of Publication: London
-  Year: '1898'
+  Year: "1898"
   Book in Other version: N/A
 technical_details:
   Text Version: Romanized
   Input Personnel: Miroj Shakya
-  Input Date: '2018'
+  Input Date: "2018"
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Buddhist Studies
   Sponsor: University of the West
   Other Version: N/A
+english_title: Lamp on the Initial Rites
+summary: A ritual manual attributed to Anupamavajra consisting of fifteen root verses and an extensive prose commentary that set out the daily observances, refuge and lay vows, offerings, and deity yoga of a beginner bodhisattva.
+intro_updated: 2026-12-30
 ---
 
 # Ādikarmapradīpa
+
+## Introduction
+
+### Background
+
+The *Ādikarmapradīpa* belongs to the late Indian genre of *ādikarmika* ("beginner practitioner") manuals, alongside works such as Mañjukīrti's *Ādikarmāvatāra* and Taṭākaragupta's *Ādikarmavidhi*. Its colophon names the teacher (*ācārya*) Anupamavajra as the author, stating that he compiled it at the direction of Dharmākara of the Vikramaśīla monastery established by the Pāla king Devapāla, and is followed by a dated note naming the great monastery of Yaśodharavarman. The manual was not translated into the Tibetan Tengyur, though Tibetan collections preserve related *ādikarmika* compendia such as Abhayākaragupta's *Bodhipaddhati*.
+
+Modern scholars use the *Ādikarmapradīpa* to trace how late Indian Buddhist ritual practice was organised for novices and carried across the Himalayas. In his study of tantric monasticism in Nepal from 980 to 1380, Iain Sinclair examines the *ādikarma* manuals as a bridge between classical monastic or lay observances and the hereditary, non-celibate Vajrayāna communities of the Kathmandu Valley, where daily *maṇḍala* offerings and purification rites became enduring liturgical fixtures.[^sinclair2016] Looking north to Tibet, John L. Pickens analyses the *Ādikarmapradīpa* and its companion *ādikarma* texts as precursors to Tibetan preliminary practice (*sngon 'gro*) systems, arguing that these manuals combined refuge, confession, and *gurumaṇḍala* offerings in ways that reflected the growing ritual centrality of the tantric guru during the eleventh and twelfth centuries.[^pickens2022]
+
+### Summary
+
+The manual opens with fifteen root verses (*mūlasūtra*) in which Anupamavajra bows to the gurus, the conquerors, and their spiritual children, explains that he has gathered the mantras of worship into one place for the quick understanding of pupils, and outlines the daily routine of a beginner bodhisattva. An extensive prose commentary—citing sūtras, tantras, and verses—then expands on each stage of that routine, adding preliminary rites not stated in the root verses.
+
+The text lays out the beginner's observance across the following sequence:
+
+- **Refuge, training rules, and initiation:** Before taking up the daily practices, a *kulaputra* or *kuladuhitṛ* of confidence worships a buddha image, prepares *maṇḍalaka*s, and asks a teacher (*kalyāṇamitra*) three times for the three refuges and the ten training rules or five lay (*upāsaka*) vows, followed by abandoning the ten unwholesome actions and receiving consecration (*seka*).
+- **Early morning purification and contemplation:** Rising in the third watch of the night, the practitioner prostrates, dedicates body, speech, and mind to the tathāgatas, generates the vajra mind of all-aspect knowledge, cleanses the teeth and washes the face with mantra-consecrated water, visualises their chosen deity (*sveṣṭadevatā*) with mantra recitation, chants the *Nāmasaṅgīti*, and recites vows such as the *Bhadracaryā*.
+- **Water offerings and caitya rites after sunrise:** The practitioner offers 108 handfuls of pure water free of living creatures to Jambhala (visualised on a lotus and moon-disc) and 108 handfuls of water to hungry ghosts (*preta*), fashions clay or sand caityas (*mṛccaityakarman*) and stamped votive tablets (*sarvakatāḍana*) with dhāraṇīs, and bathes and worships images of buddhas and bodhisattvas.
+- **Gurumaṇḍala and deity worship:** A *maṇḍalaka* of Mount Meru, the four continents, and four sub-continents filled with jewels is constructed and offered to the guru, with the commentary equating the preparation of the *maṇḍalaka* to fulfilling the six perfections (*pāramitā*). The practitioner then worships their chosen deity along with the five tathāgatas and their goddesses through sensory and mental offerings, confession of faults, rejoicing in merit, aspiration verses, dedication of merit, and ritual dismissal.
+- **Scriptural recitation, meals, and evening watch:** After reading *Prajñāpāramitā* texts and offering *bali* food to hungry ghosts with the *Surūpā* dhāraṇī, the practitioner wishes for the long endurance of the teaching, makes midday food offerings to the Three Jewels and Hārītī, gives a leftover morsel, and recites verses on generosity and the *Piṇḍapātapariśodhanī* dhāraṇī. The day closes with evening study of the True Dharma, five-limbed prostrations, and sleeping in the lion posture while guarding the right arm with a *Prajñāpāramitā* dhāraṇī.
+
+### About this edition
+
+The digital text is based on Louis de La Vallée Poussin's edition, published in London by Luzac & Co. in 1898, in a volume that also contains the *Bodhicaryāvatāraṭīkā*.[^hathi1898] It was keyed and proofread by Miroj Shakya in 2018, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc782] The edition marks several uncertain readings with question marks.
+
+[^sinclair2016]: Sinclair, I. (2016). *The appearance of tantric monasticism in Nepal: A history of the public image and fasting ritual of Newar Buddhism, 980–1380* [Doctoral dissertation, Monash University].
+[^pickens2022]: Pickens, J. L. (2022). *Preliminary practices and the formation of Tibetan Buddhism* [Doctoral dissertation, University of California, Berkeley].
+[^hathi1898]: HathiTrust Digital Library. (n.d.). *Bouddhisme: Études et matériaux: Ādikarmapradīpa, Bodhicaryāvatāraṭīkā* [Catalogue record]. Retrieved November 13, 2026, from https://catalog.hathitrust.org/Record/012155414
+[^dsbc782]: University of the West. (n.d.). *Ādikarmapradīpa*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/782
+
+## Text
 
 Ādikarmapradīpa
 

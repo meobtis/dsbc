@@ -7,53 +7,104 @@ category: śāstrapiṭaka/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 242
 source_url: https://www.dsbcproject.org/canon-text/book/242
-source_edition: 'Madhyamakaśāstra of Nāgārjuna. ed. Vaidya, P. L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1960.'
+source_edition: "Madhyamakaśāstra of Nāgārjuna. ed. Vaidya, P. L. Darbhanga: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1960."
 chapters_count: 27
 bibliography:
   Title: Madhyamakaśāstra of Nāgārjuna
   Editor: Vaidya, P. L.
   Publisher: The Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning
   Place of Publication: Darbhanga
-  Year: '1960'
+  Year: "1960"
   Book in Other version: N/A
 technical_details:
   Text Version: Romanized
   Input Personnel: DSBC Staff
-  Input Date: '2006'
+  Input Date: "2006"
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Exact Methods
   Sponsor: University of the West
   Parallel Devanāgarī version:
-  - प्रत्ययपरीक्षा नाम प्रथमं प्रकरणम्
-  - गतागतपरीक्षा द्वितीयं प्रकरणम्
-  - चक्षुरादीन्द्रियपरीक्षा तृतीयं प्रकरणम्
-  - स्कन्धपरीक्षा चतुर्थं प्रकरणम्
-  - धातुपरीक्षा पञ्चमं प्रकरणम्
-  - रागरक्तपरीक्षा षष्ठं प्रकरणम्
-  - संस्कृतपरीक्षा सप्तमं प्रकरणम्
-  - कर्मकारकपरीक्षा अष्टमं प्रकरणम्
-  - पूर्वपरीक्षा नवमं प्रकरणम्
-  - अग्नीन्धनपरीक्षा दशमं प्रकरणम्
-  - पूर्वापरकोटिपरीक्षा एकादशमं प्रकरणम्
-  - दुःखपरीक्षा द्वादशमं प्रकरणम्
-  - संस्कारपरीक्षा त्रयोदशमं प्रकरणम्
-  - संसर्गपरीक्षा चतुर्दशमं प्रकरणम्
-  - स्वभावपरीक्षा पञ्चदशमं प्रकरणम्
-  - बन्धमोक्षपरीक्षा षोडशमं प्रकरणम्
-  - कर्मफलपरीक्षा सप्तदशमं प्रकरणम्
-  - आत्मपरीक्षा अष्टादशमं प्रकरणम्
-  - कालपरीक्षा एकोनविंशतितमं प्रकरणम्
-  - सामग्रीपरीक्षा विंशतितमं प्रकरणम्
-  - संभवविभवपरीक्षा एकविंशतितमं प्रकरणम्
-  - तथागतपरीक्षा द्वाविंशतितमं प्रकरणम्
-  - विपर्यासपरीक्षा त्रयोविंशतितमं प्रकरणम्
-  - आर्यसत्यपरीक्षा चतुर्विंशतितमं प्रकरणम्
-  - निर्वाणपरीक्षा पञ्चविंशतितमं प्रकरणम्
-  - द्वादशाङ्गपरीक्षा षड्विंशतितमं प्रकरणम्
-  - दृष्टिपरीक्षा सप्तविंशतितमं प्रकरणम्
+    - प्रत्ययपरीक्षा नाम प्रथमं प्रकरणम्
+    - गतागतपरीक्षा द्वितीयं प्रकरणम्
+    - चक्षुरादीन्द्रियपरीक्षा तृतीयं प्रकरणम्
+    - स्कन्धपरीक्षा चतुर्थं प्रकरणम्
+    - धातुपरीक्षा पञ्चमं प्रकरणम्
+    - रागरक्तपरीक्षा षष्ठं प्रकरणम्
+    - संस्कृतपरीक्षा सप्तमं प्रकरणम्
+    - कर्मकारकपरीक्षा अष्टमं प्रकरणम्
+    - पूर्वपरीक्षा नवमं प्रकरणम्
+    - अग्नीन्धनपरीक्षा दशमं प्रकरणम्
+    - पूर्वापरकोटिपरीक्षा एकादशमं प्रकरणम्
+    - दुःखपरीक्षा द्वादशमं प्रकरणम्
+    - संस्कारपरीक्षा त्रयोदशमं प्रकरणम्
+    - संसर्गपरीक्षा चतुर्दशमं प्रकरणम्
+    - स्वभावपरीक्षा पञ्चदशमं प्रकरणम्
+    - बन्धमोक्षपरीक्षा षोडशमं प्रकरणम्
+    - कर्मफलपरीक्षा सप्तदशमं प्रकरणम्
+    - आत्मपरीक्षा अष्टादशमं प्रकरणम्
+    - कालपरीक्षा एकोनविंशतितमं प्रकरणम्
+    - सामग्रीपरीक्षा विंशतितमं प्रकरणम्
+    - संभवविभवपरीक्षा एकविंशतितमं प्रकरणम्
+    - तथागतपरीक्षा द्वाविंशतितमं प्रकरणम्
+    - विपर्यासपरीक्षा त्रयोविंशतितमं प्रकरणम्
+    - आर्यसत्यपरीक्षा चतुर्विंशतितमं प्रकरणम्
+    - निर्वाणपरीक्षा पञ्चविंशतितमं प्रकरणम्
+    - द्वादशाङ्गपरीक्षा षड्विंशतितमं प्रकरणम्
+    - दृष्टिपरीक्षा सप्तविंशतितमं प्रकरणम्
+english_title: Root Verses on the Middle Way
+summary: A 27-chapter verse treatise attributed to Nāgārjuna examining causes, going, the sense bases, collections, components, self, action, time, the Tathāgata, the four realisations, extinguishment, the twelve links, and views to show that existents lack intrinsic nature (svabhāva).
+parallels:
+  - tradition: chinese
+    ref: T 1564
+    title: 中論
+    url: https://cbetaonline.dila.edu.tw/en/T1564_001
+  - tradition: chinese
+    ref: T 1566
+    title: 般若燈論釋
+    url: https://cbetaonline.dila.edu.tw/en/T1566_001
+  - tradition: chinese
+    ref: T 1567
+    title: 大乘中觀釋論
+    url: https://cbetaonline.dila.edu.tw/en/T1567_001
+intro_updated: 2026-12-30
 ---
 
 # Madhyamakaśāstram
+
+## Introduction
+
+### Background
+
+The *Mūlamadhyamakakārikā* ("Root Verses on the Middle Way"), also known in Tibetan translation as *Prajñānāma-mūlamadhyamakakārikā* ("Root Verses on the Middle Way Called Wisdom"), is a 27-chapter verse treatise of roughly 450 stanzas at the centre of the Madhyamaka ("Middle Way") tradition.[^westerhoff2026][^ye2011] Traditional biographies of its author, Nāgārjuna, are filled with legend, and Jan Westerhoff notes that while several later Indian writers bore the name Nāgārjuna, the attribution of this treatise to him is largely uncontested.[^westerhoff2026] On the whole, Westerhoff observes, modern scholars place Nāgārjuna roughly between 150 and 250 CE, most likely in southern India.[^westerhoff2026] Joseph Walser attempts to pin down that setting more tightly: setting late hagiographies aside, he draws on royal inscriptions, art history, and institutional evidence to place Nāgārjuna in a Mahāsāṃghika community in the Lower Krishna River Valley of Andhra—near centres such as Amarāvatī—under the late Sātavāhana ruler Gautamīputra Yajñaśrī Sātakarṇi, narrowing his active literary period to roughly 175–204 CE.[^walser2005]
+
+The treatise took shape at the meeting point of two major currents in early Indian Buddhism: the *Prajñāpāramitā* ("Perfection of Wisdom") literature on emptiness and the systematic categories of Abhidharma scholasticism.[^westerhoff2026][^siderits2013] In his philosophical study of Nāgārjuna's thought, Westerhoff argues against reading emptiness as either mystical ineffability or nihilism, interpreting the treatise instead as a sustained philosophical challenge to ontological foundationalism—the assumption that anything possesses an independent, intrinsic nature (*svabhāva*).[^westerhoff2009] Mark Siderits and Shōryū Katsura, who read the compressed stanzas through their surviving classical Indian commentaries, similarly show how Nāgārjuna engages directly with Abhidharma analysis while anchoring his middle way in early canonical scripture, pointing to the *Kātyāyanāvavāda* (corresponding to the Pāli *Kaccānagottasutta*, SN 12.15) to demonstrate that rejecting both absolute existence and non-existence stands in continuity with the Buddha's own teaching.[^siderits2013]
+
+Because the verses are terse and aphoristic, written to be memorised, they circulated alongside prose commentaries that unpacked each step of the argument.[^ye2011] Ye Shaoyong's comparative study of the Sanskrit, Tibetan, and Chinese transmissions traces how closely the earliest layers of commentary overlap—namely the *Akutobhayā* ("Fearless"), traditionally attributed to Nāgārjuna himself though generally treated by modern scholars as an anonymous early work, the commentary attributed to Qingmu (Piṅgala), and Buddhapālita's *Mūlamadhyamakavṛtti*.[^ye2011] Later Indian commentators split sharply over how Nāgārjuna's reasoning should be framed. Buddhapālita (c. 470–550 CE) drew out unwanted consequences (*prasaṅga*) from an opponent's own assumptions without offering independent proofs.[^ye2011][^siderits2013] Bhāviveka (also spelled Bhāvaviveka, c. 500–578 CE) criticised that method in his *Prajñāpradīpa* ("Lamp of Wisdom"), arguing that a Mādhyamika should formulate formal, independent syllogisms (*svatantra*).[^ye2011][^siderits2013] In the seventh century, Candrakīrti's *Prasannapadā* ("Clear Words")—the major Indian commentary to survive in Sanskrit—defended Buddhapālita against Bhāviveka, sharpening the methodological divide later classified in Tibet as Prāsaṅgika and Svātantrika Madhyamaka.[^ye2011][^siderits2013] The sixth-century Yogācāra scholar Sthiramati also composed a commentary on the root verses, bringing Yogācāra and Madhyamaka exegesis into direct dialogue.[^ye2011]
+
+Outside India, the verses travelled primarily within these commentarial lineages. In China, Kumārajīva translated the root verses together with Qingmu's commentary in 409 CE as the *Zhonglun* (*T 1564*), a work that shaped East Asian Madhyamaka.[^ye2011] Two later Chinese translations preserved the verses inside Bhāviveka's commentary—translated by Prabhākaramitra in the seventh century as the *Bore deng lun shi* (*T 1566*)—and inside Sthiramati's commentary, translated during the Song dynasty by Weijing and colleagues as the *Dasheng zhongguan shilun* (*T 1567*).[^ye2011] In Tibet, the root verses were translated into the Tengyur (*Toh 3824*, *Dbu ma rtsa ba'i tshig le'ur byas pa shes rab ces bya ba*) by the Indian scholar Jñānagarbha and the Tibetan translator Cog ro Klu'i rgyal mtshan, alongside Tibetan versions of the *Akutobhayā*, Buddhapālita, Bhāviveka, and Candrakīrti, and generated an extensive Tibetan commentarial literature including Tsongkhapa's exposition.[^ye2011][^westerhoff2026]
+
+### Summary
+
+The *Mūlamadhyamakakārikā* is a verse treatise in 27 chapters (447 stanzas in the accompanying text) with no narrative setting or named interlocutors. It opens with two dedicatory stanzas honouring the Buddha as the teacher of contingent coarising and the calming of proliferation, proceeds through sustained debate with an unnamed objector on Buddhist and non-Buddhist positions, and closes with a single stanza bowing to Gautama for teaching the giving up of all views. Apart from the Buddha (addressed as the Bhagavān, Teacher, great sage, Tathāgata, or Gautama), the only text or figure named is the *Instruction to Kātyāyana*.
+
+- **Causes, going, sense bases, and collections (Chapters 1–4):** The opening homage praises the Buddha for teaching contingent coarising (*pratītyasamutpāda*)—without cessation or arising, annihilation or permanence, oneness or diversity, coming or going—as the calming of proliferation (*prapañca*). Chapter 1 argues that existents do not arise from themselves, from another, from both, or without a primary cause, and that none of the four causes (primary cause, objective support, immediate antecedent, dominant cause) holds an intrinsic nature (*svabhāva*) or produces a fruit. Chapters 2–4 apply the same analysis to going and the goer (established neither in what is gone, not gone, nor being gone), the six sense bases (seeing does not see itself and establishes no seer), and the five collections (form and the rest are neither separate from nor identical with their causes).
+- **Components, passion, and the constructed (Chapters 5–7):** Chapter 5 argues that space and the other five components are neither existents nor non-existents apart from their characteristics, while Chapter 6 shows that passion and the impassioned are established neither together nor separately. Chapter 7 examines arising, enduring, and dissolution—the three characteristics of the constructed (*saṃskṛta*)—arguing that none of them can be established without infinite regress, that without the constructed the unconstructed (*asaṃskṛta*) is not established either, and that all three resemble an illusion, a dream, and a city of gandharvas.
+- **Agent and action, fuel, fire and firewood, rebirth, and dissatisfaction (Chapters 8–12):** Chapter 8 argues that neither a really existing nor a non-existing agent performs a really existing or non-existing action, since agent and action arise only contingently on each other, and extends this method to fuel (*upādāna*) and all remaining existents. Chapters 9–10 argue that no subject exists prior to seeing, hearing, and feeling, and that fire and firewood are neither the same, nor separate, nor mutually established in dependence—a procedure applied without remainder to the self and fuel. Chapter 11 cites the Buddha's statement that no prior limit of the cycle of rebirth (*saṃsāra*) is discerned to reject sequences of earlier, later, and simultaneous birth and ageing and death; Chapter 12 argues that dissatisfaction (*duḥkha*) is neither self-made, made by another, made by both, nor without a primary cause.
+- **Reality, conjunction, intrinsic nature, bondage, and action and fruit (Chapters 13–17):** Chapters 13–15 argue that existents lack intrinsic nature because they alter, call emptiness (*śūnyatā*) the way out of all views while describing the view of emptiness itself as incurable, and reject otherness and conjunction. Because intrinsic nature cannot be made or dependent on causes, neither intrinsic nature, extrinsic nature, existent, nor non-existent is established; citing the *Instruction to Kātyāyana*, the text states that the Bhagavān rejected both "it exists" (eternalism) and "it does not exist" (annihilation). Chapter 16 denies that either mental constructions or a person wanders on, is bound, or is released. Chapter 17 reviews accounts of how action (*karman*) bears fruit—including the seed-to-sprout continuum and the "non-perishing" likened to a promissory note—before concluding that action, defilements, bodies, agents, and fruits are empty of intrinsic nature, like a created figure creating another, a mirage, or a dream.
+- **Self, time, primary cause and fruit, and continuity (Chapters 18–21):** Chapter 18 argues that the self is neither the collections nor other than them: when "I" and "mine" cease, fuel and birth cease, and release comes from the calming of proliferation in emptiness. Reality (*tattva*) is calm, unproliferated, and not reliant on another, while the Buddhas have designated self, not-self, and neither in turn. Chapters 19–21 reject past, present, and future as mutually dependent or independent of existents, argue that a fruit is neither present nor absent in an assemblage of primary cause and causes, and hold that coming to be and passing away occur neither together nor apart, so no real continuity of existence holds across the three times.
+- **The Tathāgata, distortion, and the four realisations (Chapters 22–24):** Chapters 22–23 examine the Tathāgata in five ways in relation to the collections and fuel, concluding that both the Tathāgata and the world lack intrinsic nature, that "empty", "not empty", "both", and "neither" are used only for designation, and that the fourfold questions after cessation do not apply; defilements arise from mutually dependent, empty distortions of the attractive and unattractive, and when distortion ceases, ignorance and mental constructions cease. Chapter 24 answers the objection that emptiness destroys the four realisations (*āryasatya*), the four fruits, the Saṃgha, the Dharma, the Buddha, and worldly convention: the Buddhas teach in reliance on two truths—worldly convention (*saṃvṛti*) and the ultimate (*paramārtha*)—and the ultimate cannot be taught without relying on convention. The text declares that contingent coarising is emptiness, designation in dependence, and the middle way; if things possessed fixed intrinsic nature, nothing could arise, change, or cease, and neither the four realisations nor awakening would be possible, whereas whoever sees contingent coarising sees dissatisfaction, its origin, its cessation, and the path.
+- **Extinguishment, the twelve links, and views (Chapters 25–27):** Chapter 25 states that extinguishment (*nirvāṇa*) is neither an existent, a non-existent, both, nor neither, that it is unarisen and unceased, and that nothing whatever distinguishes the cycle of rebirth from extinguishment; what comes and goes in dependence, when no longer contingent or taking up fuel, is taught as extinguishment, and the chapter ends by stating that the calming of all apprehension and proliferation is auspicious and that no dharma was taught by the Buddha anywhere to anyone. Chapter 26 sets out the twelve links of contingent coarising from ignorance through mental constructions, consciousness, phenomenal objects, the six sense bases, contact, feeling, craving, fuel, existence, and birth to ageing, death, and dissatisfaction, showing that ceasing ignorance through knowledge ends the whole sequence. Chapter 27 dismantles views about past and future existence of the self, eternity, and finitude of the world—comparing the continuum of collections to the flames of a lamp—and closes by bowing to Gautama, who taught the true Dharma out of compassion for the giving up of all views.
+
+### About this edition
+
+Romanised text of 27 chapters, based on P. L. Vaidya's edition (Darbhanga: Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, 1960).[^dsbc242]
+
+[^westerhoff2026]: Westerhoff, J. C. (2026). Nāgārjuna. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy* (Summer 2026 ed.). https://plato.stanford.edu/archives/sum2026/entries/nagarjuna/
+[^ye2011]: Ye, S. (2011). *Zhonglun song: Fan Zang Han hejiao, daodu, yizhu* [Mūlamadhyamakakārikā: New editions of the Sanskrit, Tibetan and Chinese versions, with introduction, translation and notes] (Sanskrit–Tibetan–Chinese Buddhist Texts Series, Vol. 1). Zhongxi Book Company.
+[^walser2005]: Walser, J. (2005). *Nāgārjuna in context: Mahāyāna Buddhism and early Indian culture*. Columbia University Press.
+[^siderits2013]: Siderits, M., & Katsura, S. (2013). *Nāgārjuna's Middle Way: Mūlamadhyamakakārikā*. Wisdom Publications.
+[^westerhoff2009]: Westerhoff, J. (2009). *Nāgārjuna's Madhyamaka: A philosophical introduction*. Oxford University Press.
+[^dsbc242]: University of the West. (n.d.). *Madhyamakaśāstram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/242
 
 ## Pratyayaparīkṣā nāma prathamaṃ prakaraṇam
 

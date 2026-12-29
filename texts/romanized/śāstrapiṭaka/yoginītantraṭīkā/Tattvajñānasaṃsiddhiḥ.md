@@ -8,26 +8,58 @@ category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 352
 source_url: https://www.dsbcproject.org/canon-text/book/352
 content_note: The text opens with five introductory verses in which a commentator announces his work; the same verses open the commentaries (books 800 and 834).
-source_edition: 'Tattvajñānasaṃsiddhiḥ. ed. Pandey, Janardan. Sarnath: Central Institute of Higher Tibetan Studies, 2000.'
+source_edition: "Tattvajñānasaṃsiddhiḥ. ed. Pandey, Janardan. Sarnath: Central Institute of Higher Tibetan Studies, 2000."
 chapters_count: 1
 bibliography:
   Title: Tattvajñānasaṃsiddhiḥ
   Editor: Pandey, Janardan
   Publisher: Central Institute of Higher Tibetan Studies
   Place of Publication: Sarnath
-  Year: '2000'
+  Year: "2000"
   Book in Other version: N/A
 technical_details:
-  Text Version: ''
-  Input Personnel: ''
-  Input Date: ''
-  Proof Reader: ''
-  Supplier: ''
-  Sponsor: ''
+  Text Version: ""
+  Input Personnel: ""
+  Input Date: ""
+  Proof Reader: ""
+  Supplier: ""
+  Sponsor: ""
   Other Version: N/A
+english_title: Accomplishment of the Knowledge of Reality
+summary: A short Sanskrit tantric ritual manual attributed to Śūnyasamādhipāda setting out the external worship, subtle-body visualisation, disciple initiation, mantra extraction, and protective rites of the goddess Vajravārāhī.
+intro_updated: 2026-12-30
 ---
 
 # Tattvajñānasaṃsiddhiḥ
+
+## Introduction
+
+### Background
+
+The *Tattvajñānasaṃsiddhi* (“Accomplishment of the Knowledge of Reality”) is a short *sādhana* manual belonging to the *Yoginītantra* literature centred on the goddess Vajravārāhī within the *Cakrasaṃvara* cycle. In Sanskrit sources it is attributed to Śūnyasamādhipāda (also called Śūnyatāsamādhivajra), whom Tibetan historical tradition—recorded in Gö Lotsawa’s *Blue Annals*—identifies as the secret initiation name of the eleventh-to-twelfth-century Newar master Devākaracandra (or Divākaracandra) of Ya’gal in the Kathmandu Valley, who studied in India and stood in the *mahāmudrā* lineage of Maitrīpa.[^roerich1949]
+
+In Tibet, the work was translated into Tibetan under the title *dPal de kho na nyid ye shes grub pa* (Toh 1551 in the Tengyur) by the Newar master Varendraruci and the Tibetan translator Blo ldan shes rab (1059–1109). It stands as the opening work of the *Phag mo gzhung drug* (“Six Texts of Vajravārāhī”, Toh 1551–1556), a group of Vajravārāhī treatises that shaped early Tibetan tantric practice.[^roerich1949] Studying the wider Indian cult of Vajrayoginī and Vajravārāhī, Elizabeth English explains how manuals emerging from the *Cakrasaṃvara* cycle combined outer liturgical worship with subtle-body yoga centred on the goddess.[^english2002] Two Indian Sanskrit commentaries on the *Tattvajñānasaṃsiddhi* survive: Vīryaśrīmitra’s *Marmakalikāpañjikā* (preserved in both Sanskrit and Tibetan in the Tengyur as Toh 2296) and the *Tattvajñānasaṃsiddhiṭīkā* (also titled *Mahāsukhaprakāśikā*), attributed to a Madhyamaka-inclined bhikṣu named Dhyānacandra or Jñānacandra.
+
+### Summary
+
+The text on disk is prefaced by five introductory verses (`0.1–0.5`) from a commentator—naming a bhikṣu Jñānendra (or Candrevasuvaśarman)—announcing that he will explain a *sādhana* of Vajravārāhī. The root manual then opens with two blessing verses (`1.1–1.2`, beginning *udyātā talacakrato*) invoking Vajravārāhī rising from the *nirmāṇa* cakra, burning away the *vidyā*s and buddhas, and piercing the three cakras, followed by a verse bowing to Vajravārāhī Vajrayoginī and stating that the author sets out the *Tattvajñānasaṃsiddhi* for his own recollection (`1.3`). It proceeds through four ritual sections and five closing verses, ending with a colophon that calls the work *Tattvajñānasaṃsiddhi*, also *svādhiṣṭhāna* (“self-consecration”).
+
+The manual sets out the following sequence of practices:
+
+- **External worship (`1.4–1.14`):** Entering a secluded, agreeable place and sitting on a soft seat to cultivate purity, the practitioner inscribes the Vajradhara heart with the ring finger and red flowers, dips the left hand into the *paramādya* vessel, and performs *karanyāsa* and *aṅganyāsa* with the six Vīreśvarī mantras. After sprinkling vermilion over a bronze vessel, drawing a six-pointed triangle (*jinahṛdayacakra*) with a gold stylus, placing the mantra line inside and svastikas around it with the left hand, the practitioner summons, binds, and pleases the goddess with *jaḥ hūṃ vaṃ hoḥ*, offering food, drink, *bali*, song, dance, circumambulation, and praise daily, fortnightly, monthly, or on the tenth lunar day.
+- **Meditative cultivation (`bhāvanāvidhi`, `2.1–2.15`):** Having completed outer worship, the practitioner visualises Vajravārāhī on a sun-disc at the heart of a corpse in the *nirmāṇacakra*—vermilion-red like twilight, holding a curved knife in her right hand and a skull-filled lotus and *khaṭvāṅga* in her left, crowned with skulls and vajras, adorned with a garland of severed heads, blood flowing from her mouth, with a sow’s head at her right ear, dancing in *ardhaparyaṅka*, wearing the six bone ornaments, unclothed, and sixteen years old. Spinning the mantra-filled cakra inside the three-peaked *dharmodayā* melts the great-bliss cakra into the three-body, *sahaja* continuum. The practitioner cultivates this daily until outer signs arise—insensitivity to blows, not hearing loud drums, and full awakening seen in a dream—then practises the completion-stage yoga (*utpannakramayoga*) in a charnel ground, mountain grove, or beneath a tree, where earth and the other components dissolve in sequence into clear-light gnosis accompanied by five signs (mirage, smoke, firefly, bright lamp, and cloudless sky), attaining *mahāmudrā* before rising with the syllable *mūḥ*.
+- **Favouring disciples (`śiṣyānugrahavidhi`, `3.1–3.12`):** Repeatedly requested by disciples who have prepared a *maṇḍala*, the master worships the mantra-form goddess on the tenth lunar day, brings the consecrated *paramādya* substance outside, inspects the prostrating, garland-holding disciple who has offered *dakṣiṇā*, visualises the radiant cakra in the disciple’s body, and hands over the vessel. This brings possession (*āveśa*) marked by thrilling, trembling, tears, falling, arising of gnosis, and conformity, after which the master imparts the *samādhi* and worship mantra of Vajrayoginī only to a virtuous disciple endowed with confidence and devotion. The closing verses list the fruits of worshipping and reciting the cakra mantra: removal of the eight fears, grave wrongdoings, poverty, illness, ageing, dissatisfaction, and defilements; attainment of the eight siddhis, five experiential understandings, and eight qualities; conquest of death; and abundance of wealth and attendants.
+- **Mantra extraction (`mantroddhāravidhi`, `4.1–4.11`) and closing verses (`1–5`):** The manual encodes the secret heart mantra of Vajrayoginī (handed down ear to ear) within a forty-nine-compartment triangular *ālikāli* grid, decoding it syllable by syllable and declaring that unlike wish-fulfilling gems, trees, or cows that grant only wealth, it bestows both happiness and wealth. The five closing verses explain how the mantra inscribed on a vessel and tied to a child’s arm, neck, or topknot drives away snakes, ghosts, and *piśāca*s, urge devoted service to the teacher, and dedicate the merit so that all beings become free of the stains of the degenerate age and share in pure full awakening.
+
+### About this edition
+
+The Digital Sanskrit Buddhist Canon files this romanised text with the commentaries on the Yoginī tantras, citing Janardan Pandey's edition published at Sarnath by the Central Institute of Higher Tibetan Studies in 2000. The record gives no input personnel or dates.[^dsbc352] The text opens with five introductory verses in which a commentator announces his work.[^dsbc352]
+
+[^roerich1949]: Roerich, G. N. (Trans.). (1949). *The Blue Annals* (Vols. 1–2). Royal Asiatic Society of Bengal.
+[^english2002]: English, E. (2002). *Vajrayoginī: Her visualizations, rituals, and forms*. Wisdom Publications.
+[^dsbc352]: University of the West. (n.d.). *Tattvajñānasaṃsiddhiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/352
+
+## Text
 
 tatvajñānasaṃsiddhiḥ  
 om namaḥ śrībhagavatyai vajravārāhyai||

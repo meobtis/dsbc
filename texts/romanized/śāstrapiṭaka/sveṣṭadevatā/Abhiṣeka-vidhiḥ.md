@@ -7,26 +7,57 @@ category: śāstrapiṭaka/sveṣṭadevatā
 category_path: Romanized»śāstrapiṭaka»sveṣṭadevatā
 book_id: 889
 source_url: https://www.dsbcproject.org/canon-text/book/889
-source_edition: 'Dhīḥ. ed. Geshe Ngawang Samten, Kameshwar Nath Mishra. Sarnath, Varanasi: Rare Buddhist Texts Research Department, Central University of Tibetan Studies, 2016.'
+source_edition: "Dhīḥ. ed. Geshe Ngawang Samten, Kameshwar Nath Mishra. Sarnath, Varanasi: Rare Buddhist Texts Research Department, Central University of Tibetan Studies, 2016."
 chapters_count: 1
 bibliography:
   Title: Dhīḥ
   Editor: Geshe Ngawang Samten, Kameshwar Nath Mishra
   Publisher: Rare Buddhist Texts Research Department, Central University of Tibetan Studies
   Place of Publication: Sarnath, Varanasi
-  Year: '2016'
+  Year: "2016"
   Book in Other version: N/A
 technical_details:
   Text Version: Roman
   Input Personnel: Song Wang
-  Input Date: '2023'
+  Input Date: "2023"
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Buddhist Studies
   Sponsor: University of the West
   Other Version: N/A
+english_title: Procedure of Consecration
+summary: A concise Sanskrit tantric ritual manual in thirty-three numbered stages detailing how a Vajrācārya prepares disciples, admits them into a Cakrasaṃvara maṇḍala, and confers the four tantric consecrations, vows, and teaching authorisation.
+intro_updated: 2026-12-30
 ---
 
 # Abhiṣeka-vidhiḥ
+
+## Introduction
+
+### Background
+
+The *Abhiṣeka-vidhiḥ* ("Procedure of Consecration") is a short anonymous Sanskrit liturgical manual (*vidhi*) belonging to the *Yoginītantra* (unexcelled yoga tantra) literature. Its mantras, deity visualisations, and pledges—invoking Śrī Saṃvara, Heruka, Vajravārāhī, and the *ḍākinī* net, alongside a passing reference to beholding Hevajra—place it within the ritual stream of the *Cakrasaṃvara* cycle.
+
+In his study of the *Cakrasaṃvara Tantra* (*Śrīherukābhidhāna*), David B. Gray explains that undertaking the deity yoga and subtle-body practices of an unexcelled yoga tantra requires formal initiation (*abhiṣeka*) by a qualified master into a *maṇḍala*, structured around four successive consecrations: the vase consecration (*kalaśābhiṣeka*, which draws together earlier ritual consecrations such as water, crown, vajra, bell, and name), the secret consecration (*guhyābhiṣeka*), the wisdom-knowledge consecration (*prajñājñānābhiṣeka*), and the fourth consecration (*caturthābhiṣeka*).[^gray2007]
+
+Studying eleventh-century Indian initiation literature such as Advayavajra's *Sekanirdeśa* and Rāmapāla's commentary, Harunaga Isaacson and Francesco Sferra likewise trace how tantric masters codified these four consecrations in compact ritual manuals and theoretical treatises, linking external ritual gestures, pledges (*samaya*), and inner yoga to the four moments and blisses leading to *mahāmudrā* realisation.[^isaacson2014] The *Abhiṣeka-vidhiḥ* preserves a practical liturgical script within that Indian ritual tradition, giving the officiating master exact verses, mantras, visualisations, and step-by-step actions from start to finish.
+
+### Summary
+
+The *Abhiṣeka-vidhiḥ* consists of a single section in alternating Sanskrit prose instructions, mantras, and recited verses, with no narrative frame. It opens with a salutation to Śrī Vajrasattva and directs the officiating master (*ācārya*) to prepare one, two, or more disciples—kneeling on the ground with flowers in their joined palms—by declaring that they are entering the *maṇḍala* not merely for worldly or future-life prosperity, but to attain the three bodies of a Tathāgata. The disciples recite verses asking for entry, the pledge (*samaya*), the mind of awakening (*bodhicitta*), and the three refuges, and the master welcomes them into the Mahāyāna mantra path and leads them through the common vows (*sāmānya-saṃvara*) and the arousing of the mind of awakening (*bodhicittotpāda*).
+
+- **Preparation and entry into the *maṇḍala* (Stages 1–10):** The master blesses the disciples' body, speech, and mind with seed syllables and *Amṛtakuṇḍalin* mantras, drops a tooth-stick (*dantakāṣṭha*) to divine their attainment, distributes *kuśa* grass and protective red thread (Stages 1–2), and enters the *maṇḍala* house himself (Stage 3). Blindfolded disciples take vows of secrecy, perform five prostrations at the four gates and to the teacher (Stage 4), drink the oath-water (*samayodaka*, Stage 5), and undergo deity possession (*āveśa*, Stage 6). Led blindfolded into the *maṇḍala* (Stage 7), each casts a flower garland to determine their Buddha-family (Stages 8–9) before the blindfold is removed so they behold the *maṇḍala* and Hevajra (Stage 10).
+- **The vase consecrations and master's pledges (Stages 11–24):** Visualised in turn as the five Tathāgatas, the disciple receives the water consecration (*udakābhiṣeka*, Stage 11), crown (*mukuṭābhiṣeka*, Stage 12), headband (*paṭābhiṣeka*, Stage 13), vajra (*vajrābhiṣeka*, Stage 14), bell (*ghaṇṭābhiṣeka*, Stage 15), and secret name (*nāmābhiṣeka*, Stage 16). The master then confers the three pledges of vajra, bell, and *mudrā* (Stages 17–19), the consecration of a master (*ācāryābhiṣeka*, Stage 20), and the heart mantra and *yantra* (Stage 21), followed by opening the eyes of wisdom with a collyrium stick (Stage 22), showing a mirror to illustrate that all phenomena are like clear reflections without intrinsic nature (Stage 23), and shooting an arrow (Stage 24).
+- **The higher consecrations, observances, and authorisation (Stages 25–33):** The rite continues with the secret consecration (*guhyābhiṣeka*, Stage 25), the wisdom-knowledge consecration (*prajñājñānābhiṣeka*, Stage 26), and the fourth consecration (*caturthābhiṣeka*, Stage 27), pointing out the non-conceptual, sevenfold *mahāmudrā* nature of all phenomena. The master confers the knowledge observance (*vidyāvrata*, Stage 28), the vajra observance (*vajravrata*, Stage 29), and the conduct observance (*caryāvrata*, Stage 30), visualising the disciple as Saṃvara and Vajravārāhī and bestowing the bone ornaments, skull-bowl, *khaṭvāṅga*, and *ḍamaru* with Śrī Saṃvara's root mantra and thirty-six *ḍākinī* mantras. The final three stages give a prediction of perfect awakening (*vyākaraṇa*, Stage 31), hand over the Dharma-wheel, conch, book, and bell with permission to teach (*anujñā*, Stage 32), and offer final reassurance (*āśvāsa*, Stage 33), after which the disciple declares that their birth and life have borne fruit in the Buddha family and presents a gift (*dakṣiṇā*) to the teacher.
+
+### About this edition
+
+The record gives Dhīḥ, edited by Geshe Ngawang Samten and Kameshwar Nath Mishra and published by the Rare Buddhist Texts Research Department of the Central University of Tibetan Studies (Sarnath, Varanasi, 2016), as its source; it was keyed by Song Wang in 2023 and proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc889]
+
+[^gray2007]: Gray, D. B. (2007). *The Cakrasamvara Tantra (The Discourse of Śrī Heruka): Śrīherukābhidhāna: A study and annotated translation*. American Institute of Buddhist Studies at Columbia University.
+[^isaacson2014]: Isaacson, H., & Sferra, F. (Eds.). (2014). *The Sekanirdeśa of Maitreyanātha (Advayavajra) with the Sekanirdeśapañjikā of Rāmapāla: Critical edition of the Sanskrit and Tibetan texts with English translation and reproductions of the MSS* (Manuscripta Buddhica, Vol. 2). Università degli Studi di Napoli "L'Orientale".
+[^dsbc889]: University of the West. (n.d.). *Abhiṣeka-vidhiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/889
+
+## Text
 
 abhiṣeka-vidhiḥ
 

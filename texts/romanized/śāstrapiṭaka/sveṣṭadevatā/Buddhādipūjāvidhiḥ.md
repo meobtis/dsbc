@@ -9,23 +9,52 @@ book_id: 923
 source_url: https://www.dsbcproject.org/canon-text/book/923
 chapters_count: 1
 bibliography:
-  Title: '-'
-  Editor: '-'
-  Publisher: '-'
-  Place of Publication: '-'
-  Year: '-'
+  Title: "-"
+  Editor: "-"
+  Publisher: "-"
+  Place of Publication: "-"
+  Year: "-"
   Book in Other version: N/A
 technical_details:
   Text Version: Roman
   Input Personnel: Anjana Shakya
-  Input Date: '2023'
+  Input Date: "2023"
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Buddhist Studies
   Sponsor: University of the West
   Other Version: N/A
+english_title: Procedure for the Worship of the Buddha and Others
+summary: A Sanskrit ritual manual in mixed prose and verse setting out daily purification, maṇḍala preparation, offerings, and visualisation procedures for worshipping the Buddha alongside forms of Avalokiteśvara, Mañjuśrī, Tārā, and protective deities.
+intro_updated: 2026-12-30
 ---
 
 # Buddhādipūjāvidhiḥ
+
+## Introduction
+
+### Background
+
+The *Buddhādipūjāvidhiḥ* ("Procedure for the Worship of the Buddha and Others") is a Sanskrit ritual manual (*pūjāvidhi*) belonging to the *sveṣṭadevatā* ("one's chosen deity") and *sādhana* literature of late Indian and Himalayan Vajrayāna Buddhism. Rather than offering doctrinal exposition, manuals of this kind supply officiating specialists and lay practitioners with a practical liturgical script—combining exact mantras, mudrās, deity visualisations, and offering sequences—that can be adapted across different deities without repeating the entire framework each time.
+
+Within the broader liturgical tradition, the manual sits at the meeting point of Mahāyāna devotional worship and tantric *maṇḍala* practice. Its closing section on the merit of Buddha-worship quotes both a Mahāyāna sūtra, the *Śraddhābalādhānāvatāramudrāsūtra*, and the *Guhyasamāja Tantra* (*Śrīsamāja*), while its iconographic descriptions of Vajrāsana Buddha, four forms of Avalokiteśvara, three of Mañjuśrī, Tārā, and accompanying protectors follow the same *sādhana* conventions codified in late Indian compendia such as the *Sādhanamālā*. In his study of Newar Buddhism in the Kathmandu Valley, David Gellner shows how hereditary Vajrācārya and Śākya ritualists preserved Sanskrit *pūjāvidhi* handbooks of this sort as living working manuals, weaving Mahāyāna refuge and merit-making together with tantric deity yoga and *maṇḍala* consecration.[^gellner1992]
+
+### Summary
+
+The *Buddhādipūjāvidhiḥ* is written in mixed Sanskrit prose and fifty numbered verses, with no narrative frame or named author. It opens with homage to the Buddha and a verse promising a brief, traditional order of worship for the Buddha, Lokeśa (Avalokiteśvara), Vāgīśa (Mañjuśrī), and Tāriṇī (Tārā), addressed to a lay follower (*upāsaka*) who has taken the three refuges, resolved upon full awakening, and taken refuge with a guru.
+
+- **Morning purification and *maṇḍala* preparation (vv. 2–5 and prose):** Waking at the end of the night, the practitioner practises focus, mantra recitation, and recollection of the Buddha while still on the bed, then washes the face, bathes, rinses the mouth, purifies and takes possession of the ground with mantras, and cleans and draws a *maṇḍala* with cow-dung and water—each act equated with one of the six perfections (*pāramitā*)—while reciting protective and seat-consecration mantras.
+- **The five-Buddha *maṇḍala*, offerings, and dedication (vv. 6–33 and prose):** On a visualised Mount Meru surrounded by four continents at the centre of the *maṇḍala*, the practitioner places the five Tathāgatas (Vairocana, Ratnasambhava, Amitābha, Amoghasiddhi, and Akṣobhya) and four corner goddesses (Locanā, Māmakī, Pāṇḍarā, and Tāriṇī), invites the wisdom beings, and presents outer and mental offerings—flowers, incense, lamps, scented water, food, and the five sense objects. This is followed by self-surrender, confession of wrongdoing, rejoicing in merit, the three refuges, arousing the mind of awakening (*bodhicitta*), praise, the hundred-syllable mantra, wishes for beings' happiness and timely rain, dedication of merit, and dismissal of the *maṇḍala*, supported by quotations from the *Śraddhābalādhānāvatāramudrāsūtra* and the *Śrīsamāja*.
+- **Deity-specific visualisations and mantras (vv. 34–48 and prose):** Because the general procedure applies across all chosen-deity rites, the rest of the manual gives only the distinct seed-syllables, colours, postures, attributes, and retinues for Vajrāsana Buddha, a general Sugata *maṇḍala* with the eight bodhisattvas, four forms of Avalokiteśvara (Khasarpaṇa, Siṃhanāda, Kāraṇḍavyūha Ṣaḍakṣarī, and Potalaka Lokeśvara), three forms of Mañjughoṣa/Mañjuśrī (Arapacana, Vādirāja, and Sthiracakra), four forms of Tārā (Khadiravanī, Mahattarī, Mṛtyuvañcana, and Ekajaṭā), Sitajāṅgulī, Kurukullā, Acala, Jambhala with eight yakṣas and yakṣiṇīs, Maitreya, Prajñāpāramitā, Mahāsarasvatī, Vajrasarasvatī, Vasudhārā, Mārīcī, Mahāpratisarā, Cundā, Uṣṇīṣavijayā, Sitātapatrāparājitā, and Parṇaśabarī.
+- **Closing statement (vv. 49–50):** In two concluding verses, the unnamed author notes that this concise procedure was composed at the request of others based on a teacher's instruction, scripture, initiation, and personal understanding, since someone of limited intellect could never set out in full the rites of endless lines of transmission.
+
+### About this edition
+
+The Digital Sanskrit Buddhist Canon text was input in 2023 by Anjana Shakya and proof-read by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West; the record gives no printed edition or manuscript source.[^dsbc923]
+
+[^gellner1992]: Gellner, D. N. (1992). *Monk, householder, and tantric priest: Newar Buddhism and its hierarchy of ritual* (Cambridge Studies in Social and Cultural Anthropology, Vol. 84). Cambridge University Press.
+[^dsbc923]: University of the West. (n.d.). *Buddhādipūjāvidhiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/923
+
+## Text
 
 buddhādipūjāvidhiḥ
 

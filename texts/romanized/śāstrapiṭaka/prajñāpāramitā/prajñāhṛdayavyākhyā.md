@@ -10,23 +10,52 @@ source_url: https://www.dsbcproject.org/canon-text/book/904
 author: Dīpaṃkaraśrījñāna (Atiśa)
 chapters_count: 1
 bibliography:
-  Title: '-'
-  Editor: '-'
-  Publisher: '-'
-  Place of Publication: '-'
-  Year: '-'
+  Title: "-"
+  Editor: "-"
+  Publisher: "-"
+  Place of Publication: "-"
+  Year: "-"
   Book in Other version: N/A
 technical_details:
   Text Version: Roman
   Input Personnel: Anjana Shakya
-  Input Date: '2023'
+  Input Date: "2023"
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Buddhist Studies
   Sponsor: University of the West
   Other Version: N/A
+english_title: Explanation of the Heart of Wisdom
+summary: Atiśa's prose commentary on the extended Heart Sūtra, drawing on Vimalamitra and Dignāga to read the sūtra as a graded training across five paths for duller faculties and as a secret mantra for keen faculties.
+intro_updated: 2026-12-30
 ---
 
 # prajñāhṛdayavyākhyā
+
+## Introduction
+
+### Background
+
+The *Prajñāhṛdayavyākhyā* ("Explanation of the Heart of Wisdom") is a prose commentary on the extended version of the *Heart Sūtra* (*Prajñāpāramitāhṛdaya*) composed by the Bengali master Atiśa Dīpaṃkaraśrījñāna (982–1054 CE) during his years in Tibet.[^lopez1996] According to its closing verses and colophon, Atiśa composed the explanation at the request of the bhikṣu Sādhuprajña and translated and finalised it into Tibetan together with his disciple and translator Nag tsho Tshul khrims rgyal ba (known in Sanskrit as Śīlajina). Preserved in the Tibetan Tengyur as *Shes rab snying po'i rnam par bshad pa* (Toh 3823), it is one of eight Indian commentaries on the extended *Heart Sūtra* that survive in Tibetan translation, with no Indian Sanskrit manuscript extant; the Sanskrit text here is a restoration back from the Tibetan.[^lopez1996]
+
+Examining all eight Tengyur commentaries in *Elaborations on Emptiness*, Donald S. Lopez Jr. shows that Atiśa draws closely on the earlier commentary of Vimalamitra—adopting its eightfold topical structure and much of its phrasing—while also quoting Dignāga's *Prajñāpāramitāpiṇḍārtha* on how a sūtra's opening establishes the reliability of its compiler.[^lopez1996] As Lopez observes, Atiśa divides the second turning of the Dharma wheel into longer *Prajñāpāramitā* sūtras that primarily teach the clear realisations (*abhisamaya*) of the path and short sūtras like the *Heart Sūtra* that teach the essence (*hṛdaya*), reading the *Heart Sūtra* as a complete path instruction adapted to both duller and keen practitioners.[^lopez1996]
+
+### Summary
+
+The *Prajñāhṛdayavyākhyā* opens with homage to the perfection of wisdom (*prajñāpāramitā*), comments sequentially in prose on the opening and body of the extended *Heart Sūtra* while citing Dignāga's *Prajñāpāramitāpiṇḍārtha* and Maitreyanātha, and closes with verses attributing the work to Dīpaṃkaraśrījñāna at Sādhuprajña's request in Tibet alongside a colophon naming Dīpaṃkaraśrījñāna and the bhikṣu Śīlajina as its translators and editors.
+
+- **Twofold *Prajñāpāramitā* and sūtra framework:** Divides the second turning of the Dharma wheel into sūtras teaching the clear realisation (*abhisamaya*) of the path (such as the large and intermediate *Prajñāpāramitā* sūtras) and sūtras teaching the essence (*hṛdaya*), while following Vimalamitra's eightfold outline. Drawing on Dignāga, the commentary separates the "cause of the sūtra's arising"—subdivided into the introduction (*upodghāta*, *"Thus heard by me"*) and the common and specific occasions (*nidāna*, establishing time, teacher, place, assembly, and the two meditative focuses)—from the main body of the sūtra, answering Vimalamitra's objections regarding how the compiler qualifies as a witness and explaining how Śākyamuni's approval confirms Avalokiteśvara's teaching.
+- **Elevenfold training for duller and keen faculties:** Reads Śāriputra's question ("how should one train?") as asking how a practitioner of good lineage (*kaulika*), having generated the awakening mind, trains across the five paths—accumulation, application, seeing, cultivation, and no-more-learning. For practitioners of duller faculties, these five expand into ten progressive teachings; for those of keen faculties, all ten are condensed into an eleventh teaching, the secret mantra (*guhyamantra*), taught openly because the teacher holds no closed fist.
+- **The four objects of focus (*ālambana*) and three doors to liberation:** Correlating the sūtra's sections with the four objects of focus of the *Saṃdhinirmocana* tradition, the commentary assigns the conceptual image (*vipaśyanā*) and non-conceptual image (*śamatha*) to the paths of accumulation and application, the limit of things (*vastuparyanta*, seeing the five collections as empty of intrinsic nature) to the path of seeing, and the accomplishment of the task to the path beyond learning (noting that the path of cultivation has no separate object beyond the first three). Under the path of seeing, it organises the eight negations (neither arisen nor ceased, neither stained nor pure, and so on) around the three doors to liberation—emptiness, signlessness, and wishlessness—and traces the path of cultivation, the diamond-like focus (*vajropamasamādhi*) of the uninterrupted path, and the buddhahood stages of knowing the extent (*yāvajjñāna*) and knowing the true mode (*yathāvajjñāna*) of all knowables.
+- **Closing explanation of the mantra:** Treats the sūtra's final section on the mantra as the eleventh, condensed teaching for keen practitioners—serving both for knowledge of the five paths and for protection—before concluding with the phrase *"thus one should train"* and the closing verses and colophon.
+
+### About this edition
+
+The romanised text in the Digital Sanskrit Buddhist Canon. The record gives no printed source (title, editor, publisher and year are all blank). Input is credited to Anjana Shakya in 2023, proof-reading to Miroj Shakya, supply to the Nagarjuna Institute of Buddhist Studies and sponsorship to the University of the West.[^dsbc904]
+
+[^lopez1996]: Lopez, D. S., Jr. (1996). *Elaborations on emptiness: Uses of the Heart Sūtra*. Princeton University Press.
+[^dsbc904]: University of the West. (n.d.). *prajñāhṛdayavyākhyā* [Romanized text]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/904
+
+## Text
 
 prajñāhṛdayavyākhyā
 

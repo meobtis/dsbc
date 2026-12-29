@@ -7,26 +7,59 @@ category: śāstrapiṭaka/advayatantraṭīkā
 category_path: Romanized»śāstrapiṭaka»advayatantraṭīkā
 book_id: 749
 source_url: https://www.dsbcproject.org/canon-text/book/749
-source_edition: 'Dhīh Journal. ed. Prof. S. Rinpoche & Vraj Vallabh Dwivedi. Sarnath, Varanasi: Central University of Tibetan Studies, 1986.'
+source_edition: "Dhīh Journal. ed. Prof. S. Rinpoche & Vraj Vallabh Dwivedi. Sarnath, Varanasi: Central University of Tibetan Studies, 1986."
 chapters_count: 1
 bibliography:
   Title: Dhīh Journal
   Editor: Prof. S. Rinpoche & Vraj Vallabh Dwivedi
   Publisher: Central University of Tibetan Studies
   Place of Publication: Sarnath, Varanasi
-  Year: '1986'
+  Year: "1986"
   Book in Other version: N/A
 technical_details:
   Text Version: Romanized
   Input Personnel: Anjana Shakya
-  Input Date: '2017'
+  Input Date: "2017"
   Proof Reader: Anjana Shakya
   Supplier: Nagarjuna Institute of Buddhist Studies
   Sponsor: University of the West
   Other Version: N/A
+english_title: Dictionary of Buddhist Tantra
+summary: An alphabetical Sanskrit dictionary of Buddhist tantric terminology that gathers verbatim prose and verse extracts with abbreviated source citations under each headword from tantric scriptures and commentaries.
+intro_updated: 2026-12-30
 ---
 
 # Baudha pāribhāṣikāḥ śabdāḥ
+
+## Introduction
+
+### Background
+
+The *Bauddhatantrakośa* is a Sanskrit reference dictionary of Buddhist tantric terminology compiled at the Central Institute of Higher Tibetan Studies in Sarnath, Varanasi, under its Rare Buddhist Texts Research Project. An initial instalment of entries titled *Bauddha pāribhāṣikāḥ śabdāḥ* ("Buddhist technical terms") appeared in 1986 in the inaugural issue of the institute's journal *Dhīḥ*, co-edited by Samdhong Rinpoche and Vraj Vallabh Dwivedi.[^dhih1986] Most of those entries were folded into Part I of the *Bauddhatantrakośa*, compiled by Vajravallabha Dwivedi and Thinlay Ram Shashni and published in 1990.[^dwivedi1990] Subsequent volumes edited by Thinlay Ram Shashni followed in 1997 and 2007.[^shashni1997][^shashni2007]
+
+Rather than supplying synthetic modern glosses, the dictionary works as a textual concordance that pins each technical term to verbatim quotations from primary Sanskrit tantras and commentaries. As Ronald M. Davidson has shown, early medieval esoteric Buddhism developed specialised ritual, institutional, and yogic vocabularies across Yoginītantra and Kālacakra lineages in eastern India and the Himalayas.[^davidson2002] By indexing definitions and usages directly from texts such as the *Hevajratantra*, *Sekoddeśaṭīkā*, *Advayavajrasaṃgraha*, *Sādhanamālā*, and *Vimalaprabhā*, the Sarnath compilers assembled an exegetical reference tool grounded in the wording of the Sanskrit sources themselves.
+
+### Summary
+
+Part I arranges Sanskrit headwords alphabetically from *akaraṇasaṃvaraḥ* to *homaḥ* (while the shorter 1986 *Dhīḥ* selection runs from *akṣaram* to *hūṃkāraḥ*, with largely overlapping entries). Under each headword, the compilers quote prose passages and verses from tantric treatises and commentaries, followed by abbreviated source titles and page or verse numbers.
+
+- **Vows, consecrations, and ritual performance:** Entries define liturgical and initiatory concepts such as the restraint from wrongdoing (*akaraṇasaṃvaraḥ*), the *poṣadha* lay vows (*poṣadhadānam*), the four and eleven consecrations (*abhiṣekaḥ*, *sekaḥ*, *ācāryābhiṣekaḥ*, *kalaśābhiṣekaḥ*, *guhyābhiṣekaḥ*, *prajñājñānābhiṣekaḥ*, *anujñābhiṣekaḥ*), fire offerings (*homaḥ*), maṇḍalas (*maṇḍalam*), and the four stages of service and realisation (*aṅgacatuṣṭyam*, *sevā*, *sādhanam*, *mahāsādhanam*).
+- **Subtle-body yoga and contemplative stages:** Headwords cover the left, right, and central channels (*āliḥ*, *kālī*, *avadhūtī*, *sūryanāḍī*), breath control and forceful yoga (*āyāmaḥ*, *prāṇāyāmaḥ*, *haṭhayogaḥ*), the four joys (*ānandacatuṣṭayam*), the generation and completion stages (*utpattikramaḥ*, *utpannakramaḥ*), and contemplative signs (*nimittam*, *anusmṛtiḥ*, *svādhiṣṭhānam*, *amanasikāraḥ*).
+- **Deities, sacred sites, and twilight language:** Numerous entries gather passages on the five Buddhas (*akṣobhyaḥ*, *amitābhaḥ*, *amoghasiddhiḥ*, *pañca tathāgatāḥ*), *ādibuddhaḥ*, *herukaḥ*, *vajrasattvaḥ*, *vajradhātvīśvarī*, *amṛtakuṇḍalī*, and the Kālacakra interlocutor *sucandraḥ*; correlate external pilgrimage sites (*oḍiyānaḥ*, *oḍram*, *arbudaḥ*, *saurāṣṭram*, *sindhuḥ*, *suvarṇadvīpam*) with points in the practitioner's body; and gloss coded terms (*kakkolam*, *kapālaḥ*, *karpūram*, *sihlakam*).
+- **Doctrinal concepts and attainments:** Longer entries assemble definitions of non-duality (*advayam*), *acintyadhātuḥ*, non-abiding extinguishment (*apratiṣṭhitanirvānam*), the fourfold awakening (*abhisambodhicatuṣṭayam*), the three or four buddha bodies (*kāyacatuṣṭayam*, *yuganaddhakāyaḥ*, *svabhāvakāyaḥ*), *mahāmudrā*, *prajñā*, *upāyaḥ*, *svabhāvaḥ*, *śūnyatā*, and the eight mundane accomplishments (*aṣṭasiddhayaḥ*, *siddhyaṣṭakam*).
+
+### About this edition
+
+The shorter text, titled *Baudha pāribhāṣikāḥ śabdāḥ*, taken from the journal *Dhīḥ*, edited by S. Rinpoche and Vraj Vallabh Dwivedi (Sarnath, Varanasi, 1986). It was input and proofread by Anjana Shakya in 2017, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc749]
+
+[^dhih1986]: Rinpoche, S., & Dwivedi, V. V. (Eds.). (1986). *Dhīḥ: A review of rare Buddhist texts* (Vol. 1). Central Institute of Higher Tibetan Studies.
+[^dwivedi1990]: Dwivedi, V., & Shashni, T. R. (Eds.). (1990). *Bauddha Tantra Kośa* (Part I, Rare Buddhist Texts Series, Vol. 5). Central Institute of Higher Tibetan Studies.
+[^shashni1997]: Shashni, T. R. (Ed.). (1997). *Bauddha Tantra Kośa* (Part II, Rare Buddhist Texts Series, Vol. 15). Central Institute of Higher Tibetan Studies.
+[^shashni2007]: Shashni, T. R. (Ed.). (2007). *Bauddha Tantra Kośa* (Part III). Central Institute of Higher Tibetan Studies.
+[^davidson2002]: Davidson, R. M. (2002). *Indian esoteric Buddhism: A social history of the tantric movement*. Columbia University Press.
+[^dsbc749]: University of the West. (n.d.). *Baudha pāribhāṣikāḥ śabdāḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/749
+
+## Text
 
 Baudha pāribhāṣikāḥ śabdāḥ akṣaram nirvāṇena tuccharūpeṇa rahitaṃ bimbaṃ saṃsāreṇa
 

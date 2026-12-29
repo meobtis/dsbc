@@ -7,58 +7,88 @@ category: śāstrapiṭaka/prajñāpāramitā
 category_path: Romanized»śāstrapiṭaka»prajñāpāramitā
 book_id: 281
 source_url: https://www.dsbcproject.org/canon-text/book/281
-source_edition: 'Saratama: A Panjika on the Astasahasrika Prajnaparamita sutra. ed. Jaini, Padmanabha S. Patna: Kashi Prasad Jayaswal Research Institute, 1979.'
+source_edition: "Saratama: A Panjika on the Astasahasrika Prajnaparamita sutra. ed. Jaini, Padmanabha S. Patna: Kashi Prasad Jayaswal Research Institute, 1979."
 chapters_count: 32
 bibliography:
-  Title: 'Saratama: A Panjika on the Astasahasrika Prajnaparamita sutra'
+  Title: "Saratama: A Panjika on the Astasahasrika Prajnaparamita sutra"
   Editor: Jaini, Padmanabha S.
   Publisher: Kashi Prasad Jayaswal Research Institute
   Place of Publication: Patna
-  Year: '1979'
+  Year: "1979"
   Book in Other version: N/A
 technical_details:
   Text Version: Romanized
   Input Personnel: DSBC Staff
-  Input Date: '2006'
+  Input Date: "2006"
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Exact Methods
   Sponsor: University of the West
   Parallel Devanāgarī version:
-  - सर्वाकारज्ञताचर्यापरिवर्तो नाम प्रथमः
-  - शक्रपरिवर्तो नाम द्वितीयः
-  - अप्रमेयगुणधारणपारमितास्तूपसत्कारो नाम तृतीयः
-  - गुणपरिकीर्तनपरिवर्तो नाम चतुर्थः
-  - पुण्यपर्यायपरिवर्तो नाम पञ्चमः
-  - अनुमोदनापरिमाणमनापरिवर्तो नाम षष्ठः
-  - निरयपरिवर्तो नाम सप्तमः
-  - विशुद्धिपरिवर्तो नामाष्टमः
-  - स्तुतिपरिवर्तो नाम नवमः
-  - धारणगुणपरिकीर्तनपरिवर्तो नाम दशमः
-  - मारकर्मपरिवर्तो नामैकादशमः
-  - लोकसंदर्शनपरिवर्तो नाम द्वादशः
-  - त्रयोदशमः
-  - चतुर्दशमः
-  - देवपरिवर्तो नाम पञ्चदशः
-  - तथतापरिवर्तो नाम षोडशः
-  - अविनिर्वतनीयाकारलिङ्गनिमित्तपरिवर्तो नाम सप्तदशः
-  - शून्यतापरिवर्तो नामाष्टादशः
-  - गङ्गदेवाभगिनीपरिवर्तो नामेकोनविंशतितमः
-  - उपायकौशल्यमीमांसापरिवर्तो नाम विंशतितमः
-  - मारकर्मपरिवर्तो नामैकविंशतितमः
-  - कल्याणमित्रपरिवर्तो नाम द्वाविंशतितमः
-  - शक्रपरिवर्तो नाम त्रयोविंशतितमः
-  - अभिमानपरिवर्तो नाम चतर्शितितमः
-  - शिक्षापरिवर्तो नाम पञ्चविंशतितमः
-  - मायोपमपरिवर्तो नाम षड्‍विंशतितमः
-  - सारपरिवर्तो नाम सप्तविंशतितमः
-  - अवकीर्णकुसुमपरिवर्तो नामाष्टाविंशतितमः
-  - अनुगमपरिवर्तो नामैकोनत्रिंशत्तमः
-  - सदाप्ररुदितपरिवर्तो नाम त्रिंशत्तमः
-  - धर्मोद्‍गतपरिवर्तो नामैकत्रिशत्तमः
-  - परीनन्दनापरिवर्तो नाम द्वात्रिंशत्तमः
+    - सर्वाकारज्ञताचर्यापरिवर्तो नाम प्रथमः
+    - शक्रपरिवर्तो नाम द्वितीयः
+    - अप्रमेयगुणधारणपारमितास्तूपसत्कारो नाम तृतीयः
+    - गुणपरिकीर्तनपरिवर्तो नाम चतुर्थः
+    - पुण्यपर्यायपरिवर्तो नाम पञ्चमः
+    - अनुमोदनापरिमाणमनापरिवर्तो नाम षष्ठः
+    - निरयपरिवर्तो नाम सप्तमः
+    - विशुद्धिपरिवर्तो नामाष्टमः
+    - स्तुतिपरिवर्तो नाम नवमः
+    - धारणगुणपरिकीर्तनपरिवर्तो नाम दशमः
+    - मारकर्मपरिवर्तो नामैकादशमः
+    - लोकसंदर्शनपरिवर्तो नाम द्वादशः
+    - त्रयोदशमः
+    - चतुर्दशमः
+    - देवपरिवर्तो नाम पञ्चदशः
+    - तथतापरिवर्तो नाम षोडशः
+    - अविनिर्वतनीयाकारलिङ्गनिमित्तपरिवर्तो नाम सप्तदशः
+    - शून्यतापरिवर्तो नामाष्टादशः
+    - गङ्गदेवाभगिनीपरिवर्तो नामेकोनविंशतितमः
+    - उपायकौशल्यमीमांसापरिवर्तो नाम विंशतितमः
+    - मारकर्मपरिवर्तो नामैकविंशतितमः
+    - कल्याणमित्रपरिवर्तो नाम द्वाविंशतितमः
+    - शक्रपरिवर्तो नाम त्रयोविंशतितमः
+    - अभिमानपरिवर्तो नाम चतर्शितितमः
+    - शिक्षापरिवर्तो नाम पञ्चविंशतितमः
+    - मायोपमपरिवर्तो नाम षड्‍विंशतितमः
+    - सारपरिवर्तो नाम सप्तविंशतितमः
+    - अवकीर्णकुसुमपरिवर्तो नामाष्टाविंशतितमः
+    - अनुगमपरिवर्तो नामैकोनत्रिंशत्तमः
+    - सदाप्ररुदितपरिवर्तो नाम त्रिंशत्तमः
+    - धर्मोद्‍गतपरिवर्तो नामैकत्रिशत्तमः
+    - परीनन्दनापरिवर्तो नाम द्वात्रिंशत्तमः
+english_title: The Quintessential Commentary
+summary: Ratnākaraśānti's thirty-two-chapter Sanskrit commentary (pañjikā) on the Aṣṭasāhasrikā Prajñāpāramitā, reading the sūtra step by step through Maitreya's Abhisamayālaṃkāra and the Yogācāra three-nature framework.
+intro_updated: 2026-12-30
 ---
 
 # Sāratamākhyā pañjikā
+
+## Introduction
+
+### Background
+
+The *Sāratamā*—more fully titled *Āryāṣṭasāhasrikāprajñāpāramitāpañjikā Sāratamā* ("The Quintessential Commentary on the Perfection of Wisdom in Eight Thousand Lines")—is an explanatory commentary (*pañjikā*) on the *Aṣṭasāhasrikā Prajñāpāramitā* composed by the late tenth- to mid-eleventh-century Indian master Ratnākaraśānti, also known as Śāntipa, a prominent scholar at Vikramaśīla monastery in eastern India.[^jaini1972][^seton2015]
+
+In a comparative study of the two surviving Sanskrit commentaries on the *Aṣṭasāhasrikā*—Haribhadra's *Abhisamayālaṅkārāloka* and Ratnākaraśānti's *Sāratamā*—Padmanabh S. Jaini showed that Ratnākaraśānti adopted Haribhadra's overall plan of aligning the sūtra with the stanzas of Maitreya's *Abhisamayālaṃkāra*, while departing from Haribhadra's Madhyamaka reading to interpret the sūtra from a Yogācāra perspective.[^jaini1972] Examining the work in detail, Gregory Max Seton argues that Ratnākaraśānti shifted the definition of *prajñāpāramitā* away from treating it purely as the final fruit of Buddhahood, presenting it instead causally as the active path of awakening.[^seton2015] Seton also shows how the *Sāratamā* integrates the *Abhisamayālaṃkāra* tradition with Ratnākaraśānti's *Nirākāravāda* ("non-aspectarian") Yogācāra-Madhyamaka position—holding that ultimate reality is free of intrinsic cognitive images (*ākāra*) while explaining how compassionate appearances operate conventionally—and notes that later Tibetan proponents of *gzhan stong* ("other-emptiness") sought to claim him as an Indian precursor.[^seton2015]
+
+The commentary was translated into Tibetan by Subhūtiśānti and Śākya blo gros and preserved in the Tibetan Tengyur (*Toh 3803*, *'Phags pa shes rab kyi pha rol tu phyin pa brgyad stong pa'i dka' 'grel snying po mchog*).[^seton2015]
+
+### Summary
+
+The *Sāratamā* is arranged according to the thirty-two chapters (*parivarta*) of the *Aṣṭasāhasrikā Prajñāpāramitā*, from Chapter 1 (*Sarvākārajñatācaryāparivarta*) to Chapter 32 (*Parīndanāparivarta*), with Chapters 13 and 14 (*Acintyaparivarta* and *Aupamyaparivarta*) missing from the surviving Sanskrit text. It opens with homage to all Buddhas and bodhisattvas and verses declaring Ratnākaraśānti's aim of explaining the *Aṣṭasāhasrikā* concisely through Maitreya's *Abhisamayālaṃkāra*, compared to a boat crossing the ocean of its meaning.
+
+- **Scriptural classification and subject (Chapter 1 opening):** Before glossing the sūtra's opening words, Ratnākaraśānti defines the twelve branches of scripture (*sūtra*, *geya*, *vyākaraṇa*, *gāthā*, *udāna*, *nidāna*, *avadāna*, *itivṛttaka*, *jātaka*, *vaipulya*, *adbhūtadharma*, and *upadeśa*), places the *Aṣṭasāhasrikā* in the *upadeśa* branch, and sets out the *Abhisamayālaṃkāra*'s eightfold, sixfold, and threefold summaries. He argues that the perfection of wisdom (*prajñāpāramitā*) is the sūtra's main subject—rather than perfect awakening in general, which is already known in the *śrāvaka* collection—and identifies the compiler (*saṃgītikāra*) of "Thus heard by me" as the bodhisattva Vajrapāṇi residing in Aḍakavatī.
+- **The three knowledges and the bodhisattva path (Chapters 1–12):** Glossing the dialogues of the Bhagavān, Subhūti, Śāriputra, Pūrṇa, and Śakra against numbered *Abhisamayālaṃkāra* stanzas, Ratnākaraśānti explains the three knowledges (*sarvākārajñatā*, *mārgajñatā*, and *sarvajñatā*), the ten bodhisattva grounds (*bhūmi*) with their distinctive purifications (*parikarma*), the eight antidotes to conceptualisations of grasped and grasper across the paths of seeing and cultivation, and the eight practices of emergence (*niryāṇapratipatti*).
+- **Yogācāra three-nature exegesis (Chapters 1 and 15–29):** Explaining Subhūti's exchanges on non-apprehension, non-production, and emptiness (*śūnyatā*), Ratnākaraśānti reads the sūtra through the three natures (*trisvabhāva*): conceptualised (*parikalpita*) objects lack intrinsic characteristics; dependent (*paratantra*) mental constructions (*abhūtaparikalpa*) arise from causes and cease when fixation on the conceptualised ends; and the perfected (*pariniṣpanna*) nature is suchness (*tathatā*), which is neither identical with nor separate from the dependent. He maps calm abiding (*śamatha*) and insight (*vipaśyanā*) onto a unified path (*yuganaddha*) and details the nine grades of the path of cultivation alongside four modes of reasoning (*yukti*).
+- **Closing chapters and colophon (Chapters 30–32):** In the chapters on Sadāprarudita, Dharmodgata, and the entrustment (*parīndanā*) to Ānanda, Ratnākaraśānti correlates Dharmodgata's thirty-part teaching on the sameness and non-arising of *prajñāpāramitā* with the thirty *samādhis* attained by Sadāprarudita, and presents the *svābhāvikakāya* of the Buddhas as pure suchness free of conceptual appearances. After two layers of entrustment and concluding verses on non-duality, the text ends with a scribe's colophon dated in the reign of King Harṣadeva in Gaṇḍigulma.
+
+### About this edition
+
+The romanised text, titled *Sāratamākhyā pañjikā* and divided into thirty-two chapters, is based on Jaini's Patna edition of 1979 and was input by DSBC staff in 2006 and proofread by Miroj Shakya.[^dsbc281]
+
+[^jaini1972]: Jaini, P. S. (1972). The *Ālokā* of Haribhadra and the *Sāratamā* of Ratnākaraśānti: A comparative study of the two commentaries of the *Aṣṭasāhasrikā*. *Bulletin of the School of Oriental and African Studies, 35*(2), 271–284. https://doi.org/10.1017/s0041977x0010936x
+[^seton2015]: Seton, G. M. (2015). *Defining wisdom: Ratnākaraśānti's Sāratamā* [Doctoral dissertation, University of Oxford]. Oxford University Research Archive.
+[^dsbc281]: University of the West. (n.d.). *Saratama: A Panjika on the Astasahasrika Prajnaparamita sutra* (P. S. Jaini, Ed.; Kashi Prasad Jayaswal Research Institute, 1979). Digital Sanskrit Buddhist Canon. Retrieved November 14, 2026, from https://www.dsbcproject.org/canon-text/book/281
 
 ## Sarvākārajñatācaryāparivarto nāma prathamaḥ
 

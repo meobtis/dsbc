@@ -9,23 +9,53 @@ book_id: 5
 source_url: https://www.dsbcproject.org/canon-text/book/5
 chapters_count: 1
 bibliography:
-  Title: ''
-  Editor: ''
-  Publisher: ''
-  Place of Publication: ''
-  Year: ''
+  Title: ""
+  Editor: ""
+  Publisher: ""
+  Place of Publication: ""
+  Year: ""
   Book in Other version: N/A
 technical_details:
   Text Version: Roman
   Input Personnel: DSBC Staff
-  Input Date: '2013'
+  Input Date: "2013"
   Proof Reader: Milan Shakya
   Supplier: Nagarjuna Institute of Exact Methods
   Sponsor: University of the West
   Other Version: N/A
+summary: A Sanskrit compilation combining ritual instructions for lay donors and bhikṣus in the kaṭhina robe-offering ceremony with verses from the Lake Anavatapta gathering, stanzas on the fruits of offerings, and three past-life narratives of the Buddha.
+intro_updated: 2026-12-30
 ---
 
 # Kaṭhināvadāna
+
+## Introduction
+
+### Background
+
+The *Kaṭhināvadāna* belongs to the Nepalese Sanskrit *avadāna* and ritual literature preserved within Newar Buddhism in the Kathmandu Valley, where the annual offering of the *kaṭhina* robe-cloth to the saṅgha remained a living communal observance.[^degener1990] In her critical study and German translation of the text, Almuth Degener notes that concrete clues for dating its compilation are scarce and shows that it is a composite work, combining liturgical instructions for lay *kaṭhina* patronage with older canonical narrative and verse material rooted in the Mūlasarvāstivāda Vinaya tradition.[^degener1990]
+
+In particular, its account of the gathering at Lake Anavatapta, the elder Nāgila's past-life verses, and the Buddha's own residual karmic episodes draw on the *Anavataptagāthā* tradition preserved within the *Bhaiṣajyavastu* of the Mūlasarvāstivāda *Vinayavastu*, a verse cycle studied across Sanskrit and Central Asian textual witnesses by Heinz Bechert.[^degener1990][^bechert1961] Reviewing Degener's study, J. W. de Jong refines the philological reading of the *Kaṭhināvadāna* and clarifies how its narrative episodes—such as the tale of the painter and the mechanical maiden—connect with parallel *avadāna* versions.[^dejong1994]
+
+### Summary
+
+The *Kaṭhināvadāna* opens with homage to the Three Jewels and praise verses, moves into a procedural manual on the *kaṭhina* offering framed by questions from āyuṣmān Mahākāśyapa and āyuṣmān Sumanas, shifts to Jetavana in Śrāvastī and Lake Anavatapta (north of Mount Gandhamādana and Mahākīṭa, where the Gaṅgā, Sindhu, Vakṣu, and Śītā rivers rise), and concludes with thirty sets of verses on the fruits of offerings and three past-life karmic accounts (*karmaploti*) of the Buddha. Principal participants are the Buddha Bhagavān, āyuṣmān Mahākāśyapa, āyuṣmān Sumanas, āyuṣmān Śāriputra, āyuṣmān Mahāmaudgalyāyana, the nāga kings Nanda and Upananda, and the elder Nāgila.
+
+- **Timing, preparation, and offering of the *kaṭhina* (§§ 5–7):** Asked by Mahākāśyapa when the *kaṭhina* arises, the Buddha states that it occurs over the thirty days beginning on the first day of the dark half of Kārttika. A lay donor notifies the saṅgha in Āṣāḍha or Śrāvaṇa through a monastic steward (*kalpikakāraka*); once the saṅgha accepts the donor's pure intention and cloth, the steward prepares, dyes, sews, and marks the robe with blue dots, consecrates it with mantras and worship at dawn on a prepared seat, and leads the donor to touch the *kaṭhina* cloth while presenting jewels, land, dwellings, food, and monastic requisites. Asked by Sumanas why the gift is called *kaṭhina* ("firm"), the Buddha explains that it is named after the donor's firm resolve, the purity of the robe, the undivided saṅgha, and the vast, imperishable fruit of the gift.
+- **The gathering at Lake Anavatapta and Śāriputra's arrival (§§ 8–28):** Observing that a buddha does not enter final extinguishment before completing ten indispensable deeds (*daśāvaśyakaraṇīyāni*)—the last being to declare past karmic threads at Lake Anavatapta—the Buddha flies there with four hundred and ninety-nine arhats and sits on a five-jewelled golden lotus created by Nanda and Upananda. Sent to Vulture Peak to summon Śāriputra, who is sewing his robe, Mahāmaudgalyāyana tries to pull him by psychic power; Śāriputra anchors his thread to the lotus stem under the Buddha's seat and arrives first. The Buddha explains that Śāriputra surpassed Mahāmaudgalyāyana in former lives as well, recounting three past-life stories: a painter and a maker of mechanical puppets in Yavana who outwitted one another, two rival painters judged by a king over a polished wall, and the sages Śaṅkha and Likhita at Vārāṇasī.
+- **Nāgila's *kaṭhina* verse and the fruits of thirty offerings (§§ 29–31):** At the Buddha's bidding, the elder Nāgila recounts in ten verses that after offering a single *kaṭhina* robe to the saṅgha with a clear mind, he avoided bad destinations for thirty great aeons, attained heavenly and wheel-turning kingship many times, and realised the four analytical knowledges, eight liberations, six experiential understandings, and exhaustion of all defilements. Thirty further sets of verses describe the rewards of offering perfume, flowers, incense, lamps, oil, sandals, parasols, thread and needles, chalk, betel, cloth, ornaments, copper vessels, seats, food, sweets, water, jars, dwellings, wishing-trees, bells, medicines, drinking water, beverages, land, and grain, followed by stanzas on merit, generosity, virtue, truth, wisdom, and blessings for the ruler and the Dharma.
+- **The Buddha's three residual karmic accounts (§§ 32–34):** Asked by senior bhikṣus why an awakened buddha still suffered three hardships, the Buddha states that actions do not perish across hundreds of millions of aeons until their conditions ripen: a stone splinter wounded his foot because in a past life he killed his half-brother for inheritance; a *khadira* thorn pierced his foot because as a sea merchant he fatally struck a rival merchant attempting to sink his ship; and he was falsely accused by Sundarikā because as the learned bhikṣu Bharadvāja under Buddha Vipaśyin he maliciously slandered the arhat Vasiṣṭha out of envy.
+
+### About this edition
+
+The Digital Sanskrit Buddhist Canon record gives no printed source for this romanised text. It was input by DSBC staff in 2013 and proofread by Milan Shakya.[^dsbc5]
+
+[^degener1990]: Degener, A. (1990). *Das Kaṭhināvadāna: Eingeleitet, herausgegeben und übersetzt* (Indica et Tibetica, Vol. 16). Indica et Tibetica Verlag.
+[^bechert1961]: Bechert, H. (1961). *Bruchstücke buddhistischer Verssammlungen aus zentralasiatischen Sanskrithandschriften, Teil 1: Die Anavataptagāthā und die Sthaviragāthā* (Sanskrittexte aus den Turfanfunden, Vol. 6). Akademie-Verlag.
+[^dejong1994]: de Jong, J. W. (1994). [Review of the book *Das Kaṭhināvadāna: Eingeleitet, herausgegeben und übersetzt*, by A. Degener]. *Indo-Iranian Journal*, *37*(4), 360–363.
+[^dsbc5]: University of the West. (n.d.). *Kaṭhināvadāna*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/5
+
+## Text
 
 Kaṭhināvadāna
 

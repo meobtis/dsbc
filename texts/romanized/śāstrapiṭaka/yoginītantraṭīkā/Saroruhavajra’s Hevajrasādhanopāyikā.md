@@ -10,22 +10,52 @@ source_url: https://www.dsbcproject.org/canon-text/book/953
 chapters_count: 1
 bibliography:
   Title: Saroruhavajra’s Hevajrasādhanopāyikā
-  Editor: '-'
-  Publisher: '-'
-  Place of Publication: '-'
-  Year: '-'
+  Editor: "-"
+  Publisher: "-"
+  Place of Publication: "-"
+  Year: "-"
   Book in Other version: N/A
 technical_details:
   Text Version: Roman
   Input Personnel: Anjana Shakya
-  Input Date: '2023'
+  Input Date: "2023"
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Buddhist Studies
   Sponsor: University of the West
   Other Version: N/A
+english_title: Means of Accomplishing Hevajra
+summary: A Sanskrit tantric manual attributed to Saroruhavajra setting out the meditative visualisation of Hevajra in union with Nairātmyā amid an eight-goddess maṇḍala, together with preliminaries, empowerment, subtle-centre placement, mantra recitation, and bali offerings.
+intro_updated: 2026-12-30
 ---
 
 # Saroruhavajra’s Hevajrasādhanopāyikā
+
+## Introduction
+
+### Background
+
+The *Hevajrasādhanopāyikā* ("Means of Accomplishing Hevajra") is a Sanskrit ritual and meditation manual (*sādhana*) belonging to the *Hevajra Tantra* cycle and attributed to the Indian adept (*mahāsiddha*) Saroruhavajra, also known as Saroruha or Padmavajra.[^gerloff2017] Within Tibetan *Lamdré* ("Path and Result") histories—such as the classifications of Ngorchen Kunga Zangpo—Saroruhavajra's transmission is counted among the "six great chariot systems" (*shing rta'i srol chen po drug*) of *Hevajra* practice.[^gerloff2020] Ronald Davidson situates the emergence of the *Hevajra* cycle and these *siddha* traditions in north-eastern India around the late ninth and tenth centuries CE, showing how their manuals carried esoteric deity yoga from adept circles into broader Buddhist practice.[^davidson2002]
+
+The text was translated into Tibetan and preserved in the Tanjur under the title *dPal dgyes pa rdo rje'i sgrub thabs* (Toh 1218), a translation associated with the early Tibetan transmitter Drogmi Śākya Yeshe ('Brog mi Lo tsā ba Śākya ye shes, 993–1050 CE), who brought the *Hevajra* teachings from India to Tibet.[^gerloff2020] In his text-critical study of the surviving Sanskrit and Tibetan works of this school, Torsten Gerloff places the lifetimes of Saroruhavajra and his Indian successors between the middle or late ninth century and the eleventh century CE.[^gerloff2017][^gerloff2020] Gerloff traces how Saroruhavajra's *sādhana* became the starting point for an extended commentarial literature, including Jālandharipāda's gloss *Vajrapradīpā* (Toh 1237), Bhadrapāda's *Dveṣavajrasādhana*, and Rāhulagupta's *Hevajraprakāśa* (Toh 1238), as well as Tibetan commentaries and outlines by early Sakya masters such as Sachen Kunga Nyingpo and Sönam Tsemo.[^gerloff2020]
+
+### Summary
+
+The *Hevajrasādhanopāyikā* is a single continuous Sanskrit prose manual interspersed with Sanskrit verses, Apabhraṃśa *vajra* songs, and mantras. It opens with a verse paying homage to Śrī Hevajra and Nairātmyā and stating that the *sādhana* procedure will be taught by the grace of the *vajrācārya*, and ends with a dedication verse in which the author—describing himself as a devotee of the teacher's lotus feet and "son of the ornament of the Śaśāṅka family" who had received the sign—offers the merit so that the world may become a holder of the *vajra*.
+
+- **Preliminaries and emptiness contemplation:** An initiated practitioner who has served the teacher, received consecration in the Hevajra maṇḍala, and obtained the sign goes with a consort to a charnel ground or pleasant spot, performs *bali* offerings, and emanates rays from a blue *hūṃ* syllable at the heart to summon Hevajra surrounded by eight goddesses for outer, secret, and reality offerings. The practitioner confesses past wrongdoing, rejoices in merit, takes refuge in Hekāravajra (Buddha), his mantras and maṇḍala (Dharma), and the circle of goddesses (Saṅgha), generates *bodhicitta*, cultivates the four immeasurables (goodwill, compassion, happiness for others, and equanimity), and dissolves all appearances into emptiness with the mantra *oṃ śūnyatājñānavajrasvabhāvātmako 'ham*.
+- **Maṇḍala construction and arising as Hevajra:** From a protective vajra fence and pavilion, triangular *prajñā*, and the four great component maṇḍalas (earth, water, fire, and wind), the practitioner visualises the four-gated palace and generates Hekāravajra in union with Nairātmyā, emitting the eight goddesses—Gaurī, Caurī, Vetālī, Ghasmarī, Pukkasī, Śavarī, Caṇḍālī, and Ḍombinī—correlated with the five collections (*skandha*) and four great components (*dhātu*). After dissolving into bliss, the practitioner is roused by the four Apabhraṃśa *vajra* songs of Pukkasī, Śabarī, Caṇḍālī, and Ḍombī, arising as the black, eight-faced, sixteen-armed, four-legged Hekāravajra holding sixteen skull-cups, trampling the four Māras, and embraced by Nairātmyā.
+- **Empowerment, bodily centres, and shorter forms:** The practitioner draws in and merges the wisdom circle with the pledge circle, receives the four consecrations (*ācārya*, *guhya*, *prajñā*, and *paramamahāsukha*) and Buddha-family seals, establishes the four bodily centres (*cakra*) at the crown, throat, heart, and navel along with the six bone-ornament seals, and recites the *oṃ āḥ hūṃ* mantra and *bali* offerings with a *caryā* song (*kollaire...*). The closing portion outlines shorter two-armed, four-armed, and six-armed forms of Hevajra with their respective mantras, correlates the deity's features with Buddhist doctrinal lists (including the eight liberations, sixteen emptinesses, seven factors of awakening, and four truths), and closes with aspirational vows.
+
+### About this edition
+
+The DSBC record titles the work "Saroruhavajra's Hevajrasādhanopāyikā" and gives no editor, publisher or year for a printed source. Anjana Shakya keyed the romanised text in 2023 and Miroj Shakya proofread it.[^dsbc953]
+
+[^gerloff2017]: Gerloff, T. (2017). *Saroruhavajra's Hevajra-lineage: A close study of the surviving Sanskrit works* [Doctoral dissertation, Universität Hamburg]. https://ediss.sub.uni-hamburg.de/handle/ediss/7370
+[^gerloff2020]: Gerloff, T. (2020). *Saroruhavajra's Hevajra-lineage: A close study of the surviving Sanskrit and Tibetan works* (Indian and Tibetan Studies, Vols. 7.1–7.2). Department of Indian and Tibetan Studies, Universität Hamburg.
+[^davidson2002]: Davidson, R. M. (2002). *Indian esoteric Buddhism: A social history of the tantric movement*. Columbia University Press.
+[^dsbc953]: University of the West. (n.d.). *Saroruhavajra's Hevajrasādhanopāyikā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/953
+
+## Text
 
 hevajrasādhanopāyikā
 

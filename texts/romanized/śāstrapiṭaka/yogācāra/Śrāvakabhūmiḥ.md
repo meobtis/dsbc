@@ -7,30 +7,60 @@ category: śāstrapiṭaka/yogācāra
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 336
 source_url: https://www.dsbcproject.org/canon-text/book/336
-source_edition: 'Śrāvakabhūmiḥ of Acarya Asanga. ed. Shukla, Karunesha. Patna: K. P. Jayaswal Research Institute, 1973.'
+source_edition: "Śrāvakabhūmiḥ of Acarya Asanga. ed. Shukla, Karunesha. Patna: K. P. Jayaswal Research Institute, 1973."
 chapters_count: 4
 bibliography:
   Title: Śrāvakabhūmiḥ of Acarya Asanga
   Editor: Shukla, Karunesha
   Publisher: K. P. Jayaswal Research Institute
   Place of Publication: Patna
-  Year: '1973'
+  Year: "1973"
   Book in Other version: N/A
 technical_details:
   Text Version: Romanized
   Input Personnel: DSBC Staff
-  Input Date: '2008'
+  Input Date: "2008"
   Proof Reader: Miroj Shakya
   Supplier: Nagarjuna Institute of Exact Methods
   Sponsor: University of the West
   Parallel version: प्रथमं योगस्थानम्
   Parallel Devanāgarī version:
-  - द्वितीयं योगस्थानम्
-  - तृतीयं योगस्थानम्
-  - चतुर्थं योगस्थानम्
+    - द्वितीयं योगस्थानम्
+    - तृतीयं योगस्थानम्
+    - चतुर्थं योगस्थानम्
+english_title: The Level of the Hearers
+summary: The thirteenth level of the Basic Section of the Yogācārabhūmi, organised in four yogasthānas setting out the disciple's lineage, entry, renunciation, classification of practitioners, meditation training, and mundane and supramundane paths to liberation.
+intro_updated: 2026-12-30
 ---
 
 # Śrāvakabhūmiḥ
+
+## Introduction
+
+### Background
+
+The *Śrāvakabhūmi* ("The Level of the Hearers") is the thirteenth of the seventeen levels (*bhūmi*) within the Basic Section (*Maulī Bhūmi*) of the *Yogācārabhūmi*, the Yogācāra compendium compiled in northern India around the fourth century CE.[^kragh2013][^schmithausen1987] While East Asian tradition attributes the *Yogācārabhūmi* to Maitreya and Tibetan tradition attributes it to Asaṅga, modern scholars generally treat the treatise as a layered compilation shaped over time by multiple redactors rather than a single-authored work, even if Asaṅga may have played a role in organising the whole.[^kragh2013]
+
+In his philological study of early Yogācāra, Lambert Schmithausen places the *Śrāvakabhūmi*—alongside the *Bodhisattvabhūmi* and *Vastusaṃgrahaṇī*—in the earliest stratum of the *Yogācārabhūmi*, noting that it maps out the disciple's (*śrāvaka*) path of practice before the developed doctrines of storehouse consciousness (*ālayavijñāna*) or mature *vijñaptimātra* idealism appear.[^schmithausen1987] Comparing its meditation instructions with early canonical texts, Bhikkhu Anālayo observes that the sixteen-step breath-awareness (*ānāpānasmṛti*) sequence in the *Śrāvakabhūmi* aligns in its final four contemplations with the Chinese *Saṃyukta-āgama* and the Central Asian *Yogalehrbuch* rather than with the Pāli *Ānāpānasati-sutta*.[^analayo2011] Achim Bayer likewise uses the *Śrāvakabhūmi*'s treatment of action alongside the *Abhidharmasamuccaya* to distinguish earlier and later compositional strata within early Yogācāra Abhidharma.[^bayer2010] Alongside the Sanskrit text, the work is preserved in Xuanzang's seventh-century Chinese translation of the *Yogācārabhūmi* (Taishō 1579) and in the ninth-century Tibetan translation in the Tengyur.[^kragh2013]
+
+### Summary
+
+The *Śrāvakabhūmi* is written in analytical question-and-answer prose punctuated by mnemonic summary verses (*uddāna*), with no narrative setting or named speakers. It is structured into four books (*yogasthāna*) that trace the disciple's path from initial spiritual capacity to the attainment of liberation.
+
+- **Lineage, entry, and renunciation (*yogasthāna* 1):** Opens with the *Gotrabhūmi* ("Level of the Lineage"), detailing the internal endowments (human birth, birth in a central region, intact faculties, confidence in the Dharma, and freedom from the five heinous acts), external endowments (the arising of Buddhas, teaching and survival of the Dharma, and material support), and six signs distinguishing someone incapable of extinguishment (*aparinirvāṇadharmaka*) from those established in the lineage. The *Avatārabhūmi* classifies six stages of spiritual entry and eight signs of entering the path, and the *Naiṣkramyabhūmi* distinguishes mundane detachment (up to the sphere of neither-apperception-nor-non-apperception) from supramundane detachment through the four realisations, expounding thirteen prerequisites—including virtuous restraint, sense-restraint, moderation in food, wakefulness, clear comprehension, seclusion, clearing the five hindrances, and the four mental dispositions.
+- **Practitioners, objects, trainings, and mental attention (*yogasthāna* 2):** Classifies twenty-eight types of person (*pudgala*), five meditative objects for calming particular temperaments (foulness, goodwill, contingent coarising, component analysis, and breath awareness) alongside skill in the collections, components, and sense bases, and sets out the three trainings (*adhiśīla*, *adhicitta*, *adhiprajñā*) and three doors to liberation (emptiness, wishlessness, and signlessness). It contrasts ten obstacles to training with ten supporting qualities, identifies four kinds of failure in practice, defines the fourfold *yoga* (confidence, aspiration, energy, and method), classifies mental attention (*manaskāra*) and nine levels of resolution, and closes with four Māras and the three conditions required for practice to bear fruit.
+- **Guiding a beginner and cultivating focus (*yogasthāna* 3):** Describes how a beginning practitioner approaches an experienced teacher, how the teacher tests the pupil's aspiration, lineage, faculties, and temperament, and how training proceeds through five areas: protecting prerequisites, seclusion (with five conditions of a suitable dwelling and sitting posture), one-pointedness of mind (the nine-stage settling of the mind, paired stillness and insight, and fivefold contemplation of meditative objects), clearing four mental obstructions, and developing mental attention.
+- **Mundane and supramundane paths (*yogasthāna* 4):** Contrasts the mundane path—tracing seven stages of mental attention through the four mental dispositions and four formless attainments, together with the five experiential understandings (*abhijñā*)—with the supramundane path, where the same sevenfold sequence of mental attention investigates impermanence (in fifteen inner and sixteen outer modes), dissatisfaction, emptiness, and non-self across the four realisations, passing through the aids to penetration, the path of seeing, the path of cultivation, and the diamond-like *samādhi* (*vajropama samādhi*) to *arhat*hood and extinguishment.
+
+### About this edition
+
+The Digital Sanskrit Buddhist Canon text gives all four sections from Karunesha Shukla's edition (Patna: K. P. Jayaswal Research Institute, 1973); DSBC staff input it in 2008 and Miroj Shakya proof-read it.[^dsbc336]
+
+[^kragh2013]: Kragh, U. T. (Ed.). (2013). *The Foundation for Yoga Practitioners: The Buddhist Yogācārabhūmi Treatise and Its Adaptation in India, East Asia, and Tibet* (Harvard Oriental Series 75). Harvard University Press.
+[^schmithausen1987]: Schmithausen, L. (1987). *Ālayavijñāna: On the Origin and the Early Development of a Central Concept of Yogācāra Philosophy* (Studia Philologica Buddhica Monograph Series IVa–IVb; Parts 1–2). International Institute for Buddhist Studies.
+[^analayo2011]: Anālayo. (2011). *A comparative study of the Majjhima-nikāya* (Vol. 2). Dharma Drum Publishing Corporation.
+[^bayer2010]: Bayer, A. (2010). *The theory of karman in the Abhidharmasamuccaya* (Studia Philologica Buddhica Monograph Series 26). International Institute for Buddhist Studies.
+[^dsbc336]: University of the West. (n.d.). *Śrāvakabhūmiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/336
 
 ## Prathamaṃ yogasthānam
 
