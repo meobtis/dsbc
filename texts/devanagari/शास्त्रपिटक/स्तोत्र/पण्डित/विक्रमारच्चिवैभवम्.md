@@ -24,7 +24,7 @@ technical_details:
   Supplier: Nagarjuna Institute of Exact Methods
   Sponsor: University of the West
   Other Version: N/A
-summary: A modern Sanskrit poem by Śāntibhikṣu Śāstrin recounting the life of the Sri Lankan physician Gabriel Perera Wickramarachchi, from his birth in Neduṅgamūva and medical training in Calcutta to his founding of the Ayurvedic school at Gampaha.
+summary: A modern Sanskrit poem by Śāntibhikṣu Śāstrin recounting the life of the Sri Lankan physician Gabriel Perera Wickramarachchi, from his birth in Neduṅgamūva and medical studies in Calcutta to his founding of the Ayurvedic school at Gampaha.
 intro_updated: 2026-12-30
 ---
 
@@ -46,7 +46,7 @@ His subject, Gabriel Perera Wickramarachchi, was a leading figure in the twentie
 
 - **Sri Lanka and Neduṅgamūva (vv. 1–29):** Opens with praise of Sri Lanka—recalling Rāma's story, the Buddha's teaching of the *Laṅkāvatāra* forbidding meat-eating, the arrival of Vijaya, the establishment of the Dharma by Mahendra and his sister, the poets Kālidāsa and Kumāradāsa, and the writing down of the Dharma expounded in Buddhaghosa's commentaries. It then describes the orchards, rice fields, village homes, evening shrine visits, lamp offerings, and seasonal cycle of Neduṅgamūva.
 - **Birth and early studies (vv. 30–51):** Records the birth of Grebrīla (Gabriel) in 1889 to Velun Pererā and Sāranonā Donā in the Vikramāracci family, his childhood lessons in Sinhala and arithmetic, and his studies at Vidyodaya under Hikkaḍḍuve Sumaṅgala. Drawn to the medical science taught by Ātreya and other sages, he earns the title *paṇḍita*, reflects on the limits of pure number, atomism, consciousness-only, and grammar compared to practical healing, and passes the clerical examination.
-- **Training in Calcutta and Indian pilgrimage (vv. 52–70):** Tells of his five years in Calcutta studying Ayurveda—the five clinical procedures (*pañcakarma*) alongside Suśruta, Caraka, and Vāgbhaṭa—under the physician Yāminībhūṣaṇa Rāya, receiving the title *bhiṣagratna* at age thirty-two. Before returning home, he makes a pilgrimage to Bodh Gayā, Vārāṇasī, Sārnāth, and Kuśīnagarī.
+- **Studies in Calcutta and Indian pilgrimage (vv. 52–70):** Tells of his five years in Calcutta studying Ayurveda—the five clinical procedures (*pañcakarma*) alongside Suśruta, Caraka, and Vāgbhaṭa—under the physician Yāminībhūṣaṇa Rāya, receiving the title *bhiṣagratna* at age thirty-two. Before returning home, he makes a pilgrimage to Bodh Gayā, Vārāṇasī, Sārnāth, and Kuśīnagarī.
 - **Medical school at Gampaha and colophon (vv. 71–75):** Describes him heading the first seat of medical learning at Gampaha surrounded by students, serving among Caraka researchers and in the public assembly, following Gandhi's example in daily life, and receiving honour from Vidyodaya, followed by a wish for long life. Verse 75 and the prose colophon name the poem *Vikramāraccipadyam* and identify its author as Paṇḍita Śāntibhikṣu Śāstrin, pupil of Bhadanta Dharmānanda Nāyaka, from Bibīpur near Lucknow, holder of a Leipzig doctorate and professor of Sanskrit at Vidyālaṅkāra University living in Sri Lanka with his wife and sons, dated in the Buddhist year 2510 elapsed.
 
 ### About this edition

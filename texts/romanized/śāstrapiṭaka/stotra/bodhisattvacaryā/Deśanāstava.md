@@ -37,7 +37,7 @@ intro_updated: 2026-12-30
 
 The *Deśanāstava* ("Praise in the Form of a Confession") is a verse hymn attributed to Candragomin in both its Sanskrit closing colophon and the Tibetan Tengyur (*Bshags pa'i bstod pa*, Toh 1159).[^tatz1985] Because Indian and Tibetan traditions link the name Candragomin to both an earlier fifth-century grammarian and a later Yogācāra poet and lay practitioner at Nālandā, Mark Tatz places the author of the *Deśanāstava* in the seventh century as part of a body of devotional and ethical writings on the bodhisattva path.[^tatz1985]
 
-In the Tibetan canon, the hymn is paired with an Indian commentary, the *Deśanāstavavṛtti* (Toh 1160), attributed to Buddhaśānti and translated into Tibetan by Rin chen bzang po.[^tatz1985] Translating the hymn alongside Buddhaśānti's commentary, Tatz groups the *Deśanāstava* with Candragomin's *Bodhisattvasaṃvaraviṃśaka* and *Praṇidhāna* as complementary works examining the obstacles and resolves of someone entering the bodhisattva training.[^tatz1985]
+In the Tibetan canon, the hymn is paired with an Indian commentary, the *Deśanāstavavṛtti* (Toh 1160), attributed to Buddhaśānti and translated into Tibetan by Rin chen bzang po.[^tatz1985] Translating the hymn alongside Buddhaśānti's commentary, Tatz groups the *Deśanāstava* with Candragomin's *Bodhisattvasaṃvaraviṃśaka* and *Praṇidhāna* as complementary works examining the obstacles and resolves of someone entering the bodhisattva progress.[^tatz1985]
 
 ### Summary
 
