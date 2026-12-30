@@ -3,7 +3,7 @@ title: Bodhisattva-prātimokṣa-sūtram
 script: iast
 language: sa
 buddhist: true
-category: vinaya/pratimoksa
+category: vinaya/bodhisattva-vajra
 category_path: Romanized»vinayapiṭaka
 book_id: 89
 source_url: https://www.dsbcproject.org/canon-text/book/89

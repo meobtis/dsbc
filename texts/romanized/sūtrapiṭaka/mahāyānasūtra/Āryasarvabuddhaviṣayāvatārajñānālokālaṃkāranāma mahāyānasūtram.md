@@ -3,7 +3,7 @@ title: Āryasarvabuddhaviṣayāvatārajñānālokālaṃkāranāma mahāyānas�
 script: iast
 language: sa
 buddhist: true
-category: sutra/mahayana-sutra
+category: sutra/yogacara
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 32
 source_url: https://www.dsbcproject.org/canon-text/book/32

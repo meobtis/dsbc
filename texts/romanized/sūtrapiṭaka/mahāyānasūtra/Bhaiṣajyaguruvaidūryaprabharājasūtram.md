@@ -3,7 +3,7 @@ title: Bhaiṣajyaguruvaidūryaprabharājasūtram
 script: iast
 language: sa
 buddhist: true
-category: sutra/mahayana-sutra
+category: sutra/pure-land
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 36
 source_url: https://www.dsbcproject.org/canon-text/book/36

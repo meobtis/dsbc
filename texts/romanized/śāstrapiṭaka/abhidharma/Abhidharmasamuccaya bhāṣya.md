@@ -3,7 +3,7 @@ title: Abhidharmasamuccaya bhāṣya
 script: iast
 language: sa
 buddhist: true
-category: sastra/abhidharma
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 99
 source_url: https://www.dsbcproject.org/canon-text/book/99

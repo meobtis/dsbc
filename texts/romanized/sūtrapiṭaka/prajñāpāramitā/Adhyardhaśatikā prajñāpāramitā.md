@@ -3,7 +3,7 @@ title: Adhyardhaśatikā prajñāpāramitā
 script: iast
 language: sa
 buddhist: true
-category: sutra/prajnaparamita
+category: sutra/vajra
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 66
 source_url: https://www.dsbcproject.org/canon-text/book/66

@@ -4,7 +4,7 @@ chapter_title: Adhyardhaśatikā prajñāpāramitā
 script: deva
 language: sa
 buddhist: true
-category: sutra/prajnaparamita
+category: sutra/vajra
 category_path: देवनागरी»सूत्रपिटक»प्रज्ञापारमिता
 book_id: 845
 source_url: https://www.dsbcproject.org/canon-text/book/845

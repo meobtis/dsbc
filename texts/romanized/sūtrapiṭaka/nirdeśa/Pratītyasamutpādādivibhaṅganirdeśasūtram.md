@@ -3,7 +3,7 @@ title: Pratītyasamutpādādivibhaṅganirdeśasūtram
 script: iast
 language: sa
 buddhist: true
-category: sutra/early-discourses
+category: sutra/core-discourses
 category_path: Romanized»sūtrapiṭaka»nirdeśa
 book_id: 65
 source_url: https://www.dsbcproject.org/canon-text/book/65

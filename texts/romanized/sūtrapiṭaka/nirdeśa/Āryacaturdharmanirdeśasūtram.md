@@ -3,7 +3,7 @@ title: Āryacaturdharmanirdeśasūtram
 script: iast
 language: sa
 buddhist: true
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
 category_path: Romanized»sūtrapiṭaka»nirdeśa
 book_id: 64
 source_url: https://www.dsbcproject.org/canon-text/book/64

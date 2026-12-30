@@ -3,7 +3,7 @@ title: Suhṛllekhaḥ
 script: iast
 language: sa
 buddhist: true
-category: sastra/lekha
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»lekha
 book_id: 235
 source_url: https://www.dsbcproject.org/canon-text/book/235

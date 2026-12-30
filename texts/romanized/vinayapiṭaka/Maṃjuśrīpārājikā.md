@@ -3,7 +3,7 @@ title: Maṃjuśrīpārājikā
 script: iast
 language: sa
 buddhist: true
-category: vinaya/vinaya-other
+category: vinaya/bodhisattva-vajra
 category_path: Romanized»vinayapiṭaka
 book_id: 772
 source_url: https://www.dsbcproject.org/canon-text/book/772

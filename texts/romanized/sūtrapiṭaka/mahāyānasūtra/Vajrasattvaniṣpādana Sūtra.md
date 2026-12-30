@@ -3,7 +3,7 @@ title: Vajrasattvaniṣpādana Sūtra
 script: iast
 language: sa
 buddhist: true
-category: tantra/sadhana
+category: sutra/vajra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 818
 source_url: https://www.dsbcproject.org/canon-text/book/818

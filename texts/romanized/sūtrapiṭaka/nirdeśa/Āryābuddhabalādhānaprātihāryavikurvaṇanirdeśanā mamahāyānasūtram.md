@@ -3,7 +3,7 @@ title: Āryābuddhabalādhānaprātihāryavikurvaṇanirdeśanā mamahāyānasū
 script: iast
 language: sa
 buddhist: true
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
 category_path: Romanized»sūtrapiṭaka»nirdeśa
 book_id: 63
 source_url: https://www.dsbcproject.org/canon-text/book/63

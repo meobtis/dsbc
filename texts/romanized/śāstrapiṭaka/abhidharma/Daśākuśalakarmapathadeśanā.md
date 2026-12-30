@@ -3,7 +3,7 @@ title: Daśākuśalakarmapathadeśanā
 script: iast
 language: sa
 buddhist: true
-category: sastra/abhidharma
+category: sastra/bodhisattva-path
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 101
 source_url: https://www.dsbcproject.org/canon-text/book/101

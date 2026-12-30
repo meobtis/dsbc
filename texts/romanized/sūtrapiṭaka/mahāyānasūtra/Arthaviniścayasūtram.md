@@ -3,7 +3,7 @@ title: Arthaviniścayasūtram
 script: iast
 language: sa
 buddhist: true
-category: sutra/mahayana-sutra
+category: sutra/core-discourses
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 25
 source_url: https://www.dsbcproject.org/canon-text/book/25

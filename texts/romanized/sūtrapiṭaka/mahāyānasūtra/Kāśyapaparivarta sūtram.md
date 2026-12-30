@@ -3,7 +3,7 @@ title: Kāśyapaparivarta sūtram
 script: iast
 language: sa
 buddhist: true
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 44
 source_url: https://www.dsbcproject.org/canon-text/book/44

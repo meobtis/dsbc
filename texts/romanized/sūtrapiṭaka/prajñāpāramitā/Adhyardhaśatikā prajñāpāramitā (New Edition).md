@@ -4,7 +4,7 @@ chapter_title: Adhyardhaśatikā prajñāpāramitā
 script: iast
 language: sa
 buddhist: true
-category: sutra/prajnaparamita
+category: sutra/vajra
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 845-iast
 transliterated_from: texts/devanagari/सूत्रपिटक/प्रज्ञापारमिता/अध्यर्धशतिका प्रज्ञापारमिता (New Edition).md

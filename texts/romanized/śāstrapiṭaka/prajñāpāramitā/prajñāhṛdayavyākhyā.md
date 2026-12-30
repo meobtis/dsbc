@@ -3,7 +3,7 @@ title: prajñāhṛdayavyākhyā
 script: iast
 language: sa
 buddhist: true
-category: sastra/prajnaparamita-sastra
+category: sastra/prajnaparamita
 category_path: Romanized»śāstrapiṭaka»prajñāpāramitā
 book_id: 904
 source_url: https://www.dsbcproject.org/canon-text/book/904

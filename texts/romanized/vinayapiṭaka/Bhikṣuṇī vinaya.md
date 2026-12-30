@@ -3,7 +3,7 @@ title: Bhikṣuṇī vinaya
 script: iast
 language: sa
 buddhist: true
-category: vinaya/vinaya-other
+category: vinaya/manuals
 category_path: Romanized»vinayapiṭaka
 book_id: 88
 source_url: https://www.dsbcproject.org/canon-text/book/88

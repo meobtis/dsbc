@@ -3,7 +3,7 @@ title: Sarvatathāgatādhiṣṭhānavyūham sūtram
 script: iast
 language: sa
 buddhist: true
-category: sutra/mahayana-sutra
+category: sutra/vajra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 57
 source_url: https://www.dsbcproject.org/canon-text/book/57

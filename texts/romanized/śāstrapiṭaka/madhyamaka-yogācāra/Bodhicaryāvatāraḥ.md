@@ -3,7 +3,7 @@ title: Bodhicaryāvatāraḥ
 script: iast
 language: sa
 buddhist: true
-category: sastra/madhyamaka-yogacara
+category: sastra/bodhisattva-path
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 258
 source_url: https://www.dsbcproject.org/canon-text/book/258

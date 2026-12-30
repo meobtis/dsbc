@@ -4,7 +4,7 @@ chapter_title: "-"
 script: iast
 language: sa
 buddhist: true
-category: sastra/madhyamaka-yogacara
+category: sastra/bodhisattva-path
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 892-iast
 transliterated_from: texts/devanagari/शास्त्रपिटक/मध्यमक-योगाचार/रत्नकरण्डोद्घाट - मध्यमनामोपदेशः.md

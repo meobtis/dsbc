@@ -3,7 +3,7 @@ title: Mahāsannipātaratnaketudhāraṇī sūtraṃ
 script: iast
 language: sa
 buddhist: true
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 17
 source_url: https://www.dsbcproject.org/canon-text/book/17

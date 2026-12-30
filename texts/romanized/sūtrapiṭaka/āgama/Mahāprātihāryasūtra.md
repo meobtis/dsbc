@@ -4,7 +4,7 @@ chapter_title: Mahāpratihāryasūtra
 script: iast
 language: sa
 buddhist: true
-category: sutra/early-discourses
+category: sutra/core-discourses
 category_path: Romanized»sūtrapiṭaka»āgama
 book_id: 967
 source_url: https://www.dsbcproject.org/canon-text/book/967

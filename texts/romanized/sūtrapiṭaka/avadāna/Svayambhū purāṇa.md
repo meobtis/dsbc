@@ -3,7 +3,7 @@ title: Svayambhū purāṇa
 script: iast
 language: sa
 buddhist: true
-category: narratives/avadana
+category: narratives/vrata-purana
 category_path: Romanized»sūtrapiṭaka»avadāna
 book_id: 7
 source_url: https://www.dsbcproject.org/canon-text/book/7

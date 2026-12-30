@@ -3,7 +3,7 @@ title: Āryaprajñāpāramitāvajracchedikāṭīkā
 script: iast
 language: sa
 buddhist: true
-category: sastra/prajnaparamita-sastra
+category: sastra/prajnaparamita
 category_path: Romanized»śāstrapiṭaka»prajñāpāramitā
 book_id: 279
 source_url: https://www.dsbcproject.org/canon-text/book/279

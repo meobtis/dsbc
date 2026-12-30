@@ -3,7 +3,7 @@ title: Ārya amoghapāśahṛdaya nāma mahāyānasūtram
 script: iast
 language: sa
 buddhist: true
-category: tantra/dharani
+category: sutra/vajra
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 9
 source_url: https://www.dsbcproject.org/canon-text/book/9
