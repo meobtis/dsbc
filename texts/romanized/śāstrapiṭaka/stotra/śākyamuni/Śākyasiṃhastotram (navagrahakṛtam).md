@@ -3,7 +3,7 @@ title: Śākyasiṃhastotram (navagrahakṛtam)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 182
 source_url: https://www.dsbcproject.org/canon-text/book/182
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Lion of the Śākyas (Composed by the Nine Planets)
 summary: A ten-verse Sanskrit hymn praising Śākyamuni's qualities and life from his birth in the Śākya clan to his teaching in the Deer Park, attributed to the nine planets and promising freedom from planetary illness to those who recite it.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Śākyasiṃhastotram (navagrahakṛtam)

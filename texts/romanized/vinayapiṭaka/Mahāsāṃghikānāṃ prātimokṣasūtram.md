@@ -3,7 +3,7 @@ title: Mahāsāṃghikānāṃ prātimokṣasūtram
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/pratimoksa
 category_path: Romanized»vinayapiṭaka
 book_id: 90
 source_url: https://www.dsbcproject.org/canon-text/book/90
@@ -36,6 +36,7 @@ parallels:
     title: 摩訶僧祇律 (Mohe sengqi lü)
     url: https://cbetaonline.dila.edu.tw/en/T1425_001
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Mahāsāṃghikānāṃ prātimokṣasūtram

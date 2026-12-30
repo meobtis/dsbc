@@ -3,7 +3,7 @@ title: Sarvabuddhaviṣayāvatārajñānālokālaṁkāra nāma mahāyānasūtra
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 873
 source_url: https://www.dsbcproject.org/canon-text/book/873
@@ -43,6 +43,7 @@ parallels:
     title: འཕགས་པ་སངས་རྒྱས་ཐམས་ཅད་ཀྱི་ཡུལ་ལ་འཇུག་པའི་ཡེ་ཤེས་སྣང་བའི་རྒྱན་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh100
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Sarvabuddhaviṣayāvatārajñānālokālaṁkāra nāma mahāyānasūtra

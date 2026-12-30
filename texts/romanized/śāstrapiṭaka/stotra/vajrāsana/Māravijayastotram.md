@@ -3,7 +3,7 @@ title: Māravijayastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrāsana
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»vajrāsana
 book_id: 208
 source_url: https://www.dsbcproject.org/canon-text/book/208
@@ -32,6 +32,8 @@ parallels:
     title: 釋迦牟尼佛成道在菩提樹降魔讚 (Shijiamunifo chengdao zai putishu xiangmo zan)
     url: https://cbetaonline.dila.edu.tw/en/T0941_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrāsana
+section: Vajrāsana
 ---
 
 # Māravijayastotram

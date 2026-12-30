@@ -3,7 +3,7 @@ title: Saptabuddhastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/saptabuddha
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»saptabuddha
 book_id: 189
 source_url: https://www.dsbcproject.org/canon-text/book/189
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Seven Buddhas
 summary: A nine-verse Sanskrit hymn paying homage in turn to the seven Buddhas of the past—from Vipaśyin to Śākyamuni—and the future Buddha Maitreya, naming their birthplaces, families, lifespans, and trees of awakening, and dedicating the merit to release.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/saptabuddha
+section: Saptabuddha
 ---
 
 # Saptabuddhastotram

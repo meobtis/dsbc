@@ -3,7 +3,7 @@ title: Sitātapatrā dhāraṇī
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 20
 source_url: https://www.dsbcproject.org/canon-text/book/20
@@ -52,6 +52,7 @@ parallels:
     title: ’phags pa de bzhin gshegs pa’i gtsug tor nas byung ba’i gdugs dkar po can gzhan gyis mi thub pa zhes bya ba’i gzungs
     url: https://84000.co/translation/toh593
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Sitātapatrā dhāraṇī

@@ -3,7 +3,7 @@ title: Vajrasattvastutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrasattva
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vajrasattva
 book_id: 210
 source_url: https://www.dsbcproject.org/canon-text/book/210
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise of Vajrasattva
 summary: A five-verse Sanskrit hymn in which all the tathāgatas praise Mahāvajrasattva as Yamāri, the vajra nature of four defilements and the lord of the maṇḍala.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrasattva
+section: Vajrasattva
 ---
 
 # Vajrasattvastutiḥ

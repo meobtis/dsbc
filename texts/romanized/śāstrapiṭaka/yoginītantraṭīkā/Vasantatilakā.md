@@ -3,7 +3,7 @@ title: Vasantatilakā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 974-2
 source_url: https://www.dsbcproject.org/canon-text/book/974
@@ -20,6 +20,8 @@ technical_details:
   Other Version: N/A
 summary: A ten-chapter tantric verse treatise by Caryāvrati Śrī Kṛṣṇācārya in the Śrīcakrasaṃvara tradition, together with Vanaratna's Sanskrit commentary Rahasyadīpikā, teaching completion-stage yoga within the subtle body.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Vasantatilakā

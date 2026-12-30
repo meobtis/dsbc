@@ -4,7 +4,7 @@ chapter_title: महावस्तु अवदानं
 script: deva
 language: sa
 buddhist: true
-category: सूत्रपिटक/अवदान
+category: narratives/avadana
 category_path: देवनागरी»सूत्रपिटक»अवदान
 book_id: 884
 source_url: https://www.dsbcproject.org/canon-text/book/884
@@ -49,6 +49,7 @@ parallels:
     title: Mahāvagga (Vinayapiṭaka)
     url: https://tipitaka2500.github.io/tipitaka/3V/1.html
 intro_updated: 2026-12-30
+source_category: सूत्रपिटक/अवदान
 ---
 
 # महावस्तु अवदानम् (Vol 1)

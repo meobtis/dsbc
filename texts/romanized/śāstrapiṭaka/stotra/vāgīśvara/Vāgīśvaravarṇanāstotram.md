@@ -3,7 +3,7 @@ title: Vāgīśvaravarṇanāstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vāgīśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»vāgīśvara
 book_id: 204
 source_url: https://www.dsbcproject.org/canon-text/book/204
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn Describing Vāgīśvara
 summary: A six-verse Sanskrit hymn of praise to Vāgīśvara ("Lord of Speech", an epithet of Mañjuśrī), extolling his learning, virtues, and four-armed iconographic form.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vāgīśvara
+section: Vāgīśvara
 ---
 
 # Vāgīśvaravarṇanāstotram

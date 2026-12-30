@@ -3,7 +3,7 @@ title: Prajñopāyaviniścayasiddhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 784
 source_url: https://www.dsbcproject.org/canon-text/book/784
@@ -27,6 +27,8 @@ technical_details:
 english_title: Ascertainment of Wisdom and Skilful Means
 summary: Anaṅgavajra's verse treatise in four chapters explaining the non-dual union of wisdom and skilful means, the role and veneration of the vajra teacher, the consecration of the thought of awakening, and the non-conceptual cultivation of reality.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Prajñopāyaviniścayasiddhiḥ

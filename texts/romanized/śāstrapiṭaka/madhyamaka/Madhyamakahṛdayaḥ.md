@@ -3,7 +3,7 @@ title: Madhyamakahṛdayaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 240
 source_url: https://www.dsbcproject.org/canon-text/book/240
@@ -39,6 +39,7 @@ technical_details:
 english_title: The Heart of the Middle Way
 summary: Bhāviveka's eleven-chapter verse treatise setting out the Madhyamaka path to knowledge of reality and examining the doctrines of Śrāvaka, Yogācāra, Sāṃkhya, Vaiśeṣika, Vedānta, and Mīmāṃsā schools.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Madhyamakahṛdayaḥ

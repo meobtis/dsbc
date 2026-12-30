@@ -3,7 +3,7 @@ title: Nairātmāṣṭakastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/nairātmā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»nairātmā
 book_id: 163
 source_url: https://www.dsbcproject.org/canon-text/book/163
@@ -27,6 +27,8 @@ technical_details:
 english_title: Eight Verses in Praise of Nairātmā
 summary: An eight-verse Sanskrit hymn of praise to the tantric goddess Nairātmā, honouring her as supportless, formless, and non-conceptual reality while describing her iconography, her retinue of eight yoginīs, her defeat of the four Māras, and her mantra nature.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/nairātmā
+section: Nairātmā
 ---
 
 # Nairātmāṣṭakastotram

@@ -3,7 +3,7 @@ title: Bodhipathapradīpaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 260
 source_url: https://www.dsbcproject.org/canon-text/book/260
@@ -27,6 +27,7 @@ technical_details:
 english_title: A Lamp for the Path to Awakening
 summary: A verse treatise of sixty-nine stanzas attributed to Atiśa that classifies practitioners into three scopes and outlines the Mahāyāna path from refuge and bodhisattva vows through calm abiding, wisdom, and tantric initiation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Bodhipathapradīpaḥ

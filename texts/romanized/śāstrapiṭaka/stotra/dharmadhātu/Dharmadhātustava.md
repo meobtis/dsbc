@@ -3,7 +3,7 @@ title: Dharmadhātustava
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/dharmadhātu
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»dharmadhātu
 book_id: 796
 source_url: https://www.dsbcproject.org/canon-text/book/796
@@ -37,6 +37,8 @@ parallels:
     title: 讚法界頌 (Zan fajie song)
     url: https://cbetaonline.dila.edu.tw/en/T1675_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/dharmadhātu
+section: Dharmadhātu
 ---
 
 # Dharmadhātustava

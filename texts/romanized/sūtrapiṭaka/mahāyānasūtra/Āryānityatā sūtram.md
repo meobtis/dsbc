@@ -3,7 +3,7 @@ title: Āryānityatā sūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/early-discourses
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 27
 source_url: https://www.dsbcproject.org/canon-text/book/27
@@ -36,6 +36,7 @@ parallels:
     title: Mi rtag pa nyid kyi mdo
     url: https://84000.co/translation/toh310
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Āryānityatā sūtram

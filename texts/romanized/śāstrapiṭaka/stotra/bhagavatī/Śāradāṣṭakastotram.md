@@ -3,7 +3,7 @@ title: Śāradāṣṭakastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/bhagavatī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»bhagavatī
 book_id: 137
 source_url: https://www.dsbcproject.org/canon-text/book/137
@@ -27,6 +27,8 @@ technical_details:
 english_title: Eight-Verse Hymn to Śāradā
 summary: An eight-verse Sanskrit hymn bowing to the goddess Śāradā (also called Bhāratī), depicting her white form, swan mount, vīṇā, crystal rosary, and golden book, and praising her as remover of delusion and giver of happiness, worldly goods, and release.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/bhagavatī
+section: Bhagavatī
 ---
 
 # Śāradāṣṭakastotram

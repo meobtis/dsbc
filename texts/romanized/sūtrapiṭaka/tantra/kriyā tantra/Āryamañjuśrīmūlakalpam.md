@@ -3,7 +3,7 @@ title: Āryamañjuśrīmūlakalpam
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/kriyā tantra
+category: tantra/tantras
 category_path: Romanized»sūtrapiṭaka»tantra»kriyā tantra
 book_id: 78
 source_url: https://www.dsbcproject.org/canon-text/book/78
@@ -91,6 +91,8 @@ parallels:
     title: "'Phags pa 'jam dpal gyi rtsa ba'i rgyud"
     url: https://84000.co/translation/toh543
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/kriyā tantra
+section: Kriyā tantra
 ---
 
 # Āryamañjuśrīmūlakalpam

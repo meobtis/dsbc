@@ -3,7 +3,7 @@ title: Suvarṇaprabhāsasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 60
 source_url: https://www.dsbcproject.org/canon-text/book/60
@@ -73,6 +73,7 @@ parallels:
     title: gser 'od dam pa mdo sde'i dbang po'i rgyal po
     url: https://84000.co/translation/toh557
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Suvarṇaprabhāsasūtram

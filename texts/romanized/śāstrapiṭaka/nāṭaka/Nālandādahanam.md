@@ -3,7 +3,7 @@ title: Nālandādahanam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/nāṭaka
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»nāṭaka
 book_id: 272
 source_url: https://www.dsbcproject.org/canon-text/book/272
@@ -26,6 +26,7 @@ technical_details:
 english_title: The Burning of Nālandā
 summary: A two-scene Sanskrit dance-drama attributed to Śrī Subrahmaṇya, portraying the residents of Nālandā and its destruction by invading Turkic forces.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/nāṭaka
 ---
 
 # Nālandādahanam

@@ -3,7 +3,7 @@ title: Mahābodhivandanāṣṭakam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrāsana
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»vajrāsana
 book_id: 207
 source_url: https://www.dsbcproject.org/canon-text/book/207
@@ -27,6 +27,8 @@ technical_details:
 english_title: Eight Verses of Homage to Great Awakening
 summary: An eight-verse Sanskrit hymn of homage to the Buddha as Mahābodhi, praising his lineage, virtue, compassion, mastery over Māra and defilements, sovereignty, and role as the Three Jewels and refuge.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrāsana
+section: Vajrāsana
 ---
 
 # Mahābodhivandanāṣṭakam

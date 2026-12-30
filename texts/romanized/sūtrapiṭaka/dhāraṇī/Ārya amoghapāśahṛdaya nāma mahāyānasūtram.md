@@ -3,7 +3,7 @@ title: Ārya amoghapāśahṛdaya nāma mahāyānasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 9
 source_url: https://www.dsbcproject.org/canon-text/book/9
@@ -44,6 +44,7 @@ parallels:
     title: 佛說聖觀自在菩薩不空王祕密心陀羅尼經
     url: https://cbetaonline.dila.edu.tw/en/T1099_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Ārya amoghapāśahṛdaya nāma mahāyānasūtram

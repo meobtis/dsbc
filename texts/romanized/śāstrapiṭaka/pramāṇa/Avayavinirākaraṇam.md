@@ -3,7 +3,7 @@ title: Avayavinirākaraṇam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 287
 source_url: https://www.dsbcproject.org/canon-text/book/287
@@ -27,6 +27,7 @@ technical_details:
 english_title: Refutation of the Whole
 summary: A Buddhist logical treatise by Paṇḍitāśoka refuting the Vaiśeṣika doctrine of a single whole (avayavin) distinct from its parts, showing that gross objects with contradictory properties cannot be unitary.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Avayavinirākaraṇam

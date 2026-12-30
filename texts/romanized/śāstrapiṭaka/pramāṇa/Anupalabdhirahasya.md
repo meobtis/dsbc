@@ -3,7 +3,7 @@ title: Anupalabdhirahasya
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 731
 source_url: https://www.dsbcproject.org/canon-text/book/731
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Secret of Non-Apprehension
 summary: A short epistemological treatise attributed to Jñānaśrīmitra explaining how non-apprehension functions as a valid logical mark for negation, how it relates to perception and inference, and how its various forms reduce to non-apprehension of a thing's own nature.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Anupalabdhirahasya

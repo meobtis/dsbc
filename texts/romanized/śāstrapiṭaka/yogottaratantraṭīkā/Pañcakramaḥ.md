@@ -3,7 +3,7 @@ title: Pañcakramaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogottaratantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 355
 source_url: https://www.dsbcproject.org/canon-text/book/355
@@ -32,6 +32,8 @@ technical_details:
 english_title: The Five Stages
 summary: A Sanskrit tantric treatise in five chapters (krama) on the completion process of the Guhyasamāja tradition, attributed to Nāgārjuna with its second chapter ascribed to Śākyamitra.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogottaratantraṭīkā
+section: Yogottara tantra
 ---
 
 # Pañcakramaḥ

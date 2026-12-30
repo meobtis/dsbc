@@ -3,7 +3,7 @@ title: Hetubinduḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 288
 source_url: https://www.dsbcproject.org/canon-text/book/288
@@ -27,6 +27,7 @@ technical_details:
 english_title: Drop of Logical Reasons
 summary: Dharmakīrti's short treatise on pure logic, defining the three-featured logical reason, its three valid forms, and the nature of invariable connection.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Hetubinduḥ

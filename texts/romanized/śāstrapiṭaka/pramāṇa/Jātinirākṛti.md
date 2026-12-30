@@ -3,7 +3,7 @@ title: Jātinirākṛti
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 291
 source_url: https://www.dsbcproject.org/canon-text/book/291
@@ -26,6 +26,7 @@ technical_details:
 english_title: Refutation of Universals
 summary: A short Sanskrit philosophical treatise by Jitāri refuting the realist claim that a universal (jāti or sāmānya) exists over and above individual things, arguing against Nyāya-Vaiśeṣika, Sāṃkhya, Jaina, and Mīmāṃsā positions.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Jātinirākṛti

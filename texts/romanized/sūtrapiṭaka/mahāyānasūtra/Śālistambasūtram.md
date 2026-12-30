@@ -3,7 +3,7 @@ title: Śālistambasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 55
 source_url: https://www.dsbcproject.org/canon-text/book/55
@@ -52,6 +52,7 @@ parallels:
     title: འཕགས་པ་སཱ་ལུའི་ལྗང་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh210
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Śālistambasūtram

@@ -4,7 +4,7 @@ script: iast
 language: mixed
 language_note: Songs largely in a vernacular, with Sanskrit and the editor's notes in English.
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/giti
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 856
 source_url: https://www.dsbcproject.org/canon-text/book/856
@@ -28,6 +28,7 @@ technical_details:
 english_title: Collection of Caryā Songs
 summary: An anthology of 165 numbered tantric ritual songs with rāga and tāla indications, invoking Cakrasaṃvara, Vajravārāhī, Heruka, and related deities and concluding many pieces with siddha signature lines.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Caryāsaṃgrahaḥ

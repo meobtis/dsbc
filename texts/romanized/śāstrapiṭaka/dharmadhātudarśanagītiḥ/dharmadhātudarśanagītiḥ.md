@@ -3,7 +3,7 @@ title: dharmadhātudarśanagītiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/dharmadhātudarśanagītiḥ
+category: tantra/giti
 category_path: Romanized»śāstrapiṭaka»dharmadhātudarśanagītiḥ
 book_id: 901
 source_url: https://www.dsbcproject.org/canon-text/book/901
@@ -26,6 +26,7 @@ technical_details:
 english_title: Song on Seeing the Dharmadhātu
 summary: A verse treatise of 147 numbered verses attributed to Dīpaṃkaraśrījñāna (Atiśa), presenting the dharmadhātu as naturally pure yet veiled by defilements and surveying Buddhist and non-Buddhist philosophical views.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/dharmadhātudarśanagītiḥ
 ---
 
 # dharmadhātudarśanagītiḥ

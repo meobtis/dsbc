@@ -3,7 +3,7 @@ title: Pratītyasamutpādastutisubhāṣitahṛdayam Ācārya
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 896
 source_url: https://www.dsbcproject.org/canon-text/book/896
@@ -28,6 +28,7 @@ technical_details:
 english_title: In Praise of Contingent Coarising
 summary: A fifty-eight-verse Sanskrit rendering of Tsongkhapa's hymn praising the Buddha for teaching contingent coarising as the path to emptiness and freedom from extremes.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Pratītyasamutpādastutisubhāṣitahṛdayam Ācārya

@@ -3,7 +3,7 @@ title: Lokanāthastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 126
 source_url: https://www.dsbcproject.org/canon-text/book/126
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Lokanātha
 summary: A seven-verse Sanskrit hymn praising Lokanātha, an epithet of the bodhisattva Avalokiteśvara, as a compassionate protector honoured under solar, brahmanical, and Buddhist titles.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Lokanāthastotram

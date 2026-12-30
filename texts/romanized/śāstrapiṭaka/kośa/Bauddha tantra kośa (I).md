@@ -3,7 +3,7 @@ title: Bauddha tantra kośa (I)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kośa
+category: other/modern
 category_path: Romanized»śāstrapiṭaka»kośa
 book_id: 229
 source_url: https://www.dsbcproject.org/canon-text/book/229
@@ -27,6 +27,7 @@ technical_details:
 english_title: Dictionary of Buddhist Tantra
 summary: An alphabetical Sanskrit dictionary of Buddhist tantric terminology that gathers verbatim prose and verse extracts with abbreviated source citations under each headword from tantric scriptures and commentaries.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kośa
 ---
 
 # Bauddha tantra kośa (I)

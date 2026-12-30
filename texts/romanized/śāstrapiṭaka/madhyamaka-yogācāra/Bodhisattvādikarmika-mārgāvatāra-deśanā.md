@@ -3,7 +3,7 @@ title: Bodhisattvādikarmika-mārgāvatāra-deśanā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 261
 source_url: https://www.dsbcproject.org/canon-text/book/261
@@ -27,6 +27,7 @@ technical_details:
 english_title: Instruction on Entering the Path for a Beginner Bodhisattva
 summary: A short treatise attributed to Atīśa Dīpaṃkaraśrījñāna that outlines the daily routine, preliminary observances, mental cultivation, and mealtime discipline of a beginner bodhisattva.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Bodhisattvādikarmika-mārgāvatāra-deśanā

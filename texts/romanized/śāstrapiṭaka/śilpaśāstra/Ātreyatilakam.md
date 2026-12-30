@@ -3,7 +3,7 @@ title: Ātreyatilakam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/śilpaśāstra
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»śilpaśāstra
 book_id: 312
 source_url: https://www.dsbcproject.org/canon-text/book/312
@@ -26,6 +26,7 @@ technical_details:
   Other Version: N/A
 summary: A Sanskrit verse treatise of 144 stanzas on sacred image proportions (tālamāna), covering units of measurement, facial and bodily dimensions, auspicious and inauspicious features, varied tāla canons, and the disposal and renewal of damaged images.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/śilpaśāstra
 ---
 
 # Ātreyatilakam

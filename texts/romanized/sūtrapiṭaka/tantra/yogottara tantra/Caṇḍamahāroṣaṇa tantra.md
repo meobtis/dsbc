@@ -3,7 +3,7 @@ title: Caṇḍamahāroṣaṇa tantra
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/yogottara tantra
+category: tantra/tantras
 category_path: Romanized»sūtrapiṭaka»tantra»yogottara tantra
 book_id: 762
 source_url: https://www.dsbcproject.org/canon-text/book/762
@@ -32,6 +32,8 @@ parallels:
     title: དཔལ་གཏུམ་པོ་ཁྲོ་བོ་ཆེན་པོའི་རྒྱུད་ཀྱི་རྒྱལ་པོ་དཔའ་བོ་གཅིག་པ་ཞེས་བྱ་བ། (Dpal gtum po khro bo chen po'i rgyud kyi rgyal po dpa' bo gcig pa zhes bya ba)
     url: https://84000.co/translation/toh431
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/yogottara tantra
+section: Yogottara tantra
 ---
 
 # Caṇḍamahāroṣaṇa tantra

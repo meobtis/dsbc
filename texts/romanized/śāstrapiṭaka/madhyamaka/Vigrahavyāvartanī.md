@@ -3,7 +3,7 @@ title: Vigrahavyāvartanī
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 254
 source_url: https://www.dsbcproject.org/canon-text/book/254
@@ -32,6 +32,7 @@ parallels:
     title: 迴諍論 (Huizheng lun)
     url: https://cbetaonline.dila.edu.tw/en/T1631_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Vigrahavyāvartanī

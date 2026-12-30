@@ -3,7 +3,7 @@ title: Āryasāgaranāgarājaparipṛcchā nāma mahāyānasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 30
 source_url: https://www.dsbcproject.org/canon-text/book/30
@@ -36,6 +36,7 @@ parallels:
     title: "'Phags pa klu'i rgyal po rgya mtshos zhus pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh155
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Āryasāgaranāgarājaparipṛcchā nāma mahāyānasūtram

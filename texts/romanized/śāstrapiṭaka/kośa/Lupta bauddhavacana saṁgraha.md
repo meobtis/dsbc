@@ -3,7 +3,7 @@ title: Lupta bauddhavacana saṁgraha
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kośa
+category: other/modern
 category_path: Romanized»śāstrapiṭaka»kośa
 book_id: 739
 source_url: https://www.dsbcproject.org/canon-text/book/739
@@ -27,6 +27,7 @@ technical_details:
 english_title: Collection of Lost Buddhist Sayings
 summary: A compilation of Sanskrit quotations from Buddhist tantric works, Mahāyāna sūtras, and tantric masters, arranged alphabetically under thirty-seven source headings.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kośa
 ---
 
 # Lupta bauddhavacana saṁgraha

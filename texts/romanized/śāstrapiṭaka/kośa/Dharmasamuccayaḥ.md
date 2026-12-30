@@ -3,7 +3,7 @@ title: Dharmasamuccayaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kośa
+category: verse/anthologies
 category_path: Romanized»śāstrapiṭaka»kośa
 book_id: 231
 source_url: https://www.dsbcproject.org/canon-text/book/231
@@ -68,6 +68,7 @@ parallels:
     title: 諸法集要經 (Zhu fa ji yao jing)
     url: https://cbetaonline.dila.edu.tw/en/T0728_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kośa
 ---
 
 # Dharmasamuccayaḥ

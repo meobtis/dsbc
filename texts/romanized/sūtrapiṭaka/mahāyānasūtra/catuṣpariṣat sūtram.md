@@ -3,7 +3,7 @@ title: catuṣpariṣat sūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/buddha-life
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 38
 source_url: https://www.dsbcproject.org/canon-text/book/38
@@ -57,6 +57,7 @@ parallels:
     title: Rab tu ’byung ba’i gzhi (Pravrajyāvastu)
     url: https://84000.co/translation/toh1-1
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # catuṣpariṣat sūtram

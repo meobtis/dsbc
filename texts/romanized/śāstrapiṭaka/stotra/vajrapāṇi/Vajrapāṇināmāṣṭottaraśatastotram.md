@@ -3,7 +3,7 @@ title: Vajrapāṇināmāṣṭottaraśatastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrapāṇi
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»vajrapāṇi
 book_id: 205
 source_url: https://www.dsbcproject.org/canon-text/book/205
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of the One Hundred and Eight Names of Vajrapāṇi
 summary: A twenty-one-verse Sanskrit hymn reciting one hundred and eight names of Vajrapāṇi, structured around the sixteen vajra-bodhisattvas of the Vajradhātu maṇḍala and closing with dedication and promised fruit of recitation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrapāṇi
+section: Vajrapāṇi
 ---
 
 # Vajrapāṇināmāṣṭottaraśatastotram

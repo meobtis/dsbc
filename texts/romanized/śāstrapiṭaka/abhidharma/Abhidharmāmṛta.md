@@ -3,7 +3,7 @@ title: Abhidharmāmṛta
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/abhidharma
+category: sastra/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 97
 source_url: https://www.dsbcproject.org/canon-text/book/97
@@ -48,6 +48,7 @@ parallels:
     title: 阿毘曇甘露味論 (Apitan ganluwei lun)
     url: https://cbetaonline.dila.edu.tw/en/T1553_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/abhidharma
 ---
 
 # Abhidharmāmṛta

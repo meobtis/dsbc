@@ -3,7 +3,7 @@ title: Saddharmasmṛtyupasthānasūtra
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 813
 source_url: https://www.dsbcproject.org/canon-text/book/813
@@ -35,6 +35,7 @@ parallels:
     title: dam pa'i chos dran pa nye bar gzhag pa
     url: https://84000.co/translation/toh287
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Saddharmasmṛtyupasthānasūtra

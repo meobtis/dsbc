@@ -3,7 +3,7 @@ title: Ārya ṃaitreya-vyākaraṇaṃ
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 26
 source_url: https://www.dsbcproject.org/canon-text/book/26
@@ -32,6 +32,7 @@ parallels:
     title: 佛說彌勒下生成佛經 (Foshuo Mile xiasheng chengfo jing)
     url: https://cbetaonline.dila.edu.tw/en/T0455_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Ārya ṃaitreya-vyākaraṇaṃ

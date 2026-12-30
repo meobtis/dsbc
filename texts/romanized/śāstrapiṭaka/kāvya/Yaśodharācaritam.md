@@ -3,7 +3,7 @@ title: Yaśodharācaritam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kāvya
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 227
 source_url: https://www.dsbcproject.org/canon-text/book/227
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Story of Yaśodharā
 summary: A fifty-five-verse Sanskrit poem by Davuldeṇa Jñāneśvara Mahāsthavira portraying Yaśodharā's grief at Kapilavastu after Siddhārtha's departure, her exchanges with household and park attendants, and the park-keeper's account of his birth and youth.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kāvya
 ---
 
 # Yaśodharācaritam

@@ -3,7 +3,7 @@ title: Ajitasenavyākaraṇam
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 23
 source_url: https://www.dsbcproject.org/canon-text/book/23
@@ -27,6 +27,7 @@ technical_details:
 english_title: Ajitasena’s Prediction
 summary: A sūtra in prose and verse set in Śrāvastī and Magadha in which the Buddha teaches on giving alms-food, hearing the Buddha’s name and the sound of the gong, predictions of buddhahood for a beggar woman, King Ajitasena, and Nandimitra, and the results of upholding or rejecting the text.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Ajitasenavyākaraṇam

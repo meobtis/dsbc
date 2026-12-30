@@ -3,7 +3,7 @@ title: Triṃśikāvijñaptikārikāḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 337
 source_url: https://www.dsbcproject.org/canon-text/book/337
@@ -36,6 +36,7 @@ parallels:
     title: 轉識論 (Zhuanshi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1587_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Triṃśikāvijñaptikārikāḥ

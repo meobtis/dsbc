@@ -3,7 +3,7 @@ title: Bhavasaṅkrāntiparikathā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 325
 source_url: https://www.dsbcproject.org/canon-text/book/325
@@ -32,6 +32,7 @@ parallels:
     title: 大乘破有論 (Dacheng poyou lun, Dānapāla)
     url: https://cbetaonline.dila.edu.tw/en/T1574_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Bhavasaṅkrāntiparikathā

@@ -3,7 +3,7 @@ title: Vajrasattvastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrasattva
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vajrasattva
 book_id: 209
 source_url: https://www.dsbcproject.org/canon-text/book/209
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Vajrasattva
 summary: An eight-verse Sanskrit devotional hymn praising Vajrasattva alongside Lokanātha (Amoghapāśa), Śākyasiṃha, Tārā, and the female wisdom deities.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrasattva
+section: Vajrasattva
 ---
 
 # Vajrasattvastotram

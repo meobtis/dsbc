@@ -3,7 +3,7 @@ title: Avikalpapraveśadhāraṇī
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 13
 source_url: https://www.dsbcproject.org/canon-text/book/13
@@ -36,6 +36,7 @@ parallels:
     title: ’Phags pa rnam par mi rtog par ’jug pa zhes bya ba’i gzungs
     url: https://84000.co/translation/toh142
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Avikalpapraveśadhāraṇī

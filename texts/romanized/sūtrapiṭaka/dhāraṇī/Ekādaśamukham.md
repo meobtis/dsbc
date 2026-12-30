@@ -3,7 +3,7 @@ title: Ekādaśamukham
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 15
 source_url: https://www.dsbcproject.org/canon-text/book/15
@@ -40,6 +40,7 @@ parallels:
     title: 十一面觀自在菩薩心密言念誦儀軌經
     url: https://cbetaonline.dila.edu.tw/en/T1069_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Ekādaśamukham

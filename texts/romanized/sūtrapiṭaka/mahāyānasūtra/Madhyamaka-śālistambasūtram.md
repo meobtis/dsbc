@@ -3,7 +3,7 @@ title: Madhyamaka-śālistambasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 46
 source_url: https://www.dsbcproject.org/canon-text/book/46
@@ -52,6 +52,7 @@ parallels:
     title: "'Phags pa sā lu ljang pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh210
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Madhyamaka-śālistambasūtram

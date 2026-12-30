@@ -3,7 +3,7 @@ title: Kamalākarasarvatathāgatastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/sarvatathāgata
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»sarvatathāgata
 book_id: 192
 source_url: https://www.dsbcproject.org/canon-text/book/192
@@ -40,6 +40,8 @@ parallels:
     title: འཕགས་པ་གསེར་འོད་དམ་པའི་མདོ།
     url: https://84000.co/translation/toh556
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/sarvatathāgata
+section: Sarvatathāgata
 ---
 
 # Kamalākarasarvatathāgatastotram

@@ -3,7 +3,7 @@ title: Svayambhū purāṇa
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/avadāna
+category: narratives/avadana
 category_path: Romanized»sūtrapiṭaka»avadāna
 book_id: 7
 source_url: https://www.dsbcproject.org/canon-text/book/7
@@ -37,6 +37,7 @@ technical_details:
 english_title: The Svayambhū Purāṇa
 summary: A ten-chapter Sanskrit chronicle of the Newar Buddhist tradition recounting the arising of the self-existent Svayambhū light in the Kathmandu Valley, the draining of its primordial lake by Mañjuśrī, and the sacred sites and royal legends of Nepal.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/avadāna
 ---
 
 # Svayambhū purāṇa

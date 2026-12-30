@@ -4,7 +4,7 @@ chapter_title: बौद्धधर्मे तथा पुराणेषु
 script: deva
 language: sa
 buddhist: true
-category: शास्त्रपिटक/अधुनातन
+category: other/modern
 category_path: देवनागरी»शास्त्रपिटक»अधुनातन
 book_id: 822
 source_url: https://www.dsbcproject.org/canon-text/book/822
@@ -28,6 +28,7 @@ technical_details:
 english_title: Compassion in Buddhism and in the Purāṇas
 summary: A six-chapter Sanskrit prose treatise with a conclusion comparing compassion (karuṇā) in Buddhism and the Purāṇas, opening with an outline of Buddhism and a life of the Buddha before surveying Pāli and Purāṇic sources.
 intro_updated: 2026-12-30
+source_category: शास्त्रपिटक/अधुनातन
 ---
 
 # Bauddhadharme tathā purāṇeṣu karuṇā

@@ -3,7 +3,7 @@ title: Āpattideśanāvidhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 256
 source_url: https://www.dsbcproject.org/canon-text/book/256
@@ -27,6 +27,7 @@ technical_details:
 english_title: Ritual for the Confession of Downfalls
 summary: A brief liturgical manual attributed to Dīpaṃkaraśrījñāna (Atiśa) giving a three-part confession formula for transgressions of the prātimokṣa, bodhisattva, and tantric commitments, together with brief responses for the officiant and saṃgha.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Āpattideśanāvidhiḥ

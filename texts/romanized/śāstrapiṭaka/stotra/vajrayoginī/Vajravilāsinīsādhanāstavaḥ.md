@@ -3,7 +3,7 @@ title: Vajravilāsinīsādhanāstavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrayoginī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 213
 source_url: https://www.dsbcproject.org/canon-text/book/213
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise Concerning the Sādhana of Vajravilāsinī
 summary: A seven-verse Sanskrit hymn expressing the yogic practice of Vajravilāsinī, a form of Vajrayoginī, through symbolic imagery of sun, moon, lotus, and four inner stages culminating in the innate state.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrayoginī
+section: Vajrayoginī
 ---
 
 # Vajravilāsinīsādhanāstavaḥ

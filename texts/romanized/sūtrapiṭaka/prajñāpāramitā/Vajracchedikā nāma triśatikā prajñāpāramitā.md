@@ -3,7 +3,7 @@ title: Vajracchedikā nāma triśatikā prajñāpāramitā
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 76
 source_url: https://www.dsbcproject.org/canon-text/book/76
@@ -52,6 +52,7 @@ parallels:
     title: 佛說能斷金剛般若波羅蜜多經 (Yijing, 703 CE)
     url: https://cbetaonline.dila.edu.tw/en/T0239_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Vajracchedikā nāma triśatikā prajñāpāramitā

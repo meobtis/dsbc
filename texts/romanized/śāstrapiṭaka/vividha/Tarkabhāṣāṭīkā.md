@@ -3,7 +3,7 @@ title: Tarkabhāṣāṭīkā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/vividha
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»vividha
 book_id: 323
 source_url: https://www.dsbcproject.org/canon-text/book/323
@@ -27,6 +27,7 @@ technical_details:
 english_title: Commentary on the Language of Reasoning
 summary: Embar Krishnamacharya's 1942 Sanskrit commentary on Mokṣākaragupta's Tarkabhāṣā, explaining the primer phrase by phrase with extensive quotations from Dharmakīrti, Dharmottara, Dignāga, Śāntarakṣita, and Kamalaśīla.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/vividha
 ---
 
 # Tarkabhāṣāṭīkā

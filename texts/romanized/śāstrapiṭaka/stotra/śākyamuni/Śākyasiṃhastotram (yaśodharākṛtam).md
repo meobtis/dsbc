@@ -3,7 +3,7 @@ title: Śākyasiṃhastotram (yaśodharākṛtam)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 186
 source_url: https://www.dsbcproject.org/canon-text/book/186
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Lion of the Śākyas (Composed by Yaśodharā)
 summary: An eighteen-verse Sanskrit hymn praising Śākyamuni as Śākyasiṃha, framed as Yaśodharā pointing out her son Rāhula's father and recounting key episodes of his life from Lumbinī to his first teaching in the Deer Park.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Śākyasiṃhastotram (yaśodharākṛtam)

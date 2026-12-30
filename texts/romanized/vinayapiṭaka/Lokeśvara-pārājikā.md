@@ -3,7 +3,7 @@ title: Lokeśvara-pārājikā
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/vinaya-other
 category_path: Romanized»vinayapiṭaka
 book_id: 776
 source_url: https://www.dsbcproject.org/canon-text/book/776
@@ -26,6 +26,7 @@ technical_details:
   Other Version: N/A
 summary: A Sanskrit omen and pacification manual from Nepal in which Lokeśvara answers Tārā's question about portents, listing numbered cases up to sixty-three of auspicious and inauspicious signs together with the rites, offerings, and donations prescribed to avert their harm.
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Lokeśvara-pārājikā

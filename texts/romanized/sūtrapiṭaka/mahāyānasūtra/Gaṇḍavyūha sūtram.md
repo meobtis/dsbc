@@ -3,7 +3,7 @@ title: Gaṇḍavyūha sūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 40
 source_url: https://www.dsbcproject.org/canon-text/book/40
@@ -104,6 +104,7 @@ parallels:
     title: Sangs rgyas phal po che (chapter 45, ’Phags pa sdong po bkod pa)
     url: https://84000.co/translation/toh44-45
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Gaṇḍavyūha sūtram

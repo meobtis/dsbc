@@ -3,7 +3,7 @@ title: Bodhicittotpādasūtraśāstra
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 327
 source_url: https://www.dsbcproject.org/canon-text/book/327
@@ -44,6 +44,7 @@ parallels:
     title: 發菩提心經論 (Fa putixin jing lun)
     url: https://cbetaonline.dila.edu.tw/en/T1659_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Bodhicittotpādasūtraśāstra

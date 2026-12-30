@@ -3,7 +3,7 @@ title: prajñāhṛdayavyākhyā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/prajñāpāramitā
+category: sastra/prajnaparamita-sastra
 category_path: Romanized»śāstrapiṭaka»prajñāpāramitā
 book_id: 904
 source_url: https://www.dsbcproject.org/canon-text/book/904
@@ -27,6 +27,7 @@ technical_details:
 english_title: Explanation of the Heart of Wisdom
 summary: Atiśa's prose commentary on the extended Heart Sūtra, drawing on Vimalamitra and Dignāga to read the sūtra as a graded progress across five paths for duller faculties and as a secret mantra for keen faculties.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/prajñāpāramitā
 ---
 
 # prajñāhṛdayavyākhyā

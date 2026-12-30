@@ -3,7 +3,7 @@ title: Hastavālaprakaraṇavṛttiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 239
 source_url: https://www.dsbcproject.org/canon-text/book/239
@@ -35,6 +35,7 @@ parallels:
     title: 掌中論 (Zhǎngzhōng lùn)
     url: https://cbetaonline.dila.edu.tw/en/T1621_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Hastavālaprakaraṇavṛttiḥ

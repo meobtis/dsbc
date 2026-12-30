@@ -3,7 +3,7 @@ title: Mahāyānasūtrālaṃkāraḥ (kārikāḥ)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 332
 source_url: https://www.dsbcproject.org/canon-text/book/332
@@ -52,6 +52,7 @@ parallels:
     title: 大乘莊嚴經論 (Dacheng zhuangyan jing lun)
     url: https://cbetaonline.dila.edu.tw/en/T1604_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Mahāyānasūtrālaṃkāraḥ (kārikāḥ)

@@ -3,7 +3,7 @@ title: Gururatnatrayastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/triratna
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»triratna
 book_id: 199
 source_url: https://www.dsbcproject.org/canon-text/book/199
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Guru and the Three Jewels
 summary: A seven-verse Sanskrit hymn structured into three pairs of stanzas praising the Buddha, the Dharma, and the Saṅgha, followed by a closing verse identifying the guru with all three and with Vajradhara.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/triratna
+section: Triratna
 ---
 
 # Gururatnatrayastotram

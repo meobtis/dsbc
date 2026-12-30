@@ -3,7 +3,7 @@ title: Abhidharmadīpaṭīkā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/abhidharma
+category: sastra/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 95
 source_url: https://www.dsbcproject.org/canon-text/book/95
@@ -35,6 +35,7 @@ technical_details:
 english_title: Lamp of Abhidharma with the Vibhāṣāprabhā Commentary
 summary: An eight-chapter Sanskrit Sarvāstivāda–Vaibhāṣika verse treatise together with its prose commentary, defending Kashmir Vaibhāṣika doctrine against Vasubandhu's Abhidharmakośabhāṣya, Sautrāntika and Dārṣṭāntika positions, and Mahāyāna critics.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/abhidharma
 ---
 
 # Abhidharmadīpaṭīkā

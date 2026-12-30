@@ -3,7 +3,7 @@ title: Cittotpādasaṃvaravidhikramaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 264
 source_url: https://www.dsbcproject.org/canon-text/book/264
@@ -27,6 +27,7 @@ technical_details:
 english_title: Graded Ritual for Generating the Aspiration and Taking the Vow
 summary: A short Sanskrit ritual manual by Dīpaṃkaraśrījñāna (Atīśa) setting out the liturgy for generating the aspiration to awakening (bodhicitta) and receiving the bodhisattva vows.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Cittotpādasaṃvaravidhikramaḥ

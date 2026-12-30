@@ -3,7 +3,7 @@ title: Suhṛllekhaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/lekha
+category: sastra/lekha
 category_path: Romanized»śāstrapiṭaka»lekha
 book_id: 235
 source_url: https://www.dsbcproject.org/canon-text/book/235
@@ -40,6 +40,7 @@ parallels:
     title: 龍樹菩薩勸誡王頌 (Longshu pusa quanjie wang song)
     url: https://cbetaonline.dila.edu.tw/en/T1674_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/lekha
 ---
 
 # Suhṛllekhaḥ

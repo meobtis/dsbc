@@ -3,7 +3,7 @@ title: Āryaprajñāpāramitāvajracchedikāṭīkā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/prajñāpāramitā
+category: sastra/prajnaparamita-sastra
 category_path: Romanized»śāstrapiṭaka»prajñāpāramitā
 book_id: 279
 source_url: https://www.dsbcproject.org/canon-text/book/279
@@ -28,6 +28,7 @@ technical_details:
 english_title: Extensive Commentary on the Diamond Cutter Sūtra
 summary: Kamalaśīla's extensive commentary on the Vajracchedikā Prajñāpāramitā Sūtra, interpreting the sūtra from a Madhyamaka standpoint across five topical heads and eighteen bodhisattva standing-points.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/prajñāpāramitā
 ---
 
 # Āryaprajñāpāramitāvajracchedikāṭīkā

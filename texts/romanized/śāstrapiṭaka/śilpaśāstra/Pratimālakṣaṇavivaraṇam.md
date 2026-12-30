@@ -3,7 +3,7 @@ title: Pratimālakṣaṇavivaraṇam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/śilpaśāstra
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»śilpaśāstra
 book_id: 316
 source_url: https://www.dsbcproject.org/canon-text/book/316
@@ -27,6 +27,7 @@ technical_details:
 english_title: Explanation of the Characteristics of Images
 summary: A prose commentary on the Samyaksaṃbuddhabhāṣitapratimālakṣaṇa setting out the tāla and aṅgula proportions, facial shapes, and iconographic features of buddhas, bodhisattvas, goddesses, and wrathful deities.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/śilpaśāstra
 ---
 
 # Pratimālakṣaṇavivaraṇam

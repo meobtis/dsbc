@@ -3,7 +3,7 @@ title: Vajramahākālastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/mahākāla
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»mahākāla
 book_id: 159
 source_url: https://www.dsbcproject.org/canon-text/book/159
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Vajramahākāla
 summary: A nine-verse Sanskrit hymn praising the wrathful protector Mahākāla as Kṣetrapāla, filled with seed-syllables and fierce charnel-ground imagery, and attributed in its heading to Ācārya Nāgārjuna.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/mahākāla
+section: Mahākāla
 ---
 
 # Vajramahākālastotram

@@ -3,7 +3,7 @@ title: Dharmasaṃgrahaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kośa
+category: sastra/abhidharma
 category_path: Romanized»śāstrapiṭaka»kośa
 book_id: 230
 source_url: https://www.dsbcproject.org/canon-text/book/230
@@ -32,6 +32,7 @@ parallels:
     title: 佛說法集名數經 (Foshuo faji mingshu jing)
     url: https://cbetaonline.dila.edu.tw/en/T0764_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kośa
 ---
 
 # Dharmasaṃgrahaḥ

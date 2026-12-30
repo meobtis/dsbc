@@ -3,7 +3,7 @@ title: Abhisamayālaṃkārāloka
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/prajñāpāramitā
+category: sastra/prajnaparamita-sastra
 category_path: Romanized»śāstrapiṭaka»prajñāpāramitā
 book_id: 276
 source_url: https://www.dsbcproject.org/canon-text/book/276
@@ -58,6 +58,7 @@ technical_details:
 english_title: Illumination of the Ornament of Clear Realisation
 summary: Haribhadra's thirty-two-chapter Sanskrit commentary on the Aṣṭasāhasrikā Prajñāpāramitā, reading the sūtra word by word through the eight subjects and seventy topics of Maitreya's Abhisamayālaṃkāra and closing with a colophon from Dharmapāla's reign.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/prajñāpāramitā
 ---
 
 # Abhisamayālaṃkārāloka

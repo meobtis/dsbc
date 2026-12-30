@@ -3,7 +3,7 @@ title: Mantroddhāra
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 778
 source_url: https://www.dsbcproject.org/canon-text/book/778
@@ -27,6 +27,7 @@ technical_details:
 english_title: Extraction of the Mantras
 summary: A short Sanskrit tantric manual for drawing out and placing the mantras of a generation-stage sādhana of the Guhyasamāja Tantra, attributed in its colophon to Candrakīrti.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Mantroddhāra

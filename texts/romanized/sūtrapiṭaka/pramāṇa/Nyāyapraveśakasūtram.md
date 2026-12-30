@@ -3,7 +3,7 @@ title: Nyāyapraveśakasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»sūtrapiṭaka»pramāṇa
 book_id: 77
 source_url: https://www.dsbcproject.org/canon-text/book/77
@@ -32,6 +32,7 @@ parallels:
     title: 因明入正理論 (Yinming ru zhengli lun)
     url: https://cbetaonline.dila.edu.tw/en/T1630_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/pramāṇa
 ---
 
 # Nyāyapraveśakasūtram

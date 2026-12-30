@@ -3,7 +3,7 @@ title: Viśālāmalavatī Pramāṇasamuccayaṭīkā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 864
 source_url: https://www.dsbcproject.org/canon-text/book/864
@@ -26,6 +26,7 @@ technical_details:
   Other Version: N/A
 summary: The second chapter of Jinendrabuddhi's Sanskrit commentary on Dignāga's Pramāṇasamuccaya and its autocommentary, examining inference for oneself and critiquing rival Indian philosophical accounts of inference.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Viśālāmalavatī Pramāṇasamuccayaṭīkā

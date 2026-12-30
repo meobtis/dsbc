@@ -3,7 +3,7 @@ title: Cittatatvasaṅgrahaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 329
 source_url: https://www.dsbcproject.org/canon-text/book/329
@@ -26,6 +26,7 @@ technical_details:
 english_title: Compendium of the Reality of Mind
 summary: A modern fifty-verse Sanskrit treatise by the bhikṣu Priyānanda (also titled Vijñaptimātratāsiddhi-pañcāśikā) that analyses mind through Pāli Abhidhamma categories and Yogācāra teaching to establish mere cognition and the absence of self.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Cittatatvasaṅgrahaḥ

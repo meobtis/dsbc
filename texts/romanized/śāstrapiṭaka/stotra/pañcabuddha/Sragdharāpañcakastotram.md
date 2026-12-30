@@ -3,7 +3,7 @@ title: Sragdharāpañcakastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/pañcabuddha
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»pañcabuddha
 book_id: 166
 source_url: https://www.dsbcproject.org/canon-text/book/166
@@ -27,6 +27,8 @@ technical_details:
 english_title: Five-Verse Hymn in the Sragdharā Metre
 summary: A five-verse Sanskrit hymn in the sragdharā metre praising the primordial Ādibuddha, offering the speaker's accumulated merit and body, and naming the five Buddhas from Vairocana to Amoghasiddhi.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/pañcabuddha
+section: Pañcabuddha
 ---
 
 # Sragdharāpañcakastotram

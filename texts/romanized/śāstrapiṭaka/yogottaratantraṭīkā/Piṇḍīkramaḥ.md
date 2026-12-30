@@ -3,7 +3,7 @@ title: Piṇḍīkramaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogottaratantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 356
 source_url: https://www.dsbcproject.org/canon-text/book/356
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Condensed Ritual Sequence
 summary: A Sanskrit verse sādhana of 226 stanzas for the Guhyasamāja tantra, attributed to Nāgārjuna, setting out protective kīla rituals, the thirty-two-deity maṇḍala, body-maṇḍala consecration, subtle yoga, and inner offering.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogottaratantraṭīkā
 ---
 
 # Piṇḍīkramaḥ

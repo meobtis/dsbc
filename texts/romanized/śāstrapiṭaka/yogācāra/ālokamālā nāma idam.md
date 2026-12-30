@@ -3,7 +3,7 @@ title: ālokamālā nāma idam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 910
 source_url: https://www.dsbcproject.org/canon-text/book/910
@@ -26,6 +26,7 @@ technical_details:
 english_title: Garland of Light
 summary: Kambala's verse treatise (281 numbered stanzas, with four omitted in the witness) expounding mind-only (cittamātra), store-consciousness, the three intrinsic natures, emptiness, mental cultivation, and the conduct of a bodhisattva.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # ālokamālā nāma idam

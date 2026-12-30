@@ -3,7 +3,7 @@ title: Balimālikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/sveṣṭadevatā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»sveṣṭadevatā
 book_id: 780
 source_url: https://www.dsbcproject.org/canon-text/book/780
@@ -27,6 +27,7 @@ technical_details:
 english_title: Garland of Bali Offerings
 summary: A tantric ritual manual attributed to Sumatisiṃha containing introductory homage and invocation verses followed by sixty-three numbered sections of bali food-offering formulas and mantras for deities, protectors, directional guardians, planets, nāgas, and pretas.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/sveṣṭadevatā
 ---
 
 # Balimālikā

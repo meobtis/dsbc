@@ -3,7 +3,7 @@ title: Śrīlokeśvarabhāṣitaparājikā
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/vinaya-other
 category_path: Romanized»vinayapiṭaka
 book_id: 768
 source_url: https://www.dsbcproject.org/canon-text/book/768
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Pārājikā Spoken by Glorious Lokeśvara
 summary: A Sanskrit verse manual from Nepal in which Tārā asks Lokeśvara how to judge portents and pacify their harm, setting out numbered and unnumbered omens with their foretold calamities and the rites, offerings, and donations prescribed to avert them.
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Śrīlokeśvarabhāṣitaparājikā

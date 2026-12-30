@@ -3,7 +3,7 @@ title: Mūlasarvāstivāda-vinayavastu
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/vinayavastu
 category_path: Romanized»vinayapiṭaka
 book_id: 91
 source_url: https://www.dsbcproject.org/canon-text/book/91
@@ -65,6 +65,7 @@ parallels:
     title: Sman gyi gzhi
     url: https://84000.co/translation/toh1-6
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Mūlasarvāstivāda-vinayavastu

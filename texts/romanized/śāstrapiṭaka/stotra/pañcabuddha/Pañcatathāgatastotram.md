@@ -3,7 +3,7 @@ title: Pañcatathāgatastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/pañcabuddha
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»pañcabuddha
 book_id: 164
 source_url: https://www.dsbcproject.org/canon-text/book/164
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Five Tathāgatas
 summary: A five-verse Sanskrit hymn praising the five Tathāgatas through the names of the five families—Buddha, Vajra, Jewel, Lotus, and Universal—asking them to awaken, illuminate, relieve poverty, bring beings to bloom, and train all beings.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/pañcabuddha
+section: Pañcabuddha
 ---
 
 # Pañcatathāgatastotram

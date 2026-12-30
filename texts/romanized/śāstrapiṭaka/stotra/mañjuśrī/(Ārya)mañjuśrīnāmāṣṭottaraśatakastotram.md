@@ -3,7 +3,7 @@ title: (Ārya)mañjuśrīnāmāṣṭottaraśatakastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/mañjuśrī
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»mañjuśrī
 book_id: 160
 source_url: https://www.dsbcproject.org/canon-text/book/160
@@ -36,6 +36,8 @@ parallels:
     title: འཕགས་པ་འཇམ་དཔལ་གྱི་མཚན་བརྒྱ་རྩ་བརྒྱད་པ།
     url: https://84000.co/translation/toh642
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/mañjuśrī
+section: Mañjuśrī
 ---
 
 # (Ārya)mañjuśrīnāmāṣṭottaraśatakastotram

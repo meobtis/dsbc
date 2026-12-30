@@ -3,7 +3,7 @@ title: Kriyāsaṁgrahapañjikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogottaratantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 828
 source_url: https://www.dsbcproject.org/canon-text/book/828
@@ -27,6 +27,7 @@ technical_details:
 english_title: Commentary on the Compendium of Rites
 summary: A ritual manual ascribed to Kuladatta; the text here presents three prose sections on examining the ground, consecrating and placing ritual vases, and laying the marking cords for a maṇḍala.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogottaratantraṭīkā
 ---
 
 # Kriyāsaṁgrahapañjikā

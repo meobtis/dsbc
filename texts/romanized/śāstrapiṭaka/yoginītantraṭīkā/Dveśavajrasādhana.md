@@ -3,7 +3,7 @@ title: Dveśavajrasādhana
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 951
 source_url: https://www.dsbcproject.org/canon-text/book/951
@@ -27,6 +27,7 @@ technical_details:
 english_title: Practice Manual of Dveṣavajra
 summary: A Sanskrit tantric practice manual (sādhana) of the Hevajra cycle, composed by Bhadrapāda in the lineage of Saroruhapāda, setting out preliminary worship, deity visualisation, wrathful guardians, consecration, mantra recitation, and subtle yoga.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Dveśavajrasādhana

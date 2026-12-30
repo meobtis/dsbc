@@ -3,7 +3,7 @@ title: Vajrayoginyāḥ piṇḍārthastutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrayoginī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 216
 source_url: https://www.dsbcproject.org/canon-text/book/216
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn on the Condensed Meaning of Vajrayoginī
 summary: A sixteen-verse Sanskrit hymn attributed to Virūpa that praises the three-bodied Vajrayoginī through her epithets, non-dual and yogic symbolism, and spiritual accomplishments.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrayoginī
+section: Vajrayoginī
 ---
 
 # Vajrayoginyāḥ piṇḍārthastutiḥ

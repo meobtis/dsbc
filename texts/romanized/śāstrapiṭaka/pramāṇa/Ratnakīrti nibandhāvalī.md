@@ -3,7 +3,7 @@ title: Ratnakīrti nibandhāvalī
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 300
 source_url: https://www.dsbcproject.org/canon-text/book/300
@@ -37,6 +37,7 @@ technical_details:
 english_title: Garland of Ratnakīrti's Treatises
 summary: Ten philosophical treatises by the eleventh-century logician Ratnakīrti on omniscience, refuting a creator god, exclusion theory (apoha), momentariness, means of cognition, invariable concomitance, enduring objects, variegated non-duality, and other mindstreams.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Ratnakīrti nibandhāvalī

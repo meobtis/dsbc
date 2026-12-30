@@ -3,7 +3,7 @@ title: Svapnādhyāya
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/cikitsavidyā
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»cikitsavidyā
 book_id: 770
 source_url: https://www.dsbcproject.org/canon-text/book/770
@@ -28,6 +28,7 @@ technical_details:
 english_title: Chapter on Dreams
 summary: A short Sanskrit verse treatise on dream omens, opening with homage to the Buddha and attributed to Bṛhaspati, which matches dream times and images to future outcomes.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/cikitsavidyā
 ---
 
 # Svapnādhyāya

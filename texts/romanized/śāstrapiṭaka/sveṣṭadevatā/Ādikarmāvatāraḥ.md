@@ -3,7 +3,7 @@ title: Ādikarmāvatāraḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/sveṣṭadevatā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»sveṣṭadevatā
 book_id: 930
 source_url: https://www.dsbcproject.org/canon-text/book/930
@@ -26,6 +26,7 @@ technical_details:
 english_title: Introduction to the Initial Observances
 summary: A prose and verse manual by Mañjukīrti detailing the preliminary observances of a beginner, from confession, refuge, lay precepts, and arousing bodhicitta to daily caitya-making, offerings, maṇḍala worship, and pure livelihood.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/sveṣṭadevatā
 ---
 
 # Ādikarmāvatāraḥ

@@ -3,7 +3,7 @@ title: Adhikaraṇavastu
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/vinayavastu
 category_path: Romanized»vinayapiṭaka
 book_id: 726
 source_url: https://www.dsbcproject.org/canon-text/book/726
@@ -32,6 +32,7 @@ parallels:
     title: Samathakkhandhaka
     url: https://tipitaka2500.github.io/tipitaka/4V/4.html
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Adhikaraṇavastu

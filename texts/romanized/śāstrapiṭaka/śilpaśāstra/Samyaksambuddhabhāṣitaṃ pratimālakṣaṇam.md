@@ -3,7 +3,7 @@ title: Samyaksambuddhabhāṣitaṃ pratimālakṣaṇam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/śilpaśāstra
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»śilpaśāstra
 book_id: 317
 source_url: https://www.dsbcproject.org/canon-text/book/317
@@ -32,6 +32,7 @@ parallels:
     title: 佛說造像量度經解
     url: https://cbetaonline.dila.edu.tw/en/T1419_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/śilpaśāstra
 ---
 
 # Samyaksambuddhabhāṣitaṃ pratimālakṣaṇam

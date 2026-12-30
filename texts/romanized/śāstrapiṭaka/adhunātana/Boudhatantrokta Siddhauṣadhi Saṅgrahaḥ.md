@@ -3,7 +3,7 @@ title: Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/adhunātana
+category: other/modern
 category_path: Romanized»śāstrapiṭaka»adhunātana
 book_id: 876
 source_url: https://www.dsbcproject.org/canon-text/book/876
@@ -26,6 +26,7 @@ technical_details:
 english_title: Compendium of Accomplished Medicines Taught in the Buddhist Tantras
 summary: A short Sanskrit compilation, mostly in verse with prose instructions, of medicinal recipes, elixirs, and ritual remedies attributed to the Caṇḍamahāroṣaṇatantra, Sādhanamālā, Vajravārāhīkalpa, Pañcarakṣā, Saṃvarodaya, and Saṃpuṭodbhava.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/adhunātana
 ---
 
 # Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ

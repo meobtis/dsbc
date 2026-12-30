@@ -3,7 +3,7 @@ title: Vajrayoginīpraṇāmaikaviśikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrayoginī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 215
 source_url: https://www.dsbcproject.org/canon-text/book/215
@@ -27,6 +27,8 @@ technical_details:
 english_title: Twenty-One Verses of Homage to Vajrayoginī
 summary: A twenty-one-verse Sanskrit hymn paying homage to Vajrayoginī, praising her non-dual nature, iconographic forms, and identification with the perfection of wisdom and various goddesses.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrayoginī
+section: Vajrayoginī
 ---
 
 # Vajrayoginīpraṇāmaikaviśikā

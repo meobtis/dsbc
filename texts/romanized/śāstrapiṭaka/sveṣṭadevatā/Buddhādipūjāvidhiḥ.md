@@ -3,7 +3,7 @@ title: Buddhādipūjāvidhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/sveṣṭadevatā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»sveṣṭadevatā
 book_id: 923
 source_url: https://www.dsbcproject.org/canon-text/book/923
@@ -26,6 +26,7 @@ technical_details:
 english_title: Procedure for the Worship of the Buddha and Others
 summary: A Sanskrit ritual manual in mixed prose and verse setting out daily purification, maṇḍala preparation, offerings, and visualisation procedures for worshipping the Buddha alongside forms of Avalokiteśvara, Mañjuśrī, Tārā, and protective deities.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/sveṣṭadevatā
 ---
 
 # Buddhādipūjāvidhiḥ

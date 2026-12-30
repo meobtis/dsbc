@@ -3,7 +3,7 @@ title: buddhodayakāvyam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kāvya
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 909
 source_url: https://www.dsbcproject.org/canon-text/book/909
@@ -26,6 +26,7 @@ technical_details:
 english_title: The Dawn of the Buddha
 summary: A modern Sanskrit poem in ten cantos by Śāntibhikṣu Śāstrī recounting the life, awakening, and teaching of the Buddha, interspersed with vowel-indexed lyrical songs and an autobiographical colophon dated 2514 BE.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kāvya
 ---
 
 # buddhodayakāvyam

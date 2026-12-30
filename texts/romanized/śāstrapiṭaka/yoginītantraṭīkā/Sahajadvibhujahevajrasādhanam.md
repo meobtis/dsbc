@@ -3,7 +3,7 @@ title: Sahajadvibhujahevajrasādhanam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 925
 source_url: https://www.dsbcproject.org/canon-text/book/925
@@ -26,6 +26,7 @@ technical_details:
 english_title: Sādhana of the Innate Two-Armed Hevajra
 summary: A seventy-four-verse Sanskrit tantric manual by Alalavajra on the generation of the innate, two-armed form of Hevajra amid eight yoginīs, combining mind-only reflection, outer and inner worship, maṇḍala visualisation, iconographic correlations, and ethical exhortation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Sahajadvibhujahevajrasādhanam

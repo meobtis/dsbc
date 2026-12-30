@@ -3,7 +3,7 @@ title: Śākyasiṃhastotram (brahmaṇā kṛtam)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 179
 source_url: https://www.dsbcproject.org/canon-text/book/179
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Lion of the Śākyas (Composed by Brahmā)
 summary: A nine-verse Sanskrit hymn praising Śākyamuni under the title Śākyasiṃha, framed as spoken by the god Brahmā and closing with the benefits of reciting it before the Buddha.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Śākyasiṃhastotram (brahmaṇā kṛtam)

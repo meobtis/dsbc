@@ -3,7 +3,7 @@ title: Svayambhūstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/svayambhū
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»svayambhū
 book_id: 198
 source_url: https://www.dsbcproject.org/canon-text/book/198
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Svayambhū
 summary: A six-verse Sanskrit hymn praising Svayambhū, the self-arisen Buddha atop the lotus in the Kathmandu Valley, attributed in its colophon to Śikhin and said to be extracted from the Bṛhatsvayambhūpurāṇa.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/svayambhū
+section: Svayambhū
 ---
 
 # Svayambhūstotram

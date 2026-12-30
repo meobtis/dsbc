@@ -3,7 +3,7 @@ title: bhāvanāyogam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sutra/buddha-life
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 913
 source_url: https://www.dsbcproject.org/canon-text/book/913
@@ -56,6 +56,7 @@ parallels:
     title: Rab tu ’byung ba’i gzhi (Pravrajyāvastu)
     url: https://84000.co/translation/toh1-1
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # bhāvanāyogam

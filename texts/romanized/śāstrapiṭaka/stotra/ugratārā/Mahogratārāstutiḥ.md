@@ -3,7 +3,7 @@ title: Mahogratārāstutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/ugratārā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»ugratārā
 book_id: 202
 source_url: https://www.dsbcproject.org/canon-text/book/202
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise of Mahogratārā
 summary: A short Sanskrit hymn of praise to the fierce goddess Ugratārā in an opening unnumbered verse and fifteen numbered verses, combining refuge appeals with promised benefits for reciters.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/ugratārā
+section: Ugratārā
 ---
 
 # Mahogratārāstutiḥ

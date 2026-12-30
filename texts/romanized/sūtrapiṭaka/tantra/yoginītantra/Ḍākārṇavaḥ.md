@@ -3,7 +3,7 @@ title: Ḍākārṇavaḥ
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/yoginītantra
+category: tantra/tantras
 category_path: Romanized»sūtrapiṭaka»tantra»yoginītantra
 book_id: 809
 source_url: https://www.dsbcproject.org/canon-text/book/809
@@ -28,6 +28,8 @@ technical_details:
 english_title: Ocean of the Ḍākas
 summary: A Sanskrit text in twenty-eight short numbered sections (skipping VII) from the Ḍākārṇava tradition, presenting instruction on non-dual awakening, mantra seed-syllables constructed from consonant classes and vowels, subtle-body yoga, and maṇḍala rites.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/yoginītantra
+section: Yoginī tantra
 ---
 
 # Ḍākārṇavaḥ

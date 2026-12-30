@@ -3,7 +3,7 @@ title: Dharmadhātunāmastavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/dharmadhātu
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»dharmadhātu
 book_id: 147
 source_url: https://www.dsbcproject.org/canon-text/book/147
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn Entitled the Dharmadhātu
 summary: A seven-verse Sanskrit hymn of praise saluting the five Tathāgatas—Vairocana, Akṣobhya, Ratnasambhava, Amitābha, and Amoghasiddhi—together with the dharmadhātu and Siddhivajra through their seed syllables and qualities.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/dharmadhātu
+section: Dharmadhātu
 ---
 
 # Dharmadhātunāmastavaḥ

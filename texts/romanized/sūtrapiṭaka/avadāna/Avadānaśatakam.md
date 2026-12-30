@@ -3,7 +3,7 @@ title: Avadānaśatakam
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/avadāna
+category: narratives/avadana
 category_path: Romanized»sūtrapiṭaka»avadāna
 book_id: 3
 source_url: https://www.dsbcproject.org/canon-text/book/3
@@ -133,6 +133,7 @@ parallels:
     title: 撰集百緣經 (Zhuanji baiyuan jing)
     url: https://cbetaonline.dila.edu.tw/en/T0200_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/avadāna
 ---
 
 # Avadānaśatakam

@@ -3,7 +3,7 @@ title: Mahāmāyāsādhanam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 345
 source_url: https://www.dsbcproject.org/canon-text/book/345
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Sādhana of Mahāmāyā
 summary: A Sanskrit visualisation manual for the Mahāmāyā maṇḍala, outlining preliminaries, three stages of focus (anādiyoga, maṇḍalarājāgrī, karmarājāgrī) in which the four directional ḍākinīs sing in Apabhraṃśa to arouse Heruka and Buddhaḍākinī, subtle bindu yoga, and mantra recitation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Mahāmāyāsādhanam

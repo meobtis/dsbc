@@ -3,7 +3,7 @@ title: Vāgvāṇīstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/bhagavatī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»bhagavatī
 book_id: 138
 source_url: https://www.dsbcproject.org/canon-text/book/138
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Vāgvāṇī
 summary: A nine-verse Sanskrit hymn with a closing mantra in praise of the goddess Sarasvatī (Vāgvāṇī), framed as a dialogue in which Bṛhaspati asks for divine knowledge and receives her promise of eloquence and wisdom for reciters.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/bhagavatī
+section: Bhagavatī
 ---
 
 # Vāgvāṇīstotram

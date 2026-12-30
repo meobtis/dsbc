@@ -3,7 +3,7 @@ title: Sarvatathāgatādhiṣṭhānavyūham sūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 57
 source_url: https://www.dsbcproject.org/canon-text/book/57
@@ -36,6 +36,7 @@ parallels:
     title: "'phags pa de bzhin gshegs pa thams cad kyi byin gyi rlabs sems can la gzigs shing sangs rgyas kyi zhing gi bkod pa kun tu ston pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh98
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Sarvatathāgatādhiṣṭhānavyūham sūtram

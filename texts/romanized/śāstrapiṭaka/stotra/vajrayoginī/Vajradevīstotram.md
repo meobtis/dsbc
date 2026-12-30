@@ -3,7 +3,7 @@ title: Vajradevīstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrayoginī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 212
 source_url: https://www.dsbcproject.org/canon-text/book/212
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Vajra Goddess
 summary: A twenty-verse Sanskrit hymn of praise to Vajrayoginī, also addressed as Vajravārāhī and Vajradevī, describing her appearance, ornaments, and spiritual gifts, and attributed in its colophon to Ācārya Nāgārjuna.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrayoginī
+section: Vajrayoginī
 ---
 
 # Vajradevīstotram

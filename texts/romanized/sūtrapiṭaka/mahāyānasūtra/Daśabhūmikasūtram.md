@@ -3,7 +3,7 @@ title: Daśabhūmikasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 39
 source_url: https://www.dsbcproject.org/canon-text/book/39
@@ -66,6 +66,7 @@ parallels:
     title: ས་བཅུ་པ། (sa bcu pa)
     url: https://84000.co/translation/toh44-31
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Daśabhūmikasūtram

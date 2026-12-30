@@ -3,7 +3,7 @@ title: Santānāntarasiddhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 303
 source_url: https://www.dsbcproject.org/canon-text/book/303
@@ -27,6 +27,7 @@ technical_details:
 english_title: Proof of Other Mindstreams
 summary: Dharmakīrti's short treatise in one opening verse and ninety-three prose sections arguing that a Yogācāra idealist can infer other mindstreams from apparent bodily and verbal activity just as validly as a realist, and explaining yogic knowledge of other minds.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Santānāntarasiddhiḥ

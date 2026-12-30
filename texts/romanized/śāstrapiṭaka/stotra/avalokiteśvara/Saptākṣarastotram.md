@@ -3,7 +3,7 @@ title: Saptākṣarastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 135
 source_url: https://www.dsbcproject.org/canon-text/book/135
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of Seven Syllables
 summary: An eight-verse Sanskrit hymn to Avalokiteśvara as Lokanātha, opening with homage to Lokanātha, Matsyendra, and Viṣṇu, praising him as giver of release and awakening, protector from spirits and serpents, and crowned with Amitābha, alongside homage to four buddha-consorts.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Saptākṣarastotram

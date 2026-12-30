@@ -3,7 +3,7 @@ title: Daśākuśalakarmapathadeśanā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/abhidharma
+category: sastra/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 101
 source_url: https://www.dsbcproject.org/canon-text/book/101
@@ -32,6 +32,7 @@ parallels:
     title: 十不善業道經 (Shí bùshàn yèdào jīng, attributed to Aśvaghoṣa)
     url: https://cbetaonline.dila.edu.tw/en/T0727_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/abhidharma
 ---
 
 # Daśākuśalakarmapathadeśanā

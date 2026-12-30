@@ -3,7 +3,7 @@ title: Śrīsarvabuddhasamāyogaḍākinījālasamvaranāmatantram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/yogottara tantra
+category: tantra/tantras
 category_path: Romanized»sūtrapiṭaka»tantra»yogottara tantra
 book_id: 933
 source_url: https://www.dsbcproject.org/canon-text/book/933
@@ -26,6 +26,8 @@ technical_details:
 english_title: The Tantra Named the Union of All Buddhas, the Restraint of the Net of Ḍākinīs
 summary: An early Buddhist tantra in eight named chapters and an unclosed final section, spoken by Vajrasattva as the union of all buddhas and setting out mudrā practice, maṇḍala rites, songs, and wrathful deity manifestations.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/yogottara tantra
+section: Yogottara tantra
 ---
 
 # Śrīsarvabuddhasamāyogaḍākinījālasamvaranāmatantram

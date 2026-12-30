@@ -3,7 +3,7 @@ title: Mahāparinirvāṇa sūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/buddha-life
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 48
 source_url: https://www.dsbcproject.org/canon-text/book/48
@@ -52,6 +52,7 @@ parallels:
     title: 根本說一切有部毘奈耶雜事
     url: https://cbetaonline.dila.edu.tw/en/T1451_035
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Mahāparinirvāṇa sūtram

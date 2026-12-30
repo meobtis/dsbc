@@ -3,7 +3,7 @@ title: Abhidharmasamuccaya bhāṣya
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/abhidharma
+category: sastra/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 99
 source_url: https://www.dsbcproject.org/canon-text/book/99
@@ -32,6 +32,7 @@ technical_details:
 english_title: Commentary on the Compendium of Abhidharma
 summary: A five-chapter Yogācāra commentary explaining Asaṅga's Abhidharmasamuccaya phrase by phrase across characteristics, truths, Dharma, attainment, and analytical discussion.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/abhidharma
 ---
 
 # Abhidharmasamuccaya bhāṣya

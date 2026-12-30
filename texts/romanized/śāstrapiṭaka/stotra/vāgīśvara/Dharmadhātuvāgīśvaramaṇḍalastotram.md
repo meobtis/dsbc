@@ -3,7 +3,7 @@ title: Dharmadhātuvāgīśvaramaṇḍalastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vāgīśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»vāgīśvara
 book_id: 203
 source_url: https://www.dsbcproject.org/canon-text/book/203
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Maṇḍala of Dharmadhātuvāgīśvara
 summary: A forty-five-verse Sanskrit hymn paying homage in turn to Mañjuśrī as Dharmadhātuvāgīśvara and the deities, bodhisattva stages, perfections, protectors, and cosmological retinue of his maṇḍala.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vāgīśvara
+section: Vāgīśvara
 ---
 
 # Dharmadhātuvāgīśvaramaṇḍalastotram

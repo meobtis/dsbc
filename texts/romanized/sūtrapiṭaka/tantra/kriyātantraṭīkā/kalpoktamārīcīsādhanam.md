@@ -3,7 +3,7 @@ title: kalpoktamārīcīsādhanam
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/kriyātantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»sūtrapiṭaka»tantra»kriyātantraṭīkā
 book_id: 728
 source_url: https://www.dsbcproject.org/canon-text/book/728
@@ -28,6 +28,7 @@ technical_details:
 english_title: Sādhana of Mārīcī as Taught in the Kalpa
 summary: A tantric ritual manual (sādhana) attributed in its colophon to Garbhapāda, setting out the purification, mantras, mudrās, deity yoga, and visualisations of Vairocana, eight-armed three-faced Mārīcī, and her four attendants.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/kriyātantraṭīkā
 ---
 
 # kalpoktamārīcīsādhanam

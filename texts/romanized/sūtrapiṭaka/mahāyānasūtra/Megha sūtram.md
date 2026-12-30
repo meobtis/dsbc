@@ -3,7 +3,7 @@ title: Megha sūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 50
 source_url: https://www.dsbcproject.org/canon-text/book/50
@@ -52,6 +52,7 @@ parallels:
     title: "'phags pa sprin chen po theg pa chen po'i mdo las char dbab pa rlung gi dkyil 'khor gyi le'u zhes bya ba drug cu rtsa bzhi pa cho ga dang bcas pa"
     url: https://84000.co/translation/toh235
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Megha sūtram

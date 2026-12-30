@@ -3,7 +3,7 @@ title: Vāṅmaṇḍalanamaskāraślokāḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/advayatantraṭīkā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»advayatantraṭīkā
 book_id: 745
 source_url: https://www.dsbcproject.org/canon-text/book/745
@@ -27,6 +27,7 @@ technical_details:
 english_title: Verses of Homage to the Speech Maṇḍala
 summary: Twenty verses of homage to the eight mother goddesses of the speech maṇḍala—led by Carcikā—and their attendant petal yoginīs and consonant-born gate-platform goddesses.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/advayatantraṭīkā
 ---
 
 # Vāṅmaṇḍalanamaskāraślokāḥ

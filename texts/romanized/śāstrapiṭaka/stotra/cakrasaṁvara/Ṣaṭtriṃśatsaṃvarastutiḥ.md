@@ -3,7 +3,7 @@ title: Ṣaṭtriṃśatsaṃvarastutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/cakrasaṁvara
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»cakrasaṁvara
 book_id: 145
 source_url: https://www.dsbcproject.org/canon-text/book/145
@@ -26,6 +26,8 @@ technical_details:
   Parallel Devanāgarī version: षट्‍त्रिंशत्संवरस्तुतिः
 summary: A thirty-seven-verse tantric hymn in the Cakrasaṃvara tradition praising Śrī Saṃvara, Vārāhī, the yoginīs, and the thirty-six forms of Saṃvara with their consorts across sacred sites, body parts, gates, and directions.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/cakrasaṁvara
+section: Cakrasaṃvara
 ---
 
 # Ṣaṭtriṃśatsaṃvarastutiḥ

@@ -3,7 +3,7 @@ title: Guhyeśvarīstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/nairātmā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»nairātmā
 book_id: 162
 source_url: https://www.dsbcproject.org/canon-text/book/162
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Guhyeśvarī
 summary: A seven-verse Sanskrit hymn of praise to the goddess Guhyeśvarī, ascribed in its colophon to Mañjunātha and extracted from the Svayambhū Purāṇa, celebrating her cosmic body and promising success to devotees.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/nairātmā
+section: Nairātmā
 ---
 
 # Guhyeśvarīstotram

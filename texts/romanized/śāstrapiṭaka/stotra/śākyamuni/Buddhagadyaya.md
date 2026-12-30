@@ -3,7 +3,7 @@ title: Buddhagadyaya
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 176
 source_url: https://www.dsbcproject.org/canon-text/book/176
@@ -26,6 +26,8 @@ technical_details:
 english_title: Prose Praise of the Buddha
 summary: A forty-one-section Sanskrit hymn from Sri Lanka (also called Buddhagajjaya) praising the Buddha's virtues, compassion, awakening, and teachings in rhythmic, rhyming prose framed by opening and closing verses.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Buddhagadyaya

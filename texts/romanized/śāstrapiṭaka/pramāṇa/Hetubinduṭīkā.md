@@ -3,7 +3,7 @@ title: Hetubinduṭīkā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 289
 source_url: https://www.dsbcproject.org/canon-text/book/289
@@ -31,6 +31,7 @@ technical_details:
 english_title: Commentary on the Hetubindu
 summary: Bhaṭṭa Arcaṭa's detailed Sanskrit commentary on Dharmakīrti's Hetubindu, explaining each passage on logical reasons, inference, momentariness, causality, and non-apprehension.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Hetubinduṭīkā

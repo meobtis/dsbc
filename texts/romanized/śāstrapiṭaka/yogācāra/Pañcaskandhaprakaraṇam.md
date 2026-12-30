@@ -3,7 +3,7 @@ title: Pañcaskandhaprakaraṇam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 334
 source_url: https://www.dsbcproject.org/canon-text/book/334
@@ -32,6 +32,7 @@ parallels:
     title: 大乘五蘊論
     url: https://cbetaonline.dila.edu.tw/en/T1612_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Pañcaskandhaprakaraṇam

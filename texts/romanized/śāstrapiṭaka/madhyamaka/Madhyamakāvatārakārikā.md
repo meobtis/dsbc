@@ -3,7 +3,7 @@ title: Madhyamakāvatārakārikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 852
 source_url: https://www.dsbcproject.org/canon-text/book/852
@@ -27,6 +27,7 @@ technical_details:
 english_title: Introduction to the Middle Way
 summary: Candrakīrti's verse treatise on the bodhisattva path and Madhyamaka philosophy; the text here comprises the 226 verses of chapter 6, on wisdom.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Madhyamakāvatārakārikā

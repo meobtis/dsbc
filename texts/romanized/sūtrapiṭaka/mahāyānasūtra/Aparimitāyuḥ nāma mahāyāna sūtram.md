@@ -3,7 +3,7 @@ title: Aparimitāyuḥ nāma mahāyāna sūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 24
 source_url: https://www.dsbcproject.org/canon-text/book/24
@@ -44,6 +44,7 @@ parallels:
     title: ’Phags pa tshe dang ye shes dpag tu med pa zhes bya ba theg pa chen po’i mdo
     url: https://84000.co/translation/toh675
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Aparimitāyuḥ nāma mahāyāna sūtram

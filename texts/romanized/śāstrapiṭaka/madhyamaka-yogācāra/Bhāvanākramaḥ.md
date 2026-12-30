@@ -3,7 +3,7 @@ title: Bhāvanākramaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 257
 source_url: https://www.dsbcproject.org/canon-text/book/257
@@ -35,6 +35,7 @@ parallels:
     title: 廣釋菩提心論 (Guangshi putixin lun)
     url: https://cbetaonline.dila.edu.tw/en/T1664_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Bhāvanākramaḥ

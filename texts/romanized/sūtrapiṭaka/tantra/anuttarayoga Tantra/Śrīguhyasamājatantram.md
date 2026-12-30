@@ -3,7 +3,7 @@ title: Śrīguhyasamājatantram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/anuttarayoga Tantra
+category: tantra/tantras
 category_path: Romanized»sūtrapiṭaka»tantra»anuttarayoga Tantra
 book_id: 723
 source_url: https://www.dsbcproject.org/canon-text/book/723
@@ -27,6 +27,8 @@ technical_details:
 english_title: The Guhyasamāja Tantra
 summary: A tantra in eighteen chapters (paṭala), also styled the Guhyasamāja Mahāguhyatantrarāja, expounding the five buddha families, maṇḍala construction, deity yoga, secret pledges, mantra recitation, and the non-duality of body, speech, and mind.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/anuttarayoga Tantra
+section: Anuttarayoga tantra
 ---
 
 # Śrīguhyasamājatantram

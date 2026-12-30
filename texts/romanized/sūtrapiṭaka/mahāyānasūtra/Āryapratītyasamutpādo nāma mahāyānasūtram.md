@@ -3,7 +3,7 @@ title: Āryapratītyasamutpādo nāma mahāyānasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 28
 source_url: https://www.dsbcproject.org/canon-text/book/28
@@ -36,6 +36,7 @@ parallels:
     ref: Toh 212
     title: ’Phags pa rten cing ’brel bar ’byung ba zhes bya ba theg pa chen po’i mdo
     url: https://84000.co/translation/toh212
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Āryapratītyasamutpādo nāma mahāyānasūtram

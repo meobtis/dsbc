@@ -3,7 +3,7 @@ title: Caityavandanāstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/caityabhaṭṭāraka
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»caityabhaṭṭāraka
 book_id: 140
 source_url: https://www.dsbcproject.org/canon-text/book/140
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn in Homage to Shrines
 summary: A Sanskrit devotional hymn of five verses paying homage to shrines (caitya) and relic stūpas marking events in the Buddha's life, mythological realms, South, Central, and East Asian lands, and Buddha images everywhere.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/caityabhaṭṭāraka
+section: Caityabhaṭṭāraka
 ---
 
 # Caityavandanāstotram

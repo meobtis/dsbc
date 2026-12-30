@@ -3,7 +3,7 @@ title: Tattvaratnāvalokaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogottaratantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 358
 source_url: https://www.dsbcproject.org/canon-text/book/358
@@ -27,6 +27,8 @@ technical_details:
 english_title: Light on the Jewel of Reality
 summary: A twenty-verse Sanskrit tantric treatise by Vāgīśvarakīrti surveying non-Buddhist, perfection-path, and mantra-path accounts of the ultimate goal in order to clarify the fourth consecration.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogottaratantraṭīkā
+section: Yogottara tantra
 ---
 
 # Tattvaratnāvalokaḥ

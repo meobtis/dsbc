@@ -3,7 +3,7 @@ title: Niṣpannakrama of the Vajrācāryanayottama
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/mahāyogatantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»mahāyogatantraṭīkā
 book_id: 915
 source_url: https://www.dsbcproject.org/canon-text/book/915
@@ -26,6 +26,8 @@ technical_details:
 english_title: Completion Process of the Vajrācāryanayottama
 summary: A Sanskrit tantric treatise in prose and verse attributed to Rāhulagupta, expounding the completion stage of Guhyasamāja yoga from the three isolations through self-consecration, clear light, and union.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/mahāyogatantraṭīkā
+section: Mahāyoga tantra
 ---
 
 # Niṣpannakrama of the Vajrācāryanayottama

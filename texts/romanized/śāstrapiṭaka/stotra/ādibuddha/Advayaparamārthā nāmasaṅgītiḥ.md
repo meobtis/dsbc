@@ -3,7 +3,7 @@ title: Advayaparamārthā nāmasaṅgītiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/ādibuddha
+category: tantra/tantras
 category_path: Romanized»śāstrapiṭaka»stotra»ādibuddha
 book_id: 110
 source_url: https://www.dsbcproject.org/canon-text/book/110
@@ -44,6 +44,7 @@ parallels:
     title: 聖妙吉祥真實名經
     url: https://cbetaonline.dila.edu.tw/en/T1190_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/ādibuddha
 ---
 
 # Advayaparamārthā nāmasaṅgītiḥ

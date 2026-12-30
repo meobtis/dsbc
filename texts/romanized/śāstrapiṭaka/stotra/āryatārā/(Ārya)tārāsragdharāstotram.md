@@ -3,7 +3,7 @@ title: (Ārya)tārāsragdharāstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/āryatārā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»āryatārā
 book_id: 114
 source_url: https://www.dsbcproject.org/canon-text/book/114
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Tārā in Sragdharā Metre
 summary: A thirty-seven-verse Sanskrit hymn to Tārā in the sragdharā metre, attributed to the Kashmiri bhikṣu Sarvajñamitra, combining a devotee's plea for rescue from dissatisfaction with praise of Tārā's protection from worldly dangers and varied forms.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/āryatārā
+section: Āryatārā
 ---
 
 # (Ārya)tārāsragdharāstotram

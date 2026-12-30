@@ -3,7 +3,7 @@ title: Ādikarmāvatārapratibaddham
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/sveṣṭadevatā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»sveṣṭadevatā
 book_id: 922
 source_url: https://www.dsbcproject.org/canon-text/book/922
@@ -26,6 +26,7 @@ technical_details:
 english_title: Appendix to the Entrance into Preliminary Practice
 summary: A short prose-and-verse handbook on preliminary practice covering how a spiritual friend guides beginners into taking refuge, quotes from the Buddha’s dialogue with the householder Ugra, lunar-day fasting observances, maṇḍala and material offerings, and closing wishes for all beings.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/sveṣṭadevatā
 ---
 
 # Ādikarmāvatārapratibaddham

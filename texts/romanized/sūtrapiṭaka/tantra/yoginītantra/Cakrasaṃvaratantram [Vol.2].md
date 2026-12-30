@@ -3,7 +3,7 @@ title: Cakrasaṃvaratantram [Vol.2]
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/yoginītantra
+category: tantra/tantras
 category_path: Romanized»sūtrapiṭaka»tantra»yoginītantra
 book_id: 81
 source_url: https://www.dsbcproject.org/canon-text/book/81
@@ -27,6 +27,8 @@ technical_details:
 english_title: The Cakrasaṃvara Tantra
 summary: The fifty-one-chapter root tantra of Śrī Heruka (Cakrasaṃvaratantra) interleaved with Bhavabhaṭṭa's Vivṛti commentary, setting out maṇḍala construction, consecrations, yoginī classifications, mantra extraction, code language, and ritual procedures.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/yoginītantra
+section: Yoginī tantra
 ---
 
 # Cakrasaṃvaratantram [Vol.2]

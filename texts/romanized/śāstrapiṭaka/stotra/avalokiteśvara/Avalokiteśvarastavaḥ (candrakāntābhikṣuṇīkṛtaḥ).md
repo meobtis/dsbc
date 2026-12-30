@@ -3,7 +3,7 @@ title: Avalokiteśvarastavaḥ (candrakāntābhikṣuṇīkṛtaḥ)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 122
 source_url: https://www.dsbcproject.org/canon-text/book/122
@@ -32,6 +32,8 @@ parallels:
     title: 佛說聖觀自在菩薩梵讚 (Foshuo Sheng Guanzizai pusa fanzan)
     url: https://cbetaonline.dila.edu.tw/en/T1055_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Avalokiteśvarastavaḥ (candrakāntābhikṣuṇīkṛtaḥ)

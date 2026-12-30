@@ -3,7 +3,7 @@ title: Adhyardhaśatikā prajñāpāramitā
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 66
 source_url: https://www.dsbcproject.org/canon-text/book/66
@@ -52,6 +52,7 @@ parallels:
     title: 佛說最上根本大樂金剛不空三昧大教王經
     url: https://cbetaonline.dila.edu.tw/en/T0244_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Adhyardhaśatikā prajñāpāramitā

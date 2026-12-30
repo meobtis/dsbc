@@ -3,7 +3,7 @@ title: Saundaranandam Mahākāvyam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kāvya
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 224
 source_url: https://www.dsbcproject.org/canon-text/book/224
@@ -50,6 +50,7 @@ parallels:
     title: Nandasutta
     url: https://tipitaka2500.github.io/tipitaka/18Ud/3/3.2.html
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kāvya
 ---
 
 # Saundaranandam Mahākāvyam

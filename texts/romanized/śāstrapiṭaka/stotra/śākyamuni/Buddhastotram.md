@@ -3,7 +3,7 @@ title: Buddhastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 177
 source_url: https://www.dsbcproject.org/canon-text/book/177
@@ -36,6 +36,8 @@ parallels:
     title: འཕགས་པ་གསེར་འོད་དམ་པ་མདོ་སྡེའི་དབང་པོའི་རྒྱལ་པོ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh557
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Buddhastotram

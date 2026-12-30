@@ -3,7 +3,7 @@ title: Hāratīstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/hārītī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»hārītī
 book_id: 152
 source_url: https://www.dsbcproject.org/canon-text/book/152
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Hārītī
 summary: A nine-verse Sanskrit hymn to the yakṣī Hārītī (spelled Hāratī in the text) praising her as queen of the yakṣas, devoted to the Buddha's teaching, and protector of children from fear and eruptive disease.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/hārītī
+section: Hārītī
 ---
 
 # Hāratīstotram

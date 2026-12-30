@@ -3,7 +3,7 @@ title: Maṅgalaṣoḍaśastutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/svayambhū
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»svayambhū
 book_id: 195
 source_url: https://www.dsbcproject.org/canon-text/book/195
@@ -27,6 +27,8 @@ technical_details:
 english_title: Sixteen-Verse Hymn of Blessing
 summary: Sixteen Sanskrit verses of blessing excerpted from the Bhadrakalpāvadāna, each recalling a deed of Śākyasiṃha—several from his former lives—and closing with a request for his protection.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/svayambhū
+section: Svayambhū
 ---
 
 # Maṅgalaṣoḍaśastutiḥ

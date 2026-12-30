@@ -3,7 +3,7 @@ title: Samantabhadra nāma sādhana ṭīkā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogottaratantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 756
 source_url: https://www.dsbcproject.org/canon-text/book/756
@@ -27,6 +27,8 @@ technical_details:
 english_title: Commentary on the Sādhana Called Samantabhadra
 summary: An anonymous Sanskrit commentary on Buddhajñānapāda's Samantabhadra-nāma-sādhana, explaining the four limbs of practice at mild, middling, and supreme levels, the visualisation of the nineteen-deity Mañjuvajra maṇḍala, offerings, and verses of praise from the Guhyasamāja Tantra.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogottaratantraṭīkā
+section: Yogottara tantra
 ---
 
 # Samantabhadra nāma sādhana ṭīkā

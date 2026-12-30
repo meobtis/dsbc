@@ -3,7 +3,7 @@ title: Bhaktiśatakam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 174
 source_url: https://www.dsbcproject.org/canon-text/book/174
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hundred Verses of Devotion
 summary: A devotional poem of 107 Sanskrit verses in praise of the Buddha, composed in Śrī Laṅkā by the Bengali Brahmin scholar Rāmacandrabhāratī under King Parākramabāhu VI.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Bhaktiśatakam

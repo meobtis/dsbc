@@ -3,7 +3,7 @@ title: Śayanāsanavastu
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/vinayavastu
 category_path: Romanized»vinayapiṭaka
 book_id: 725
 source_url: https://www.dsbcproject.org/canon-text/book/725
@@ -32,6 +32,7 @@ parallels:
     title: Senāsanakkhandhaka
     url: https://tipitaka2500.github.io/tipitaka/4V/6.html
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Śayanāsanavastu

@@ -3,7 +3,7 @@ title: Sekoddeśapañjikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/advayatantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»advayatantraṭīkā
 book_id: 106
 source_url: https://www.dsbcproject.org/canon-text/book/106
@@ -26,6 +26,8 @@ technical_details:
 english_title: Word-by-Word Commentary on the Summary of Consecration
 summary: An unattributed Sanskrit word-by-word commentary (pañjikā) on the Sekoddeśa, expounding the consecrations, subtle-body yoga, and bliss of the Kālacakra tradition up to a break in the comment on verse 146.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/advayatantraṭīkā
+section: Advaya tantra
 ---
 
 # Sekoddeśapañjikā

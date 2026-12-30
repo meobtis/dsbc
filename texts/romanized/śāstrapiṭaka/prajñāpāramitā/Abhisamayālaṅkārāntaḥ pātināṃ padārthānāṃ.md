@@ -3,7 +3,7 @@ title: Abhisamayālaṅkārāntaḥ pātināṃ padārthānāṃ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/prajñāpāramitā
+category: sastra/prajnaparamita-sastra
 category_path: Romanized»śāstrapiṭaka»prajñāpāramitā
 book_id: 277
 source_url: https://www.dsbcproject.org/canon-text/book/277
@@ -27,6 +27,7 @@ technical_details:
 english_title: Brief Explanation of the Topics Included in the Ornament of Clear Realisation
 summary: A concise Sanskrit prose handbook that sets out the eight subjects and seventy topics of the Abhisamayālaṅkāra, giving each topic's definition, divisions, and scope along with the corresponding root verses.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/prajñāpāramitā
 ---
 
 # Abhisamayālaṅkārāntaḥ pātināṃ padārthānāṃ

@@ -3,7 +3,7 @@ title: Mahāyānapathasādhanasaṅgrahaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 266
 source_url: https://www.dsbcproject.org/canon-text/book/266
@@ -27,6 +27,7 @@ technical_details:
 english_title: Compendium of Accomplishing the Mahāyāna Path
 summary: A short Sanskrit treatise of ten verses, attributed to Atiśa (Dīpaṃkaraśrījñāna), outlining the sequential practice of the Mahāyāna path from taking refuge and upholding virtue to arousing bodhicitta, progressing in the six perfections, and reaching Buddhahood.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Mahāyānapathasādhanasaṅgrahaḥ

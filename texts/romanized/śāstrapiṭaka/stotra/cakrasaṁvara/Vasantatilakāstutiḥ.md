@@ -3,7 +3,7 @@ title: Vasantatilakāstutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/cakrasaṁvara
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»cakrasaṁvara
 book_id: 146
 source_url: https://www.dsbcproject.org/canon-text/book/146
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise of Vasantatilakā
 summary: A four-verse Sanskrit hymn in sragdharā metre addressing Heruka and Herukī within the channels and wheels of the yogic body, also quoted in Vanaratna's Rahasyadīpikā commentary on the Vasantatilakā.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/cakrasaṁvara
+section: Cakrasaṃvara
 ---
 
 # Vasantatilakāstutiḥ

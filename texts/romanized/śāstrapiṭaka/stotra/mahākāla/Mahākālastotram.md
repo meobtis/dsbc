@@ -3,7 +3,7 @@ title: Mahākālastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/mahākāla
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»mahākāla
 book_id: 158
 source_url: https://www.dsbcproject.org/canon-text/book/158
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Mahākāla
 summary: A Sanskrit hymn of thirteen verses praising the two-armed protector Mahākāla, describing his wrathful appearance and attributes, and promising freedom from fear and attainment of accomplishment to those who recite it.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/mahākāla
+section: Mahākāla
 ---
 
 # Mahākālastotram

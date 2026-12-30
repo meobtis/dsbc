@@ -3,7 +3,7 @@ title: Ḍākinījālasaṃvararahasyam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/advayatantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»advayatantraṭīkā
 book_id: 104
 source_url: https://www.dsbcproject.org/canon-text/book/104
@@ -27,6 +27,8 @@ technical_details:
 english_title: The Secret of the Net of Ḍākinīs and Saṃvara
 summary: A single-chapter Sanskrit tantric treatise ascribed to Anaṅgayogin, combining verses, prose exposition, and scriptural quotations to explain the four consecrations, subtle-body yoga of six limbs, contemplation signs, emptiness without fixation, and devotion to the teacher.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/advayatantraṭīkā
+section: Advaya tantra
 ---
 
 # Ḍākinījālasaṃvararahasyam

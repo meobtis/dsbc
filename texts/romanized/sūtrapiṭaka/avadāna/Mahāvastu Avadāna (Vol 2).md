@@ -3,7 +3,7 @@ title: Mahāvastu Avadāna (Vol 2)
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/avadāna
+category: narratives/avadana
 category_path: Romanized»sūtrapiṭaka»avadāna
 book_id: 885
 source_url: https://www.dsbcproject.org/canon-text/book/885
@@ -48,6 +48,7 @@ parallels:
     title: Mahāvagga (Vinayapiṭaka)
     url: https://tipitaka2500.github.io/tipitaka/3V/1.html
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/avadāna
 ---
 
 # Mahāvastu Avadāna (Vol 2)

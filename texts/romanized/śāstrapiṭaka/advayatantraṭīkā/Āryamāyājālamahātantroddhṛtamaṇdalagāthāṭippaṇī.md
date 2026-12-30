@@ -3,7 +3,7 @@ title: Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/advayatantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»advayatantraṭīkā
 book_id: 836
 source_url: https://www.dsbcproject.org/canon-text/book/836
@@ -25,6 +25,8 @@ technical_details:
   Other Version: N/A
 summary: A short tantric commentary attributed to Nāgārjunapāda that glosses a verse from the Māyājālamahātantra equating the physical preparation of a maṇḍala with the six perfections, then reinterprets each term inwardly in terms of subtle-body yoga.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/advayatantraṭīkā
+section: Advaya tantra
 ---
 
 # Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī

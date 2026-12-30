@@ -3,7 +3,7 @@ title: Buddhakapālatantra
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/yoginītantra
+category: tantra/tantras
 category_path: Romanized»sūtrapiṭaka»tantra»yoginītantra
 book_id: 797
 source_url: https://www.dsbcproject.org/canon-text/book/797
@@ -27,6 +27,8 @@ technical_details:
 english_title: The Tantra of the Buddha's Skull-Bowl
 summary: Chapters 9 to 14 of the Buddhakapālatantra, a Sanskrit yoginītantra presenting dialogues with the yoginī Citrasenā and Vajrapāṇi on wandering conduct, internal alchemy, snakebite cures, magic rites, mind purification, and mantra recitation.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/yoginītantra
+section: Yoginī tantra
 ---
 
 # Buddhakapālatantra

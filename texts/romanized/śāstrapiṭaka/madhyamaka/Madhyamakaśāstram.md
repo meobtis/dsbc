@@ -3,7 +3,7 @@ title: Madhyamakaśāstram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 242
 source_url: https://www.dsbcproject.org/canon-text/book/242
@@ -67,6 +67,7 @@ parallels:
     title: 大乘中觀釋論
     url: https://cbetaonline.dila.edu.tw/en/T1567_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Madhyamakaśāstram

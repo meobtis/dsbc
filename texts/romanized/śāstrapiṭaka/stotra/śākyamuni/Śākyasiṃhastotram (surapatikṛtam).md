@@ -3,7 +3,7 @@ title: Śākyasiṃhastotram (surapatikṛtam)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 184
 source_url: https://www.dsbcproject.org/canon-text/book/184
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Lion of the Śākyas (Composed by Surapati)
 summary: A nine-verse Sanskrit hymn praising Śākyamuni as Śākyasiṃha, framed as composed by Surapati (Indra) in the sragdharā metre, recounting episodes from his descent from Tuṣita to his defeat of Māra and promising protection and happiness to reciters.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Śākyasiṃhastotram (surapatikṛtam)

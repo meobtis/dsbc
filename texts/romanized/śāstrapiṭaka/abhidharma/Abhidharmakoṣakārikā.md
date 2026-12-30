@@ -3,7 +3,7 @@ title: Abhidharmakoṣakārikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/abhidharma
+category: sastra/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 96
 source_url: https://www.dsbcproject.org/canon-text/book/96
@@ -40,6 +40,7 @@ parallels:
     title: 阿毘達磨俱舍論本頌 (Apidamo jushe lun bensong)
     url: https://cbetaonline.dila.edu.tw/en/T1560_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/abhidharma
 ---
 
 # Abhidharmakoṣakārikā

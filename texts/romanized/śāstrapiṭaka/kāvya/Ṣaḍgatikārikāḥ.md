@@ -3,7 +3,7 @@ title: Ṣaḍgatikārikāḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kāvya
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 858
 source_url: https://www.dsbcproject.org/canon-text/book/858
@@ -32,6 +32,7 @@ parallels:
     title: 六趣輪迴經
     url: https://cbetaonline.dila.edu.tw/en/T0726_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kāvya
 ---
 
 # Ṣaḍgatikārikāḥ

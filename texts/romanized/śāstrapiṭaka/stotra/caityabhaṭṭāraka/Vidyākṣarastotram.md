@@ -3,7 +3,7 @@ title: Vidyākṣarastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/caityabhaṭṭāraka
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»caityabhaṭṭāraka
 book_id: 141
 source_url: https://www.dsbcproject.org/canon-text/book/141
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of the Knowledge Syllables
 summary: A seven-verse Sanskrit hymn paying homage to the five Tathāgatas—each with its seed syllable, colour, direction, mount, and gesture—followed by four goddesses in the intermediate directions and Vajrasattva at the centre of the shrine.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/caityabhaṭṭāraka
+section: Caityabhaṭṭāraka
 ---
 
 # Vidyākṣarastotram

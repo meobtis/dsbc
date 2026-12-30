@@ -3,7 +3,7 @@ title: Bodhisattva-prātimokṣa-sūtram
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/pratimoksa
 category_path: Romanized»vinayapiṭaka
 book_id: 89
 source_url: https://www.dsbcproject.org/canon-text/book/89
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Bodhisattva Prātimokṣa Sūtra
 summary: A short ritual manual setting out the formal procedure for a layperson or renunciant to receive the three bodies of bodhisattva virtue, either from a qualified bodhisattva teacher or directly before an image of the Tathāgata.
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Bodhisattva-prātimokṣa-sūtram

@@ -3,7 +3,7 @@ title: Deśanāstava
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/bodhisattvacaryā
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»bodhisattvacaryā
 book_id: 946
 source_url: https://www.dsbcproject.org/canon-text/book/946
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise in the Form of a Confession
 summary: A fifty-two-verse hymn attributed to Candragomin in which the speaker takes refuge in the Buddha as a physician and confesses how every remedy applied to his own defiled mind turns into another fault.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/bodhisattvacaryā
+section: Bodhisattvacaryā
 ---
 
 # Deśanāstava

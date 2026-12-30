@@ -3,7 +3,7 @@ title: Āryābuddhabalādhānaprātihāryavikurvaṇanirdeśanā mamahāyānasū
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/nirdeśa
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»nirdeśa
 book_id: 63
 source_url: https://www.dsbcproject.org/canon-text/book/63
@@ -32,6 +32,7 @@ parallels:
     title: ʼphags pa sangs rgyas kyi stobs bskyed paʼi cho ʼphrul rnam par ʼphrul pa bstan pa zhes bya ba theg pa chen poʼi mdo
     url: https://84000.co/translation/toh186
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/nirdeśa
 ---
 
 # Āryābuddhabalādhānaprātihāryavikurvaṇanirdeśanā mamahāyānasūtram

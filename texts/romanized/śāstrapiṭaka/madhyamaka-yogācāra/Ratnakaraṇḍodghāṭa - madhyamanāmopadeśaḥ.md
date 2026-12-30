@@ -4,7 +4,7 @@ chapter_title: "-"
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 892-iast
 transliterated_from: texts/devanagari/शास्त्रपिटक/मध्यमक-योगाचार/रत्नकरण्डोद्घाट - मध्यमनामोपदेशः.md
@@ -36,6 +36,7 @@ technical_details:
 english_title: Opening the Jewel Casket — Instruction Called the Middle
 summary: An instruction manual on Nāgārjuna's Middle Way lineage by Atiśa (Dīpaṃkaraśrījñāna), setting out moral discipline, the cultivation of awakening mind, contemplation of the luminous, unarisen nature of mind, daily session practice, and the boundaries between sūtra and tantric vows.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Ratnakaraṇḍodghāṭa - madhyamanāmopadeśaḥ

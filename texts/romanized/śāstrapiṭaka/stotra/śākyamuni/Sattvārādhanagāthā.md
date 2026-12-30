@@ -3,7 +3,7 @@ title: Sattvārādhanagāthā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 187
 source_url: https://www.dsbcproject.org/canon-text/book/187
@@ -27,6 +27,8 @@ technical_details:
 english_title: Verses on Propitiating Beings
 summary: Eleven Sanskrit verses spoken in the voice of the Buddha, teaching that acting with compassion towards beings is the true way to honour him because he attained awakening in dependence on beings.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Sattvārādhanagāthā

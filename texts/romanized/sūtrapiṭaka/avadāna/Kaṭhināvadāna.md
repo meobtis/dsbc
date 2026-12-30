@@ -3,7 +3,7 @@ title: Kaṭhināvadāna
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/avadāna
+category: narratives/avadana
 category_path: Romanized»sūtrapiṭaka»avadāna
 book_id: 5
 source_url: https://www.dsbcproject.org/canon-text/book/5
@@ -25,6 +25,7 @@ technical_details:
   Other Version: N/A
 summary: A Sanskrit compilation combining ritual instructions for lay donors and bhikṣus in the kaṭhina robe-offering ceremony with verses from the Lake Anavatapta gathering, stanzas on the fruits of offerings, and three past-life narratives of the Buddha.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/avadāna
 ---
 
 # Kaṭhināvadāna

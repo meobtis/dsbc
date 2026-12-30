@@ -3,7 +3,7 @@ title: Nairātmyaparipṛcchā nāma mahāyānasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 51
 source_url: https://www.dsbcproject.org/canon-text/book/51
@@ -40,6 +40,7 @@ parallels:
     title: འཕགས་པ་བདག་མེད་པ་དྲིས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh173
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Nairātmyaparipṛcchā nāma mahāyānasūtram

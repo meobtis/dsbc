@@ -3,7 +3,7 @@ title: Avalokiteśvarāṣṭakastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 121
 source_url: https://www.dsbcproject.org/canon-text/book/121
@@ -27,6 +27,8 @@ technical_details:
 english_title: Eight-Verse Hymn to Avalokiteśvara
 summary: An eight-verse hymn to Avalokiteśvara (Lokeśvara, Lokanātha) praising his compassion, saffron-hued form, and retinue of gods and spirits, followed by a ninth verse promising wealth, sons, release, and freedom from disease for daily recitation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Avalokiteśvarāṣṭakastotram

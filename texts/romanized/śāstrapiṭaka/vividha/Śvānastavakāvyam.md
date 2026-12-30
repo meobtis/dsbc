@@ -3,7 +3,7 @@ title: Śvānastavakāvyam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/vividha
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»vividha
 book_id: 747
 source_url: https://www.dsbcproject.org/canon-text/book/747
@@ -27,6 +27,7 @@ technical_details:
 english_title: Poem in Praise of the Dog
 summary: A Sanskrit poem of fifty-five verses by Davuldeṇa Jñāneśvara, in which a destitute and dying master praises the loyalty and gratitude of his dog and wishes it release in extinguishment.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/vividha
 ---
 
 # Śvānastavakāvyam

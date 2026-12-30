@@ -3,7 +3,7 @@ title: Tarkaśāstram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 305
 source_url: https://www.dsbcproject.org/canon-text/book/305
@@ -35,6 +35,7 @@ parallels:
     title: 如實論 (Rushi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1633_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Tarkaśāstram

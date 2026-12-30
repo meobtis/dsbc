@@ -2,7 +2,7 @@
 title: Śabdabhedaprakāśaḥ
 script: iast
 language: sa
-category: śāstrapiṭaka/kośa
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»kośa
 book_id: 807
 source_url: https://www.dsbcproject.org/canon-text/book/807
@@ -26,6 +26,7 @@ technical_details:
 english_title: Illumination of the Varieties of Words
 summary: A Sanskrit verse dictionary by Maheśvara in four sections, listing words that occur with variant spellings, alternating b and v, differing sibilants, or multiple grammatical genders.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kośa
 ---
 
 # Śabdabhedaprakāśaḥ

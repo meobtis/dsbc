@@ -3,7 +3,7 @@ title: Avalokiteśvarastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 123
 source_url: https://www.dsbcproject.org/canon-text/book/123
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Avalokiteśvara (Composed by Vāsuki, King of the Nāgas)
 summary: A six-verse hymn to Avalokiteśvara attributed to the nāga king Vāsuki, praising his serene appearance, compassion, and limitless arms, with a five-verse refrain bowing to the lord born from the jewel and lotus.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Avalokiteśvarastotram

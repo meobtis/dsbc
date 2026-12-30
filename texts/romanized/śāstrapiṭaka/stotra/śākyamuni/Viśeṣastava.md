@@ -3,7 +3,7 @@ title: Viśeṣastava
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 939
 source_url: https://www.dsbcproject.org/canon-text/book/939
@@ -25,6 +25,8 @@ technical_details:
   Other Version: N/A
 summary: A Sanskrit hymn in seventy-eight verses attributed in its colophon to Bhaṭṭa Rādhasvāmin, praising the Buddha as superior to Brahmanical deities, epic figures, and rival teachers on grounds of conduct, compassion, and philosophy.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Viśeṣastava

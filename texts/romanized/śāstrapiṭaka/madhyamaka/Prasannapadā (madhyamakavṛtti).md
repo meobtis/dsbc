@@ -3,7 +3,7 @@ title: Prasannapadā (madhyamakavṛtti)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 247
 source_url: https://www.dsbcproject.org/canon-text/book/247
@@ -54,6 +54,7 @@ technical_details:
 english_title: Clear Words
 summary: Candrakīrti's twenty-seven-chapter prose commentary on Nāgārjuna's Mūlamadhyamakakārikā, defending Buddhapālita's consequence method against Bhāviveka and explaining emptiness and the two truths.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Prasannapadā (madhyamakavṛtti)

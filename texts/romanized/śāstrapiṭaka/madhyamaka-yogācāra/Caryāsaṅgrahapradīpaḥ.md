@@ -3,7 +3,7 @@ title: Caryāsaṅgrahapradīpaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 263
 source_url: https://www.dsbcproject.org/canon-text/book/263
@@ -27,6 +27,7 @@ technical_details:
 english_title: A Lamp Summarising Conduct
 summary: A twenty-two-verse Sanskrit manual attributed to Dīpaṃkaraśrījñāna (Atiśa) setting out the daily conduct, ethical restraint, mental cultivation, meals, offerings, and sleep of a bodhisattva practising the perfection path.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Caryāsaṅgrahapradīpaḥ

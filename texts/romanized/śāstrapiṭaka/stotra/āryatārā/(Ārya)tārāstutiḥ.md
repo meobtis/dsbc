@@ -3,7 +3,7 @@ title: (Ārya)tārāstutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/āryatārā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»āryatārā
 book_id: 116
 source_url: https://www.dsbcproject.org/canon-text/book/116
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise of Tārā
 summary: A ten-verse Sanskrit hymn to the goddess Tārā, attributed to the teacher Candradāsa, praising her compassion and describing how devotion to her rescues beings from worldly dangers and transforms wretchedness into prosperity.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/āryatārā
+section: Āryatārā
 ---
 
 # (Ārya)tārāstutiḥ

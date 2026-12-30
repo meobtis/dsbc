@@ -3,7 +3,7 @@ title: Madhyamakāvatārabhāṣya
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 887
 source_url: https://www.dsbcproject.org/canon-text/book/887
@@ -27,6 +27,7 @@ technical_details:
 english_title: Commentary on the Entry into the Middle Way
 summary: Candrakīrti's prose auto-commentary on his own Madhyamakāvatāra; the text here covers the first five chapters on the bodhisattva grounds from Pramuditā to Sudurjayā.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Madhyamakāvatārabhāṣya

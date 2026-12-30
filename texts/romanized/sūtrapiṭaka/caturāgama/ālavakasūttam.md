@@ -3,7 +3,7 @@ title: ālavakasūttam
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/caturāgama
+category: other/modern
 category_path: Romanized»sūtrapiṭaka»caturāgama
 book_id: 893
 source_url: https://www.dsbcproject.org/canon-text/book/893
@@ -36,6 +36,7 @@ parallels:
     title: 阿竭鬼經 (雜阿含經)
     url: https://cbetaonline.dila.edu.tw/en/T0099_050
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/caturāgama
 ---
 
 # ālavakasūttam

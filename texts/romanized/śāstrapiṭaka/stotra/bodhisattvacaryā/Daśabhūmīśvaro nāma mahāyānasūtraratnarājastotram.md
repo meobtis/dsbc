@@ -3,7 +3,7 @@ title: Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/bodhisattvacaryā
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»bodhisattvacaryā
 book_id: 139
 source_url: https://www.dsbcproject.org/canon-text/book/139
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Lord of the Ten Grounds, Jewel-King among Mahāyāna Sūtras
 summary: A fifty-four-verse Sanskrit hymn with a short prose closing that praises the arising of the awakening mind and summarises the ten bodhisattva grounds and their corresponding perfections.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/bodhisattvacaryā
+section: Bodhisattvacaryā
 ---
 
 # Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram

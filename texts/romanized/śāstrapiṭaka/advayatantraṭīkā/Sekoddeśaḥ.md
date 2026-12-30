@@ -3,7 +3,7 @@ title: Sekoddeśaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/advayatantraṭīkā
+category: tantra/tantras
 category_path: Romanized»śāstrapiṭaka»advayatantraṭīkā
 book_id: 105
 source_url: https://www.dsbcproject.org/canon-text/book/105
@@ -27,6 +27,8 @@ technical_details:
 english_title: Summary of Consecration
 summary: A 174-verse Kālacakra treatise in the form of the Bhagavān's reply to King Sucandra on the sevenfold, threefold, and unsurpassed consecrations, visionary signs, subtle channels, and unchanging bliss.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/advayatantraṭīkā
+section: Advaya tantra
 ---
 
 # Sekoddeśaḥ

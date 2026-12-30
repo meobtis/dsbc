@@ -3,7 +3,7 @@ title: Mahāsannipātaratnaketudhāraṇī sūtraṃ
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 17
 source_url: https://www.dsbcproject.org/canon-text/book/17
@@ -51,6 +51,7 @@ parallels:
     title: འཕགས་པ་འདུས་པ་ཆེན་པོ་རིན་པོ་ཆེ་ཏོག་གི་གཟུངས་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh138
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Mahāsannipātaratnaketudhāraṇī sūtraṃ

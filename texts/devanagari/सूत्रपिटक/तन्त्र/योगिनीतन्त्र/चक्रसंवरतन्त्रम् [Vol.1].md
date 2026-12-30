@@ -3,7 +3,7 @@ title: चक्रसंवरतन्त्रम् [Vol.1]
 script: deva
 language: sa
 buddhist: true
-category: सूत्रपिटक/तन्त्र/योगिनीतन्त्र
+category: tantra/tantras
 category_path: देवनागरी»सूत्रपिटक»तन्त्र»योगिनीतन्त्र
 book_id: 372
 source_url: https://www.dsbcproject.org/canon-text/book/372
@@ -27,6 +27,8 @@ technical_details:
 english_title: The Cakrasaṃvara Tantra
 summary: The fifty-one-chapter root tantra of Śrī Heruka (Cakrasaṃvaratantra) interleaved with Bhavabhaṭṭa's Vivṛti commentary, setting out maṇḍala construction, consecrations, yoginī classifications, mantra extraction, code language, and ritual procedures.
 intro_updated: 2026-12-30
+source_category: सूत्रपिटक/तन्त्र/योगिनीतन्त्र
+section: Yoginī tantra
 ---
 
 # चक्रसंवरतन्त्रम् [Vol.1]

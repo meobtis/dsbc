@@ -3,7 +3,7 @@ title: Vinaya sūtram
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/vinaya-other
 category_path: Romanized»vinayapiṭaka
 book_id: 93
 source_url: https://www.dsbcproject.org/canon-text/book/93
@@ -27,6 +27,7 @@ technical_details:
 english_title: Auto-commentary on the Vinayasūtra
 summary: Guṇaprabha's own prose commentary on the first section (Pravrajyāvastu) of his Vinayasūtra, explaining word by word the rules for novice admission, full ordination, dependency, and bhikṣuṇī discipline.
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Vinaya sūtram

@@ -3,7 +3,7 @@ title: Ālambanaparīkṣā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 283
 source_url: https://www.dsbcproject.org/canon-text/book/283
@@ -36,6 +36,7 @@ parallels:
     title: 觀所緣緣論 (Guan suoyuan yuan lun)
     url: https://cbetaonline.dila.edu.tw/en/T1624_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Ālambanaparīkṣā

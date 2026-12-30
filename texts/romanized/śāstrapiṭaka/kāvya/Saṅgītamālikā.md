@@ -3,7 +3,7 @@ title: Saṅgītamālikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kāvya
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 848
 source_url: https://www.dsbcproject.org/canon-text/book/848
@@ -27,6 +27,7 @@ technical_details:
 english_title: Garland of Songs
 summary: A modern Sanskrit devotional song cycle in four sections by Jatindra Bimal Chaudhuri praising Yaśodharā, recounting her birth and wedding, and praying for peace and brotherhood in the modern world.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kāvya
 ---
 
 # Saṅgītamālikā

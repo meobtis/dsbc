@@ -3,7 +3,7 @@ title: Satyadvayāvatāranāma
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 251
 source_url: https://www.dsbcproject.org/canon-text/book/251
@@ -27,6 +27,7 @@ technical_details:
 english_title: Introduction to the Two Truths
 summary: A thirty-verse treatise by Dīpaṃkaraśrījñāna (Atiśa) distinguishing false and genuine convention from a single, non-conceptual ultimate truth, written at the request of the king of Suvarṇadvīpa.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Satyadvayāvatāranāma

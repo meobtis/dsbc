@@ -3,7 +3,7 @@ title: Gaṇeśastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/gaṇeśa
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»gaṇeśa
 book_id: 151
 source_url: https://www.dsbcproject.org/canon-text/book/151
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Gaṇeśa
 summary: A fourteen-verse Sanskrit hymn praising Gaṇeśa as the elephant-headed remover of obstacles and concluding with sixteen of his names and the promise of unimpeded success for anyone who recites or hears them.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/gaṇeśa
+section: Gaṇeśa
 ---
 
 # Gaṇeśastotram

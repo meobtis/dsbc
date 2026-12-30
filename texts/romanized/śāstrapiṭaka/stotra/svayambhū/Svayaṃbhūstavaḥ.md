@@ -3,7 +3,7 @@ title: Svayaṃbhūstavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/svayambhū
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»svayambhū
 book_id: 197
 source_url: https://www.dsbcproject.org/canon-text/book/197
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise of Svayambhū
 summary: A seven-verse Sanskrit hymn praising Svayambhū as the luminous, all-pervading ground of buddhas, bodhisattvas, and Vedic deities alike, attributed in its closing verse and colophon to the Four Great Kings.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/svayambhū
+section: Svayambhū
 ---
 
 # Svayaṃbhūstavaḥ

@@ -3,7 +3,7 @@ title: Caṇḍikādaṇḍakastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/ugratārā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»ugratārā
 book_id: 200
 source_url: https://www.dsbcproject.org/canon-text/book/200
@@ -26,6 +26,8 @@ technical_details:
   Parallel Devanāgarī version: चण्डिकादण्डकस्तोत्रम्
 summary: A nine-verse Sanskrit stotra praising the fierce goddess Caṇḍikā (Ugracaṇḍī and Siddhicaṇḍī), combining repeated seed syllables and onomatopoeic clusters with descriptions of her weapons, garland of skulls, and victory over Śumbha and Niśumbha.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/ugratārā
+section: Ugratārā
 ---
 
 # Caṇḍikādaṇḍakastotram

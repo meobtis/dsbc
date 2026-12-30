@@ -3,7 +3,7 @@ title: Samādhirājasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 56
 source_url: https://www.dsbcproject.org/canon-text/book/56
@@ -83,6 +83,7 @@ parallels:
     title: "'Phags pa chos thams cad kyi rang bzhin mnyam pa nyid rnam par spros pa ting nge 'dzin gyi rgyal po zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh127
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Samādhirājasūtram

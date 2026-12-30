@@ -3,7 +3,7 @@ title: Śrīcakrasambarābhisamayavyākhyā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 735
 source_url: https://www.dsbcproject.org/canon-text/book/735
@@ -27,6 +27,8 @@ technical_details:
 english_title: Explanation of the Realisation of Śrī Cakrasaṃvara
 summary: A Sanskrit prose commentary ascribed to Śāśvatavajra on an abhisamaya practice manual of Śrī Cakrasaṃvara, explaining deity generation, the body maṇḍala, mantra recitation, daily conduct, and dying into clear light.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Śrīcakrasambarābhisamayavyākhyā

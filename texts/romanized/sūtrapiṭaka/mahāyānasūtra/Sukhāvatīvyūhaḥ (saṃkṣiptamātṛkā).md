@@ -3,7 +3,7 @@ title: Sukhāvatīvyūhaḥ (saṃkṣiptamātṛkā)
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 58
 source_url: https://www.dsbcproject.org/canon-text/book/58
@@ -40,6 +40,7 @@ parallels:
     title: "'Phags pa bde ba can gyi bkod pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh115
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Sukhāvatīvyūhaḥ (saṃkṣiptamātṛkā)

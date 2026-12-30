@@ -3,7 +3,7 @@ title: Āryadharmadhātugarbhavivaraṇam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/abhidharma
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 100
 source_url: https://www.dsbcproject.org/canon-text/book/100
@@ -27,6 +27,7 @@ technical_details:
 english_title: Commentary on the Essence of the Dharmadhātu
 summary: A short Sanskrit prose commentary attributed to Nāgārjuna that explains the "ye dharmā hetuprabhavāḥ" stanza through the seven resultant phenomena, five causes, forward and reverse contingent coarising, and glosses on Tathāgata and mahāśramaṇa.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/abhidharma
 ---
 
 # Āryadharmadhātugarbhavivaraṇam

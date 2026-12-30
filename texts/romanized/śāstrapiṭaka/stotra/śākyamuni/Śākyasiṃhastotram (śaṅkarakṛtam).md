@@ -3,7 +3,7 @@ title: Śākyasiṃhastotram (śaṅkarakṛtam)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 183
 source_url: https://www.dsbcproject.org/canon-text/book/183
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Lion of the Śākyas (Composed by Śaṅkara)
 summary: A seven-verse Sanskrit hymn praising Śākyamuni as Śākyasiṃha, attributed to Śaṅkara (Hara) in the pañcacāmara metre and promising prosperity and rebirth in Sukhāvatī to those who recite it.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Śākyasiṃhastotram (śaṅkarakṛtam)

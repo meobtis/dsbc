@@ -3,7 +3,7 @@ title: Marmakalikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 348
 source_url: https://www.dsbcproject.org/canon-text/book/348
@@ -35,6 +35,8 @@ technical_details:
     - 9 समयपरिपालनविधिः
 summary: Vīryaśrīmitra's nine-section Sanskrit commentary (pañjikā) on Śūnyasamādhipāda's Tattvajñānasaṃsiddhi, explaining outer ritual, visualisation, initiation, mantra extraction, offerings, recitation, and pledge-keeping for Vajravārāhī.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Marmakalikā

@@ -3,7 +3,7 @@ title: Sambandhaparīkṣā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 919
 source_url: https://www.dsbcproject.org/canon-text/book/919
@@ -26,6 +26,7 @@ technical_details:
 english_title: Examination of Relations
 summary: Dharmakīrti's twenty-five-verse philosophical treatise refuting the real existence of relations of every kind, including causality, conjunction, and inherence, and treating them as conceptual constructions.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Sambandhaparīkṣā

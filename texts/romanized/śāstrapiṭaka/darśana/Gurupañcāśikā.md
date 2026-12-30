@@ -3,7 +3,7 @@ title: Gurupañcāśikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/darśana
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»darśana
 book_id: 221
 source_url: https://www.dsbcproject.org/canon-text/book/221
@@ -32,6 +32,7 @@ parallels:
     title: 事師法五十頌 (Shishi fa wushi song)
     url: https://cbetaonline.dila.edu.tw/en/T1687_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/darśana
 ---
 
 # Gurupañcāśikā

@@ -3,7 +3,7 @@ title: Saptajinastavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/saptabuddha
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»saptabuddha
 book_id: 190
 source_url: https://www.dsbcproject.org/canon-text/book/190
@@ -32,6 +32,8 @@ parallels:
     title: 七佛讚唄伽他 (Qi fo zan bai qie tuo)
     url: https://cbetaonline.dila.edu.tw/en/T1682_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/saptabuddha
+section: Saptabuddha
 ---
 
 # Saptajinastavaḥ

@@ -3,7 +3,7 @@ title: Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/mahāyogatantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»mahāyogatantraṭīkā
 book_id: 737
 source_url: https://www.dsbcproject.org/canon-text/book/737
@@ -27,6 +27,8 @@ technical_details:
 english_title: Six-Alternative Commentary on Chapter 11 of the Guhyasamāja Tantra
 summary: The eleventh chapter of Candrakīrti's Pradīpoddyotana commentary on the Guhyasamāja Tantra, explaining deity-form yogas, sense-faculty focus practices, and generation- and completion-stage attainment.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/mahāyogatantraṭīkā
+section: Mahāyoga tantra
 ---
 
 # Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā

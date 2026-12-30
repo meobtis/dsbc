@@ -3,7 +3,7 @@ title: Rūpastavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 133
 source_url: https://www.dsbcproject.org/canon-text/book/133
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Form
 summary: A twenty-four-verse Sanskrit hymn praising the bodily form and features of the Ten-Powered One, closing with a promise of release for those who recite it and a colophon naming Avalokiteśvara.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Rūpastavaḥ

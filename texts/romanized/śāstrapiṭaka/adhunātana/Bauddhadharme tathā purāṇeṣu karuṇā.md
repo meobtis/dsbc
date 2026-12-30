@@ -3,7 +3,7 @@ title: Bauddhadharme tathā purāṇeṣu karuṇā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/adhunātana
+category: other/modern
 category_path: Romanized»śāstrapiṭaka»adhunātana
 book_id: 823
 source_url: https://www.dsbcproject.org/canon-text/book/823
@@ -27,6 +27,7 @@ technical_details:
 english_title: Compassion in Buddhism and in the Purāṇas
 summary: A six-chapter Sanskrit prose treatise with a conclusion comparing compassion (karuṇā) in Buddhism and the Purāṇas, opening with an outline of Buddhism and a life of the Buddha before surveying Pāli and Purāṇic sources.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/adhunātana
 ---
 
 # Bauddhadharme tathā purāṇeṣu karuṇā

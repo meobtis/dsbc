@@ -3,7 +3,7 @@ title: Kāṇhapādasya dohākoṣaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/giti
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 344
 source_url: https://www.dsbcproject.org/canon-text/book/344
@@ -27,6 +27,7 @@ technical_details:
 english_title: Kāṇhapāda's Treasury of Dohās
 summary: A collection of thirty-two Apabhraṃśa dohā couplets attributed to the tantric adept Kāṇhapāda (Kṛṣṇācārya), accompanied by a Sanskrit prose commentary titled the Mekhalāṭīkā explaining innate bliss, subtle-body yoga, and non-dual extinguishment.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Kāṇhapādasya dohākoṣaḥ

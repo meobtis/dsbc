@@ -3,7 +3,7 @@ title: Aṣṭamātṛkāstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/aṣṭamātṛkā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»aṣṭamātṛkā
 book_id: 118
 source_url: https://www.dsbcproject.org/canon-text/book/118
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Eight Mothers
 summary: An eleven-verse Sanskrit hymn of praise paying homage to Gaṇeśa (Vighneśvara), each of the eight Mātṛkā goddesses in her directional placement, their eight Bhairavas, and the planetary deities and Yama.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/aṣṭamātṛkā
+section: Aṣṭamātṛkā
 ---
 
 # Aṣṭamātṛkāstotram

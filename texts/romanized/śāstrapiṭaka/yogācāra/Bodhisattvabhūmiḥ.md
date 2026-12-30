@@ -3,7 +3,7 @@ title: Bodhisattvabhūmiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 328
 source_url: https://www.dsbcproject.org/canon-text/book/328
@@ -68,6 +68,7 @@ parallels:
     title: 菩薩善戒經 (Pusa shanjie jing)
     url: https://cbetaonline.dila.edu.tw/en/T1582_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Bodhisattvabhūmiḥ

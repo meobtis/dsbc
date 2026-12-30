@@ -3,7 +3,7 @@ title: Sarva tathāgata tattva saṅgrahaḥ
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/yoga tantra
+category: tantra/tantras
 category_path: Romanized»sūtrapiṭaka»tantra»yoga tantra
 book_id: 84
 source_url: https://www.dsbcproject.org/canon-text/book/84
@@ -66,6 +66,8 @@ parallels:
     title: 佛說一切如來真實攝大乘現證三昧大教王經 (Foshuo yiqie rulai zhenshi she dasheng xianzheng sanmei dajiaowang jing)
     url: https://cbetaonline.dila.edu.tw/en/T0882_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/yoga tantra
+section: Yoga tantra
 ---
 
 # Sarva tathāgata tattva saṅgrahaḥ

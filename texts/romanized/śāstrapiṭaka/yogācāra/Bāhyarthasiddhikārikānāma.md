@@ -3,7 +3,7 @@ title: Bāhyarthasiddhikārikānāma
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 324
 source_url: https://www.dsbcproject.org/canon-text/book/324
@@ -27,6 +27,7 @@ technical_details:
 english_title: Verses Establishing External Objects
 summary: A philosophical treatise of 188 Sanskrit verses attributed to Śubhagupta—reconstructed from its Tibetan translation and surviving Sanskrit quotations—arguing for the reality of external atomic objects against Yogācāra mind-only idealism.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Bāhyarthasiddhikārikānāma

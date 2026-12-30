@@ -3,7 +3,7 @@ title: Sambandhaparīkṣā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 302
 source_url: https://www.dsbcproject.org/canon-text/book/302
@@ -27,6 +27,7 @@ technical_details:
 english_title: Exposition of the Examination of Relations
 summary: Prabhācandra's Sanskrit prose commentary on the first twenty-two verses of Dharmakīrti's Sambandhaparīkṣā, examining and rejecting real relations between existents.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Sambandhaparīkṣā

@@ -3,7 +3,7 @@ title: Śrīsahajasiddhi
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 786
 source_url: https://www.dsbcproject.org/canon-text/book/786
@@ -27,6 +27,8 @@ technical_details:
 english_title: Accomplishment of the Innate
 summary: A three-chapter Sanskrit tantric treatise attributed to Ḍombīheruka, setting out the four joys and caṇḍālī yoga of the innate (sahaja), the five buddha families and pledges of equal flavour, and purity, conduct, guru devotion, and experiential understandings.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Śrīsahajasiddhi

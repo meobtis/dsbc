@@ -3,7 +3,7 @@ title: Saddharmalaṅkāvatārasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 53
 source_url: https://www.dsbcproject.org/canon-text/book/53
@@ -50,6 +50,7 @@ parallels:
     title: 大乘入楞伽經 (Dasheng ru lengqie jing, Śikṣānanda, 700–704 CE)
     url: https://cbetaonline.dila.edu.tw/en/T0672_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Saddharmalaṅkāvatārasūtram

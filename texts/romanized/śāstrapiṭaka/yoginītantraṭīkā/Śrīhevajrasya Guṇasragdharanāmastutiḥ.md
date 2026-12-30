@@ -3,7 +3,7 @@ title: Śrīhevajrasya Guṇasragdharanāmastutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 926
 source_url: https://www.dsbcproject.org/canon-text/book/926
@@ -26,6 +26,8 @@ technical_details:
 english_title: Hymn Named Garland of Qualities to Śrī Hevajra
 summary: A thirty-four-verse Sanskrit hymn in sragdharā metre attributed to Śūnyasamādhivajra, praising Hevajra's wrathful form, five wisdoms, and three bodies, the protection and attainments gained through devotion, and the dedication of merit so all beings become Heruka.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Hevajra
 ---
 
 # Śrīhevajrasya Guṇasragdharanāmastutiḥ

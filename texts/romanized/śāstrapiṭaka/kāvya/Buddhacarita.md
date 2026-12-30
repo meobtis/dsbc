@@ -3,7 +3,7 @@ title: Buddhacarita
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kāvya
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 222
 source_url: https://www.dsbcproject.org/canon-text/book/222
@@ -46,6 +46,7 @@ parallels:
     title: 佛所行讚 (Fo suoxing zan)
     url: https://cbetaonline.dila.edu.tw/en/T0192_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kāvya
 ---
 
 # Buddhacarita

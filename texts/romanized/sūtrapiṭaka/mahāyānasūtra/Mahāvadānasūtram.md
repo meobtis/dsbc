@@ -3,7 +3,7 @@ title: Mahāvadānasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: other/modern
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 49
 source_url: https://www.dsbcproject.org/canon-text/book/49
@@ -55,6 +55,7 @@ parallels:
     title: 七佛父母姓字經 (Qifo fumu xingzi jing)
     url: https://cbetaonline.dila.edu.tw/en/T0004_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Mahāvadānasūtram

@@ -3,7 +3,7 @@ title: Svalpākṣarā prajñāpāramitā
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 75
 source_url: https://www.dsbcproject.org/canon-text/book/75
@@ -40,6 +40,7 @@ parallels:
     title: Shes rab kyi pha rol tu phyin pa yi ge nyung ngu
     url: https://84000.co/translation/toh530
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Svalpākṣarā prajñāpāramitā

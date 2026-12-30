@@ -3,7 +3,7 @@ title: Guhyāvalī
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 343
 source_url: https://www.dsbcproject.org/canon-text/book/343
@@ -26,6 +26,8 @@ technical_details:
 english_title: String of Secrets
 summary: A twenty-five-verse Sanskrit tantric work attributed to Dauḍīpāda on self-empowerment (svādhiṣṭhāna), the guru's transmission of direct knowledge, non-dual consort yoga, and the cultivation of innate joy.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Guhyāvalī

@@ -3,7 +3,7 @@ title: Samājasādhanavyavastholi
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogottaratantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 758
 source_url: https://www.dsbcproject.org/canon-text/book/758
@@ -27,6 +27,8 @@ technical_details:
 english_title: Sequential Arrangement of the Samāja Sādhana
 summary: A prose-and-verse treatise of the Guhyasamāja tradition, ascribed in its colophon to Nāgabuddhi, setting out the generation stage, cosmic and human origination, the body maṇḍala, the thirty-two-deity maṇḍala, and the dissolution at death into luminosity.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogottaratantraṭīkā
+section: Yogottara tantra
 ---
 
 # Samājasādhanavyavastholi

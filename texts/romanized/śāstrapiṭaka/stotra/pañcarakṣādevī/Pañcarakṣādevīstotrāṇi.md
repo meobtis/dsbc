@@ -3,7 +3,7 @@ title: Pañcarakṣādevīstotrāṇi
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/pañcarakṣādevī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»pañcarakṣādevī
 book_id: 168
 source_url: https://www.dsbcproject.org/canon-text/book/168
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymns to the Five Protective Goddesses
 summary: Five five-verse Sanskrit hymns of praise addressed to the five protective goddesses of the Pañcarakṣā—Mahāpratisarā, Mahāmantrānusāriṇī, Mahāmāyūrī, Mahāśītavatī, and Mahāsāhasrapramardinī.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/pañcarakṣādevī
+section: Pañcarakṣādevī
 ---
 
 # Pañcarakṣādevīstotrāṇi

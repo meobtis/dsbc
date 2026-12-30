@@ -3,7 +3,7 @@ title: (Ārya) tārānamaskāraikaviṃśatistotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/āryatārā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»āryatārā
 book_id: 113
 source_url: https://www.dsbcproject.org/canon-text/book/113
@@ -44,6 +44,8 @@ parallels:
     title: དེ་བཞིན་གཤེགས་པ་ཐམས་ཅད་ཀྱི་ཡུམ་སྒྲོལ་མ་ལས་སྣ་ཚོགས་འབྱུང་བ་ཞེས་བྱ་བའི་རྒྱུད།
     url: https://84000.co/translation/toh726
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/āryatārā
+section: Āryatārā
 ---
 
 # (Ārya) tārānamaskāraikaviṃśatistotram

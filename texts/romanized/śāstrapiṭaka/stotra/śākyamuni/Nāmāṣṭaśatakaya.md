@@ -3,7 +3,7 @@ title: Nāmāṣṭaśatakaya
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 178
 source_url: https://www.dsbcproject.org/canon-text/book/178
@@ -26,6 +26,8 @@ technical_details:
 english_title: The Hundred and Eight Names of Śākyamuni
 summary: An eighteen-verse Sanskrit hymn praising Śākyamuni Buddha through a litany of epithets, followed by three verses stating the worldly and spiritual benefits of reciting it daily.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Nāmāṣṭaśatakaya

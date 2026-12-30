@@ -3,7 +3,7 @@ title: Yogāvatāraḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/darśana
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»darśana
 book_id: 486-iast
 transliterated_from: texts/devanagari/शास्त्रपिटक/दर्शन/योगावतारः.md
@@ -33,6 +33,7 @@ technical_details:
 english_title: Entry into Yoga
 summary: A nine-verse treatise on contemplative practice attributed to Dignāga, opening with homage to Tārā and outlining contemplation from a mind-only perspective through non-apprehension to the perfection of wisdom and action for beings.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/darśana
 ---
 
 # Yogāvatāraḥ

@@ -3,7 +3,7 @@ title: Laghutantraṭīkā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/advayatantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»advayatantraṭīkā
 book_id: 866
 source_url: https://www.dsbcproject.org/canon-text/book/866
@@ -27,6 +27,8 @@ technical_details:
 english_title: Commentary on the Short Tantra
 summary: Vajrapāṇi's commentary in twenty-one chapters on the first ten and a half stanzas of the Cakrasaṃvara tantra, explaining their surface and deep meanings, subtle-body yoga, and tantric pledges.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/advayatantraṭīkā
+section: Advaya tantra
 ---
 
 # Laghutantraṭīkā

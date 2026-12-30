@@ -3,7 +3,7 @@ title: Mahācakravartināmāṣṭottaraśatastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/mahācakravartin
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»mahācakravartin
 book_id: 157
 source_url: https://www.dsbcproject.org/canon-text/book/157
@@ -32,6 +32,8 @@ parallels:
     title: 佛說一切如來真實攝大乘現證三昧大教王經 (Foshuo yiqie rulai zhenshi she dasheng xianzheng sanmei dajiaowang jing)
     url: https://cbetaonline.dila.edu.tw/en/T0882_009
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/mahācakravartin
+section: Mahācakravartin
 ---
 
 # Mahācakravartināmāṣṭottaraśatastotram

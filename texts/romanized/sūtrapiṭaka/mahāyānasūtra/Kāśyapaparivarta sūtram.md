@@ -3,7 +3,7 @@ title: Kāśyapaparivarta sūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 44
 source_url: https://www.dsbcproject.org/canon-text/book/44
@@ -44,6 +44,7 @@ parallels:
     title: 佛說大迦葉問大寶積正法經
     url: https://cbetaonline.dila.edu.tw/en/T0352_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Kāśyapaparivarta sūtram

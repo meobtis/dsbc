@@ -3,7 +3,7 @@ title: Śrīhevajrasādhanavajrapradīpanāmaṭippaṇīviśuddhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 950
 source_url: https://www.dsbcproject.org/canon-text/book/950
@@ -26,6 +26,8 @@ technical_details:
 english_title: The Vajra Lamp
 summary: Suratavajra's (Jālandharī's) prose commentary (ṭippaṇī) on Saroruhavajra's Hevajra sādhana, explaining its thirty-two sections in terms of the generation stage and doctrinal purifications.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Śrīhevajrasādhanavajrapradīpanāmaṭippaṇīviśuddhiḥ

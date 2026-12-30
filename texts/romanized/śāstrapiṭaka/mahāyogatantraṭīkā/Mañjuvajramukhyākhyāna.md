@@ -3,7 +3,7 @@ title: Mañjuvajramukhyākhyāna
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/mahāyogatantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»mahāyogatantraṭīkā
 book_id: 854
 source_url: https://www.dsbcproject.org/canon-text/book/854
@@ -28,6 +28,8 @@ technical_details:
 english_title: The Oral Instruction on Principal Mañjuvajra
 summary: A Sanskrit ritual manual of the Jñānapāda tradition of the Guhyasamāja Tantra setting out a maṇḍala-based sādhana for cultivating oneself as the three-faced, six-armed deity Mañjuvajra in union with his consort.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/mahāyogatantraṭīkā
+section: Mahāyoga tantra
 ---
 
 # Mañjuvajramukhyākhyāna

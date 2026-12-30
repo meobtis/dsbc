@@ -3,7 +3,7 @@ title: Cakrasaṃvarastutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/cakrasaṁvara
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»cakrasaṁvara
 book_id: 142
 source_url: https://www.dsbcproject.org/canon-text/book/142
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise of Cakrasaṃvara
 summary: A Sanskrit hymn of eighteen verses, also titled Herukaviśuddhistotra, praising Śrī Heruka (Cakrasaṃvara), Vajravārāhī, the goddesses of the twenty-four sacred sites mapped onto the body, and the directional deities.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/cakrasaṁvara
+section: Cakrasaṃvara
 ---
 
 # Cakrasaṃvarastutiḥ

@@ -3,7 +3,7 @@ title: Chandoratnākaraḥ (svopajña samanvitaḥ)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/alaṃkāra
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»alaṃkāra
 book_id: 108
 source_url: https://www.dsbcproject.org/canon-text/book/108
@@ -28,6 +28,7 @@ technical_details:
 english_title: Jewel Mine of Prosody
 summary: A six-chapter Sanskrit treatise on prosody by Ratnākaraśānti with his own prose commentary, setting out syllable-counted and mora-counted metres alongside six combinatorial procedures.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/alaṃkāra
 ---
 
 # Chandoratnākaraḥ (svopajña samanvitaḥ)

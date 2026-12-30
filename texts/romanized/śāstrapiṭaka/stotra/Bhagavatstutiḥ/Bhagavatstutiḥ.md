@@ -3,7 +3,7 @@ title: Bhagavatstutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/Bhagavatstutiḥ
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»Bhagavatstutiḥ
 book_id: 743
 source_url: https://www.dsbcproject.org/canon-text/book/743
@@ -36,6 +36,8 @@ parallels:
     title: སྨན་གྱི་གཞི།
     url: https://84000.co/translation/toh1-6
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/Bhagavatstutiḥ
+section: Bhagavatstutiḥ
 ---
 
 # Bhagavatstutiḥ

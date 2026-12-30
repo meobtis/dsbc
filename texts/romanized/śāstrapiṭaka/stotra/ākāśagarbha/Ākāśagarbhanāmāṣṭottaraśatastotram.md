@@ -3,7 +3,7 @@ title: Ākāśagarbhanāmāṣṭottaraśatastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/ākāśagarbha
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»ākāśagarbha
 book_id: 112
 source_url: https://www.dsbcproject.org/canon-text/book/112
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of the One Hundred and Eight Names of Ākāśagarbha
 summary: A sixteen-verse Sanskrit hymn of homage to the bodhisattva Ākāśagarbha, presenting strings of epithets in fifteen verses ending with “homage to you” and a closing verse promising the consecration of all buddhas to whoever bears the names in mind.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/ākāśagarbha
+section: Ākāśagarbha
 ---
 
 # Ākāśagarbhanāmāṣṭottaraśatastotram

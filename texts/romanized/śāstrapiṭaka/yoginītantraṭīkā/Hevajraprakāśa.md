@@ -3,7 +3,7 @@ title: Hevajraprakāśa
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 960
 source_url: https://www.dsbcproject.org/canon-text/book/960
@@ -27,6 +27,7 @@ technical_details:
 english_title: Illumination of Hevajra
 summary: A Sanskrit tantric manual in thirty-two sections by Rāhulagupta that brings together generation-stage and completion-stage practices of Hevajra, drawing on earlier works by Jālandharipāda and Bhadrapāda and the root Hevajra Tantra.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Hevajraprakāśa

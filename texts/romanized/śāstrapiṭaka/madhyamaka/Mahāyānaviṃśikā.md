@@ -3,7 +3,7 @@ title: Mahāyānaviṃśikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 245
 source_url: https://www.dsbcproject.org/canon-text/book/245
@@ -32,6 +32,7 @@ parallels:
     title: 大乘二十頌論 (Dacheng ershi song lun)
     url: https://cbetaonline.dila.edu.tw/en/T1576_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Mahāyānaviṃśikā

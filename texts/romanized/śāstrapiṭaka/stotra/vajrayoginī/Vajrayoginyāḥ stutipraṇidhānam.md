@@ -3,7 +3,7 @@ title: Vajrayoginyāḥ stutipraṇidhānam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrayoginī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 217
 source_url: https://www.dsbcproject.org/canon-text/book/217
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise and Aspiration to Vajrayoginī
 summary: A twenty-three-verse Sanskrit hymn and aspirational prayer attributed to Virūpa that describes a visualisation of the self-decapitated, three-bodied Vajrayoginī and asks for her favour and awakening.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrayoginī
+section: Vajrayoginī
 ---
 
 # Vajrayoginyāḥ stutipraṇidhānam

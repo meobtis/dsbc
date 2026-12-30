@@ -3,7 +3,7 @@ title: Āryaśālistambakakārikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/vividha
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»vividha
 book_id: 320
 source_url: https://www.dsbcproject.org/canon-text/book/320
@@ -27,6 +27,7 @@ technical_details:
 english_title: Verses on the Rice Seedling
 summary: A seventy-verse Sanskrit summary of the Śālistamba Sūtra on contingent coarising, ascribed to Nāgārjuna, tracing external coarising through a rice seed and internal coarising through the twelve links.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/vividha
 ---
 
 # Āryaśālistambakakārikā

@@ -3,7 +3,7 @@ title: Triratnasaundaryagāthā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kāvya
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 811
 source_url: https://www.dsbcproject.org/canon-text/book/811
@@ -27,6 +27,7 @@ technical_details:
 english_title: Verses on the Beauty of the Three Jewels
 summary: Sundarānanda's Sanskrit poem in ornate metres opening with homage to the Three Jewels and narrating the Gorkha conquest of Nepal under Pṛthvīnārāyaṇa Śāha and the reigns of his successors down to Rājendra Vikrama Śāha.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kāvya
 ---
 
 # Triratnasaundaryagāthā

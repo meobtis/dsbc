@@ -3,7 +3,7 @@ title: Niraupamyastavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/madhyamaka
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»madhyamaka
 book_id: 155
 source_url: https://www.dsbcproject.org/canon-text/book/155
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Peerless One
 summary: A twenty-five-verse Sanskrit hymn praising the Buddha's insight into the lack of intrinsic nature, non-duality of the cycle of rebirth and extinguishment, and his body of the teaching.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/madhyamaka
+section: Madhyamaka
 ---
 
 # Niraupamyastavaḥ

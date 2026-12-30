@@ -3,7 +3,7 @@ title: Avadhānastotram (vandanāstavaṃ vā)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 119
 source_url: https://www.dsbcproject.org/canon-text/book/119
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of Attentive Praise
 summary: A twelve-verse hymn praising Avalokiteśvara as Lokanātha and the compassionate one, with ten refrain verses describing his appearance and saving activity, a dated petition in verse eleven, and a closing promise of reaching Sukhāvatī.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Avadhānastotram (vandanāstavaṃ vā)

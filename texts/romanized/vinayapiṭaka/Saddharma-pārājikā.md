@@ -3,7 +3,7 @@ title: Saddharma-pārājikā
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/vinaya-other
 category_path: Romanized»vinayapiṭaka
 book_id: 766
 source_url: https://www.dsbcproject.org/canon-text/book/766
@@ -26,6 +26,7 @@ technical_details:
   Other Version: N/A
 summary: A short Sanskrit work mostly in verse framed as a dialogue between Mañjuśrī and Śrī Bhagavān on expiation of grave misdeeds, graded periods of penance, devotional purifications, and preparation of the five cow products (pañcagavya).
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Saddharma-pārājikā

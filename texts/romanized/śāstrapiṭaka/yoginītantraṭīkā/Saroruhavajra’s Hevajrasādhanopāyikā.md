@@ -3,7 +3,7 @@ title: Saroruhavajra’s Hevajrasādhanopāyikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 953
 source_url: https://www.dsbcproject.org/canon-text/book/953
@@ -26,6 +26,7 @@ technical_details:
 english_title: Means of Accomplishing Hevajra
 summary: A Sanskrit tantric manual attributed to Saroruhavajra setting out the visualisation of Hevajra in union with Nairātmyā amid an eight-goddess maṇḍala, together with preliminaries, empowerment, subtle-centre placement, mantra recitation, and bali offerings.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Saroruhavajra’s Hevajrasādhanopāyikā

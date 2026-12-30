@@ -3,7 +3,7 @@ title: Kalyāṇatriṃśatikāstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrayoginī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 211
 source_url: https://www.dsbcproject.org/canon-text/book/211
@@ -27,6 +27,8 @@ technical_details:
 english_title: Thirty-Verse Hymn on Welfare
 summary: A thirty-verse Sanskrit hymn of praise in litany form to the goddess Vajradevī, also addressed as Vajrayoginī, celebrating her presence across all realms, protection from dangers, and dwelling within body, speech, and mind.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrayoginī
+section: Vajrayoginī
 ---
 
 # Kalyāṇatriṃśatikāstotram

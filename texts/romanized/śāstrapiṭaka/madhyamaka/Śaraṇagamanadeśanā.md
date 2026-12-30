@@ -3,7 +3,7 @@ title: Śaraṇagamanadeśanā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 250
 source_url: https://www.dsbcproject.org/canon-text/book/250
@@ -27,6 +27,7 @@ technical_details:
 english_title: Teaching on Going for Refuge
 summary: A short prose treatise with embedded verses attributed to Dīpaṃkaraśrījñāna (Atīśa) that sets out taking refuge in the Buddha, Dharma, and Saṃgha under fifteen headings, contrasting Mahāyāna and Hīnayāna approaches and closing with the benefits of refuge.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Śaraṇagamanadeśanā

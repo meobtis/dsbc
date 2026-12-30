@@ -3,7 +3,7 @@ title: Narakoddhārastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 129
 source_url: https://www.dsbcproject.org/canon-text/book/129
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn for Deliverance from Hell
 summary: A fifteen-verse Sanskrit hymn of confession and appeal in which the speaker admits to grave misdeeds, compares the world to perils and illusions, and pleads with the Tathāgata for rescue from hell.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Narakoddhārastotram

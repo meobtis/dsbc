@@ -3,7 +3,7 @@ title: Buddhagaṇḍīstavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/gaṇḍībhaṭṭāraka
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»gaṇḍībhaṭṭāraka
 book_id: 149
 source_url: https://www.dsbcproject.org/canon-text/book/149
@@ -32,6 +32,8 @@ parallels:
     title: 揵稚梵讚 (Jianzhi fanzan)
     url: https://cbetaonline.dila.edu.tw/en/T1683_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/gaṇḍībhaṭṭāraka
+section: Gaṇḍībhaṭṭāraka
 ---
 
 # Buddhagaṇḍīstavaḥ

@@ -3,7 +3,7 @@ title: Jambhalastotra
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vasudhārā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vasudhārā
 book_id: 948
 source_url: https://www.dsbcproject.org/canon-text/book/948
@@ -26,6 +26,8 @@ technical_details:
 english_title: Hymn of Praise to Jambhala
 summary: A nine-verse Sanskrit hymn of praise to Jambhala, attributed in its colophon to Candragomin, pleading for the deity's compassionate gaze and wealth and dedicating the merit so all beings may become generous like him.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vasudhārā
+section: Vasudhārā
 ---
 
 # Jambhalastotra

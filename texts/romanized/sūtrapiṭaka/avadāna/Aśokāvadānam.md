@@ -3,7 +3,7 @@ title: Aśokāvadānam
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/avadāna
+category: narratives/avadana
 category_path: Romanized»sūtrapiṭaka»avadāna
 book_id: 1
 source_url: https://www.dsbcproject.org/canon-text/book/1
@@ -40,6 +40,7 @@ parallels:
     title: 阿育王經 (Ayuwang jing)
     url: https://cbetaonline.dila.edu.tw/en/T2043_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/avadāna
 ---
 
 # Aśokāvadānam

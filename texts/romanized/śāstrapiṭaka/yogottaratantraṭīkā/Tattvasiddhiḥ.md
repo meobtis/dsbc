@@ -3,7 +3,7 @@ title: Tattvasiddhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogottaratantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 359
 source_url: https://www.dsbcproject.org/canon-text/book/359
@@ -27,6 +27,8 @@ technical_details:
 english_title: Establishment of Reality
 summary: A short Sanskrit treatise in argumentative prose and interspersed verses defending Vajrayāna practice through Dharmakīrtian logic and quotations from tantras and Mahāyāna sūtras, attributed in its opening heading to Śāntarakṣita.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogottaratantraṭīkā
+section: Yogottara tantra
 ---
 
 # Tattvasiddhiḥ

@@ -3,7 +3,7 @@ title: Satyasiddhiśāstram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/sautrāntika
+category: sastra/abhidharma
 category_path: Romanized»śāstrapiṭaka»sautrāntika
 book_id: 311
 source_url: https://www.dsbcproject.org/canon-text/book/311
@@ -37,6 +37,7 @@ parallels:
     title: 成實論 (Chengshi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1646_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/sautrāntika
 ---
 
 # Satyasiddhiśāstram

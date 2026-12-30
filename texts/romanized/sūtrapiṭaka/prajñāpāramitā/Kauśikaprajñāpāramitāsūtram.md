@@ -3,7 +3,7 @@ title: Kauśikaprajñāpāramitāsūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 69
 source_url: https://www.dsbcproject.org/canon-text/book/69
@@ -36,6 +36,7 @@ parallels:
     title: འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཀཽ་ཤི་ཀ་ཞེས་བྱ་བ།
     url: https://84000.co/translation/toh19
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Kauśikaprajñāpāramitāsūtram

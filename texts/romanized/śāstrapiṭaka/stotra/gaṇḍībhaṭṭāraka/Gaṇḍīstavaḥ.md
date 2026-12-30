@@ -3,7 +3,7 @@ title: Gaṇḍīstavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/gaṇḍībhaṭṭāraka
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»gaṇḍībhaṭṭāraka
 book_id: 150
 source_url: https://www.dsbcproject.org/canon-text/book/150
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of the Monastery Gong
 summary: A thirty-four-verse Sanskrit hymn attributed in its colophon to Āryadeva, celebrating the monastic wooden gong (gaṇḍī) as the call of the Dharma and praising the Buddha's victory over Māra.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/gaṇḍībhaṭṭāraka
+section: Gaṇḍībhaṭṭāraka
 ---
 
 # Gaṇḍīstavaḥ

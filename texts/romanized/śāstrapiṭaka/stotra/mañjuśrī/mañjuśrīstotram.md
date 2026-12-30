@@ -3,7 +3,7 @@ title: mañjuśrīstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/mañjuśrī
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»mañjuśrī
 book_id: 161
 source_url: https://www.dsbcproject.org/canon-text/book/161
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Mañjuśrī
 summary: A nine-verse Sanskrit hymn praising the bodhisattva Mañjuśrī (also invoked as Mañjughoṣa and Mañjunātha) for his youthful form, attributes of sword, book, and blue lotus, and removal of ignorance and dissatisfaction.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/mañjuśrī
+section: Mañjuśrī
 ---
 
 # mañjuśrīstotram

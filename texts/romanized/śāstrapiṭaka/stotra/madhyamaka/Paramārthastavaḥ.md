@@ -3,7 +3,7 @@ title: Paramārthastavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/madhyamaka
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»madhyamaka
 book_id: 156
 source_url: https://www.dsbcproject.org/canon-text/book/156
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Ultimate
 summary: An eleven-verse Sanskrit hymn attributed to Nāgārjuna that praises the Buddha through negations as unarisen, beyond conceptual extremes, and beyond speech, before dedicating the merit of praise.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/madhyamaka
+section: Madhyamaka
 ---
 
 # Paramārthastavaḥ

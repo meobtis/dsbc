@@ -3,7 +3,7 @@ title: Paścāttāpaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kāvya
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 874
 source_url: https://www.dsbcproject.org/canon-text/book/874
@@ -28,6 +28,7 @@ technical_details:
 english_title: Regret
 summary: A modern Sanskrit poem in fifteen verses by Davuldeṇa Jñāneśvara, in which an eighty-seven-year-old speaker addresses Dharmaratna Mitrācārya and reflects on physical ageing, the loss of his poetic powers, and the imperishable release taught by the Buddha.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kāvya
 ---
 
 # Paścāttāpaḥ

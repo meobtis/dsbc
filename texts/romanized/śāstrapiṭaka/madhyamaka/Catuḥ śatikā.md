@@ -3,7 +3,7 @@ title: Catuḥ śatikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 237
 source_url: https://www.dsbcproject.org/canon-text/book/237
@@ -32,6 +32,7 @@ parallels:
     title: 廣百論本 (Guang bailun ben)
     url: https://cbetaonline.dila.edu.tw/en/T1570_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Catuḥ śatikā

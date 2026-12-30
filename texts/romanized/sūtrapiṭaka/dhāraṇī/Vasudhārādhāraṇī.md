@@ -3,7 +3,7 @@ title: Vasudhārādhāraṇī
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 21
 source_url: https://www.dsbcproject.org/canon-text/book/21
@@ -44,6 +44,7 @@ parallels:
     title: Shèng chíshì tuōluóní jīng (聖持世陀羅尼經)
     url: https://cbetaonline.dila.edu.tw/en/T1165_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Vasudhārādhāraṇī

@@ -3,7 +3,7 @@ title: Samādhisaṃbhāraparivartaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 267
 source_url: https://www.dsbcproject.org/canon-text/book/267
@@ -27,6 +27,7 @@ technical_details:
 english_title: Chapter on the Accumulations for Focus
 summary: A twelve-verse tantric manual attributed to Dīpaṃkaraśrījñāna (Atīśa) outlining the bodhicitta foundation, reliance on a guru, initiations, and the limbs of focus and their opposites.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Samādhisaṃbhāraparivartaḥ

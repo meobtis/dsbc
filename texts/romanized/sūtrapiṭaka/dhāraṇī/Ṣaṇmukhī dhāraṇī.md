@@ -3,7 +3,7 @@ title: Ṣaṇmukhī dhāraṇī
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 19
 source_url: https://www.dsbcproject.org/canon-text/book/19
@@ -36,6 +36,7 @@ parallels:
     title: "'phags pa sgo drug pa zhes bya ba'i gzungs"
     url: https://84000.co/translation/toh141
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Ṣaṇmukhī dhāraṇī

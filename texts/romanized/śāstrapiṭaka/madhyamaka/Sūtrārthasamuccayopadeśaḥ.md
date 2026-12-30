@@ -3,7 +3,7 @@ title: Sūtrārthasamuccayopadeśaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 253
 source_url: https://www.dsbcproject.org/canon-text/book/253
@@ -27,6 +27,7 @@ technical_details:
 english_title: Instruction That Gathers the Meaning of the Sūtras
 summary: A prose work with an opening homage verse attributed to Dīpaṅkaraśrījñāna (Atiśa) that explains fifty bodhisattva qualities through everyday similes, lists fifty-five and thirty-two obstacles to awakening from sūtras, and advises seeking a true teacher and reading the sūtras constantly.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Sūtrārthasamuccayopadeśaḥ

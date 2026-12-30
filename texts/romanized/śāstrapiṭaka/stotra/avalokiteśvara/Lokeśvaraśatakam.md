@@ -3,7 +3,7 @@ title: Lokeśvaraśatakam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 127
 source_url: https://www.dsbcproject.org/canon-text/book/127
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hundred Verses on Lokeśvara
 summary: An ornate Sanskrit poem of a hundred verses in praise of the bodhisattva Lokeśvara (Avalokiteśvara), plus a closing dedication verse, attributed in its colophon to the poet Vajradatta.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Lokeśvaraśatakam

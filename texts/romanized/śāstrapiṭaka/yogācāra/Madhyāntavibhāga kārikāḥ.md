@@ -3,7 +3,7 @@ title: Madhyāntavibhāga kārikāḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 331
 source_url: https://www.dsbcproject.org/canon-text/book/331
@@ -37,6 +37,7 @@ parallels:
     title: 辯中邊論頌 (Bian zhongbian lun song)
     url: https://cbetaonline.dila.edu.tw/en/T1601_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Madhyāntavibhāga kārikāḥ

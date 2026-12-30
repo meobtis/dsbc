@@ -3,7 +3,7 @@ title: Pīṭhastavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/cakrasaṁvara
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»cakrasaṁvara
 book_id: 144
 source_url: https://www.dsbcproject.org/canon-text/book/144
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise of the Seats
 summary: A sixty-seven-verse Sanskrit hymn praising the eight Mother goddesses at their respective sacred seats, fields, and trees, together with Gaṇapati, Vīrabhadra and the eight Bhairavas, field guardians, and Nātha adepts, closing with the benefits of recitation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/cakrasaṁvara
+section: Cakrasaṃvara
 ---
 
 # Pīṭhastavaḥ

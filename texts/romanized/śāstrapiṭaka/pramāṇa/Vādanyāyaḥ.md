@@ -3,7 +3,7 @@ title: Vādanyāyaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 308
 source_url: https://www.dsbcproject.org/canon-text/book/308
@@ -27,6 +27,7 @@ technical_details:
 english_title: Logic of Argumentation
 summary: Dharmakīrti's treatise on the rules of formal debate, arguing that a debater suffers defeat only by failing to state a valid proof or failing to expose a real fault in the opponent's argument.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Vādanyāyaḥ

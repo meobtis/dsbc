@@ -3,7 +3,7 @@ title: Siddhārthacaritakāvyam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/kāvya
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»kāvya
 book_id: 225
 source_url: https://www.dsbcproject.org/canon-text/book/225
@@ -36,6 +36,7 @@ technical_details:
 english_title: Crest-Jewel of Verses (The Deeds of Siddhārtha)
 summary: A Sanskrit court poem (mahākāvya) in ten cantos, ascribed to Buddhaghoṣa, recounting the life of Siddhārtha from life in Kapilavastu and descent from Tuṣita to his awakening beneath the tree.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kāvya
 ---
 
 # Siddhārthacaritakāvyam

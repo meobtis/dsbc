@@ -3,7 +3,7 @@ title: Yuktiṣaṣṭikārikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 255
 source_url: https://www.dsbcproject.org/canon-text/book/255
@@ -32,6 +32,7 @@ parallels:
     title: 六十頌如理論 (Liushi song ruli lun)
     url: https://cbetaonline.dila.edu.tw/en/T1575_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Yuktiṣaṣṭikārikā

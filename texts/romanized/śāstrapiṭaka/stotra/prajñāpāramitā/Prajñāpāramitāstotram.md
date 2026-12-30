@@ -3,7 +3,7 @@ title: Prajñāpāramitāstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/prajñāpāramitā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»prajñāpāramitā
 book_id: 170
 source_url: https://www.dsbcproject.org/canon-text/book/170
@@ -32,6 +32,8 @@ parallels:
     title: 大智度論（卷十八）
     url: https://cbetaonline.dila.edu.tw/en/T1509_018
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/prajñāpāramitā
+section: Prajñāpāramitā
 ---
 
 # Prajñāpāramitāstotram

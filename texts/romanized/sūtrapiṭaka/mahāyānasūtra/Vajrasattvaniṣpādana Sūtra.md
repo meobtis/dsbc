@@ -3,7 +3,7 @@ title: Vajrasattvaniṣpādana Sūtra
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: tantra/sadhana
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 818
 source_url: https://www.dsbcproject.org/canon-text/book/818
@@ -28,6 +28,7 @@ technical_details:
 english_title: Summary on Accomplishing Vajrasattva
 summary: A generation-stage ritual manual attributed to Candrakīrti that compiles passages from the first seventeen chapters of the Guhyasamāja Tantra to set out the visualisation and thirty-two-deity maṇḍala of Vajrasattva.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Vajrasattvaniṣpādana Sūtra

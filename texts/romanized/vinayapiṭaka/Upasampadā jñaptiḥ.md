@@ -3,7 +3,7 @@ title: Upasampadā jñaptiḥ
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/pratimoksa
 category_path: Romanized»vinayapiṭaka
 book_id: 825
 source_url: https://www.dsbcproject.org/canon-text/book/825
@@ -36,6 +36,7 @@ parallels:
     title: 根本說一切有部出家授近圓羯磨儀範 (Genbenshuoyiqieyoubu chujia shou jinyuan jiemo yifan, 'Phags-pa, 1270 CE)
     url: https://cbetaonline.dila.edu.tw/en/T1904_001
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Upasampadā jñaptiḥ

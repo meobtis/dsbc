@@ -3,7 +3,7 @@ title: Dvādaśakāranayastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/ādibuddha
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»ādibuddha
 book_id: 760
 source_url: https://www.dsbcproject.org/canon-text/book/760
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn on the Method of the Twelve Deeds
 summary: A short Sanskrit hymn of homage to Śākyamuni Buddha in an opening unnumbered stanza and fourteen numbered verses, praising him through the twelve principal deeds of his life and closing with a dedication of merit.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/ādibuddha
+section: Ādibuddha
 ---
 
 # Dvādaśakāranayastotram

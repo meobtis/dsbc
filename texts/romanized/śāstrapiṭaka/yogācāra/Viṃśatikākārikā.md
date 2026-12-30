@@ -3,7 +3,7 @@ title: Viṃśatikākārikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 340
 source_url: https://www.dsbcproject.org/canon-text/book/340
@@ -40,6 +40,7 @@ parallels:
     title: 唯識二十論 (Weishi ershi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1590_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Viṃśatikākārikā

@@ -3,7 +3,7 @@ title: Rakṣākāla (kara) stavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 131
 source_url: https://www.dsbcproject.org/canon-text/book/131
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of the Maker of Protection
 summary: A fifteen-verse Sanskrit hymn of praise and supplication to the bodhisattva Avalokiteśvara as Lokanātha and Lokanāyaka, combining confession of wrongdoing with pleas for protection in Nepal and in the cycle of rebirth.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Rakṣākāla (kara) stavaḥ

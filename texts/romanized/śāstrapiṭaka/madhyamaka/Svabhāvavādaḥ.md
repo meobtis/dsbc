@@ -3,7 +3,7 @@ title: Svabhāvavādaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 721
 source_url: https://www.dsbcproject.org/canon-text/book/721
@@ -26,6 +26,7 @@ technical_details:
 english_title: The Doctrine of Intrinsic Nature
 summary: A short Sanskrit treatise in prose and verse arguing that the cycle of rebirth, things, and dissatisfaction arise from intrinsic nature (svabhāva) without primary causes or a creator god.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Svabhāvavādaḥ

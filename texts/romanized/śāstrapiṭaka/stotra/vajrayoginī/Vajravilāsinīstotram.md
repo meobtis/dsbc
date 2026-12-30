@@ -3,7 +3,7 @@ title: Vajravilāsinīstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrayoginī
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vajrayoginī
 book_id: 214
 source_url: https://www.dsbcproject.org/canon-text/book/214
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Vajravilāsinī
 summary: A twenty-two-verse rhymed Sanskrit hymn to Vajrayoginī (Vajravārāhī), attributed to Vibhūticandra, combining praise of her form and union with Saṃvara, confession of wrongs, and prayer for release.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrayoginī
+section: Vajrayoginī
 ---
 
 # Vajravilāsinīstotram

@@ -3,7 +3,7 @@ title: Mañjuvajrastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/svayambhū
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»svayambhū
 book_id: 196
 source_url: https://www.dsbcproject.org/canon-text/book/196
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Mañjuvajra
 summary: A nine-verse Sanskrit hymn in mālinī metre, ascribed to Mañjugarbha and stated to be drawn from the Svayambhūpurāṇa, praising Mañjughoṣa (Mañjuvajra) and his draining of the valley's waters.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/svayambhū
+section: Svayambhū
 ---
 
 # Mañjuvajrastotram

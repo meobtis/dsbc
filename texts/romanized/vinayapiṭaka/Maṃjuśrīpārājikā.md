@@ -3,7 +3,7 @@ title: Maṃjuśrīpārājikā
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/vinaya-other
 category_path: Romanized»vinayapiṭaka
 book_id: 772
 source_url: https://www.dsbcproject.org/canon-text/book/772
@@ -26,6 +26,7 @@ technical_details:
   Other Version: N/A
 summary: A verse manual from Nepal in which the Buddha instructs Mañjuśrī on life-cycle rites, going forth, daily purity and bathing, death pollution, funeral rice-ball offerings, grave offences, and expiation.
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Maṃjuśrīpārājikā

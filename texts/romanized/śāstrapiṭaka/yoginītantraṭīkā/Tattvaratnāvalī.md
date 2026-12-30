@@ -3,7 +3,7 @@ title: Tattvaratnāvalī
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 790
 source_url: https://www.dsbcproject.org/canon-text/book/790
@@ -27,6 +27,8 @@ technical_details:
 english_title: Garland of Jewels of Reality
 summary: Advayavajra’s short Sanskrit survey in prose and verse of the three Buddhist vehicles and four philosophical positions (Vaibhāṣika, Sautrāntika, Yogācāra, and Madhyamaka), concluding with the perfection and mantra paths.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Tattvaratnāvalī

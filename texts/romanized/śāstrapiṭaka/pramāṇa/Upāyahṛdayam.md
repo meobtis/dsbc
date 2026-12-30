@@ -3,7 +3,7 @@ title: Upāyahṛdayam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 307
 source_url: https://www.dsbcproject.org/canon-text/book/307
@@ -36,6 +36,7 @@ parallels:
     title: 方便心論 (Fangbian xin lun, Kekaya & Tanyao, 472 CE)
     url: https://cbetaonline.dila.edu.tw/en/T1632_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Upāyahṛdayam

@@ -3,7 +3,7 @@ title: Vikramāraccivaibhavam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/paṇḍita
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»paṇḍita
 book_id: 111
 source_url: https://www.dsbcproject.org/canon-text/book/111
@@ -26,6 +26,8 @@ technical_details:
   Other Version: N/A
 summary: A modern Sanskrit poem by Śāntibhikṣu Śāstrin recounting the life of the Sri Lankan physician Gabriel Perera Wickramarachchi, from his birth in Neduṅgamūva and medical studies in Calcutta to his founding of the Ayurvedic school at Gampaha.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/paṇḍita
+section: Paṇḍita
 ---
 
 # Vikramāraccivaibhavam

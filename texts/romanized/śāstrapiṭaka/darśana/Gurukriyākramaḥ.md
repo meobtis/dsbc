@@ -3,7 +3,7 @@ title: Gurukriyākramaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/darśana
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»darśana
 book_id: 220
 source_url: https://www.dsbcproject.org/canon-text/book/220
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Sequence of the Teacher's Actions
 summary: A short prose manual attributed to Atiśa (Dīpaṃkaraśrījñāna) setting out how a qualified teacher prepares a disciple, leads the sevenfold offering and arousal of the awakening mind, and instructs the disciple in bodhisattva conduct and progress.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/darśana
 ---
 
 # Gurukriyākramaḥ

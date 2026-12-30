@@ -4,7 +4,7 @@ chapter_title: Adhyardhaśatikā prajñāpāramitā
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 845-iast
 transliterated_from: texts/devanagari/सूत्रपिटक/प्रज्ञापारमिता/अध्यर्धशतिका प्रज्ञापारमिता (New Edition).md
@@ -60,6 +60,7 @@ parallels:
     title: 佛說最上根本大樂金剛不空三昧大教王經
     url: https://cbetaonline.dila.edu.tw/en/T0244_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Adhyardhaśatikā prajñāpāramitā (New Edition)

@@ -3,7 +3,7 @@ title: Nītiśāstram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/nīti
+category: verse/anthologies
 category_path: Romanized»śāstrapiṭaka»nīti
 book_id: 274
 source_url: https://www.dsbcproject.org/canon-text/book/274
@@ -26,6 +26,7 @@ technical_details:
 english_title: Treatise on Prudent Conduct
 summary: A seven-chapter verse treatise on prudent conduct, friendship, caution, and statecraft attributed to Masūrākṣa, preserved in Tibetan translation and rendered here in modern Sanskrit.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/nīti
 ---
 
 # Nītiśāstram

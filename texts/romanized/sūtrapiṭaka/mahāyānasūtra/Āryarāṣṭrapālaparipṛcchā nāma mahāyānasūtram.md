@@ -3,7 +3,7 @@ title: Āryarāṣṭrapālaparipṛcchā nāma mahāyānasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 29
 source_url: https://www.dsbcproject.org/canon-text/book/29
@@ -46,6 +46,7 @@ parallels:
     title: འཕགས་པ་ཡུལ་འཁོར་སྐྱོང་གིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh62
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Āryarāṣṭrapālaparipṛcchā nāma mahāyānasūtram

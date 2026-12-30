@@ -3,7 +3,7 @@ title: Yogācārabhūmiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 341
 source_url: https://www.dsbcproject.org/canon-text/book/341
@@ -34,6 +34,7 @@ parallels:
     title: 瑜伽師地論 (Yuqieshidi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1579_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Yogācārabhūmiḥ

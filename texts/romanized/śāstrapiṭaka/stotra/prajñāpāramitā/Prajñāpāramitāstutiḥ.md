@@ -3,7 +3,7 @@ title: Prajñāpāramitāstutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/prajñāpāramitā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»prajñāpāramitā
 book_id: 171
 source_url: https://www.dsbcproject.org/canon-text/book/171
@@ -27,6 +27,8 @@ technical_details:
 english_title: Praise of the Perfection of Wisdom
 summary: A five-verse Sanskrit hymn praising Prajñāpāramitā as a goddess who is non-conceptual, unchanging, mother of the buddhas, and embodied in the ten perfections.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/prajñāpāramitā
+section: Prajñāpāramitā
 ---
 
 # Prajñāpāramitāstutiḥ

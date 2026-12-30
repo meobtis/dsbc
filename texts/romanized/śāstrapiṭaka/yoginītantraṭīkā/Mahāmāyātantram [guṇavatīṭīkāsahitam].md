@@ -3,7 +3,7 @@ title: Mahāmāyātantram [guṇavatīṭīkāsahitam]
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantras
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 347
 source_url: https://www.dsbcproject.org/canon-text/book/347
@@ -32,6 +32,8 @@ parallels:
     title: dpal sgyu 'phrul chen mo'i rgyud kyi rgyal po
     url: https://84000.co/translation/toh425
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Mahāmāyātantram [guṇavatīṭīkāsahitam]

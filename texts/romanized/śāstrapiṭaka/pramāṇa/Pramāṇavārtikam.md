@@ -3,7 +3,7 @@ title: Pramāṇavārtikam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 298
 source_url: https://www.dsbcproject.org/canon-text/book/298
@@ -31,6 +31,7 @@ technical_details:
 english_title: Commentary on Valid Cognition
 summary: Dharmakīrti's verse treatise in four chapters on valid cognition, perception, inference for oneself, and inference for others, framed as a commentary on Dignāga's Pramāṇasamuccaya.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Pramāṇavārtikam

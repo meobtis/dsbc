@@ -3,7 +3,7 @@ title: Sāratamākhyā pañjikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/prajñāpāramitā
+category: sastra/prajnaparamita-sastra
 category_path: Romanized»śāstrapiṭaka»prajñāpāramitā
 book_id: 281
 source_url: https://www.dsbcproject.org/canon-text/book/281
@@ -59,6 +59,7 @@ technical_details:
 english_title: The Quintessential Commentary
 summary: Ratnākaraśānti's thirty-two-chapter Sanskrit commentary (pañjikā) on the Aṣṭasāhasrikā Prajñāpāramitā, reading the sūtra step by step through Maitreya's Abhisamayālaṃkāra and the Yogācāra three-nature framework.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/prajñāpāramitā
 ---
 
 # Sāratamākhyā pañjikā

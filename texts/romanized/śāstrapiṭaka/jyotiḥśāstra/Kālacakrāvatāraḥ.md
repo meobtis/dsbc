@@ -3,7 +3,7 @@ title: Kālacakrāvatāraḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/jyotiḥśāstra
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»jyotiḥśāstra
 book_id: 838
 source_url: https://www.dsbcproject.org/canon-text/book/838
@@ -26,6 +26,7 @@ technical_details:
 english_title: Introduction to the Wheel of Time
 summary: A Sanskrit astronomical manual attributed to Abhayākaragupta that simplifies Kālacakra calendrical calculations for weekdays, lunar days, lunar mansions, planetary positions, eclipses, and gnomon observations.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/jyotiḥśāstra
 ---
 
 # Kālacakrāvatāraḥ

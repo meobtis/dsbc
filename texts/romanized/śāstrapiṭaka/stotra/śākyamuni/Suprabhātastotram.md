@@ -3,7 +3,7 @@ title: Suprabhātastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 188
 source_url: https://www.dsbcproject.org/canon-text/book/188
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of the Good Dawn
 summary: A Sanskrit dawn hymn attributed to King Śrīharṣa that praises the Buddha as awake in knowledge while gods, world-guardians, and sages sleep in desire and ignorance, closing with verses on ageing, death, and daily homage to the Three Jewels.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Suprabhātastotram

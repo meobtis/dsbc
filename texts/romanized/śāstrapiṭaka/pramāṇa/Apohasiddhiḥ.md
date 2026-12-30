@@ -3,7 +3,7 @@ title: Apohasiddhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 286
 source_url: https://www.dsbcproject.org/canon-text/book/286
@@ -27,6 +27,7 @@ technical_details:
 english_title: Ratnakīrti's Proof of Exclusion
 summary: A short philosophical treatise by Ratnakīrti defending the apoha theory of word-meaning as positive content qualified by exclusion of what is other, while rejecting rival realist accounts of universals and unique particulars as referents.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Apohasiddhiḥ

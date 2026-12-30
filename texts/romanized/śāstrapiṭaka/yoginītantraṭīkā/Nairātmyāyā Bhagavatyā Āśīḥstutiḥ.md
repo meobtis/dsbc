@@ -3,7 +3,7 @@ title: Nairātmyāyā Bhagavatyā Āśīḥstutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 929
 source_url: https://www.dsbcproject.org/canon-text/book/929
@@ -26,6 +26,8 @@ technical_details:
 english_title: Hymn of Blessing to Bhagavatī Nairātmyā
 summary: A seven-verse Sanskrit hymn invoking the protection and blessing of the goddess Nairātmyā, describing her wrathful form, ritual implements, and subtle-body channels.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Nairātmā
 ---
 
 # Nairātmyāyā Bhagavatyā Āśīḥstutiḥ

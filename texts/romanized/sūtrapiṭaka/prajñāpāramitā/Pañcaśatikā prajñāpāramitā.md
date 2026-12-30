@@ -3,7 +3,7 @@ title: Pañcaśatikā prajñāpāramitā
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 754
 source_url: https://www.dsbcproject.org/canon-text/book/754
@@ -32,6 +32,7 @@ parallels:
     title: 佛說開覺自性般若波羅蜜多經
     url: https://cbetaonline.dila.edu.tw/en/T0260_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Pañcaśatikā prajñāpāramitā

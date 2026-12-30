@@ -3,7 +3,7 @@ title: Lokeśvarastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 128
 source_url: https://www.dsbcproject.org/canon-text/book/128
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Lokeśvara
 summary: An eleven-verse Sanskrit hymn of praise addressed to Lokeśvara (Lokanātha), describing his appearance, divine retinue, protection from misfortune and illness, and the rewards of recitation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Lokeśvarastotram

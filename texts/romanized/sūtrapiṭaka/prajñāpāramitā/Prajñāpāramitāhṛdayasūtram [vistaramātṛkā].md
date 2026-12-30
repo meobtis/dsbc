@@ -4,7 +4,7 @@ chapter_title: Prajñāpāramitāhṛdayasutram [vistaramātṛkā]
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 71
 source_url: https://www.dsbcproject.org/canon-text/book/71
@@ -46,6 +46,7 @@ parallels:
     title: བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།
     url: https://84000.co/translation/toh21
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Prajñāpāramitāhṛdayasūtram [vistaramātṛkā]

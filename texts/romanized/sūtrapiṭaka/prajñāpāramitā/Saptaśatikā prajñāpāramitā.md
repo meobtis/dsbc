@@ -3,7 +3,7 @@ title: Saptaśatikā prajñāpāramitā
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 73
 source_url: https://www.dsbcproject.org/canon-text/book/73
@@ -48,6 +48,7 @@ parallels:
     title: "'Phags pa shes rab kyi pha rol tu phyin pa bdun brgya pa"
     url: https://84000.co/translation/toh90
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Saptaśatikā prajñāpāramitā

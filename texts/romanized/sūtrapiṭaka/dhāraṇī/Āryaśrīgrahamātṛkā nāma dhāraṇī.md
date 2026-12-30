@@ -3,7 +3,7 @@ title: Āryaśrīgrahamātṛkā nāma dhāraṇī
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 862
 source_url: https://www.dsbcproject.org/canon-text/book/862
@@ -44,6 +44,7 @@ parallels:
     title: gza' rnams kyi yum zhes bya ba'i gzungs
     url: https://84000.co/translation/toh661
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Āryaśrīgrahamātṛkā nāma dhāraṇī

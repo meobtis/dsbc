@@ -3,7 +3,7 @@ title: Sarvaśabdābhāvacarcā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 732
 source_url: https://www.dsbcproject.org/canon-text/book/732
@@ -27,6 +27,7 @@ technical_details:
 english_title: Discussion of the Absence of All Sounds
 summary: Jñānaśrīmitra's short prose-and-verse epistemological treatise arguing that the absence of all sounds in an accessible place is established by non-perception of intrinsic nature (svabhāvānupalabdhi) rather than non-perception of a cognitive effect.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Sarvaśabdābhāvacarcā

@@ -3,7 +3,7 @@ title: Vasudhārāstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vasudhārā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vasudhārā
 book_id: 219
 source_url: https://www.dsbcproject.org/canon-text/book/219
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of Praise to Vasudhārā
 summary: A four-verse Sanskrit hymn of homage to Vasudhārā, excerpted from the Śrīvasudhārākalpa, praising her for dispelling poverty and granting abundance and refuge.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vasudhārā
+section: Vasudhārā
 ---
 
 # Vasudhārāstotram

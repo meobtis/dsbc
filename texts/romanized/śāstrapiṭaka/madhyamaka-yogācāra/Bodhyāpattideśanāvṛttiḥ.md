@@ -3,7 +3,7 @@ title: Bodhyāpattideśanāvṛttiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 262
 source_url: https://www.dsbcproject.org/canon-text/book/262
@@ -26,6 +26,7 @@ technical_details:
 english_title: Commentary on the Confession of Bodhisattva Offences
 summary: A Sanskrit commentary attributed to Nāgārjuna on the confession of bodhisattva offences in the Triskandha passage, explaining the four powers of purification and prostration before the thirty-five buddhas.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Bodhyāpattideśanāvṛttiḥ

@@ -3,7 +3,7 @@ title: Ṣaḍabhijñastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/sarvatathāgata
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»sarvatathāgata
 book_id: 193
 source_url: https://www.dsbcproject.org/canon-text/book/193
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the One of Six Experiential Understandings
 summary: A seven-verse Sanskrit hymn in anuṣṭubh metre praising the Buddha as perfected in the marks of the six sense bases and gone to the far shore of the six perfections, promising liberation to those who recite it three times a day.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/sarvatathāgata
+section: Sarvatathāgata
 ---
 
 # Ṣaḍabhijñastotram

@@ -3,7 +3,7 @@ title: Mahāmāyāsādhanopāyikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 346
 source_url: https://www.dsbcproject.org/canon-text/book/346
@@ -27,6 +27,7 @@ technical_details:
 english_title: Means of Accomplishing Mahāmāyā
 summary: A short tantric visualisation manual attributed to Kukkuripāda setting out the visualisation of Karuṇācalavajra surrounded by four ḍākinīs, preceded by syllable contemplation, contemplation of emptiness, and an Apabhraṃśa arousal song.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Mahāmāyāsādhanopāyikā

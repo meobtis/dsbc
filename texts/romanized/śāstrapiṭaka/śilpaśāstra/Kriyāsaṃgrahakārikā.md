@@ -3,7 +3,7 @@ title: Kriyāsaṃgrahakārikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/śilpaśāstra
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»śilpaśāstra
 book_id: 315
 source_url: https://www.dsbcproject.org/canon-text/book/315
@@ -27,6 +27,7 @@ technical_details:
 english_title: Summary Verses on the Rites
 summary: Ten Sanskrit verses ascribed in their colophon to Nāgārjuna, listing in sequence the ritual and architectural stages from examining teacher and pupil to consecrating images and worshipping the assembly maṇḍala.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/śilpaśāstra
 ---
 
 # Kriyāsaṃgrahakārikā

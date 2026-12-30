@@ -3,7 +3,7 @@ title: Ratnaguṇasaṃcayagāthā
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 72
 source_url: https://www.dsbcproject.org/canon-text/book/72
@@ -64,6 +64,7 @@ parallels:
     title: 佛說佛母寶德藏般若波羅蜜經 (Fóshuō fómǔ bǎodécáng bōrěbōluómì jīng)
     url: https://cbetaonline.dila.edu.tw/en/T0229_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Ratnaguṇasaṃcayagāthā

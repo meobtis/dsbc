@@ -3,7 +3,7 @@ title: Vimalaratnalekhaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/lekha
+category: sastra/lekha
 category_path: Romanized»śāstrapiṭaka»lekha
 book_id: 879
 source_url: https://www.dsbcproject.org/canon-text/book/879
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Letter of a Spotless Jewel
 summary: A forty-verse Sanskrit letter of advice by Atiśa Dīpaṃkaraśrījñāna addressed to King Nayapāla of the Pāla dynasty, offering compact counsel on ethical conduct, guarding the senses, cultivating goodwill and awakening-mind, and ruling by the Dharma.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/lekha
 ---
 
 # Vimalaratnalekhaḥ

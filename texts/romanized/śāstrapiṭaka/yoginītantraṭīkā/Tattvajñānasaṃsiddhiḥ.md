@@ -3,7 +3,7 @@ title: Tattvajñānasaṃsiddhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 352
 source_url: https://www.dsbcproject.org/canon-text/book/352
@@ -28,6 +28,8 @@ technical_details:
 english_title: Accomplishment of the Knowledge of Reality
 summary: A short Sanskrit tantric ritual manual attributed to Śūnyasamādhipāda setting out the external worship, subtle-body visualisation, disciple initiation, mantra extraction, and protective rites of the goddess Vajravārāhī.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Tattvajñānasaṃsiddhiḥ

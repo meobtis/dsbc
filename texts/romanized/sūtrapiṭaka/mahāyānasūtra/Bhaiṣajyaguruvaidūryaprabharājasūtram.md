@@ -3,7 +3,7 @@ title: Bhaiṣajyaguruvaidūryaprabharājasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 36
 source_url: https://www.dsbcproject.org/canon-text/book/36
@@ -48,6 +48,7 @@ parallels:
     title: འཕགས་པ་བཅོམ་ལྡན་འདས་སྨན་གྱི་བླ་བཻ་ཌུརྱའི་འོད་ཀྱི་སྨོན་ལམ་གྱི་ཁྱད་པར་རྒྱས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh504
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Bhaiṣajyaguruvaidūryaprabharājasūtram

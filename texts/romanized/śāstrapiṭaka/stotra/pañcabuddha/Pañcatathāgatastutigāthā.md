@@ -3,7 +3,7 @@ title: Pañcatathāgatastutigāthā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/pañcabuddha
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»pañcabuddha
 book_id: 165
 source_url: https://www.dsbcproject.org/canon-text/book/165
@@ -27,6 +27,8 @@ technical_details:
 english_title: Verses in Praise of the Five Tathāgatas
 summary: Five verses of salutation drawn from the Mañjuśrīnāmasaṃgīti (verses 158–162) that pay homage to the knowledge and qualities of the five Tathāgatas, culminating in the body of knowledge (jñānakāya).
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/pañcabuddha
+section: Pañcabuddha
 ---
 
 # Pañcatathāgatastutigāthā

@@ -3,7 +3,7 @@ title: Pañcākṣarastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/dharmadhātu
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»dharmadhātu
 book_id: 148
 source_url: https://www.dsbcproject.org/canon-text/book/148
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of the Five Syllables
 summary: A six-verse Sanskrit Buddhist hymn of praise that explains each of the five syllables of the salutation namo buddhāya in one verse and concludes with a verse on the merit of reciting it.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/dharmadhātu
+section: Dharmadhātu
 ---
 
 # Pañcākṣarastotram

@@ -3,7 +3,7 @@ title: Nityakarmapūjāvidhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 349
 source_url: https://www.dsbcproject.org/canon-text/book/349
@@ -27,6 +27,7 @@ technical_details:
 english_title: Procedure for the Daily Rite of Worship
 summary: A Vajrayāna liturgical manual setting out a daily rite of worship in two parts, the gurumaṇḍala offering to the teacher and the Three Jewels followed by self-generation, mirror-bathing, and offerings to Vajrasattva and Śrīsaṃvara.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Nityakarmapūjāvidhiḥ

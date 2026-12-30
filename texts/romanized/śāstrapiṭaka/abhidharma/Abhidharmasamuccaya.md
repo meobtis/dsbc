@@ -3,7 +3,7 @@ title: Abhidharmasamuccaya
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/abhidharma
+category: sastra/abhidharma
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 98
 source_url: https://www.dsbcproject.org/canon-text/book/98
@@ -32,6 +32,7 @@ parallels:
     title: 大乘阿毘達磨集論 (Dasheng apidamo ji lun)
     url: https://cbetaonline.dila.edu.tw/en/T1605_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/abhidharma
 ---
 
 # Abhidharmasamuccaya

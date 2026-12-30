@@ -3,7 +3,7 @@ title: Ārya advayaśatikā prajñāpāramitā sūtra
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 67
 source_url: https://www.dsbcproject.org/canon-text/book/67
@@ -32,6 +32,7 @@ parallels:
     title: 佛說五十頌聖般若波羅蜜經 (Dānapāla, c. 1000 CE)
     url: https://cbetaonline.dila.edu.tw/en/T0248_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Ārya advayaśatikā prajñāpāramitā sūtra

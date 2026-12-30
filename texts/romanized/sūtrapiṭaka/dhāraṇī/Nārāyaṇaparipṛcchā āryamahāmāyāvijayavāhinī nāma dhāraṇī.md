@@ -3,7 +3,7 @@ title: Nārāyaṇaparipṛcchā āryamahāmāyāvijayavāhinī nāma dhāraṇ�
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 18
 source_url: https://www.dsbcproject.org/canon-text/book/18
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Questions of Nārāyaṇa, the Dhāraṇī Called Victorious Army of Great Illusion
 summary: A short Sanskrit dhāraṇī scripture in which the deity Nārāyaṇa, defeated by the asuras, asks the Buddha for a protective formula for victory in battle and receives the Mahāmāyāvijayavāhinī dhāraṇī with its past-life account and ritual instructions.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Nārāyaṇaparipṛcchā āryamahāmāyāvijayavāhinī nāma dhāraṇī

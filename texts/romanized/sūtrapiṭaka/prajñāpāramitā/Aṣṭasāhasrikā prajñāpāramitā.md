@@ -3,7 +3,7 @@ title: Aṣṭasāhasrikā prajñāpāramitā
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 68
 source_url: https://www.dsbcproject.org/canon-text/book/68
@@ -92,6 +92,7 @@ parallels:
     title: འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་བརྒྱད་སྟོང་པ།
     url: https://84000.co/translation/toh12
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Aṣṭasāhasrikā prajñāpāramitā

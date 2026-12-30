@@ -3,7 +3,7 @@ title: Vasudhārānāmadhāraṇīstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vasudhārā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»vasudhārā
 book_id: 218
 source_url: https://www.dsbcproject.org/canon-text/book/218
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of the Names and Dhāraṇī of Vasudhārā
 summary: A twenty-four-verse Sanskrit hymn praising the goddess Vasudhārā through her hundred and eight names, identifying her with the perfections and wisdom, and promising worldly and spiritual benefits to those who recite them.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vasudhārā
+section: Vasudhārā
 ---
 
 # Vasudhārānāmadhāraṇīstotram

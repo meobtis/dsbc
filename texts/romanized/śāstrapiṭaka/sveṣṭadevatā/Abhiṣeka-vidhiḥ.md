@@ -3,7 +3,7 @@ title: Abhiṣeka-vidhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/sveṣṭadevatā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»sveṣṭadevatā
 book_id: 889
 source_url: https://www.dsbcproject.org/canon-text/book/889
@@ -27,6 +27,7 @@ technical_details:
 english_title: Procedure of Consecration
 summary: A concise Sanskrit tantric ritual manual in thirty-three numbered stages detailing how a Vajrācārya prepares disciples, admits them into a Cakrasaṃvara maṇḍala, and confers the four tantric consecrations, vows, and teaching authorisation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/sveṣṭadevatā
 ---
 
 # Abhiṣeka-vidhiḥ

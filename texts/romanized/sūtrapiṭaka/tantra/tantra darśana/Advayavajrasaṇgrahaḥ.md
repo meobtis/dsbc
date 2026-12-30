@@ -3,7 +3,7 @@ title: Advayavajrasaṅgrahaḥ
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/tantra darśana
+category: tantra/tantra-commentary
 category_path: Romanized»sūtrapiṭaka»tantra»tantra darśana
 book_id: 82
 source_url: https://www.dsbcproject.org/canon-text/book/82
@@ -48,6 +48,8 @@ technical_details:
 english_title: Collection of Advayavajra
 summary: A collection of twenty-one short Sanskrit treatises and verse sets attributed to Advayavajra (Maitrīpa) covering beginner rituals, tantric downfalls, philosophical doxography, consecration, the four seals, illusion, dream, non-abiding Madhyamaka, great bliss, and amanasikāra.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/tantra darśana
+section: Tantric thought
 ---
 
 # Advayavajrasaṅgrahaḥ

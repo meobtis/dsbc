@@ -3,7 +3,7 @@ title: Guṇakāraṇḍavyūha sūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 41
 source_url: https://www.dsbcproject.org/canon-text/book/41
@@ -46,6 +46,7 @@ technical_details:
     - २०. फलश्रुतिः
 summary: A twenty-chapter Nepalese verse sūtra in which Upagupta recounts to King Aśoka how the Buddha Śākyamuni, questioned by Sarvanīvaraṇaviṣkambhin, taught the qualities and deeds of the bodhisattva Avalokiteśvara (Lokeśvara).
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Guṇakāraṇḍavyūha sūtram

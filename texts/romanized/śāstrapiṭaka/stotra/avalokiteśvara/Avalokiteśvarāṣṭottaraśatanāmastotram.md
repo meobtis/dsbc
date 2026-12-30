@@ -3,7 +3,7 @@ title: Avalokiteśvarāṣṭottaraśatanāmastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 125
 source_url: https://www.dsbcproject.org/canon-text/book/125
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of the One Hundred and Eight Names of Avalokiteśvara
 summary: A sixteen-verse hymn of praise listing one hundred and eight vocative epithets of Avalokiteśvara, from Padmasattva to Vajranetra, each stanza closing with homage to him and a final verse stating the worldly sovereignty gained by reciting or contemplating them.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Avalokiteśvarāṣṭottaraśatanāmastotram

@@ -2,7 +2,7 @@
 title: Viśvaprakāśaḥ
 script: iast
 language: sa
-category: śāstrapiṭaka/kośa
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»kośa
 book_id: 815
 source_url: https://www.dsbcproject.org/canon-text/book/815
@@ -25,6 +25,7 @@ technical_details:
   Other Version: N/A
 summary: Maheśvara's Sanskrit verse lexicon of homonymous nouns and indeclinables, dated to Śaka 1033 (1111 CE) and arranged in two chapters by final consonant and syllable count.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/kośa
 ---
 
 # Viśvaprakāśaḥ

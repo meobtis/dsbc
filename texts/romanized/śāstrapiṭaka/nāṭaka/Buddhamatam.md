@@ -3,7 +3,7 @@ title: Buddhamatam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/nāṭaka
+category: other/modern
 category_path: Romanized»śāstrapiṭaka»nāṭaka
 book_id: 270
 source_url: https://www.dsbcproject.org/canon-text/book/270
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Buddha's Doctrine
 summary: A short Sanskrit prose essay in two parts outlining the rise and ethical principles of the Buddha's teaching in India, followed by a brief life of Śākyamuni dated in the Kali era.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/nāṭaka
 ---
 
 # Buddhamatam

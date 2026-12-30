@@ -3,7 +3,7 @@ title: Āryacaturdharmanirdeśasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/nirdeśa
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»nirdeśa
 book_id: 64
 source_url: https://www.dsbcproject.org/canon-text/book/64
@@ -32,6 +32,7 @@ parallels:
     title: "'Phags pa chos bzhi bstan pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh249
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/nirdeśa
 ---
 
 # Āryacaturdharmanirdeśasūtram

@@ -3,7 +3,7 @@ title: Mahāyānasaṃgraha
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 867
 source_url: https://www.dsbcproject.org/canon-text/book/867
@@ -40,6 +40,7 @@ parallels:
     title: 攝大乘論本 (She dasheng lun ben)
     url: https://cbetaonline.dila.edu.tw/en/T1594_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Mahāyānasaṃgraha

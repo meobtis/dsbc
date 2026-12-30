@@ -3,7 +3,7 @@ title: Kāraṇḍavyūhaḥ
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 42
 source_url: https://www.dsbcproject.org/canon-text/book/42
@@ -60,6 +60,7 @@ parallels:
     title: འཕགས་པ་ཟ་མ་ཏོག་བཀོད་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh116
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Kāraṇḍavyūhaḥ

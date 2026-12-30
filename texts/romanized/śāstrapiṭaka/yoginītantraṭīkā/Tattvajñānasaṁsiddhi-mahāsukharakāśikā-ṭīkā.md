@@ -3,7 +3,7 @@ title: Tattvajñānasaṁsiddhi-mahāsukharakāśikā-ṭīkā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 834
 source_url: https://www.dsbcproject.org/canon-text/book/834
@@ -27,6 +27,8 @@ technical_details:
 english_title: Commentary on the Accomplishment of the Knowledge of Reality
 summary: A Sanskrit commentary attributed to the Madhyamaka-inclined bhikṣu Dhyānacandra (or Jñānacandra), also titled Mahāsukhaprakāśikā, explaining Śūnyasamādhipāda’s Tattvajñānasaṃsiddhi verse by verse through dual literal and subtle-body readings.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Tattvajñānasaṁsiddhi-mahāsukharakāśikā-ṭīkā

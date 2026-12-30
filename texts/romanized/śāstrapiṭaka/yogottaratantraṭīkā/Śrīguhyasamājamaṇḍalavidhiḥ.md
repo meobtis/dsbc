@@ -3,7 +3,7 @@ title: Śrīguhyasamājamaṇḍalavidhiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogottaratantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yogottaratantraṭīkā
 book_id: 357
 source_url: https://www.dsbcproject.org/canon-text/book/357
@@ -26,6 +26,7 @@ technical_details:
 english_title: Procedure for the Guhyasamāja Maṇḍala
 summary: A Sanskrit verse ritual manual by Dīpaṃkarabhadra of the Jñānapāda school setting out the qualifications of the officiating master, preliminary practices, maṇḍala drawing, fire offering, and disciple initiation in the Guhyasamāja cycle.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogottaratantraṭīkā
 ---
 
 # Śrīguhyasamājamaṇḍalavidhiḥ

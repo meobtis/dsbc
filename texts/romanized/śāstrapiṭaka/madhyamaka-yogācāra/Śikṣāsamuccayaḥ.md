@@ -3,7 +3,7 @@ title: Śikṣāsamuccayaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 269
 source_url: https://www.dsbcproject.org/canon-text/book/269
@@ -51,6 +51,7 @@ parallels:
     title: 大乘集菩薩學論 (Dasheng ji pusa xue lun)
     url: https://cbetaonline.dila.edu.tw/en/T1636_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Śikṣāsamuccayaḥ

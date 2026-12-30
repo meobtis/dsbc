@@ -3,7 +3,7 @@ title: Ṣaḍgatistotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 134
 source_url: https://www.dsbcproject.org/canon-text/book/134
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn of the Six Destinies
 summary: A six-verse Sanskrit hymn of praise addressed to Avalokiteśvara as the compassionate one, closing with a verse naming Śaṃkhakarma as composer and promising a heavenly dwelling to diligent reciters.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Ṣaḍgatistotram

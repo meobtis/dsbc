@@ -3,7 +3,7 @@ title: Nāgānandam nāṭaka
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/nāṭaka
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»nāṭaka
 book_id: 271
 source_url: https://www.dsbcproject.org/canon-text/book/271
@@ -33,6 +33,7 @@ technical_details:
 english_title: Joy of the Serpents
 summary: A five-act Sanskrit play attributed to the seventh-century king Harṣa, opening with a benediction to the Buddha and presenting through its verses the vidyādhara prince Jīmūtavāhana's renunciation of kingship, marriage to Malayavatī, and self-sacrifice to Garuḍa to save the serpent Śaṅkhacūḍa.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/nāṭaka
 ---
 
 # Nāgānandam nāṭaka

@@ -3,7 +3,7 @@ title: Āryasaṃghāṭa sūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 31
 source_url: https://www.dsbcproject.org/canon-text/book/31
@@ -36,6 +36,7 @@ parallels:
     title: 佛說大集會正法經
     url: https://cbetaonline.dila.edu.tw/en/T0424_001
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Āryasaṃghāṭa sūtram

@@ -3,7 +3,7 @@ title: Bodhicaryāvatāraḥ (pañjikā)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 259
 source_url: https://www.dsbcproject.org/canon-text/book/259
@@ -37,6 +37,7 @@ technical_details:
 english_title: Commentary on the Difficult Points of the Bodhicaryāvatāra
 summary: Prajñākaramati's Sanskrit prose commentary explaining chapters 1 to 9 of Śāntideva's Bodhicaryāvatāra word by word alongside the root verses and extensive sūtra and śāstra quotations, followed by the uncommented verses of chapter 10.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Bodhicaryāvatāraḥ (pañjikā)

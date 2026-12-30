@@ -3,7 +3,7 @@ title: Pratītyasamutpādādivibhaṅganirdeśasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/nirdeśa
+category: sutra/early-discourses
 category_path: Romanized»sūtrapiṭaka»nirdeśa
 book_id: 65
 source_url: https://www.dsbcproject.org/canon-text/book/65
@@ -48,6 +48,7 @@ parallels:
     title: rten cing 'brel bar 'byung ba dang po dang rnam par dbye ba bstan pa zhes bya ba'i mdo
     url: https://84000.co/translation/toh211
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/nirdeśa
 ---
 
 # Pratītyasamutpādādivibhaṅganirdeśasūtram

@@ -3,7 +3,7 @@ title: Svastyayanagāthā
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/nirdeśa
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»nirdeśa
 book_id: 788
 source_url: https://www.dsbcproject.org/canon-text/book/788
@@ -35,6 +35,7 @@ parallels:
     title: Ratanasutta
     url: https://tipitaka2500.github.io/tipitaka/18Sn/2/2.1.html
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/nirdeśa
 ---
 
 # Svastyayanagāthā

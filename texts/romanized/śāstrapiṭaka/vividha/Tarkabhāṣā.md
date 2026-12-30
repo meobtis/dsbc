@@ -3,7 +3,7 @@ title: Tarkabhāṣā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/vividha
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»vividha
 book_id: 322
 source_url: https://www.dsbcproject.org/canon-text/book/322
@@ -30,6 +30,7 @@ technical_details:
 english_title: The Language of Reasoning
 summary: Mokṣākaragupta's concise Sanskrit handbook of Buddhist epistemology and logic in the tradition of Dharmakīrti, covering valid cognition and perception, inference for oneself, and inference for others across three chapters.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/vividha
 ---
 
 # Tarkabhāṣā

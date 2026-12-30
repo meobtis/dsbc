@@ -3,7 +3,7 @@ title: Śākyasiṃhastotram (durgatipariśodhanoddhṛtam)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 181
 source_url: https://www.dsbcproject.org/canon-text/book/181
@@ -32,6 +32,8 @@ parallels:
     title: ངན་སོང་ཐམས་ཅད་ཡོངས་སུ་སྦྱོང་བ་གཟི་བརྗིད་ཀྱི་རྒྱལ་པོའི་བརྟག་པ་ཞེས་བྱ་བ།
     url: https://84000.co/translation/toh483
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Śākyasiṃhastotram (durgatipariśodhanoddhṛtam)

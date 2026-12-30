@@ -3,7 +3,7 @@ title: Upāsakasaṁvarāṣṭakavivaraṇam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/abhidharma
+category: vinaya/vinaya-other
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 902
 source_url: https://www.dsbcproject.org/canon-text/book/902
@@ -27,6 +27,7 @@ technical_details:
 english_title: Commentary on the Eight Verses on the Lay Follower's Vow
 summary: Sunayaśrī's prose commentary on eight verses about the Buddhist lay follower's vow, distinguishing three kinds of practitioners and covering the three refuges, five precepts, eight-limbed observance day, ten wholesome actions, vow-breaking offences, confession, and active virtue.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/abhidharma
 ---
 
 # Upāsakasaṁvarāṣṭakavivaraṇam

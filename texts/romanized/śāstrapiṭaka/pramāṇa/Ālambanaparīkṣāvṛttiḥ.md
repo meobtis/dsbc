@@ -3,7 +3,7 @@ title: Ālambanaparīkṣāvṛttiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 284
 source_url: https://www.dsbcproject.org/canon-text/book/284
@@ -40,6 +40,7 @@ parallels:
     title: 觀所緣論釋 (Guan suoyuan lun shi)
     url: https://cbetaonline.dila.edu.tw/en/T1625_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Ālambanaparīkṣāvṛttiḥ

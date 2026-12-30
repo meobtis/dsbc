@@ -3,7 +3,7 @@ title: Udayananirākaraṇam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 306
 source_url: https://www.dsbcproject.org/canon-text/book/306
@@ -30,6 +30,7 @@ technical_details:
 english_title: The Refutation of Udayana (The Secret of Debate)
 summary: A three-chapter Sanskrit treatise of Buddhist epistemology and logic, attributed in colophons to Ratnakīrti, defending momentariness and the exclusion theory of meaning against Nyāya arguments associated with Udayana.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Udayananirākaraṇam

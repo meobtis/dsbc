@@ -3,7 +3,7 @@ title: Āryavajravidāraṇā nāma dhāraṇī
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 12
 source_url: https://www.dsbcproject.org/canon-text/book/12
@@ -43,6 +43,7 @@ parallels:
     title: རྡོ་རྗེ་རྣམ་པར་འཇོམས་པ་ཞེས་བྱ་བའི་གཟུངས།
     url: https://84000.co/translation/toh949
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Āryavajravidāraṇā nāma dhāraṇī

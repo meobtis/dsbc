@@ -3,7 +3,7 @@ title: Āryaśrīmahādevīvyākaraṇam
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/dhāraṇī
+category: tantra/dharani
 category_path: Romanized»sūtrapiṭaka»dhāraṇī
 book_id: 11
 source_url: https://www.dsbcproject.org/canon-text/book/11
@@ -40,6 +40,7 @@ parallels:
     title: "'phags pa lha mo chen mo dpal lung bstan pa"
     url: https://84000.co/translation/toh739
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/dhāraṇī
 ---
 
 # Āryaśrīmahādevīvyākaraṇam

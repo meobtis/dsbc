@@ -3,7 +3,7 @@ title: Divyāvadānam
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/avadāna
+category: narratives/avadana
 category_path: Romanized»sūtrapiṭaka»avadāna
 book_id: 4
 source_url: https://www.dsbcproject.org/canon-text/book/4
@@ -66,6 +66,7 @@ technical_details:
 english_title: Divine Stories
 summary: A Sanskrit anthology of thirty-eight avadāna narratives, many drawn from the Mūlasarvāstivāda Vinaya, illustrating how past-life actions ripen into present fortunes and misfortunes.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/avadāna
 ---
 
 # Divyāvadānam

@@ -3,7 +3,7 @@ title: Ādikarmapradīpa
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/sveṣṭadevatā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»sveṣṭadevatā
 book_id: 782
 source_url: https://www.dsbcproject.org/canon-text/book/782
@@ -27,6 +27,7 @@ technical_details:
 english_title: Lamp on the Initial Rites
 summary: A ritual manual attributed to Anupamavajra consisting of fifteen root verses and an extensive prose commentary that set out the daily observances, refuge and lay vows, offerings, and deity yoga of a beginner bodhisattva.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/sveṣṭadevatā
 ---
 
 # Ādikarmapradīpa

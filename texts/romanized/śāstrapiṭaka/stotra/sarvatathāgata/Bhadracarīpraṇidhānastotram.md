@@ -3,7 +3,7 @@ title: Bhadracarīpraṇidhānastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/sarvatathāgata
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»sarvatathāgata
 book_id: 191
 source_url: https://www.dsbcproject.org/canon-text/book/191
@@ -48,6 +48,8 @@ parallels:
     title: འཕགས་པ་བཟང་པོ་སྤྱོད་པའི་སྨོན་ལམ་གྱི་རྒྱལ་པོ།
     url: https://84000.co/translation/toh1095
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/sarvatathāgata
+section: Sarvatathāgata
 ---
 
 # Bhadracarīpraṇidhānastotram

@@ -3,7 +3,7 @@ title: Nyāyabinduṭīkāṭippaṇī
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 296
 source_url: https://www.dsbcproject.org/canon-text/book/296
@@ -27,6 +27,7 @@ technical_details:
 english_title: Notes on the Commentary on the Drop of Reasoning
 summary: An incomplete Sanskrit sub-commentary (ṭippaṇī) by an unnamed author on the first chapter of Dharmottara's Nyāyabinduṭīkā, glossing its opening invocation and discussion of valid cognition and perception.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Nyāyabinduṭīkāṭippaṇī

@@ -3,7 +3,7 @@ title: Citralakṣaṇam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/śilpaśāstra
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»śilpaśāstra
 book_id: 314
 source_url: https://www.dsbcproject.org/canon-text/book/314
@@ -27,6 +27,7 @@ technical_details:
 english_title: Characteristics of Painting
 summary: A three-chapter Sanskrit verse treatise on painting, associated with Nagnajit, setting out the mythic origin of painting, the beginning of image worship, and the proportional measurements of human and divine figures.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/śilpaśāstra
 ---
 
 # Citralakṣaṇam

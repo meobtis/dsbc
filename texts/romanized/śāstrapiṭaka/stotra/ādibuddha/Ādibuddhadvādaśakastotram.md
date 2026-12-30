@@ -3,7 +3,7 @@ title: Ādibuddhadvādaśakastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/ādibuddha
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»ādibuddha
 book_id: 109
 source_url: https://www.dsbcproject.org/canon-text/book/109
@@ -27,6 +27,8 @@ technical_details:
 english_title: Twelve-Verse Hymn to the Ādibuddha
 summary: A thirteen-verse hymn in praise of the Ādibuddha, saluting the primordial buddha as the Three Jewels, the physical components, the senses, time, and all worldly and extinguished things, with a closing verse on the fruit of recitation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/ādibuddha
+section: Ādibuddha
 ---
 
 # Ādibuddhadvādaśakastotram

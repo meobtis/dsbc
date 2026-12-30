@@ -3,7 +3,7 @@ title: Vṛttamālāstutiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/alaṃkāra
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»alaṃkāra
 book_id: 830
 source_url: https://www.dsbcproject.org/canon-text/book/830
@@ -27,6 +27,7 @@ technical_details:
 english_title: Praise in the Form of a Garland of Metres
 summary: A 154-verse hymn to Mañjuśrī by Jñānaśrīmitra that illustrates 150 Sanskrit metres by weaving each metre's name into the praise, accompanied by Śākyarakṣita's commentary.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/alaṃkāra
 ---
 
 # Vṛttamālāstutiḥ

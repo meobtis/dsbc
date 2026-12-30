@@ -3,7 +3,7 @@ title: Sarvadurgatipariśodhana tantra
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/yoga tantra
+category: tantra/tantras
 category_path: Romanized»sūtrapiṭaka»tantra»yoga tantra
 book_id: 730
 source_url: https://www.dsbcproject.org/canon-text/book/730
@@ -40,6 +40,8 @@ parallels:
     title: ངན་སོང་ཡོངས་སུ་སྦྱོང་བ་རྒྱལ་པོའི་བརྟག་པ་ཕྱོགས་གཅིག་པ།
     url: https://84000.co/translation/toh485
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/yoga tantra
+section: Yoga tantra
 ---
 
 # Sarvadurgatipariśodhana tantra

@@ -3,7 +3,7 @@ title: Arthaviniścayasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 25
 source_url: https://www.dsbcproject.org/canon-text/book/25
@@ -40,6 +40,7 @@ parallels:
     title: "'phags pa don rnam par nges pa zhes bya ba'i chos kyi rnam grangs"
     url: https://84000.co/translation/toh317
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Arthaviniścayasūtram

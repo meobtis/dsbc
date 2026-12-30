@@ -3,7 +3,7 @@ title: Prasādapratibhodbhava
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 942
 source_url: https://www.dsbcproject.org/canon-text/book/942
@@ -31,6 +31,8 @@ parallels:
     title: 佛說一百五十讚佛頌
     url: https://cbetaonline.dila.edu.tw/en/T1680_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Prasādapratibhodbhava

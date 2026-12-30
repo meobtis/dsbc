@@ -3,7 +3,7 @@ title: Sambandhaparīkṣāvṛtti
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 921
 source_url: https://www.dsbcproject.org/canon-text/book/921
@@ -26,6 +26,7 @@ technical_details:
 english_title: Commentary on the Examination of Relations
 summary: A verse-by-verse Sanskrit prose commentary on all twenty-five verses of Dharmakīrti's Sambandhaparīkṣā, attributed in its Sanskrit colophon to his pupil Devendrabuddhi.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Sambandhaparīkṣāvṛtti

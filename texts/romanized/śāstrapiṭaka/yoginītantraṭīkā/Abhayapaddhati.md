@@ -3,7 +3,7 @@ title: Abhayapaddhati
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 805
 source_url: https://www.dsbcproject.org/canon-text/book/805
@@ -27,6 +27,8 @@ technical_details:
 english_title: Abhaya's Path
 summary: Chapters 9 to 14 of Abhayākaragupta's Sanskrit commentary on the Buddhakapālatantra, explaining tantric conduct, internal alchemy, snakebite rituals, cemetery practices, mind purification, and the fourth initiation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Abhayapaddhati

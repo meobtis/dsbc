@@ -4,7 +4,7 @@ chapter_title: Mahāpratihāryasūtra
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/āgama
+category: sutra/early-discourses
 category_path: Romanized»sūtrapiṭaka»āgama
 book_id: 967
 source_url: https://www.dsbcproject.org/canon-text/book/967
@@ -32,6 +32,7 @@ parallels:
     title: 根本說一切有部毘奈耶雜事
     url: https://cbetaonline.dila.edu.tw/en/T1451_026
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/āgama
 ---
 
 # Mahāprātihāryasūtra

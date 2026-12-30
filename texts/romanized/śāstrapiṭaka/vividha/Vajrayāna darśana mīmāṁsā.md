@@ -3,7 +3,7 @@ title: Vajrayāna darśana mīmāṁsā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/vividha
+category: other/modern
 category_path: Romanized»śāstrapiṭaka»vividha
 book_id: 832
 source_url: https://www.dsbcproject.org/canon-text/book/832
@@ -28,6 +28,7 @@ technical_details:
 english_title: An Investigation of the Philosophy of the Vajrayāna
 summary: A modern Sanskrit prose treatise in six chapters by Wangchuk Dorjee Negi surveying Vajrayāna philosophy, the four classes of tantra, and the Tibetan Pacification and Nyingma lineages.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/vividha
 ---
 
 # Vajrayāna darśana mīmāṁsā

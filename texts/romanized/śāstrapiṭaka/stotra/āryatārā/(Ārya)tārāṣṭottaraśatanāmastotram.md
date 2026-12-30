@@ -3,7 +3,7 @@ title: (Ārya)tārāṣṭottaraśatanāmastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/āryatārā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»āryatārā
 book_id: 115
 source_url: https://www.dsbcproject.org/canon-text/book/115
@@ -36,6 +36,8 @@ parallels:
     title: ལྷ་མོ་སྒྲོལ་མའི་མཚན་བརྒྱ་རྩ་བརྒྱད་པ།
     url: https://84000.co/translation/toh728
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/āryatārā
+section: Āryatārā
 ---
 
 # (Ārya)tārāṣṭottaraśatanāmastotram

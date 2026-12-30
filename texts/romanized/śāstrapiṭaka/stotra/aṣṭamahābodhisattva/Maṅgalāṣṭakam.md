@@ -3,7 +3,7 @@ title: Maṅgalāṣṭakam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/aṣṭamahābodhisattva
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»aṣṭamahābodhisattva
 book_id: 117
 source_url: https://www.dsbcproject.org/canon-text/book/117
@@ -27,6 +27,8 @@ technical_details:
 english_title: Eight Verses of Auspiciousness
 summary: Eight Sanskrit verses of auspiciousness invoking Buddhas, bodhisattvas, wrathful protectors, goddesses, Buddhist sites, and auspicious emblems, each ending with a refrain asking the bodhisattvas for success and auspiciousness.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/aṣṭamahābodhisattva
+section: Aṣṭamahābodhisattva
 ---
 
 # Maṅgalāṣṭakam

@@ -3,7 +3,7 @@ title: Śikṣāsamuccaya kārikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 268
 source_url: https://www.dsbcproject.org/canon-text/book/268
@@ -27,6 +27,7 @@ technical_details:
 english_title: Root Verses of the Compendium of Practice
 summary: The twenty-seven root verses of Śāntideva's Śikṣāsamuccaya, presenting the bodhisattva's progress as the protection, purification, and increase of bodily form, possessions, and merit so they can be given to all beings.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Śikṣāsamuccaya kārikā

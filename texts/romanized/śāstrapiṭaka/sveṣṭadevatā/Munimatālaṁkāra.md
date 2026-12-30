@@ -3,7 +3,7 @@ title: Munimatālaṁkāra
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/sveṣṭadevatā
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»sveṣṭadevatā
 book_id: 846
 source_url: https://www.dsbcproject.org/canon-text/book/846
@@ -28,6 +28,7 @@ technical_details:
 english_title: Ornament to the Subduer's Thought
 summary: An excerpt from Abhayākaragupta's Mahāyāna treatise examining the two truths, explaining conventional things as illusion-like appearances without intrinsic nature and the ultimate as beyond all conceptual and verbal usage.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/sveṣṭadevatā
 ---
 
 # Munimatālaṁkāra

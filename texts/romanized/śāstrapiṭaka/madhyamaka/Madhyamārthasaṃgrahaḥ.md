@@ -3,7 +3,7 @@ title: Madhyamārthasaṃgrahaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 244
 source_url: https://www.dsbcproject.org/canon-text/book/244
@@ -26,6 +26,7 @@ technical_details:
 english_title: Summary of the Meaning of the Middle
 summary: A short treatise of eleven verses, preceded by a prose homage and followed by a colophon attributing it to Bhavyaviveka, setting out the Madhyamaka division of conventional and ultimate truth.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Madhyamārthasaṃgrahaḥ

@@ -3,7 +3,7 @@ title: Lokātītastavaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/madhyamaka
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»madhyamaka
 book_id: 153
 source_url: https://www.dsbcproject.org/canon-text/book/153
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the One Who Has Transcended the World
 summary: A twenty-eight-verse Sanskrit hymn attributed to Nāgārjuna praising the Buddha as the teacher of emptiness, contingent coarising, and the absence of intrinsic nature across the collections, causality, and the cycle of rebirth.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/madhyamaka
+section: Madhyamaka
 ---
 
 # Lokātītastavaḥ

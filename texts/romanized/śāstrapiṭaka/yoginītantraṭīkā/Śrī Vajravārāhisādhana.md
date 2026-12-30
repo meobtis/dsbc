@@ -4,7 +4,7 @@ chapter_title: Śrī Vajravārāhīsādhana
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 351
 source_url: https://www.dsbcproject.org/canon-text/book/351
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Sādhana of Vajravārāhī
 summary: A Sanskrit sādhana (practice manual) of the goddess Vajravārāhī in seventy-seven numbered verses with prose instructions and mantras, ascribed in its colophon to Umāpatideva.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Śrī Vajravārāhisādhana

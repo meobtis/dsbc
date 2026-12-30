@@ -3,7 +3,7 @@ title: Āryaśālistambakamahāyānasūtraṭīkā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/vividha
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»vividha
 book_id: 321
 source_url: https://www.dsbcproject.org/canon-text/book/321
@@ -27,6 +27,7 @@ technical_details:
 english_title: Commentary on the Mahāyāna Rice Seedling Sūtra
 summary: A four-chapter prose commentary, ascribed to Nāgārjuna, explaining the seventy verses of the Śālistambakakārikā word by word alongside passages of the Śālistamba Sūtra on contingent coarising.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/vividha
 ---
 
 # Āryaśālistambakamahāyānasūtraṭīkā

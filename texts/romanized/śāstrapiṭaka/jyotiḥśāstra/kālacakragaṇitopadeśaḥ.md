@@ -3,7 +3,7 @@ title: kālacakragaṇitopadeśaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/jyotiḥśāstra
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»jyotiḥśāstra
 book_id: 899
 source_url: https://www.dsbcproject.org/canon-text/book/899
@@ -26,6 +26,7 @@ technical_details:
 english_title: Instruction on the Calculations of the Kālacakra
 summary: A Sanskrit manual of Kālacakra astronomical and calendrical calculation reckoned from an epoch in Śaka 1091 (1169 CE), giving rules for the sixty-year cycle, lunar months, the five calendar limbs, planetary motions, and gnomon observations.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/jyotiḥśāstra
 ---
 
 # kālacakragaṇitopadeśaḥ

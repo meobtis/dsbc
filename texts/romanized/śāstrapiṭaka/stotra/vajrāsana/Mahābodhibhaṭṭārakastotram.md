@@ -3,7 +3,7 @@ title: Mahābodhibhaṭṭārakastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/vajrāsana
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»vajrāsana
 book_id: 206
 source_url: https://www.dsbcproject.org/canon-text/book/206
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to the Lord of Great Awakening
 summary: An eight-verse Sanskrit hymn bowing to the Buddha as Śākyasiṃha, listing his physical marks and qualities and speaking of leading beings from fear of dissatisfaction to safety through awakening.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/vajrāsana
+section: Vajrāsana
 ---
 
 # Mahābodhibhaṭṭārakastotram

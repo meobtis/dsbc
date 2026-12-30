@@ -3,7 +3,7 @@ title: Avalokiteśvarastotram (carapatipādaviracitam)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 124
 source_url: https://www.dsbcproject.org/canon-text/book/124
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn to Avalokiteśvara (by Carapatipāda)
 summary: A twenty-five-verse hymn attributed to Carapatipāda in which the speaker confesses bodily, vocal, and mental misdeeds and repeatedly appeals to Avalokiteśvara (Lokeśa) for protection from the cycle of rebirth, disease, and death, closing with a dedication to dwell on Potalaka.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Avalokiteśvarastotram (carapatipādaviracitam)

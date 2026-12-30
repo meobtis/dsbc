@@ -3,7 +3,7 @@ title: Guhyavajravilāsinīsādhanam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/sadhana
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 342
 source_url: https://www.dsbcproject.org/canon-text/book/342
@@ -26,6 +26,7 @@ technical_details:
 english_title: Sādhana of Secret Vajravilāsinī
 summary: A 151-verse Sanskrit sādhana attributed to Śabarapāda, also titled Yoginīsarvasva, detailing eligibility, preparatory adornment, maṇḍala and deity visualisation, consort union, mantra recitation, and fruition for the cult of Vajravilāsinī.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Guhyavajravilāsinīsādhanam

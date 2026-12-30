@@ -3,7 +3,7 @@ title: Ḍākinīvajrapañjaraṭippaṇī
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 974
 source_url: https://www.dsbcproject.org/canon-text/book/974
@@ -27,6 +27,8 @@ technical_details:
 english_title: Annotations on the Vajra Pavilion of the Ḍākinīs
 summary: An anonymous Sanskrit gloss in fifteen chapters on the Ḍākinīvajrapañjara, explaining its verses phrase by phrase through tantric maṇḍala deities, seed syllables, consecrations, and ritual procedures.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Ḍākinīvajrapañjaraṭippaṇī

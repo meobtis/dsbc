@@ -3,7 +3,7 @@ title: Lalitavistaraḥ
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/buddha-life
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 45
 source_url: https://www.dsbcproject.org/canon-text/book/45
@@ -67,6 +67,7 @@ parallels:
     title: རྒྱ་ཆེར་རོལ་པ། (Rgya cher rol pa)
     url: https://84000.co/translation/toh95
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Lalitavistaraḥ

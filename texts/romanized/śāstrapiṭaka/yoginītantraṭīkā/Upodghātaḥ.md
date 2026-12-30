@@ -3,7 +3,7 @@ title: Upodghātaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: other/modern
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 353
 source_url: https://www.dsbcproject.org/canon-text/book/353
@@ -27,6 +27,7 @@ technical_details:
 english_title: Introduction to the Treasury of Songs of Conduct
 summary: A 57-verse Sanskrit introduction by Śānti Bhikṣu Śāstrī to the 1956 Caryāgīti-koṣa, praising the sahaja truth, twilight language, and the siddhas and sants before mourning his co-editor Prabodh Chandra Bagchi.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Upodghātaḥ

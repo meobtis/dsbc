@@ -4,7 +4,7 @@ script: iast
 language: mixed
 language_note: Pāli verses, each followed by a Sanskrit rendering.
 buddhist: true
-category: śāstrapiṭaka/abhidharma
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»abhidharma
 book_id: 103
 source_url: https://www.dsbcproject.org/canon-text/book/103
@@ -28,6 +28,7 @@ technical_details:
 english_title: The Subodhālaṅkāra
 summary: A five-chapter Pāli verse treatise on poetics (alaṅkāra), attributed to Saṅgharakkhita, covering literary faults, their resolution, poetic excellences, figures of meaning, and aesthetic sentiments, paired here with a Sanskrit rendering.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/abhidharma
 ---
 
 # Subodhālaṅkāraḥ

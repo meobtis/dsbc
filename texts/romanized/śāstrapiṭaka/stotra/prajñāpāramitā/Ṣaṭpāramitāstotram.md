@@ -3,7 +3,7 @@ title: Ṣaṭpāramitāstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/prajñāpāramitā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»prajñāpāramitā
 book_id: 172
 source_url: https://www.dsbcproject.org/canon-text/book/172
@@ -26,6 +26,8 @@ technical_details:
   Parallel Devanāgarī version: षट्पारमितास्तोत्रम्
 summary: A six-verse Sanskrit hymn praising the Buddha through each of the six perfections—generosity, virtue, patience, vigour, mental disposition, and wisdom—chanted in Newar Buddhist daily worship.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/prajñāpāramitā
+section: Prajñāpāramitā
 ---
 
 # Ṣaṭpāramitāstotram

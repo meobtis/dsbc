@@ -3,7 +3,7 @@ title: Garbha-saṅgrahaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka-yogācāra
+category: sastra/madhyamaka-yogacara
 category_path: Romanized»śāstrapiṭaka»madhyamaka-yogācāra
 book_id: 265
 source_url: https://www.dsbcproject.org/canon-text/book/265
@@ -27,6 +27,7 @@ technical_details:
 english_title: Compendium of the Essence
 summary: Fourteen Sanskrit verses attributed to Atiśa Dīpaṃkaraśrījñāna on dissatisfaction, dualistic apprehension, the mind of awakening (bodhicitta), the Mahāyāna path, and relying on a good friend.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka-yogācāra
 ---
 
 # Garbha-saṅgrahaḥ

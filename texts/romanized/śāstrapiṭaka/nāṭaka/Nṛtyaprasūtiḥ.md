@@ -3,7 +3,7 @@ title: Nṛtyaprasūtiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/nāṭaka
+category: verse/kavya
 category_path: Romanized»śāstrapiṭaka»nāṭaka
 book_id: 273
 source_url: https://www.dsbcproject.org/canon-text/book/273
@@ -27,6 +27,7 @@ technical_details:
 english_title: Origin of the Dance
 summary: A short Sanskrit dance-drama (nṛtyanāṭaka) attributed to Śrī Subrahmaṇya Dīkṣita, opening with a benediction to the Buddha and dramatising Śiva's destruction of Tripura alongside the origin of expressive acting, tāṇḍava, and lāsya dance.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/nāṭaka
 ---
 
 # Nṛtyaprasūtiḥ

@@ -3,7 +3,7 @@ title: Sukhāvatīvyūhaḥ (vistaramātṛkā)
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 59
 source_url: https://www.dsbcproject.org/canon-text/book/59
@@ -48,6 +48,7 @@ parallels:
     title: 大寶積經無量壽如來會 (Dabaoji jing Wuliangshou rulai hui)
     url: https://cbetaonline.dila.edu.tw/en/T0310_017
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Sukhāvatīvyūhaḥ (vistaramātṛkā)

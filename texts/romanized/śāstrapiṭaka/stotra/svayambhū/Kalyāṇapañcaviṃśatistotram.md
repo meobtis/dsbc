@@ -3,7 +3,7 @@ title: Kalyāṇapañcaviṃśatistotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/svayambhū
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»svayambhū
 book_id: 194
 source_url: https://www.dsbcproject.org/canon-text/book/194
@@ -27,6 +27,8 @@ technical_details:
 english_title: Twenty-Five Verses of Welfare
 summary: A Nepalese Buddhist hymn of twenty-five verses, drawn from the Svayambhū Purāṇa tradition, invoking welfare from Svayambhū, the Buddhas, bodhisattvas, goddesses, tantric deities, and the shrines and sacred bathing places of the Kathmandu Valley.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/svayambhū
+section: Svayambhū
 ---
 
 # Kalyāṇapañcaviṃśatistotram

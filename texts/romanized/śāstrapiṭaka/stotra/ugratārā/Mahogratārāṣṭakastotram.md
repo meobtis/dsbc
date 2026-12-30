@@ -3,7 +3,7 @@ title: Mahogratārāṣṭakastotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/ugratārā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»stotra»ugratārā
 book_id: 201
 source_url: https://www.dsbcproject.org/canon-text/book/201
@@ -27,6 +27,8 @@ technical_details:
 english_title: Eight Verses in Praise of Mahogratārā
 summary: An eight-verse Sanskrit hymn to the fierce goddess Mahogratārā, addressed as Nīlasarasvatī, seeking refuge, fearlessness, and poetic eloquence, followed by three verses on the fruits of recitation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/ugratārā
+section: Ugratārā
 ---
 
 # Mahogratārāṣṭakastotram

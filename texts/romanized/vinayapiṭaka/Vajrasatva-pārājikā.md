@@ -3,7 +3,7 @@ title: Vajrasatva-pārājikā
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/vinaya-other
 category_path: Romanized»vinayapiṭaka
 book_id: 764
 source_url: https://www.dsbcproject.org/canon-text/book/764
@@ -27,6 +27,7 @@ technical_details:
 english_title: Pārājikā of Vajrasattva
 summary: A Sanskrit manual from the Newar Buddhist tradition setting out rules of expiation for killing, forbidden relations, and forbidden food, alongside purification after birth or death, ancestral offerings, and the preparation of pañcagavya.
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Vajrasatva-pārājikā

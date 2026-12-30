@@ -3,7 +3,7 @@ title: Śatagāthā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/nīti
+category: verse/anthologies
 category_path: Romanized»śāstrapiṭaka»nīti
 book_id: 275
 source_url: https://www.dsbcproject.org/canon-text/book/275
@@ -27,6 +27,7 @@ technical_details:
 english_title: One Hundred Verses
 summary: A collection of 107 Sanskrit aphoristic verses (nīti) attributed to Vararuci, offering maxims on learning, character, friendship, governance, avoiding deceitful people, and turning toward the Dharma in the face of impermanence and death.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/nīti
 ---
 
 # Śatagāthā

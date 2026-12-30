@@ -3,7 +3,7 @@ title: Devātiśayastotra
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/śākyamuni
+category: verse/stotra-buddha
 category_path: Romanized»śāstrapiṭaka»stotra»śākyamuni
 book_id: 944
 source_url: https://www.dsbcproject.org/canon-text/book/944
@@ -27,6 +27,8 @@ technical_details:
 english_title: Hymn on the Superiority over the Gods
 summary: A twenty-one-verse apologetic hymn, attributed to Bhaṭṭa Varāhasvāmin in Sanskrit and Śaṃkarasvāmin in Tibetan, arguing from conduct and reason that the Buddha is superior to the Hindu gods.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/śākyamuni
+section: Śākyamuni
 ---
 
 # Devātiśayastotra

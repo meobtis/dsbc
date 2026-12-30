@@ -3,7 +3,7 @@ title: Pratītyasamutpādahṛdayakārikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/madhyamaka
+category: sastra/madhyamaka
 category_path: Romanized»śāstrapiṭaka»madhyamaka
 book_id: 248
 source_url: https://www.dsbcproject.org/canon-text/book/248
@@ -32,6 +32,7 @@ parallels:
     title: 因緣心論頌 (Yinyuan xin lun song)
     url: https://cbetaonline.dila.edu.tw/en/T1654_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/madhyamaka
 ---
 
 # Pratītyasamutpādahṛdayakārikā

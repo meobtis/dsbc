@@ -3,7 +3,7 @@ title: अमोघपाशकल्पराज (VI)
 script: deva
 language: sa
 buddhist: true
-category: सूत्रपिटक/तन्त्र/क्रिया तन्त्र
+category: tantra/tantras
 category_path: देवनागरी»सूत्रपिटक»तन्त्र»क्रिया तन्त्र
 book_id: 793
 source_url: https://www.dsbcproject.org/canon-text/book/793
@@ -36,6 +36,8 @@ parallels:
     title: དོན་ཡོད་ཞགས་པའི་ཆོ་ག་ཞིབ་མོའི་རྒྱལ་པོ།
     url: https://84000.co/translation/toh686
 intro_updated: 2026-12-30
+source_category: सूत्रपिटक/तन्त्र/क्रिया तन्त्र
+section: Kriyā tantra
 ---
 
 # अमोघपाशकल्पराज (VI)

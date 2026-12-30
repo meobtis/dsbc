@@ -3,7 +3,7 @@ title: Jñānasiddhi
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/mahāyogatantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»mahāyogatantraṭīkā
 book_id: 860
 source_url: https://www.dsbcproject.org/canon-text/book/860
@@ -27,6 +27,8 @@ technical_details:
 english_title: Accomplishment of Knowledge
 summary: A Vajrayāna treatise in twenty chapters ascribed to Indrabhūti, teaching the nature of awakened knowledge (jñāna), refuting mistaken forms of contemplation, and setting out the vows, deity symbolism, and consecration of a practitioner.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/mahāyogatantraṭīkā
+section: Mahāyoga tantra
 ---
 
 # Jñānasiddhi

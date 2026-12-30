@@ -3,7 +3,7 @@ title: Nyāyabindu prakaraṇakārikā
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 294
 source_url: https://www.dsbcproject.org/canon-text/book/294
@@ -27,6 +27,7 @@ technical_details:
 english_title: Drop of Reasoning
 summary: Dharmakīrti's concise three-chapter prose treatise on Buddhist epistemology and logic, analysing valid cognition as perception and inference (for oneself and for others), logical reasons, fallacies, and refutation.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Nyāyabindu prakaraṇakārikā

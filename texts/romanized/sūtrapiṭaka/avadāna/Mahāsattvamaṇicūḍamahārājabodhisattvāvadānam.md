@@ -3,7 +3,7 @@ title: Mahāsattvamaṇicūḍamahārājabodhisattvāvadānam
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/avadāna
+category: narratives/avadana
 category_path: Romanized»sūtrapiṭaka»avadāna
 book_id: 6
 source_url: https://www.dsbcproject.org/canon-text/book/6
@@ -27,6 +27,7 @@ technical_details:
 english_title: The Maṇicūḍāvadāna
 summary: A 1,077-verse Sanskrit avadāna from the Mahajjātakamālā in which the arhat Upagupta tells King Aśoka how the bodhisattva king Maṇicūḍa gave away his wealth, family, flesh, and crest jewel for the awakening of all beings.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/avadāna
 ---
 
 # Mahāsattvamaṇicūḍamahārājabodhisattvāvadānam

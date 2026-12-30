@@ -3,7 +3,7 @@ title: Śrīhevajrabhaṭṭārakasya Cakraviṃśatikāstotra
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: verse/stotra-deity
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 956
 source_url: https://www.dsbcproject.org/canon-text/book/956
@@ -26,6 +26,8 @@ technical_details:
 english_title: Twenty-Verse Hymn on the Circle of Śrī Hevajra
 summary: A twenty-verse Sanskrit hymn attributed to Saroruhapāda, saluting Hevajra in union with Nairātmyā, describing his eight-faced, sixteen-armed dancing form, and paying homage in turn to each of the eight goddesses of his maṇḍala before a closing dedication of merit.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Hevajra
 ---
 
 # Śrīhevajrabhaṭṭārakasya Cakraviṃśatikāstotra

@@ -3,7 +3,7 @@ title: Saddharmapuṇḍarīkasūtram
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/mahāyānasūtra
+category: sutra/mahayana-sutra
 category_path: Romanized»sūtrapiṭaka»mahāyānasūtra
 book_id: 54
 source_url: https://www.dsbcproject.org/canon-text/book/54
@@ -71,6 +71,7 @@ parallels:
     title: dam pa'i chos pad ma dkar po
     url: https://84000.co/translation/toh113
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/mahāyānasūtra
 ---
 
 # Saddharmapuṇḍarīkasūtram

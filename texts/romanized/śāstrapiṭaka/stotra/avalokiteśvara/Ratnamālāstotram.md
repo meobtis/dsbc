@@ -3,7 +3,7 @@ title: Ratnamālāstotram
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 132
 source_url: https://www.dsbcproject.org/canon-text/book/132
@@ -27,6 +27,8 @@ technical_details:
 english_title: Garland of Jewels Hymn
 summary: A twenty-five-verse Sanskrit hymn to Lokeśvara (Avalokiteśvara), attributed in its heading and final verse to Vanaratna, praising his compassionate manifestations and emanation of cosmic deities.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Ratnamālāstotram

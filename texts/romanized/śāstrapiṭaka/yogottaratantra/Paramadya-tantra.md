@@ -4,7 +4,7 @@ chapter_title: Paramādya-tantra
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogottaratantra
+category: tantra/tantras
 category_path: Romanized»śāstrapiṭaka»yogottaratantra
 book_id: 971
 source_url: https://www.dsbcproject.org/canon-text/book/971
@@ -32,6 +32,8 @@ parallels:
     title: 佛說最上根本大樂金剛不空三昧大教王經
     url: https://cbetaonline.dila.edu.tw/en/T0244_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogottaratantra
+section: Yogottara tantra
 ---
 
 # Paramadya-tantra

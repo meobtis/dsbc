@@ -3,7 +3,7 @@ title: Bhikṣuṇī vinaya
 script: iast
 language: sa
 buddhist: true
-category: vinayapiṭaka
+category: vinaya/vinaya-other
 category_path: Romanized»vinayapiṭaka
 book_id: 88
 source_url: https://www.dsbcproject.org/canon-text/book/88
@@ -40,6 +40,7 @@ parallels:
     title: "摩訶僧祇律 · 比丘尼戒法 (Mohe sengqi lü: Biqiuni jiefa)"
     url: https://cbetaonline.dila.edu.tw/en/T1425_036
 intro_updated: 2026-12-30
+source_category: vinayapiṭaka
 ---
 
 # Bhikṣuṇī vinaya

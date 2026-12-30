@@ -3,7 +3,7 @@ title: Potalakāṣṭakam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/stotra/avalokiteśvara
+category: verse/stotra-bodhisattva
 category_path: Romanized»śāstrapiṭaka»stotra»avalokiteśvara
 book_id: 130
 source_url: https://www.dsbcproject.org/canon-text/book/130
@@ -27,6 +27,8 @@ technical_details:
 english_title: Eight Verses on Potalaka
 summary: An eight-verse Sanskrit hymn praising Avalokiteśvara as the compassionate master of Mount Potalaka, describing his lotus seat, ornaments, mountain cave dwelling, and protection from illness and bad destinations.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/stotra/avalokiteśvara
+section: Avalokiteśvara
 ---
 
 # Potalakāṣṭakam

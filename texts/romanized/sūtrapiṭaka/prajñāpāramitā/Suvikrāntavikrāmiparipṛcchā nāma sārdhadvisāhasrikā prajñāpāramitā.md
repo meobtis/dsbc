@@ -3,7 +3,7 @@ title: Suvikrāntavikrāmiparipṛcchā nāma sārdhadvisāhasrikā prajñāpār
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/prajñāpāramitā
+category: sutra/prajnaparamita
 category_path: Romanized»sūtrapiṭaka»prajñāpāramitā
 book_id: 74
 source_url: https://www.dsbcproject.org/canon-text/book/74
@@ -39,6 +39,7 @@ parallels:
     title: 大般若波羅蜜多經 第十六會般若波羅蜜多分 (Da bore boluomiduo jing, fascicles 593–600)
     url: https://cbetaonline.dila.edu.tw/en/T0220_593
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/prajñāpāramitā
 ---
 
 # Suvikrāntavikrāmiparipṛcchā nāma sārdhadvisāhasrikā prajñāpāramitā

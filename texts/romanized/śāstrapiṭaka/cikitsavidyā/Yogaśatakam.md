@@ -3,7 +3,7 @@ title: Yogaśatakam
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/cikitsavidyā
+category: other/sciences
 category_path: Romanized»śāstrapiṭaka»cikitsavidyā
 book_id: 917
 source_url: https://www.dsbcproject.org/canon-text/book/917
@@ -26,6 +26,7 @@ technical_details:
 english_title: Hundred Formulas
 summary: A 110-verse Āyurvedic handbook of medical formulas attributed to Nāgārjuna, arranged across the branches of healing together with humoral diagnostics and seasonal regimens.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/cikitsavidyā
 ---
 
 # Yogaśatakam

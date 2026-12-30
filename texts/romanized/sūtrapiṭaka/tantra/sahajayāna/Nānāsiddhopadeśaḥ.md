@@ -3,7 +3,7 @@ title: Nānāsiddhopadeśaḥ
 script: iast
 language: sa
 buddhist: true
-category: sūtrapiṭaka/tantra/sahajayāna
+category: tantra/tantra-commentary
 category_path: Romanized»sūtrapiṭaka»tantra»sahajayāna
 book_id: 79
 source_url: https://www.dsbcproject.org/canon-text/book/79
@@ -26,6 +26,8 @@ technical_details:
 english_title: Instructions of Various Siddhas
 summary: A short Sanskrit compilation of subtle-body and breath-yoga instructions attributed to fifteen Indian siddhas, closing with a summary section called uddeśasamuccaya.
 intro_updated: 2026-12-30
+source_category: sūtrapiṭaka/tantra/sahajayāna
+section: Sahajayāna
 ---
 
 # Nānāsiddhopadeśaḥ

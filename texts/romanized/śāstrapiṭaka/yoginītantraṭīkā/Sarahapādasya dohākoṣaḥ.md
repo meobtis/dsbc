@@ -3,7 +3,7 @@ title: Sarahapādasya dohākoṣaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/giti
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 350
 source_url: https://www.dsbcproject.org/canon-text/book/350
@@ -27,6 +27,7 @@ technical_details:
 english_title: Saraha's Treasury of Couplets
 summary: An Apabhraṃśa collection of Saraha's dohā couplets embedded in the Sanskrit commentary Sahajāmnāyapañjikā, which critiques caste, Vedic ritual, ascetic sects, and dry monastic scholasticism while expounding innate (sahaja) non-dual awareness and compassion through the guru's instruction.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
 ---
 
 # Sarahapādasya dohākoṣaḥ

@@ -3,7 +3,7 @@ title: Vajrasūcī
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/lekha
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 310
 source_url: https://www.dsbcproject.org/canon-text/book/310
@@ -32,6 +32,7 @@ parallels:
     title: 金剛針論
     url: https://cbetaonline.dila.edu.tw/en/T1642_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Vajrasūcī

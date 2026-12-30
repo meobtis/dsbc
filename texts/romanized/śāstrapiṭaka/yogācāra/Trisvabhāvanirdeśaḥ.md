@@ -3,7 +3,7 @@ title: Trisvabhāvanirdeśaḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yogācāra
+category: sastra/yogacara
 category_path: Romanized»śāstrapiṭaka»yogācāra
 book_id: 338
 source_url: https://www.dsbcproject.org/canon-text/book/338
@@ -27,6 +27,7 @@ technical_details:
 english_title: Treatise on the Three Intrinsic Natures
 summary: A short Yogācāra verse treatise, traditionally attributed to Vasubandhu, explaining experience through the imagined, dependent, and perfected intrinsic natures and illustrating them with a magician's illusory elephant.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yogācāra
 ---
 
 # Trisvabhāvanirdeśaḥ

@@ -3,7 +3,7 @@ title: Ratnāvalī
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/lekha
+category: sastra/lekha
 category_path: Romanized»śāstrapiṭaka»lekha
 book_id: 233
 source_url: https://www.dsbcproject.org/canon-text/book/233
@@ -32,6 +32,7 @@ parallels:
     title: 寶行王正論
     url: https://cbetaonline.dila.edu.tw/en/T1656_001
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/lekha
 ---
 
 # Ratnāvalī

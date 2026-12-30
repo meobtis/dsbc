@@ -3,7 +3,7 @@ title: Nyāyapraveśapravṛttiḥ
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/pramāṇa
+category: sastra/pramana
 category_path: Romanized»śāstrapiṭaka»pramāṇa
 book_id: 297
 source_url: https://www.dsbcproject.org/canon-text/book/297
@@ -27,6 +27,7 @@ technical_details:
 english_title: Commentary on the Entrance to Reasoning
 summary: Haribhadrasūri's Sanskrit commentary, also called Śiṣyahitā ("Beneficial to Students"), explaining the Nyāyapraveśa phrase by phrase with grammatical derivations, opponent positions, and cross-school examples.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/pramāṇa
 ---
 
 # Nyāyapraveśapravṛttiḥ

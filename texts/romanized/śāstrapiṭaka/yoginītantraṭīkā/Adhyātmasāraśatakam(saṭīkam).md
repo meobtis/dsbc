@@ -3,7 +3,7 @@ title: Adhyātmasāraśatakam(saṭīkam)
 script: iast
 language: sa
 buddhist: true
-category: śāstrapiṭaka/yoginītantraṭīkā
+category: tantra/tantra-commentary
 category_path: Romanized»śāstrapiṭaka»yoginītantraṭīkā
 book_id: 803
 source_url: https://www.dsbcproject.org/canon-text/book/803
@@ -27,6 +27,8 @@ technical_details:
 english_title: A Hundred Verses on the Essence of the Inner Reality
 summary: A Sanskrit verse work attributed to Prabhākaragupta on the lack of intrinsic nature, yogic mastery, and the subtle body, accompanied by Śiromaṇi's word-by-word prose commentary on the first seventeen verses.
 intro_updated: 2026-12-30
+source_category: śāstrapiṭaka/yoginītantraṭīkā
+section: Yoginī tantra
 ---
 
 # Adhyātmasāraśatakam(saṭīkam)
